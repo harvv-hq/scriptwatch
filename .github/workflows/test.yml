@@ -26,4 +26,5 @@ jobs:
           node-version: '24'
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm install --no-save --no-audit --no-fund puppeteer@24 && npx puppeteer browsers install chrome
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0   # let Chrome's sandbox run on Ubuntu 24+
       - run: npm test

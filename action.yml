@@ -49,6 +49,11 @@ runs:
         if [ "$SW_BROWSER" = "true" ]; then
           npm install --no-save --no-audit --no-fund --prefix "$GITHUB_ACTION_PATH" puppeteer@24 >/dev/null
           (cd "$GITHUB_ACTION_PATH" && npx --yes puppeteer browsers install chrome >/dev/null)
+          # Ubuntu 24 and later block the user namespaces Chrome's sandbox needs. Allow them on this
+          # throwaway runner rather than turning the sandbox off: Chrome is loading pages that may be hostile.
+          if [ "$(cat /proc/sys/kernel/apparmor_restrict_unprivileged_userns 2>/dev/null)" = "1" ]; then
+            sudo sysctl -q -w kernel.apparmor_restrict_unprivileged_userns=0 || echo "::warning::could not allow Chrome's sandbox; browser mode may fail"
+          fi
         fi
     - id: run
       shell: bash
