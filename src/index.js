@@ -10,14 +10,31 @@
 const crypto = require('crypto');
 const { extractScripts } = require('./html');
 const { fetchText, DEFAULT_UA } = require('./fetch');
-const { hostsIn } = require('./hosts');
+const { hostsIn, OPEN_CDN, pathKey } = require('./hosts');
 
-const LOCK_VERSION = 2;
+const LOCK_VERSION = 3;
 const LEVELS = { critical: 3, high: 2, info: 1 };
 const MAX_SCRIPTS = 1500;
 // Query parameters that only bust caches. Anything else in a script URL
 // (?id=G-XXXX, ?container=...) names WHAT runs, so it stays in the key.
 const CACHE_PARAMS = new Set(['v', 'ver', 'version', '_', 't', 'ts', 'cb', 'cachebust', 'hash', 'rev']);
+
+// Query parameters that name an account or a container. Their value says WHICH
+// pixel or tag runs, so it stays in the key even when it looks random: a
+// skimmer can swap a store's long pixel id for its own and keep the bytes.
+const ID_PARAMS = new Set(['id', 'sdkid', 'pixel', 'pixelid', 'pixel_id', 'key', 'apikey', 'api_key', 'account', 'accountid', 'account_id',
+  'site', 'siteid', 'site_id', 'shop', 'store', 'storeid', 'store_id', 'tid', 'tracking_id', 'trackingid', 'measurement_id', 'client',
+  'clientid', 'client_id', 'code', 'container', 'containerid', 'gtm', 'appid', 'app_id', 'app', 'publisher', 'pubid', 'pid', 'partner',
+  'partnerid', 'merchant', 'merchantid', 'merchant_id', 'org', 'orgid', 'tenant', 'workspace', 'project', 'token_id', 'brand', 'uid']);
+
+// Hosts that appear in code as documentation, licences or XML namespaces,
+// not as somewhere data is sent. A change that names only these is HIGH, not CRITICAL.
+const DOC_HOSTS = ['w3.org', 'www.w3.org', 'schema.org', 'opensource.org', 'mozilla.org', 'developer.mozilla.org', 'mdn.io', 'ietf.org',
+  'tools.ietf.org', 'datatracker.ietf.org', 'apache.org', 'www.apache.org', 'github.com', 'npmjs.com', 'www.npmjs.com', 'npms.io',
+  'stackoverflow.com', 'wikipedia.org', 'en.wikipedia.org', 'react.dev', 'reactjs.org', 'fb.me', 'jquery.org', 'jquery.com', 'lodash.com',
+  'babeljs.io', 'webpack.js.org', 'tc39.es', 'whatwg.org', 'html.spec.whatwg.org', 'creativecommons.org', 'json-schema.org', 'ogp.me',
+  'purl.org', 'xmlns.com', 'example.com', 'example.org', 'feross.org', 'momentjs.com', 'vuejs.org', 'angular.io', 'getbootstrap.com'];
+const isDocHost = (h) => DOC_HOSTS.includes(String(h).toLowerCase());
 
 const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 
@@ -32,7 +49,7 @@ function scriptKey(abs, extraIgnore = [], keepRandom = false) {
   let u;
   try { u = new URL(abs); } catch (_) { return abs; }
   const keep = [];
-  for (const [k, v] of u.searchParams) if (!CACHE_PARAMS.has(k.toLowerCase()) && !extraIgnore.includes(k) && (keepRandom || !looksRandom(v))) keep.push([k, v]);
+  for (const [k, v] of u.searchParams) if (!CACHE_PARAMS.has(k.toLowerCase()) && !extraIgnore.includes(k) && (keepRandom || ID_PARAMS.has(k.toLowerCase()) || !looksRandom(v))) keep.push([k, v]);
   keep.sort((a, b) => (a[0] + '=' + a[1] < b[0] + '=' + b[1] ? -1 : 1));
   const q = keep.map(([k, v]) => encodeURIComponent(k) + '=' + encodeURIComponent(v)).join('&');
   return u.origin + u.pathname + (q ? '?' + q : '');
@@ -53,20 +70,23 @@ const SHARED = ['myshopify.com', 'cloudfront.net', 'github.io', 'githubuserconte
   'onrender.com', 'fly.dev', 'ngrok.io', 'ngrok-free.app', 'ngrok.app', 'repl.co', 'replit.dev', 'surge.sh', 'b-cdn.net',
   'akamaized.net', 'fastly.net', 'edgekey.net', 'trycloudflare.com', 'deno.dev', 'webflow.io', 'framer.app', 'carrd.co',
   'gitlab.io', 'bitbucket.io', 'cloudfunctions.net', 'run.app', 'digitaloceanspaces.com', 'ondigitalocean.app', 'up.railway.app',
-  'railway.app', 'supabase.co', 'cyclic.app', 'pythonanywhere.com', 'weebly.com', 'tumblr.com', 'jimdosite.com', 'shopifypreview.com'];
-// Public CDNs that serve anyone's package: the package is the "host".
-const OPEN_CDN = { 'cdn.jsdelivr.net': 2, 'fastly.jsdelivr.net': 2, 'unpkg.com': 1, 'esm.sh': 1, 'cdn.skypack.dev': 1, 'raw.githubusercontent.com': 1,
-  'gitcdn.link': 2, 'cdnjs.cloudflare.com': 3, 'cdn.statically.io': 2, 'rawcdn.githack.com': 1, 'raw.githack.com': 1, 'gist.githubusercontent.com': 1 };
+  'railway.app', 'supabase.co', 'cyclic.app', 'pythonanywhere.com', 'weebly.com', 'tumblr.com', 'jimdosite.com', 'shopifypreview.com',
+  // Cloud storage and static hosting anyone can rent (googleapis.com would otherwise make evil.storage.googleapis.com
+  // the same company as ajax.googleapis.com). Found by an outside review, 2026-12-20.
+  'googleapis.com', 'googleusercontent.com', 'storage.cloud.google.com', 'firebasestorage.app', 'web.core.windows.net', 'file.core.windows.net',
+  'dfs.core.windows.net', 'queue.core.windows.net', 'table.core.windows.net', 'azurestaticapps.net', 'azurefd.net', 'trafficmanager.net',
+  'cloudapp.net', 'cloudapp.azure.com', 'r2.cloudflarestorage.com', 'backblazeb2.com', 'wasabisys.com', 'linodeobjects.com',
+  'oraclecloud.com', 'aliyuncs.com', 'myqcloud.com', 'cdn77.org', 'bunnycdn.com', 'stackpathcdn.com', 'kxcdn.com', 'gcore.lu',
+  'pipedream.net', 'webhook.site', 'requestcatcher.com', 'beeceptor.com', 'hookbin.com', 'requestbin.net', 'ipfs.io', 'dweb.link',
+  'pinata.cloud', 'nftstorage.link', 'w3s.link', 'codepen.io', 'jsfiddle.net', 'stackblitz.io', 'csb.app', 'neocities.org'];
 
 // What a script source is judged by: its host, or host plus package on a public CDN.
 function hostKey(abs) {
   let u;
   try { u = new URL(abs); } catch (_) { return String(abs).slice(0, 40); }
   if (u.protocol === 'data:') return 'data:';
-  const segs = OPEN_CDN[u.hostname];
-  if (!segs) return u.host;
-  const parts = u.pathname.split('/').filter(Boolean).slice(0, segs).map(p => p.replace(/@[^/]*$/, ''));
-  return u.host + '/' + parts.join('/');
+  if (!OPEN_CDN[u.hostname]) return u.host;
+  return pathKey(u.hostname, u.pathname);
 }
 
 function siteOf(host) {
@@ -114,6 +134,31 @@ function looksLikeChallenge(html) {
   return /cf-chl-|challenge-platform|<title>just a moment\.\.\.|attention required! \| cloudflare|px-captcha|_incapsula_resource|captcha-delivery\.com/.test(head);
 }
 
+// Nonces change on every load by design; the rest of a policy should not.
+function normCsp(v) {
+  if (!v) return null;
+  return String(v).replace(/'nonce-[^']*'/gi, "'nonce-*'").replace(/\s+/g, ' ').trim() || null;
+}
+
+// The websites a policy lets the page load from or send to. Current Magecart
+// kits do not turn CSP off, they add their host to it (Report URI, 2026-12).
+const CSP_DIRECTIVES = new Set(['default-src', 'script-src', 'script-src-elem', 'script-src-attr', 'connect-src', 'form-action', 'frame-src',
+  'child-src', 'worker-src', 'img-src', 'style-src', 'font-src', 'media-src', 'object-src', 'manifest-src', 'navigate-to', 'prefetch-src']);
+function cspHosts(policy) {
+  const out = new Set();
+  for (const d of String(policy || '').split(';')) {
+    const [name, ...vals] = d.trim().split(/\s+/);
+    if (!CSP_DIRECTIVES.has(String(name).toLowerCase())) continue;
+    for (const v of vals) {
+      if (/^'/.test(v) || /^[a-z-]+:$/i.test(v)) continue;
+      if (v === '*') { out.add('*'); continue; }
+      const m = /^(?:[a-z][a-z0-9+.-]*:\/\/)?(\*\.)?([a-z0-9.-]+\.[a-z]{2,}|\d{1,3}(?:\.\d{1,3}){3})(?::[0-9*]+)?/i.exec(v);
+      if (m) out.add((m[1] || '') + m[2].toLowerCase());
+    }
+  }
+  return out;
+}
+
 function scriptRow(s, body, finalUrl, integrity) {
   const row = { key: s.key, src: s.src, host: hostOf(s.src), kind: s.kind };
   const finalHost = hostOf(finalUrl || s.src);
@@ -142,7 +187,9 @@ async function snapshotPage(url, opts) {
   }
   const html = page.body.toString('utf8');
   if (looksLikeChallenge(html)) return { error: 'bot_challenge', final_url: page.url };
-  const { base, external, inline, targets } = extractScripts(html);
+  const { base, external, inline, targets, metaCsp } = extractScripts(html);
+  const pageCsp = (loaded ? loaded.csp : page.csp) || {};
+  const csp = { header: normCsp(pageCsp.header), report_only: normCsp(pageCsp.report_only), meta: metaCsp.map(normCsp).filter(Boolean) };
   let resolveFrom = page.url;
   if (base) { try { resolveFrom = new URL(base, page.url).href; } catch (_) {} }
   const seen = new Set();
@@ -209,6 +256,7 @@ async function snapshotPage(url, opts) {
   return {
     final_url: page.url,
     base: base || null,
+    csp,
     ...(truncated ? { truncated } : {}),
     targets: [...targetRows.values()].sort((a, b) => (a.kind + a.host < b.kind + b.host ? -1 : 1)),
     scripts: scripts.sort((a, b) => (a.key < b.key ? -1 : 1)),
@@ -227,14 +275,25 @@ async function snapshot(urls, opts = {}) {
     taken_at: new Date().toISOString(),
     user_agent: opts.userAgent || (opts.browser ? null : DEFAULT_UA),
     ...(opts.volatile && opts.volatile.length ? { volatile: opts.volatile } : {}),
+    ...(opts.strict ? { strict: true } : {}),
     pages,
   };
 }
 
 function finding(level, code, page, detail, extra = {}) { return { level, code, page, detail, ...extra }; }
 
-function isVolatile(lock, key) {
-  return (lock.volatile || []).some(prefix => key.startsWith(prefix));
+function isVolatile(prefixes, key) {
+  return prefixes.some(prefix => key.startsWith(prefix));
+}
+
+/** What a snapshot could not read: pages and scripts. An empty list means it is complete. */
+function incomplete(snap) {
+  const out = [];
+  for (const [url, p] of Object.entries(snap.pages || {})) {
+    if (p.error) { out.push(`${url}: the page (${p.error})`); continue; }
+    for (const s of p.scripts || []) if (s.error) out.push(`${url}: ${s.src} (${s.error})`);
+  }
+  return out;
 }
 
 /** Everything that differs between the accepted lock and a new snapshot, worst first. */
@@ -242,6 +301,10 @@ function compare(lock, now) {
   if (!lock || lock.version !== LOCK_VERSION) throw new Error('not a scriptwatch lock file this version can read (version ' + (lock && lock.version) + '). Run init again.');
   if (!Object.keys(lock.pages || {}).length) throw new Error('the lock file lists no pages');
   const out = [];
+  // --volatile on this run counts, not only what the lock file saved.
+  const volatile = [...new Set([...(lock.volatile || []), ...(now.volatile || [])])];
+  // --strict (payment pages): a change no rule can explain is HIGH, not a note.
+  const strict = lock.strict === true || now.strict === true;
   for (const [url, cur] of Object.entries(now.pages)) {
     const old = lock.pages[url];
     if (!old) { out.push(finding('info', 'page_new', url, 'page is not in the lock file yet; run accept to add it')); continue; }
@@ -274,7 +337,7 @@ function compare(lock, now) {
       if (s.error) continue;
       const fresh = (s.names_hosts || []).filter(h => !knownHosts.has(h));
       if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length) {
-        out.push(finding('info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes) and names no new host`, { script: s.src }));
+        out.push(finding(strict ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes) and names no new host`, { script: s.src }));
       }
       if (fresh.length) out.push(finding('high', 'runtime_names_new_host', url, `a script added while the page ran names ${fresh.slice(0, 5).join(', ')}${fresh.length > 5 ? ' and more' : ''}: ${s.src}`, { script: s.src, new_hosts: fresh }));
     }
@@ -298,6 +361,7 @@ function compare(lock, now) {
         continue;
       }
       if (s.error) { out.push(finding('high', 'script_not_checked', url, `${s.src}: could not download it (${s.error}), so it was not checked`, { script: s.src })); continue; }
+      if (o.integrity && !s.integrity) out.push(finding('high', 'integrity_removed', url, `${s.src} lost its integrity attribute, so a browser will now run it even if its bytes change`, { script: s.src }));
       if (s.integrity_mismatch && !o.integrity_mismatch) out.push(finding('info', 'integrity_mismatch', url, `${s.src} no longer matches its integrity attribute; browsers will refuse to run it`, { script: s.src }));
       if (s.served_from && s.served_from !== o.served_from && !knownHosts.has(s.served_from)) {
         out.push(finding('critical', 'script_redirects_new_host', url, `${s.src} now redirects to ${s.served_from}`, { script: s.src, host: s.served_from }));
@@ -308,8 +372,9 @@ function compare(lock, now) {
         const ownSites = new Set([siteOf(s.host), ...[...before].map(siteOf)]);
         const fresh = (s.names_hosts || []).filter(h => !before.has(h) && !ownSites.has(siteOf(h)));
         const extra = { script: s.src, bytes_before: o.bytes, bytes_now: s.bytes };
-        if (fresh.length) out.push(finding('critical', 'script_changed_names_new_host', url, `${s.src} changed and now names ${fresh.join(', ')}`, { ...extra, new_hosts: fresh }));
-        else if (isVolatile(lock, s.key)) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes); it is on your list of scripts that change often, and it names no new host`, extra));
+        if (fresh.length && fresh.every(isDocHost)) out.push(finding('high', 'script_changed_names_doc_host', url, `${s.src} changed and now names ${fresh.join(', ')} (usually documentation or a licence, not a destination)`, { ...extra, new_hosts: fresh }));
+        else if (fresh.length) out.push(finding('critical', 'script_changed_names_new_host', url, `${s.src} changed and now names ${fresh.join(', ')}`, { ...extra, new_hosts: fresh }));
+        else if (isVolatile(volatile, s.key)) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes); it is on your list of scripts that change often, and it names no new host`, extra));
         else out.push(finding('high', 'script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes)`, extra));
       }
     }
@@ -329,16 +394,35 @@ function compare(lock, now) {
       out.push(finding(level, 'target_new_host', url, `${what} a host the page never used: ${t.host}`, { kind: t.kind, host: t.host }));
     }
 
+    // The page's Content-Security-Policy, as the server sent it and in <meta> tags.
+    const oc = old.csp || {}, cc = cur.csp || {};
+    const allowedBefore = new Set([oc.header, oc.report_only, ...(oc.meta || [])].flatMap(p => [...cspHosts(p)]));
+    const allowedNow = [...new Set([cc.header, cc.report_only, ...(cc.meta || [])].flatMap(p => [...cspHosts(p)]))];
+    const cspFresh = allowedNow.filter(h => !allowedBefore.has(h) && (h === '*' || !knownHosts.has(h.replace(/^\*\./, ''))));
+    if (cspFresh.length && (oc.header || oc.report_only || (oc.meta || []).length)) {
+      out.push(finding('critical', 'csp_allows_new_host', url, `the page's Content-Security-Policy now lets it load from or send to ${cspFresh.join(', ')}, a website it never used`, { new_hosts: cspFresh }));
+    }
+    for (const [k, label] of [['header', 'Content-Security-Policy header'], ['report_only', 'Content-Security-Policy-Report-Only header']]) {
+      if ((oc[k] || null) === (cc[k] || null)) continue;
+      const what = !cc[k] ? 'was removed' : !oc[k] ? 'was added' : 'changed';
+      out.push(finding(cc[k] && !oc[k] ? 'info' : 'high', 'csp_changed', url, `the page's ${label} ${what}${cc[k] && oc[k] ? `: ${cc[k].slice(0, 300)}` : ''}`, { before: oc[k] || null, now: cc[k] || null }));
+    }
+    if (JSON.stringify(oc.meta || []) !== JSON.stringify(cc.meta || [])) {
+      const added = !(oc.meta || []).length;
+      out.push(finding(added ? 'info' : 'high', 'csp_meta_changed', url, `a Content-Security-Policy in a <meta> tag ${added ? 'was added' : (cc.meta || []).length ? 'changed' : 'was removed'}`, { before: oc.meta || [], now: cc.meta || [] }));
+    }
+
     const oldInlineHosts = new Set(old.inline_names_hosts);
     const freshInline = cur.inline_names_hosts.filter(h => !oldInlineHosts.has(h) && !knownHosts.has(h));
-    if (freshInline.length) out.push(finding('critical', 'inline_names_new_host', url, `code written into the page now names ${freshInline.join(', ')}`, { new_hosts: freshInline }));
+    if (freshInline.length && freshInline.every(isDocHost)) out.push(finding('high', 'inline_names_doc_host', url, `code written into the page now names ${freshInline.join(', ')} (usually documentation, not a destination)`, { new_hosts: freshInline }));
+    else if (freshInline.length) out.push(finding('critical', 'inline_names_new_host', url, `code written into the page now names ${freshInline.join(', ')}`, { new_hosts: freshInline }));
     const oldInline = new Set(old.inline.map(s => s.sha256));
     const curInline = new Set(cur.inline.map(s => s.sha256));
     const addedRows = cur.inline.filter(s => !oldInline.has(s.sha256));
     const gone = [...oldInline].filter(h => !curInline.has(h)).length;
     const loaders = addedRows.filter(s => /importmap|data|srcdoc/.test(s.kind));
     if (loaders.length) out.push(finding('high', 'inline_loader_changed', url, `${loaders.length} new or changed ${[...new Set(loaders.map(s => s.kind))].join(', ')} script(s) in the page`));
-    if (addedRows.length || gone) out.push(finding('info', 'inline_changed', url, `scripts written into the page: ${addedRows.length} new or changed, ${gone} gone (often normal: tokens, prices, A/B tests)`));
+    if (addedRows.length || gone) out.push(finding(strict && addedRows.length ? 'high' : 'info', 'inline_changed', url, `scripts written into the page: ${addedRows.length} new or changed, ${gone} gone (often normal: tokens, prices, A/B tests)`));
   }
   for (const url of Object.keys(lock.pages)) if (!now.pages[url]) out.push(finding('info', 'page_not_watched', url, 'in the lock file but not checked this run'));
   return out.sort((a, b) => LEVELS[b.level] - LEVELS[a.level]);
@@ -349,4 +433,4 @@ function exitCodeFor(findings) {
   return findings.some(f => LEVELS[f.level] >= LEVELS.high) ? 1 : 0;
 }
 
-module.exports = { snapshot, compare, exitCodeFor, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };
+module.exports = { snapshot, compare, exitCodeFor, incomplete, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };

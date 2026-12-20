@@ -1,0 +1,22 @@
+# scriptwatch watching harvv.com with this repository's own Action: a live example,
+# and a test that the Action runs on GitHub's machines.
+name: watch harvv.com
+on:
+  schedule:
+    - cron: '41 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        with:
+          lock: examples/harvv.com.lock.json
+          pages: |
+            https://harvv.com/
+            https://harvv.com/signup
+          browser: true
+          strict: true

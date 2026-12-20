@@ -1,7 +1,7 @@
 {
   "name": "scriptwatch",
-  "version": "0.1.0",
-  "description": "Free, open-source Magecart detection: fingerprints every script your checkout pages load and alerts you when one is added, changed or starts sending to a new website.",
+  "version": "0.2.0",
+  "description": "Free, open-source Magecart detection: fingerprints every script and the Content-Security-Policy of your checkout pages and fails a build when a script is added, changed or starts naming a new website. Nothing added to the page.",
   "main": "src/index.js",
   "bin": {
     "scriptwatch": "bin/scriptwatch.js"
@@ -11,27 +11,34 @@
     "src",
     "action.yml",
     "README.md",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test"
   },
   "engines": {
     "node": ">=20"
   },
   "keywords": [
-    "magecart",
-    "skimmer",
-    "formjacking",
-    "script monitoring",
-    "supply chain",
+    "ai agents",
     "checkout security",
-    "third-party scripts",
-    "subresource integrity",
+    "content security policy",
+    "csp",
+    "formjacking",
+    "github action",
+    "magecart",
+    "pci dss",
     "pci dss 11.6.1",
     "pci dss 6.4.3",
-    "web skimming",
-    "csp"
+    "script monitoring",
+    "skimmer",
+    "subresource integrity",
+    "supply chain",
+    "third-party scripts",
+    "web skimming"
   ],
   "homepage": "https://harvv.com/magecart",
   "repository": {

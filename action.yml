@@ -1,9 +1,15 @@
 name: scriptwatch
-description: Fail when a script on your pages is added, changed or starts naming a new host.
+description: Free Magecart detection. Fails when a script on your checkout pages is added, changed or starts naming a new website.
 branding:
   icon: shield
   color: green
 inputs:
+  pages:
+    description: >
+      The pages to watch, one per line (your cart, checkout and payment pages). Needed only for the
+      first run: when there is no lock file yet, the action records one and commits it to your
+      repository (give the job `permissions: contents: write`). Later runs read the pages from the lock file.
+    default: ''
   lock:
     description: Path of the lock file in your repository.
     default: scriptwatch.lock.json
@@ -13,6 +19,21 @@ inputs:
   user-agent:
     description: Optional User-Agent to send.
     default: ''
+  browser:
+    description: >
+      'true' loads each page in Chrome and also records scripts added while the page runs (tag
+      managers). Installs Puppeteer and Chrome on the runner, about a minute more per run.
+    default: 'false'
+  strict:
+    description: "'true' for payment pages: any script change no rule explains is HIGH, not a note."
+    default: 'false'
+  volatile:
+    description: Script URL prefixes that change often, one per line; a change there is a note unless it names a new website.
+    default: ''
+outputs:
+  result:
+    description: "'clean', 'findings', 'incomplete' or 'recorded' (first run)."
+    value: ${{ steps.run.outputs.result }}
 runs:
   using: composite
   steps:
@@ -21,13 +42,77 @@ runs:
         node-version: '24'
     - shell: bash
       env:
-        SW_LOCK: ${{ inputs.lock }}
-        SW_WEBHOOK: ${{ inputs.webhook }}
-        SW_UA: ${{ inputs.user-agent }}
+        SW_BROWSER: ${{ inputs.browser }}
       run: |
         # The one dependency (parse5), pinned by the lock file shipped with the action.
         npm ci --omit=dev --ignore-scripts --no-audit --no-fund --prefix "$GITHUB_ACTION_PATH" >/dev/null
-        args=(check --lock "$SW_LOCK")
+        if [ "$SW_BROWSER" = "true" ]; then
+          npm install --no-save --no-audit --no-fund --prefix "$GITHUB_ACTION_PATH" puppeteer@24 >/dev/null
+          (cd "$GITHUB_ACTION_PATH" && npx --yes puppeteer browsers install chrome >/dev/null)
+        fi
+    - id: run
+      shell: bash
+      env:
+        SW_PAGES: ${{ inputs.pages }}
+        SW_LOCK: ${{ inputs.lock }}
+        SW_WEBHOOK: ${{ inputs.webhook }}
+        SW_UA: ${{ inputs.user-agent }}
+        SW_BROWSER: ${{ inputs.browser }}
+        SW_STRICT: ${{ inputs.strict }}
+        SW_VOLATILE: ${{ inputs.volatile }}
+      run: |
+        set +e
+        bin="$GITHUB_ACTION_PATH/bin/scriptwatch.js"
+        common=(--lock "$SW_LOCK")
+        [ -n "$SW_UA" ] && common+=(--user-agent "$SW_UA")
+        [ "$SW_BROWSER" = "true" ] && common+=(--browser)
+        [ "$SW_STRICT" = "true" ] && common+=(--strict)
+        while IFS= read -r v; do v="${v//[[:space:]]/}"; [ -n "$v" ] && common+=(--volatile "$v"); done <<< "$SW_VOLATILE"
+
+        if [ ! -f "$SW_LOCK" ]; then
+          pages=()
+          while IFS= read -r p; do p="${p//[[:space:]]/}"; [ -n "$p" ] && pages+=("$p"); done <<< "$SW_PAGES"
+          if [ ${#pages[@]} -eq 0 ]; then
+            echo "::error::No lock file at $SW_LOCK and no pages given. Add your checkout pages under 'pages:' in the workflow."
+            exit 2
+          fi
+          node "$bin" init "${pages[@]}" "${common[@]}"
+          code=$?
+          if [ $code -ne 0 ]; then echo "result=incomplete" >> "$GITHUB_OUTPUT"; exit $code; fi
+          git config user.name "scriptwatch"
+          git config user.email "scriptwatch@users.noreply.github.com"
+          git add "$SW_LOCK"
+          git commit -m "scriptwatch: record the scripts on ${#pages[@]} page(s)" >/dev/null
+          if ! git push; then
+            echo "::error::Recorded the scripts but could not commit $SW_LOCK. Give the job 'permissions: contents: write', or commit the file yourself."
+            exit 2
+          fi
+          echo "result=recorded" >> "$GITHUB_OUTPUT"
+          {
+            echo "### scriptwatch recorded the scripts on your pages"
+            echo "From now on each run compares against \`$SW_LOCK\` and fails when a script changes. GitHub emails you when a run fails."
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit 0
+        fi
+
+        args=(check "${common[@]}")
         [ -n "$SW_WEBHOOK" ] && args+=(--webhook "$SW_WEBHOOK")
-        [ -n "$SW_UA" ] && args+=(--user-agent "$SW_UA")
-        node "$GITHUB_ACTION_PATH/bin/scriptwatch.js" "${args[@]}"
+        node "$bin" "${args[@]}" > "$RUNNER_TEMP/scriptwatch.txt" 2>&1
+        code=$?
+        cat "$RUNNER_TEMP/scriptwatch.txt"
+        case $code in
+          0) echo "result=clean" >> "$GITHUB_OUTPUT" ;;
+          3) echo "result=incomplete" >> "$GITHUB_OUTPUT" ;;
+          *) echo "result=findings" >> "$GITHUB_OUTPUT" ;;
+        esac
+        {
+          echo "### scriptwatch"
+          echo '```'
+          head -c 60000 "$RUNNER_TEMP/scriptwatch.txt"
+          echo '```'
+          if [ $code -eq 1 ] || [ $code -eq 4 ]; then
+            echo "If every change is one you expected, run \`npx github:harvv-hq/scriptwatch accept\` and commit the lock file."
+            echo "What each finding means: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=action_summary"
+          fi
+        } >> "$GITHUB_STEP_SUMMARY"
+        exit $code

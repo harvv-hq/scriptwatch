@@ -52,6 +52,7 @@ async function browserLoad(url, opts = {}) {
     });
     let docHtml = null;
     let docStatus = 0;
+    let docCsp = null;
     let truncated = 0;
     page.on('response', async (res) => {
       const req = res.request();
@@ -59,6 +60,8 @@ async function browserLoad(url, opts = {}) {
       // page must not leave us with nothing to read. The first one counts.
       if (req.isNavigationRequest() && req.frame() === page.mainFrame() && docHtml === null && !(res.status() >= 300 && res.status() < 400)) {
         docStatus = res.status();
+        const h = res.headers();
+        docCsp = { header: h['content-security-policy'] || null, report_only: h['content-security-policy-report-only'] || null };
         docHtml = '';
         try { const b = await res.buffer(); docHtml = b.length > MAX_BYTES ? '' : b.toString('utf8'); } catch (_) { docHtml = ''; }
         return;
@@ -91,7 +94,7 @@ async function browserLoad(url, opts = {}) {
     await new Promise(r => setTimeout(r, opts.settleMs === undefined ? 5000 : opts.settleMs));
     const html = docHtml || '';
     const ok = docStatus >= 200 && docStatus < 300 && html.length > 0;
-    return { ok, status: ok ? docStatus : (docStatus || 0), error: ok ? null : (html ? null : 'page_html_unreadable'), finalUrl: page.url(), html, truncated, scripts: [...seen.values()] };
+    return { ok, status: ok ? docStatus : (docStatus || 0), error: ok ? null : (html ? null : 'page_html_unreadable'), finalUrl: page.url(), html, csp: docCsp, truncated, scripts: [...seen.values()] };
   } finally {
     await browser.close().catch(() => {});
   }

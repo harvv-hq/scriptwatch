@@ -86,6 +86,7 @@ function extractScripts(html, depth = 0) {
   const external = [];
   const inline = [];
   const targets = [];
+  const metaCsp = [];
   let base = null;
 
   const stack = [doc];
@@ -120,6 +121,11 @@ function extractScripts(html, depth = 0) {
     if (ns === NS_HTML && (name === 'iframe' || name === 'frame') && attrs.has('src')) targets.push({ url: attrs.get('src').trim(), kind: 'frame' });
     if (ns === NS_HTML && (name === 'object' && attrs.has('data'))) targets.push({ url: attrs.get('data').trim(), kind: 'object' });
     if (ns === NS_HTML && (name === 'embed' && attrs.has('src'))) targets.push({ url: attrs.get('src').trim(), kind: 'object' });
+    // A Content-Security-Policy in a <meta> tag limits where scripts load from
+    // and send to; a loosened one is a change on a payment page (PCI 11.6.1).
+    if (ns === NS_HTML && name === 'meta' && /^content-security-policy(-report-only)?$/.test((attrs.get('http-equiv') || '').trim().toLowerCase())) {
+      metaCsp.push((attrs.get('content') || '').trim());
+    }
     if (ns === NS_HTML && name === 'meta' && (attrs.get('http-equiv') || '').toLowerCase() === 'refresh') {
       const m = /url\s*=\s*['"]?([^'"]+)/i.exec(attrs.get('content') || '');
       if (m) targets.push({ url: m[1].trim(), kind: 'refresh' });
@@ -146,7 +152,7 @@ function extractScripts(html, depth = 0) {
       }
     }
   }
-  return { base, external, inline, targets };
+  return { base, external, inline, targets, metaCsp };
 }
 
 module.exports = { extractScripts, scriptRuns, normalizeUrl };

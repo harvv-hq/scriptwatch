@@ -2,14 +2,17 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { snapshot, compare, exitCodeFor } = require('../src');
+const { snapshot, compare, exitCodeFor, incomplete } = require('../src');
 
 const HELP = `scriptwatch: did a script on your page change?
 
+  scriptwatch setup <url> [<url>...]  init, then write a GitHub Actions workflow that checks every 6 hours
   scriptwatch init <url> [<url>...]   record every script these pages load (writes the lock file)
   scriptwatch check                   read the pages again and report what changed
   scriptwatch accept                  you looked at a change and it is fine: record today's scripts
   scriptwatch show <url>              list the scripts a page loads, without writing anything
+  scriptwatch note <url prefix> <why> write down why a script is on the page (kept in the lock file)
+  scriptwatch inventory               print every script with its reason, as a table (PCI DSS 6.4.3)
 
 Options:
   --lock <file>        lock file (default scriptwatch.lock.json)
@@ -21,10 +24,18 @@ Options:
                        unless it names a new host. Saved in the lock file.
   --allow-private      allow pages on private addresses (localhost, 10.x, 192.168.x). Saved in the lock file.
   --yes                let accept record a change marked CRITICAL
+  --allow-incomplete   let init and accept write a lock file although a page or script could not be read
+  --strict             for payment pages: any script change no rule explains is HIGH, not a note
+                       (scripts added while the page runs, code written into the page). Saved in the lock file.
   --browser            load each page in Chrome and also record scripts added while it runs
                        (needs: npm install puppeteer). Saved in the lock file.
 
-Exit codes: 0 nothing to look at, 1 something high or critical, 2 usage or file error.`;
+Exit codes:
+  0  nothing to look at
+  1  something high or critical (check), or a missing reason (inventory --require-reasons)
+  2  usage or file error
+  3  incomplete: a page or script could not be read, so init, accept or show did not finish
+  4  check found something and the webhook could not be told`;
 
 function parseArgs(argv) {
   const o = { _: [], lock: 'scriptwatch.lock.json', volatile: [] };
@@ -35,6 +46,9 @@ function parseArgs(argv) {
     else if (a === '--yes') o.yes = true;
     else if (a === '--browser') o.browser = true;
     else if (a === '--allow-private') o.allowPrivate = true;
+    else if (a === '--allow-incomplete') o.allowIncomplete = true;
+    else if (a === '--strict') o.strict = true;
+    else if (a === '--require-reasons') o.requireReasons = true;
     else if (a === '--volatile') { if (i + 1 >= argv.length) throw new Error('--volatile needs a value'); o.volatile.push(argv[++i]); }
     else if (a === '--lock' || a === '--user-agent' || a === '--webhook') {
       if (i + 1 >= argv.length) throw new Error(`${a} needs a value`);
@@ -65,9 +79,43 @@ async function webhook(url, findings) {
   const text = `scriptwatch: ${bad.length} script change(s) to look at\n` + bad.slice(0, 10).map(f => `- [${f.level}] ${f.page}: ${f.detail}`).join('\n');
   try {
     const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, content: text, allowed_mentions: { parse: [] } }), signal: AbortSignal.timeout(15000) });
-    if (!r.ok) console.error(`webhook answered ${r.status}`);
-  } catch (e) { console.error(`webhook failed: ${e.message}`); }
+    if (!r.ok) { console.error(`webhook answered ${r.status}`); return false; }
+    return true;
+  } catch (e) { console.error(`webhook failed: ${e.message}`); return false; }
 }
+
+// A lock file written while something could not be read would make the
+// missing script look normal later. Refuse unless asked.
+function refuseIncomplete(snap, o, what) {
+  const missing = incomplete(snap);
+  if (!missing.length || o.allowIncomplete) return false;
+  console.error(`scriptwatch: ${what} did not write ${o.lock}, because these could not be read:`);
+  for (const m of missing.slice(0, 20)) console.error(`  ${m}`);
+  if (missing.length > 20) console.error(`  and ${missing.length - 20} more`);
+  console.error('Try again later. If one of them is always broken, run it again with --allow-incomplete.');
+  return true;
+}
+
+const WORKFLOW = (lock) => `# Written by scriptwatch setup. Checks the scripts on your pages and fails when one changes.
+# GitHub starts scheduled jobs late (often hours apart); run it from cron on a server
+# if you need it every 15 minutes. A failed run emails you through GitHub.
+name: scriptwatch
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: harvv-hq/scriptwatch@v0
+        with:
+          lock: ${lock}
+          # webhook: \${{ secrets.SLACK_WEBHOOK }}   # optional: Slack, Discord or Teams
+`;
 
 function readLock(file) {
   let raw;
@@ -76,6 +124,7 @@ function readLock(file) {
 }
 
 function writeLock(file, snap) {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
   const tmp = file + '.tmp-' + process.pid;
   fs.writeFileSync(tmp, JSON.stringify(snap, null, 2) + '\n');
   fs.renameSync(tmp, file);
@@ -85,32 +134,79 @@ async function main() {
   const o = parseArgs(process.argv.slice(2));
   const cmd = o._.shift();
   if (o.help || !cmd) { console.log(HELP); return 0; }
-  const opts = { userAgent: o.userAgent, volatile: o.volatile, allowPrivate: o.allowPrivate, browser: o.browser };
+  const opts = { userAgent: o.userAgent, volatile: o.volatile, allowPrivate: o.allowPrivate, browser: o.browser, strict: o.strict };
   const file = path.resolve(o.lock);
 
-  if (cmd === 'init') {
-    if (!o._.length) throw new Error('init needs at least one URL');
+  if (cmd === 'init' || cmd === 'setup') {
+    if (!o._.length) throw new Error(`${cmd} needs at least one URL, for example: scriptwatch ${cmd} https://shop.example.com/cart`);
     if (fs.existsSync(file) && !o.force) throw new Error(`${o.lock} already exists. Use check, or --force to start over.`);
     const snap = await snapshot(o._, opts);
     if (o.allowPrivate) snap.allow_private = true;
     if (o.browser) snap.browser = true;
-    writeLock(file, snap);
     for (const [url, p] of Object.entries(snap.pages)) {
       console.log(p.error ? `${url}: could not read it (${p.error})` : `${url}: ${p.scripts.length} script files, ${p.inline.length} scripts in the page`);
     }
-    console.log(`Wrote ${o.lock}. Commit it, then run scriptwatch check on a schedule.`);
-    return Object.values(snap.pages).some(p => p.error) ? 1 : 0;
+    if (refuseIncomplete(snap, o, cmd)) return 3;
+    writeLock(file, snap);
+    console.log(`Wrote ${o.lock}.`);
+    if (cmd === 'setup') {
+      const wf = path.resolve('.github/workflows/scriptwatch.yml');
+      if (fs.existsSync(wf) && !o.force) console.log(`${path.relative(process.cwd(), wf)} already exists; left it as it is.`);
+      else {
+        fs.mkdirSync(path.dirname(wf), { recursive: true });
+        fs.writeFileSync(wf, WORKFLOW(path.relative(process.cwd(), file) || o.lock));
+        console.log(`Wrote ${path.relative(process.cwd(), wf)}.`);
+      }
+      console.log('Next: commit both files and push. GitHub then checks your pages every 6 hours and emails you when something changes.');
+      console.log('What each finding means: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=cli_setup');
+    } else console.log('Commit it, then run scriptwatch check on a schedule (or run scriptwatch setup to write the GitHub workflow).');
+    return 0;
+  }
+  if (cmd === 'note') {
+    if (o._.length < 2) throw new Error('note needs a script URL (or the start of one) and the reason, for example: scriptwatch note https://www.googletagmanager.com "Tag Manager, marketing tags, owner: Sam"');
+    const lock = readLock(file);
+    const [prefix, ...why] = o._;
+    const matches = Object.values(lock.pages).flatMap(p => (p.scripts || []).filter(sc => sc.src.startsWith(prefix)));
+    if (!matches.length) throw new Error(`no script in ${o.lock} starts with ${prefix}. Run scriptwatch inventory to see them.`);
+    lock.notes = { ...(lock.notes || {}), [prefix]: why.join(' ') };
+    writeLock(file, lock);
+    console.log(`Noted for ${matches.length} script(s) starting with ${prefix}.`);
+    return 0;
+  }
+  if (cmd === 'inventory') {
+    const lock = readLock(file);
+    const notes = lock.notes || {};
+    const reasonFor = (src) => { const k = Object.keys(notes).filter(p => src.startsWith(p)).sort((a, b) => b.length - a.length)[0]; return k ? notes[k] : ''; };
+    let missing = 0;
+    const rows = [];
+    for (const [url, p] of Object.entries(lock.pages)) for (const sc of p.scripts || []) {
+      const why = reasonFor(sc.src);
+      if (!why) missing++;
+      rows.push({ page: url, script: sc.src, sri: sc.integrity ? 'yes' : 'no', sha256: sc.sha256 ? sc.sha256.slice(0, 16) : '(not read)', reason: why });
+    }
+    if (o.json) console.log(JSON.stringify({ taken_at: lock.taken_at, scripts: rows }, null, 2));
+    else {
+      console.log(`Scripts recorded ${lock.taken_at}\n`);
+      console.log('| Page | Script | SRI | SHA-256 (start) | Why it is there |');
+      console.log('|---|---|---|---|---|');
+      const cell = (v) => String(v).replace(/\|/g, '\\|');
+      for (const x of rows) console.log(`| ${cell(x.page)} | ${cell(x.script)} | ${x.sri} | ${x.sha256} | ${cell(x.reason || '**no reason written**')} |`);
+      console.log(`\n${rows.length} scripts, ${missing} without a reason. Add one with: scriptwatch note <url prefix> "<why>"`);
+      console.log('Code written into the page itself is fingerprinted in the lock file but not listed here.');
+    }
+    return o.requireReasons && missing ? 1 : 0;
   }
   if (cmd === 'show') {
     if (!o._.length) throw new Error('show needs a URL');
     const snap = await snapshot(o._, opts);
-    if (o.json) { console.log(JSON.stringify(snap, null, 2)); return 0; }
+    const failed = incomplete(snap).length ? 3 : 0;
+    if (o.json) { console.log(JSON.stringify(snap, null, 2)); return failed; }
     for (const [url, p] of Object.entries(snap.pages)) {
       console.log(`\n${url}${p.error ? `: could not read it (${p.error})` : ''}`);
       for (const s of p.scripts || []) console.log(`  ${s.error ? 'not read ' : (s.integrity ? 'SRI      ' : '         ')} ${s.src}${s.error ? ` (${s.error})` : ` ${s.bytes} bytes`}`);
       if (p.inline) console.log(`  + ${p.inline.length} scripts written into the page${p.inline_names_hosts.length ? `, naming ${p.inline_names_hosts.join(', ')}` : ''}`);
     }
-    return 0;
+    return failed;
   }
   if (cmd === 'check' || cmd === 'accept') {
     const lock = readLock(file);
@@ -118,13 +214,15 @@ async function main() {
     const volatile = [...new Set([...(lock.volatile || []), ...o.volatile])];
     const allowPrivate = o.allowPrivate || lock.allow_private === true;
     const browser = o.browser || lock.browser === true;
-    const snap = await snapshot(urls, { userAgent: o.userAgent || lock.user_agent || undefined, volatile, allowPrivate, browser });
+    const strict = o.strict || lock.strict === true;
+    const snap = await snapshot(urls, { userAgent: o.userAgent || lock.user_agent || undefined, volatile, allowPrivate, browser, strict });
     if (allowPrivate) snap.allow_private = true;
     if (browser) snap.browser = true;
+    if (lock.notes) snap.notes = lock.notes;
     const findings = compare(lock, snap);
     if (cmd === 'accept') {
-      if (Object.values(snap.pages).some(p => p.error)) throw new Error('a page could not be read, so nothing was accepted. Try again.');
       print(findings, o.json);
+      if (refuseIncomplete(snap, o, 'accept')) return 3;
       if (findings.some(f => f.level === 'critical') && !o.yes) throw new Error('there is a CRITICAL change above. Look at it first; if it is yours, run accept --yes.');
       writeLock(file, snap);
       console.log(`\nAccepted. ${o.lock} now records today's scripts.`);
@@ -132,7 +230,7 @@ async function main() {
     }
     print(findings, o.json);
     const code = exitCodeFor(findings);
-    if (code && o.webhook) await webhook(o.webhook, findings);
+    if (code && o.webhook && !(await webhook(o.webhook, findings))) return 4;
     return code;
   }
   throw new Error(`unknown command ${cmd}`);
