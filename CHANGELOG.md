@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.2.1 (2026-12-20)
+
+What the second round of outside reviews found in 0.2.0. Each is a test in `test/review2.test.js`.
+
+- `setup --browser` and `--strict` now write `browser: true` and `strict: true` into the workflow, and the
+  Action turns browser mode on when the lock file was recorded with `--browser`. Before, the generated
+  workflow went red with "needs Puppeteer".
+- A Content-Security-Policy that appears on a page that had none, and allows a website the page never used,
+  is HIGH (it was a note). Edited policies that add a website stay CRITICAL.
+- `Strict-Transport-Security`, `Permissions-Policy`, `X-Frame-Options`, `X-Content-Type-Options`,
+  `Referrer-Policy` and the `Cross-Origin-*` policies are recorded; removed or changed is HIGH.
+- Each page is read twice. A random-looking query value that stays put is an id: a swap under any name
+  (`?wid=`) is HIGH. One that changes between reads is a session id and is ignored.
+- Exit 3 means "could not check" in `check` too: an unreadable page or script with no real change. The
+  Action's `result` is `incomplete`, not `findings`.
+- Webhook alerts: once when a problem is new, a reminder every 24 hours (`--remind-hours`), and "all clear"
+  once when it is resolved. Each problem has an id and a first-seen time. History in `*.state.json`; the
+  Action keeps it in GitHub's cache.
+- "Names" findings say a website named in code is not proof data goes there. Hosts such as `docs.*` and
+  `developer.*` count as documentation (HIGH, not CRITICAL).
+- Lock files from 0.1 load again; the first check notes that CSP and headers are not recorded yet.
+- `inventory` lists the code written into each page; one reason per page with `note "<url>#inline"`.
+- The Action changes the Chrome sandbox setting only on GitHub's own runners, and warns on self-hosted ones.
+
 ## 0.2.0 (2026-12-20)
 
 Fixes for everything four outside reviews found in 0.1.0. Each is a test in `test/review.test.js`.

@@ -150,7 +150,7 @@ test('the command line refuses an incomplete baseline and uses its exit codes (A
       assert.strictEqual((await run('init', page, '--allow-private')).code, 0);
       const good = fs.readFileSync(lockFile, 'utf8');
       st.appStatus = 503;
-      assert.strictEqual((await run('check')).code, 1, 'an unreadable script is HIGH');
+      assert.strictEqual((await run('check')).code, 3, 'an unreadable script is exit 3: could not check');
       r = await run('accept', '--yes');
       assert.strictEqual(r.code, 3, r.out);
       assert.strictEqual(fs.readFileSync(lockFile, 'utf8'), good, 'accept overwrote the good baseline');
@@ -163,6 +163,8 @@ test('the command line refuses an incomplete baseline and uses its exit codes (A
       // note and inventory (PCI DSS 6.4.3: a reason for every script).
       assert.strictEqual((await run('inventory', '--require-reasons')).code, 1);
       assert.strictEqual((await run('note', page.replace('/p', '/a.js'), 'Store app code, owner: web team')).code, 0);
+      assert.strictEqual((await run('inventory', '--require-reasons')).code, 1, 'the in-page script still has no reason');
+      assert.strictEqual((await run('note', page + '#inline', 'Starts the store app')).code, 0);
       r = await run('inventory', '--require-reasons');
       assert.strictEqual(r.code, 0, r.out);
       assert.match(r.out, /Store app code, owner: web team/);

@@ -84,7 +84,9 @@ async function fetchText(url, opts = {}) {
     let body;
     try { body = await readCapped(res, opts.maxBytes || MAX_BYTES); } catch (e) { return { ok: false, status: res.status, error: e.message, url: u.href }; }
     const csp = { header: res.headers.get('content-security-policy'), report_only: res.headers.get('content-security-policy-report-only') };
-    return { ok: res.status >= 200 && res.status < 300, status: res.status, url: u.href, contentType: res.headers.get('content-type') || '', csp, body };
+    const headers = {};
+    for (const [k, v] of res.headers) headers[k.toLowerCase()] = v;
+    return { ok: res.status >= 200 && res.status < 300, status: res.status, url: u.href, contentType: res.headers.get('content-type') || '', csp, headers, body };
   }
   return { ok: false, error: 'too_many_redirects', url: current };
 }

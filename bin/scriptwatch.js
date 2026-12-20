@@ -2,7 +2,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { snapshot, compare, exitCodeFor, incomplete } = require('../src');
+const { snapshot, compare, exitCodeFor, incomplete, findingId } = require('../src');
 
 const HELP = `scriptwatch: did a script on your page change?
 
@@ -18,7 +18,10 @@ Options:
   --lock <file>        lock file (default scriptwatch.lock.json)
   --json               print findings as JSON
   --user-agent <ua>    send this User-Agent (default: a current desktop Chrome)
-  --webhook <url>      on a high or critical finding, POST {"text": ...} here (Slack, Discord, Teams)
+  --webhook <url>      POST {"text": ...} here (Slack, Discord, Teams): once when a problem is new, a reminder
+                       while it stays open, and once when everything is clear again
+  --remind-hours <n>   hours between reminders for a problem still open (default 24; 0 = every run)
+  --state <file>       where alert history is kept (default: next to the lock file, *.state.json)
   --force              let init replace an existing lock file
   --volatile <prefix>  a script URL prefix that changes often (repeat it); a change there is a note
                        unless it names a new host. Saved in the lock file.
@@ -34,7 +37,8 @@ Exit codes:
   0  nothing to look at
   1  something high or critical (check), or a missing reason (inventory --require-reasons)
   2  usage or file error
-  3  incomplete: a page or script could not be read, so init, accept or show did not finish
+  3  incomplete: a page or script could not be read, so nothing on it was checked (check), or
+     init, accept or show did not finish
   4  check found something and the webhook could not be told`;
 
 function parseArgs(argv) {
@@ -50,9 +54,9 @@ function parseArgs(argv) {
     else if (a === '--strict') o.strict = true;
     else if (a === '--require-reasons') o.requireReasons = true;
     else if (a === '--volatile') { if (i + 1 >= argv.length) throw new Error('--volatile needs a value'); o.volatile.push(argv[++i]); }
-    else if (a === '--lock' || a === '--user-agent' || a === '--webhook') {
+    else if (a === '--lock' || a === '--user-agent' || a === '--webhook' || a === '--state' || a === '--remind-hours') {
       if (i + 1 >= argv.length) throw new Error(`${a} needs a value`);
-      o[a.slice(2).replace('-a', 'A')] = argv[++i];
+      o[a.slice(2).replace(/-([a-z])/g, (_, c) => c.toUpperCase())] = argv[++i];
     } else if (a === '-h' || a === '--help') o.help = true;
     else if (a.startsWith('--')) throw new Error(`unknown option ${a}`);
     else o._.push(a);
@@ -74,9 +78,7 @@ function print(findings, json) {
   console.log(bad ? `\n${bad} to look at. If every change is one you expected, run: scriptwatch accept` : '\nOnly notes, nothing to look at.');
 }
 
-async function webhook(url, findings) {
-  const bad = findings.filter(f => f.level !== 'info');
-  const text = `scriptwatch: ${bad.length} script change(s) to look at\n` + bad.slice(0, 10).map(f => `- [${f.level}] ${f.page}: ${f.detail}`).join('\n');
+async function webhook(url, text) {
   try {
     const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, content: text, allowed_mentions: { parse: [] } }), signal: AbortSignal.timeout(15000) });
     if (!r.ok) { console.error(`webhook answered ${r.status}`); return false; }
@@ -96,7 +98,7 @@ function refuseIncomplete(snap, o, what) {
   return true;
 }
 
-const WORKFLOW = (lock) => `# Written by scriptwatch setup. Checks the scripts on your pages and fails when one changes.
+const WORKFLOW = (lock, o) => `# Written by scriptwatch setup. Checks the scripts on your pages and fails when one changes.
 # GitHub starts scheduled jobs late (often hours apart); run it from cron on a server
 # if you need it every 15 minutes. A failed run emails you through GitHub.
 name: scriptwatch
@@ -113,9 +115,38 @@ jobs:
       - uses: actions/checkout@v4
       - uses: harvv-hq/scriptwatch@v0
         with:
-          lock: ${lock}
+          lock: ${lock}${o.browser ? '\n          browser: true' : ''}${o.strict ? '\n          strict: true' : ''}
           # webhook: \${{ secrets.SLACK_WEBHOOK }}   # optional: Slack, Discord or Teams
 `;
+
+// Alert history, so a webhook hears about a problem once, then a reminder,
+// then "clear" when it goes away. Kept apart from the lock file (it changes
+// every run; the lock changes only when you accept).
+function readState(file) {
+  try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch (_) { return { findings: {}, alerting: false, last_notified_at: null }; }
+}
+
+function trackFindings(findings, state, now) {
+  const bad = findings.filter(f => f.level !== 'info');
+  const next = {};
+  for (const f of bad) {
+    f.id = findingId(f);
+    const before = state.findings[f.id];
+    f.first_seen = before ? before.first_seen : now;
+    next[f.id] = { first_seen: f.first_seen, last_seen: now, level: f.level, code: f.code, page: f.page };
+  }
+  const fresh = bad.filter(f => !state.findings[f.id]);
+  const cleared = Object.keys(state.findings).filter(id => !next[id]).length;
+  return { bad, fresh, cleared, next };
+}
+
+function alertText(kind, bad, fresh, cleared) {
+  const line = (f) => `- [${f.level}] ${f.page}: ${f.detail} (id ${f.id}${f.first_seen ? `, first seen ${f.first_seen.slice(0, 16).replace('T', ' ')} UTC` : ''})`;
+  if (kind === 'clear') return `scriptwatch: all clear. Every page was read and nothing is left to look at${cleared ? ` (${cleared} problem(s) resolved)` : ''}.`;
+  const list = kind === 'new' ? fresh : bad;
+  const head = kind === 'new' ? `scriptwatch: ${fresh.length} new problem(s)${bad.length > fresh.length ? `, ${bad.length - fresh.length} still open` : ''}` : `scriptwatch reminder: ${bad.length} problem(s) still open`;
+  return head + '\n' + list.slice(0, 10).map(line).join('\n') + (list.length > 10 ? `\n- and ${list.length - 10} more` : '');
+}
 
 function readLock(file) {
   let raw;
@@ -154,7 +185,7 @@ async function main() {
       if (fs.existsSync(wf) && !o.force) console.log(`${path.relative(process.cwd(), wf)} already exists; left it as it is.`);
       else {
         fs.mkdirSync(path.dirname(wf), { recursive: true });
-        fs.writeFileSync(wf, WORKFLOW(path.relative(process.cwd(), file) || o.lock));
+        fs.writeFileSync(wf, WORKFLOW(path.relative(process.cwd(), file) || o.lock, o));
         console.log(`Wrote ${path.relative(process.cwd(), wf)}.`);
       }
       console.log('Next: commit both files and push. GitHub then checks your pages every 6 hours and emails you when something changes.');
@@ -166,7 +197,7 @@ async function main() {
     if (o._.length < 2) throw new Error('note needs a script URL (or the start of one) and the reason, for example: scriptwatch note https://www.googletagmanager.com "Tag Manager, marketing tags, owner: Sam"');
     const lock = readLock(file);
     const [prefix, ...why] = o._;
-    const matches = Object.values(lock.pages).flatMap(p => (p.scripts || []).filter(sc => sc.src.startsWith(prefix)));
+    const matches = prefix.endsWith('#inline') && lock.pages[prefix.slice(0, -7)] ? (lock.pages[prefix.slice(0, -7)].inline || []) : Object.values(lock.pages).flatMap(p => (p.scripts || []).filter(sc => sc.src.startsWith(prefix)));
     if (!matches.length) throw new Error(`no script in ${o.lock} starts with ${prefix}. Run scriptwatch inventory to see them.`);
     lock.notes = { ...(lock.notes || {}), [prefix]: why.join(' ') };
     writeLock(file, lock);
@@ -184,6 +215,13 @@ async function main() {
       if (!why) missing++;
       rows.push({ page: url, script: sc.src, sri: sc.integrity ? 'yes' : 'no', sha256: sc.sha256 ? sc.sha256.slice(0, 16) : '(not read)', reason: why });
     }
+    // Code written into the page itself. A reason is written per page with:
+    // scriptwatch note "<page url>#inline" "<why>".
+    for (const [url, p] of Object.entries(lock.pages)) (p.inline || []).forEach((sc, i) => {
+      const why = notes[url + '#inline'] || '';
+      if (!why) missing++;
+      rows.push({ page: url, script: `(in the page) ${sc.kind} #${i + 1}, ${sc.bytes} bytes`, sri: 'n/a', sha256: sc.sha256.slice(0, 16), reason: why });
+    });
     if (o.json) console.log(JSON.stringify({ taken_at: lock.taken_at, scripts: rows }, null, 2));
     else {
       console.log(`Scripts recorded ${lock.taken_at}\n`);
@@ -192,7 +230,7 @@ async function main() {
       const cell = (v) => String(v).replace(/\|/g, '\\|');
       for (const x of rows) console.log(`| ${cell(x.page)} | ${cell(x.script)} | ${x.sri} | ${x.sha256} | ${cell(x.reason || '**no reason written**')} |`);
       console.log(`\n${rows.length} scripts, ${missing} without a reason. Add one with: scriptwatch note <url prefix> "<why>"`);
-      console.log('Code written into the page itself is fingerprinted in the lock file but not listed here.');
+      console.log('For code written into the page itself, write one reason per page: scriptwatch note "<page url>#inline" "<why>"');
     }
     return o.requireReasons && missing ? 1 : 0;
   }
@@ -228,9 +266,29 @@ async function main() {
       console.log(`\nAccepted. ${o.lock} now records today's scripts.`);
       return 0;
     }
-    print(findings, o.json);
     const code = exitCodeFor(findings);
-    if (code && o.webhook && !(await webhook(o.webhook, findings))) return 4;
+    const stateFile = o.state ? path.resolve(o.state) : file.replace(/\.json$/, '') + '.state.json';
+    const keepState = !!(o.webhook || o.state);
+    const state = keepState ? readState(stateFile) : { findings: {} };
+    const now = new Date().toISOString();
+    const t = trackFindings(findings, state, now);
+    print(findings, o.json);
+    if (keepState) {
+      const remindMs = (o.remindHours === undefined ? 24 : Number(o.remindHours)) * 3600e3;
+      let kind = null;
+      if (t.fresh.length) kind = 'new';
+      else if (t.bad.length && (!state.last_notified_at || Date.now() - Date.parse(state.last_notified_at) >= remindMs)) kind = 'remind';
+      else if (!t.bad.length && state.alerting) kind = 'clear';
+      let sent = true;
+      if (kind && o.webhook) sent = await webhook(o.webhook, alertText(kind, t.bad, t.fresh, t.cleared));
+      // A failed send is tried again next run: the history is not moved on.
+      if (sent) {
+        const next = { findings: t.next, alerting: t.bad.length > 0, last_notified_at: kind ? now : state.last_notified_at, last_run_at: now };
+        fs.mkdirSync(path.dirname(stateFile), { recursive: true });
+        fs.writeFileSync(stateFile, JSON.stringify(next, null, 2) + '\n');
+      }
+      if (!sent) return 4;
+    }
     return code;
   }
   throw new Error(`unknown command ${cmd}`);

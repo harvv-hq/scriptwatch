@@ -170,7 +170,7 @@ test('a page that cannot be read is reported, never passed as clean', async () =
     s.state.down = true;
     const f = compare(lock, await snapshot([s.url], P));
     assert.deepStrictEqual(levels(f), ['high:page_not_checked']);
-    assert.strictEqual(exitCodeFor(f), 1);
+    assert.strictEqual(exitCodeFor(f), 3, 'could not check is exit 3, not a finding');
   } finally { s.server.close(); }
 });
 

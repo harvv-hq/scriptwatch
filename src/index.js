@@ -34,7 +34,15 @@ const DOC_HOSTS = ['w3.org', 'www.w3.org', 'schema.org', 'opensource.org', 'mozi
   'stackoverflow.com', 'wikipedia.org', 'en.wikipedia.org', 'react.dev', 'reactjs.org', 'fb.me', 'jquery.org', 'jquery.com', 'lodash.com',
   'babeljs.io', 'webpack.js.org', 'tc39.es', 'whatwg.org', 'html.spec.whatwg.org', 'creativecommons.org', 'json-schema.org', 'ogp.me',
   'purl.org', 'xmlns.com', 'example.com', 'example.org', 'feross.org', 'momentjs.com', 'vuejs.org', 'angular.io', 'getbootstrap.com'];
-const isDocHost = (h) => DOC_HOSTS.includes(String(h).toLowerCase());
+const isDocHost = (h) => { const x = String(h).toLowerCase(); return DOC_HOSTS.includes(x) || /^(docs?|developers?|dev-docs|wiki|specs?|api-docs|help|support|learn)\./.test(x); };
+// Said beside every "names" finding: a website in code is a reference, not proof that data went there.
+const NAMED = '(named in the code; scriptwatch reads code, it cannot see whether data is sent there)';
+
+// Security headers 11.6.1 asks about besides CSP. Removed or changed is HIGH.
+const SECURITY_HEADERS = ['strict-transport-security', 'permissions-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy',
+  'cross-origin-opener-policy', 'cross-origin-embedder-policy', 'cross-origin-resource-policy'];
+// Findings that say a check could not be done, not that something changed. Alone, they exit 3.
+const INCOMPLETE_CODES = new Set(['page_not_checked', 'script_not_checked', 'page_baseline_missing', 'too_many_scripts']);
 
 const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 
@@ -43,6 +51,18 @@ const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 function looksRandom(v) {
   if (/^\d{10,}$/.test(v)) return true;
   return v.length >= 16 && /^[A-Za-z0-9_.~-]+$/.test(v) && /\d/.test(v) && /[A-Za-z]/.test(v);
+}
+
+// Random-looking values left out of a script's name, by parameter. Kept in the
+// lock so a value that stays put while the page is read twice, then changes,
+// can be told apart from a per-visit session id (an account id under a name
+// ID_PARAMS does not know, such as ?wid=).
+function maskedParams(abs, extraIgnore = []) {
+  let u;
+  try { u = new URL(abs); } catch (_) { return {}; }
+  const out = {};
+  for (const [k, v] of u.searchParams) if (!CACHE_PARAMS.has(k.toLowerCase()) && !extraIgnore.includes(k) && !ID_PARAMS.has(k.toLowerCase()) && looksRandom(v)) out[k] = v;
+  return out;
 }
 
 function scriptKey(abs, extraIgnore = [], keepRandom = false) {
@@ -160,7 +180,8 @@ function cspHosts(policy) {
 }
 
 function scriptRow(s, body, finalUrl, integrity) {
-  const row = { key: s.key, src: s.src, host: hostOf(s.src), kind: s.kind };
+  const masked = maskedParams(s.src);
+  const row = { key: s.key, src: s.src, host: hostOf(s.src), kind: s.kind, ...(Object.keys(masked).length ? { masked } : {}) };
   const finalHost = hostOf(finalUrl || s.src);
   const sri = sriMatches(integrity, body);
   return {
@@ -189,9 +210,29 @@ async function snapshotPage(url, opts) {
   if (looksLikeChallenge(html)) return { error: 'bot_challenge', final_url: page.url };
   const { base, external, inline, targets, metaCsp } = extractScripts(html);
   const pageCsp = (loaded ? loaded.csp : page.csp) || {};
+  const rawHeaders = (loaded ? loaded.headers : page.headers) || {};
+  const headers = {};
+  for (const h of SECURITY_HEADERS) if (rawHeaders[h]) headers[h] = String(rawHeaders[h]).replace(/\s+/g, ' ').trim().toLowerCase();
   const csp = { header: normCsp(pageCsp.header), report_only: normCsp(pageCsp.report_only), meta: metaCsp.map(normCsp).filter(Boolean) };
   let resolveFrom = page.url;
   if (base) { try { resolveFrom = new URL(base, page.url).href; } catch (_) {} }
+  // Read the page's HTML a second time: a random-looking query value that
+  // differs between the two reads is per-visit (a session id). One that stays
+  // put is part of what runs, so a later change to it is reported.
+  let varying = null;
+  const again = await fetchText(page.url, { ...opts, accept: 'text/html,application/xhtml+xml' });
+  if (again.ok && !looksLikeChallenge(again.body.toString('utf8'))) {
+    varying = new Set();
+    const byPath = new Map();
+    const note = (src, from) => { try { const u = new URL(src, from); const k = u.origin + u.pathname; const m = maskedParams(u.href, opts.ignoreParams); if (!byPath.has(k)) byPath.set(k, []); byPath.get(k).push(m); } catch (_) {} };
+    for (const sc of external) note(sc.src, resolveFrom);
+    const second = extractScripts(again.body.toString('utf8'));
+    for (const sc of second.external) note(sc.src, resolveFrom);
+    for (const ms of byPath.values()) {
+      const names = new Set(ms.flatMap(m => Object.keys(m)));
+      for (const n of names) if (new Set(ms.map(m => m[n])).size > 1) varying.add(n);
+    }
+  }
   const seen = new Set();
   const list = [];
   // Rows are told apart by their full address (cache-busters aside), so two
@@ -257,6 +298,8 @@ async function snapshotPage(url, opts) {
     final_url: page.url,
     base: base || null,
     csp,
+    headers,
+    ...(varying ? { varying_params: [...varying].sort() } : {}),
     ...(truncated ? { truncated } : {}),
     targets: [...targetRows.values()].sort((a, b) => (a.kind + a.host < b.kind + b.host ? -1 : 1)),
     scripts: scripts.sort((a, b) => (a.key < b.key ? -1 : 1)),
@@ -298,7 +341,7 @@ function incomplete(snap) {
 
 /** Everything that differs between the accepted lock and a new snapshot, worst first. */
 function compare(lock, now) {
-  if (!lock || lock.version !== LOCK_VERSION) throw new Error('not a scriptwatch lock file this version can read (version ' + (lock && lock.version) + '). Run init again.');
+  if (!lock || ![2, LOCK_VERSION].includes(lock.version)) throw new Error('not a scriptwatch lock file this version can read (version ' + (lock && lock.version) + '). Run init again.');
   if (!Object.keys(lock.pages || {}).length) throw new Error('the lock file lists no pages');
   const out = [];
   // --volatile on this run counts, not only what the lock file saved.
@@ -339,7 +382,7 @@ function compare(lock, now) {
       if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length) {
         out.push(finding(strict ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes) and names no new host`, { script: s.src }));
       }
-      if (fresh.length) out.push(finding('high', 'runtime_names_new_host', url, `a script added while the page ran names ${fresh.slice(0, 5).join(', ')}${fresh.length > 5 ? ' and more' : ''}: ${s.src}`, { script: s.src, new_hosts: fresh }));
+      if (fresh.length) out.push(finding('high', 'runtime_names_new_host', url, `a script added while the page ran names ${fresh.slice(0, 5).join(', ')}${fresh.length > 5 ? ' and more' : ''} ${NAMED}: ${s.src}`, { script: s.src, new_hosts: fresh }));
     }
     const runtimeBefore = old.scripts.filter(s => s.kind === 'runtime').length;
     const runtimeNow = cur.scripts.filter(s => s.kind === 'runtime').length;
@@ -361,6 +404,11 @@ function compare(lock, now) {
         continue;
       }
       if (s.error) { out.push(finding('high', 'script_not_checked', url, `${s.src}: could not download it (${s.error}), so it was not checked`, { script: s.src })); continue; }
+      if (o.masked && s.masked && cur.varying_params && old.varying_params) {
+        const varies = new Set([...old.varying_params, ...cur.varying_params]);
+        const swapped = Object.keys(o.masked).filter(k => k in s.masked && s.masked[k] !== o.masked[k] && !varies.has(k));
+        if (swapped.length) out.push(finding('high', 'script_id_changed', url, `${s.src}: ${swapped.join(', ')} changed from ${swapped.map(k => o.masked[k]).join(', ')}, a value that stayed the same when the page was read twice; an account or pixel id may have been swapped`, { script: s.src, params: swapped }));
+      }
       if (o.integrity && !s.integrity) out.push(finding('high', 'integrity_removed', url, `${s.src} lost its integrity attribute, so a browser will now run it even if its bytes change`, { script: s.src }));
       if (s.integrity_mismatch && !o.integrity_mismatch) out.push(finding('info', 'integrity_mismatch', url, `${s.src} no longer matches its integrity attribute; browsers will refuse to run it`, { script: s.src }));
       if (s.served_from && s.served_from !== o.served_from && !knownHosts.has(s.served_from)) {
@@ -373,7 +421,7 @@ function compare(lock, now) {
         const fresh = (s.names_hosts || []).filter(h => !before.has(h) && !ownSites.has(siteOf(h)));
         const extra = { script: s.src, bytes_before: o.bytes, bytes_now: s.bytes };
         if (fresh.length && fresh.every(isDocHost)) out.push(finding('high', 'script_changed_names_doc_host', url, `${s.src} changed and now names ${fresh.join(', ')} (usually documentation or a licence, not a destination)`, { ...extra, new_hosts: fresh }));
-        else if (fresh.length) out.push(finding('critical', 'script_changed_names_new_host', url, `${s.src} changed and now names ${fresh.join(', ')}`, { ...extra, new_hosts: fresh }));
+        else if (fresh.length) out.push(finding('critical', 'script_changed_names_new_host', url, `${s.src} changed and now names ${fresh.join(', ')} ${NAMED}`, { ...extra, new_hosts: fresh }));
         else if (isVolatile(volatile, s.key)) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes); it is on your list of scripts that change often, and it names no new host`, extra));
         else out.push(finding('high', 'script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes)`, extra));
       }
@@ -399,15 +447,27 @@ function compare(lock, now) {
     const allowedBefore = new Set([oc.header, oc.report_only, ...(oc.meta || [])].flatMap(p => [...cspHosts(p)]));
     const allowedNow = [...new Set([cc.header, cc.report_only, ...(cc.meta || [])].flatMap(p => [...cspHosts(p)]))];
     const cspFresh = allowedNow.filter(h => !allowedBefore.has(h) && (h === '*' || !knownHosts.has(h.replace(/^\*\./, ''))));
-    if (cspFresh.length && (oc.header || oc.report_only || (oc.meta || []).length)) {
-      out.push(finding('critical', 'csp_allows_new_host', url, `the page's Content-Security-Policy now lets it load from or send to ${cspFresh.join(', ')}, a website it never used`, { new_hosts: cspFresh }));
+    const hadPolicy = !!(oc.header || oc.report_only || (oc.meta || []).length);
+    if (old.csp && cspFresh.length) {
+      // An edited policy is how current kits get their host in. A policy that
+      // appears on a page that had none is usually hardening, but one that
+      // names a website the page never used is not, so it still fails the build.
+      out.push(finding(hadPolicy ? 'critical' : 'high', 'csp_allows_new_host', url, `the page's Content-Security-Policy ${hadPolicy ? 'now lets' : 'appeared, and lets'} it load from or send to ${cspFresh.join(', ')}, a website it never used`, { new_hosts: cspFresh }));
     }
-    for (const [k, label] of [['header', 'Content-Security-Policy header'], ['report_only', 'Content-Security-Policy-Report-Only header']]) {
+    if (old.csp === undefined) out.push(finding('info', 'csp_not_in_lock', url, 'the lock file was written by scriptwatch 0.1 and has no Content-Security-Policy or security headers; run accept to start watching them'));
+    if (old.headers) {
+      for (const h of SECURITY_HEADERS) {
+        const a = (old.headers || {})[h] || null, b = (cur.headers || {})[h] || null;
+        if (a === b) continue;
+        out.push(finding(a ? 'high' : 'info', 'header_changed', url, `the ${h} header ${!b ? 'was removed' : !a ? 'was added' : `changed from "${a.slice(0, 120)}" to "${b.slice(0, 120)}"`}`, { header: h, before: a, now: b }));
+      }
+    }
+    for (const [k, label] of (old.csp ? [['header', 'Content-Security-Policy header'], ['report_only', 'Content-Security-Policy-Report-Only header']] : [])) {
       if ((oc[k] || null) === (cc[k] || null)) continue;
       const what = !cc[k] ? 'was removed' : !oc[k] ? 'was added' : 'changed';
       out.push(finding(cc[k] && !oc[k] ? 'info' : 'high', 'csp_changed', url, `the page's ${label} ${what}${cc[k] && oc[k] ? `: ${cc[k].slice(0, 300)}` : ''}`, { before: oc[k] || null, now: cc[k] || null }));
     }
-    if (JSON.stringify(oc.meta || []) !== JSON.stringify(cc.meta || [])) {
+    if (old.csp && JSON.stringify(oc.meta || []) !== JSON.stringify(cc.meta || [])) {
       const added = !(oc.meta || []).length;
       out.push(finding(added ? 'info' : 'high', 'csp_meta_changed', url, `a Content-Security-Policy in a <meta> tag ${added ? 'was added' : (cc.meta || []).length ? 'changed' : 'was removed'}`, { before: oc.meta || [], now: cc.meta || [] }));
     }
@@ -415,7 +475,7 @@ function compare(lock, now) {
     const oldInlineHosts = new Set(old.inline_names_hosts);
     const freshInline = cur.inline_names_hosts.filter(h => !oldInlineHosts.has(h) && !knownHosts.has(h));
     if (freshInline.length && freshInline.every(isDocHost)) out.push(finding('high', 'inline_names_doc_host', url, `code written into the page now names ${freshInline.join(', ')} (usually documentation, not a destination)`, { new_hosts: freshInline }));
-    else if (freshInline.length) out.push(finding('critical', 'inline_names_new_host', url, `code written into the page now names ${freshInline.join(', ')}`, { new_hosts: freshInline }));
+    else if (freshInline.length) out.push(finding('critical', 'inline_names_new_host', url, `code written into the page now names ${freshInline.join(', ')} ${NAMED}`, { new_hosts: freshInline }));
     const oldInline = new Set(old.inline.map(s => s.sha256));
     const curInline = new Set(cur.inline.map(s => s.sha256));
     const addedRows = cur.inline.filter(s => !oldInline.has(s.sha256));
@@ -428,9 +488,20 @@ function compare(lock, now) {
   return out.sort((a, b) => LEVELS[b.level] - LEVELS[a.level]);
 }
 
-/** The exit code a command line or CI job should use: 1 when anything high or critical. */
+/**
+ * The exit code a command line or CI job should use: 1 when something HIGH or
+ * CRITICAL changed; 3 when nothing changed that could be checked but a page or
+ * script could not be read; 0 otherwise.
+ */
 function exitCodeFor(findings) {
-  return findings.some(f => LEVELS[f.level] >= LEVELS.high) ? 1 : 0;
+  const bad = findings.filter(f => LEVELS[f.level] >= LEVELS.high);
+  if (bad.some(f => !INCOMPLETE_CODES.has(f.code))) return 1;
+  return bad.length ? 3 : 0;
 }
 
-module.exports = { snapshot, compare, exitCodeFor, incomplete, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };
+/** A short id for a finding, the same on every run while the finding is the same. */
+function findingId(f) {
+  return sha256(Buffer.from([f.code, f.page, f.script || '', (f.new_hosts || []).join(','), f.header || '', (f.params || []).join(',')].join('|'))).slice(0, 12);
+}
+
+module.exports = { snapshot, compare, exitCodeFor, findingId, INCOMPLETE_CODES, incomplete, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };

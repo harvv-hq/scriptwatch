@@ -47,11 +47,13 @@ jobs:
             https://your-store.example/cart
             https://your-store.example/checkout
           strict: true
+          browser: true      # loads the pages in Chrome, so scripts a tag manager adds are seen too
+          # webhook: ${{ secrets.SLACK_WEBHOOK }}   # optional: Slack, Discord or Teams
 ```
 
 4. Open the **Actions** tab, pick **scriptwatch**, and click **Run workflow**. The first run records every script on those pages and saves it as `scriptwatch.lock.json`.
 
-From then on GitHub checks again about every 6 hours and **emails you when a run fails**, which means a script changed. The run's summary page says what changed and links to [what each finding means](https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=readme_nocode).
+From then on GitHub checks again about every 6 hours and **emails you when a run fails**: a script or security header changed, or a page could not be checked (the run summary says which). The run's summary page says what changed and links to [what each finding means](https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=readme_nocode).
 
 When a change is one you expected (you added an app, a vendor shipped an update): open the repository in a terminal or [Codespaces](https://github.com/features/codespaces), run `npx github:harvv-hq/scriptwatch accept`, and commit the lock file. Or delete `scriptwatch.lock.json` and run the workflow again to record afresh.
 
@@ -97,13 +99,23 @@ So a check from a clean machine, which no shopper's extension can touch, is quie
 
 | Level | What happened | What to do |
 |---|---|---|
-| CRITICAL | A script changed and now names a host it never named; the Content-Security-Policy now allows a website the page never used (current kits add their host to the policy instead of removing it); a new script from a host the page never used (even one the checker could not download); code in the page names a new host; a form now posts to a new host; the page's `<base href>` changed; a script now redirects to a new host | Look now. This is what a skimmer looks like. |
-| HIGH | A script's bytes changed; a new script from a host the page already uses (a second tag manager container counts); a new import map, `data:` script or `srcdoc` frame; a frame, embedded object or meta refresh now points at a new host; a page or script could not be read, or the page answered with a bot check; more scripts than scriptwatch keeps; the CSP header or a CSP `<meta>` tag was loosened, changed or removed; a script lost its `integrity` attribute; a changed script names only a documentation website (`developer.mozilla.org`); with `--strict`, code in the page or a run-time script changed | Look today. Most are an update by the vendor; confirm it. |
+| CRITICAL | A script changed and now names a host it never named (a website named in code; scriptwatch cannot see whether data goes there); an existing Content-Security-Policy now allows a website the page never used (current kits add their host to the policy instead of removing it); a new script from a host the page never used (even one the checker could not download); code in the page names a new host; a form now posts to a new host; the page's `<base href>` changed; a script now redirects to a new host | Look now. This is what a skimmer looks like. |
+| HIGH | A script's bytes changed; a new script from a host the page already uses (a second tag manager container counts); a new import map, `data:` script or `srcdoc` frame; a frame, embedded object or meta refresh now points at a new host; a page or script could not be read, or the page answered with a bot check; more scripts than scriptwatch keeps; the CSP header or a CSP `<meta>` tag was loosened, changed or removed, or a policy appeared that allows a website the page never used; another security header was removed or changed; a random-looking id in a script address changed though it stayed put when the page was read twice; a script lost its `integrity` attribute; a changed script names only a documentation website (`developer.mozilla.org`); with `--strict`, code in the page or a run-time script changed | Look today. Most are an update by the vendor; confirm it. |
 | info | A script was removed; code written into the page changed but names no new host (tokens, prices, tests); a script you marked `--volatile` changed but names no new host; an integrity attribute no longer matches | Nothing unless it surprises you. |
 
-A finding stays until you run `scriptwatch accept`, which records today's scripts as the new normal (a CRITICAL one needs `accept --yes`). A webhook alert repeats on every run until then, on purpose.
+A finding stays until you run `scriptwatch accept`, which records today's scripts as the new normal (a CRITICAL one needs `accept --yes`). The build stays red until then.
 
-Exit codes: **0** nothing to look at · **1** something HIGH or CRITICAL · **2** usage or file error · **3** incomplete: a page or script could not be read, so `init`, `accept` or `show` did not finish · **4** findings, and the webhook could not be told.
+**Alerts.** With `--webhook`, Slack, Discord or Teams hears about a problem **once** when it is new, a **reminder** every 24 hours while it stays open (`--remind-hours`), and **all clear** once when everything checks out again. Each problem has an id and the time it was first seen. The history is kept in `*.state.json` next to the lock file (the Action keeps it in GitHub's cache), apart from the lock, which changes only when you accept.
+
+Exit codes: **0** nothing to look at · **1** something HIGH or CRITICAL changed · **2** usage or file error · **3** could not check: a page or script could not be read and nothing else changed (also: `init`, `accept` or `show` did not finish) · **4** the webhook could not be told. A red build always means look; exit 3 says it is the check, not your page, that needs attention.
+
+## Browser mode on a self-hosted runner
+
+Chrome's sandbox keeps a hostile page from reaching the machine, so scriptwatch never turns it off. Ubuntu 24 and later block what the sandbox needs (`kernel.apparmor_restrict_unprivileged_userns=1`). On GitHub's own runners, which are thrown away after each job, the Action allows it for that job. On a self-hosted runner the setting would outlive the job, so the Action leaves it and warns; allow it yourself with an AppArmor profile for Chrome, or run browser mode on GitHub's runners.
+
+## Upgrading
+
+0.2 reads lock files from 0.1. They have no CSP or header record, so the first `check` says so (a note), and `accept` adds them after you have looked.
 
 ## The inventory PCI DSS 6.4.3 asks for
 
@@ -111,13 +123,14 @@ Exit codes: **0** nothing to look at · **1** something HIGH or CRITICAL · **2*
 
 ```bash
 npx github:harvv-hq/scriptwatch note https://www.googletagmanager.com "Tag Manager: marketing tags. Owner: Sam"
+npx github:harvv-hq/scriptwatch note "https://shop.example.com/checkout#inline" "Theme code: cart totals, consent banner"
 npx github:harvv-hq/scriptwatch inventory                     # a Markdown table: page, script, SRI, SHA-256, reason
 npx github:harvv-hq/scriptwatch inventory --require-reasons   # exit 1 while any script has no reason (put it in CI)
 ```
 
 ## Run it on a schedule
 
-**GitHub Actions**: the workflow under [Set it up with no code](#set-it-up-with-no-code). Options: `pages`, `lock`, `webhook` (a secret), `user-agent`, `browser`, `strict`, `volatile`; output `result` (`clean`, `findings`, `incomplete`, `recorded`).
+**GitHub Actions**: the workflow under [Set it up with no code](#set-it-up-with-no-code). Options: `pages`, `lock`, `webhook` (a secret), `remind-hours`, `user-agent`, `browser` (also on when the lock was recorded with `--browser`), `strict`, `volatile`; output `result` (`clean`, `findings`, `incomplete`, `notify_failed`, `recorded`).
 
 A failed run emails you through GitHub's own notifications. Three things to know:
 
@@ -152,7 +165,8 @@ Read this before you rely on it.
 - **Scripts that change on every visit.** Any change to a script's bytes is HIGH, even one that only swaps a token, because swapping a selector or an encoded payload looks the same. If a script on your page really does change every time, list it with `--volatile <url prefix>`; its changes become notes unless it starts naming a new host.
 - **A skimmer that hides from checks.** Some only load for one country, a logged-in shopper, a real browser, or one visit in ten. scriptwatch sends a desktop Chrome User-Agent but none of the other headers a real Chrome sends, and GitHub's machines use published address ranges. Skimmers already serve a clean copy to scanners. Running it from your own server makes that harder, not impossible. **This is the biggest gap:** 11.6.1 is about what the shopper's browser received, and no check from outside is that. See [What sees the shopper's browser](#what-sees-the-shoppers-browser).
 - **Hosts built from pieces.** A host written as `"col"+"lect"`, base64 or another encoding is not found. In a script file the bytes still changed, so you still get a HIGH finding; in code written into the page it is only a note, because that code changes all the time, unless you use `--strict`.
-- **Headers other than CSP.** It reads Content-Security-Policy and Report-Only; it does not watch `Permissions-Policy`, `X-Frame-Options` or cookies.
+- **Cookies and headers outside the list.** It watches CSP (header, Report-Only, `<meta>`) and `Strict-Transport-Security`, `Permissions-Policy`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy` and the three `Cross-Origin-*` policies. Not cookies or other headers.
+- **An account id under a name it does not know, when the page cannot be read twice.** Each page is read twice; a random-looking value that stays the same both times is treated as an id (so `?wid=` swapped for another value is HIGH) and one that differs is a session id. If the second read fails, that check is skipped for the run.
 - **Service workers and what code does with a form.** A script that registers a service worker, or reads a card field and sends it with `fetch`, is seen only through the hosts it names and its bytes changing.
 - **Your payment provider's own page or iframe.** It checks the pages you list, not pages on someone else's domain.
 
@@ -175,7 +189,7 @@ scriptwatch inventory               every script with its reason, as a table
 
 --lock <file>   --json   --user-agent <ua>   --webhook <url>   --force   --yes
 --volatile <url prefix>   --allow-private   --browser   --strict
---allow-incomplete   --require-reasons
+--allow-incomplete   --require-reasons   --state <file>   --remind-hours <n>
 ```
 
 In Node (`npm install github:harvv-hq/scriptwatch`):
@@ -210,7 +224,7 @@ A check from outside sees what a clean machine gets. A skimmer that serves a cle
 ## Tests
 
 ```bash
-npm test   # a local shop that gets a skimmer added in 53 ways, including every one the red teams and outside reviews found
+npm test   # a local shop that gets a skimmer added in 57 ways, including every one the red teams and outside reviews found
            # (the browser-mode tests run when Puppeteer is installed)
 ```
 

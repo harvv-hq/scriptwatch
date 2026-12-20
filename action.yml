@@ -27,12 +27,15 @@ inputs:
   strict:
     description: "'true' for payment pages: any script change no rule explains is HIGH, not a note."
     default: 'false'
+  remind-hours:
+    description: Hours between webhook reminders for a problem still open (0 = every run). The webhook also hears once when a problem is new and once when all is clear.
+    default: '24'
   volatile:
     description: Script URL prefixes that change often, one per line; a change there is a note unless it names a new website.
     default: ''
 outputs:
   result:
-    description: "'clean', 'findings', 'incomplete' or 'recorded' (first run)."
+    description: "'clean', 'findings', 'incomplete' (could not check), 'notify_failed', or 'recorded' (first run)."
     value: ${{ steps.run.outputs.result }}
 runs:
   using: composite
@@ -43,18 +46,36 @@ runs:
     - shell: bash
       env:
         SW_BROWSER: ${{ inputs.browser }}
+        SW_LOCK: ${{ inputs.lock }}
       run: |
         # The one dependency (parse5), pinned by the lock file shipped with the action.
         npm ci --omit=dev --ignore-scripts --no-audit --no-fund --prefix "$GITHUB_ACTION_PATH" >/dev/null
+        # Browser mode is on when the input says so, or when the lock file was recorded with --browser.
+        if [ "$SW_BROWSER" != "true" ] && [ -f "$SW_LOCK" ] && node -e 'process.exit(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).browser===true?0:1)' "$SW_LOCK" 2>/dev/null; then
+          SW_BROWSER=true
+          echo "Browser mode: on (recorded in $SW_LOCK)."
+        fi
         if [ "$SW_BROWSER" = "true" ]; then
           npm install --no-save --no-audit --no-fund --prefix "$GITHUB_ACTION_PATH" puppeteer@24 >/dev/null
           (cd "$GITHUB_ACTION_PATH" && npx --yes puppeteer browsers install chrome >/dev/null)
-          # Ubuntu 24 and later block the user namespaces Chrome's sandbox needs. Allow them on this
-          # throwaway runner rather than turning the sandbox off: Chrome is loading pages that may be hostile.
+          # Ubuntu 24 and later block the user namespaces Chrome's sandbox needs. On GitHub's own runners,
+          # which are thrown away after the job, allow them rather than turning the sandbox off: Chrome is
+          # loading pages that may be hostile. On a self-hosted runner the setting would outlive the job,
+          # so it is left alone and you are told (see the README, "Browser mode on a self-hosted runner").
           if [ "$(cat /proc/sys/kernel/apparmor_restrict_unprivileged_userns 2>/dev/null)" = "1" ]; then
-            sudo sysctl -q -w kernel.apparmor_restrict_unprivileged_userns=0 || echo "::warning::could not allow Chrome's sandbox; browser mode may fail"
+            if [ "$RUNNER_ENVIRONMENT" = "github-hosted" ]; then
+              sudo sysctl -q -w kernel.apparmor_restrict_unprivileged_userns=0 || echo "::warning::could not allow Chrome's sandbox; browser mode may fail"
+            else
+              echo "::warning::This runner blocks Chrome's sandbox (kernel.apparmor_restrict_unprivileged_userns=1). scriptwatch did not change it. See the README, 'Browser mode on a self-hosted runner'."
+            fi
           fi
         fi
+    # Alert history (which problems the webhook already heard about), kept between runs in GitHub's cache.
+    - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ inputs.lock }}.state
+        key: scriptwatch-state-${{ inputs.lock }}-${{ github.run_id }}
+        restore-keys: scriptwatch-state-${{ inputs.lock }}-
     - id: run
       shell: bash
       env:
@@ -65,8 +86,10 @@ runs:
         SW_BROWSER: ${{ inputs.browser }}
         SW_STRICT: ${{ inputs.strict }}
         SW_VOLATILE: ${{ inputs.volatile }}
+        SW_REMIND: ${{ inputs.remind-hours }}
       run: |
         set +e
+        if [ "$SW_BROWSER" != "true" ] && [ -f "$SW_LOCK" ] && node -e 'process.exit(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).browser===true?0:1)' "$SW_LOCK" 2>/dev/null; then SW_BROWSER=true; fi
         bin="$GITHUB_ACTION_PATH/bin/scriptwatch.js"
         common=(--lock "$SW_LOCK")
         [ -n "$SW_UA" ] && common+=(--user-agent "$SW_UA")
@@ -100,24 +123,34 @@ runs:
           exit 0
         fi
 
-        args=(check "${common[@]}")
+        args=(check "${common[@]}" --state "$SW_LOCK.state" --remind-hours "${SW_REMIND:-24}")
         [ -n "$SW_WEBHOOK" ] && args+=(--webhook "$SW_WEBHOOK")
         node "$bin" "${args[@]}" > "$RUNNER_TEMP/scriptwatch.txt" 2>&1
         code=$?
         cat "$RUNNER_TEMP/scriptwatch.txt"
         case $code in
           0) echo "result=clean" >> "$GITHUB_OUTPUT" ;;
+          1) echo "result=findings" >> "$GITHUB_OUTPUT" ;;
           3) echo "result=incomplete" >> "$GITHUB_OUTPUT" ;;
-          *) echo "result=findings" >> "$GITHUB_OUTPUT" ;;
+          4) echo "result=notify_failed" >> "$GITHUB_OUTPUT" ;;
+          *) echo "result=error" >> "$GITHUB_OUTPUT" ;;
         esac
         {
           echo "### scriptwatch"
           echo '```'
           head -c 60000 "$RUNNER_TEMP/scriptwatch.txt"
           echo '```'
+          if [ $code -eq 3 ]; then
+            echo "A page or script could not be read, so it was not checked. This is not a script change; it is red so a check that cannot run is never mistaken for a clean one."
+          fi
           if [ $code -eq 1 ] || [ $code -eq 4 ]; then
             echo "If every change is one you expected, run \`npx github:harvv-hq/scriptwatch accept\` and commit the lock file."
             echo "What each finding means: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=action_summary"
           fi
         } >> "$GITHUB_STEP_SUMMARY"
         exit $code
+    - if: always()
+      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ inputs.lock }}.state
+        key: scriptwatch-state-${{ inputs.lock }}-${{ github.run_id }}

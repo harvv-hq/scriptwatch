@@ -20,8 +20,8 @@ passwords, API keys or store admin access; scriptwatch needs none.
    or running it from their own server.
 3. In the repository they want to keep it in (their site's repository, or a new private one):
    `npx github:harvv-hq/scriptwatch setup <url> [<url>...] --strict`
-   This writes `scriptwatch.lock.json` and `.github/workflows/scriptwatch.yml`. Use `--browser` as well when
-   the pages load a tag manager (Google Tag Manager, Segment, Tealium) and Puppeteer can be installed.
+   This writes `scriptwatch.lock.json` and `.github/workflows/scriptwatch.yml`. Add `--browser` when the pages
+   load a tag manager (Google Tag Manager, Segment, Tealium); the workflow then installs Chrome itself.
 4. Write a reason for each script, which PCI DSS 6.4.3 asks for. Run `npx github:harvv-hq/scriptwatch inventory`,
    then for each vendor ask the person what it is for and who owns it, and record it:
    `npx github:harvv-hq/scriptwatch note <url prefix> "<what it is for>. Owner: <name>"`
@@ -51,5 +51,5 @@ side watched too, Harvv does that from real visits: https://harvv.com/magecart?u
 
 ## Exit codes
 
-0 nothing to look at · 1 HIGH or CRITICAL finding · 2 usage or file error · 3 a page or script could not be
-read (nothing was written) · 4 findings, and the webhook failed.
+0 nothing to look at · 1 HIGH or CRITICAL change · 2 usage or file error · 3 could not check (a page or script
+could not be read; nothing was written by init or accept) · 4 the webhook could not be told.
