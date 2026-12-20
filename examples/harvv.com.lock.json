@@ -1,0 +1,186 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-20T17:27:04.822Z",
+  "user_agent": null,
+  "strict": true,
+  "pages": {
+    "https://harvv.com/": {
+      "final_url": "https://harvv.com/",
+      "base": null,
+      "csp": {
+        "header": "frame-ancestors 'self' https://admin.harvv.com https://harvv.com default-src 'self'; script-src 'self' 'unsafe-inline' https://harvv.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https: https://www.facebook.com https://connect.facebook.net; frame-ancestors 'self' https://harvv.com; base-uri 'self'; form-action 'self' default-src 'self'; script-src 'self' https://harvv.com 'sha256-H23m2Sdw/YghveCrL74ppFhhuKSAIVP0zjX7QBK5XLA=' 'sha256-uFy4+XFd2tyz1Qd5rcIPTT0XQ3JDphvbBAMCyGAWq8w=' 'sha256-/UGoaBnNHmknGHZTE2Qi7pdUO5bUz4D6YGw0+nQ5N/o=' 'sha256-IdZKBHjb8C5gk12Unt+yYzrXRGq8Xe7M5KR929NYFHI=' 'sha256-twymXd9bEKNyRb8RkS6XTNYEgPpLPmTaxQnebWViUeo=' https://connect.facebook.net; connect-src 'self' https://harvv.com https://harvv-spillover.cloudflare-spillover.workers.dev https://www.facebook.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; frame-src 'self' https:; worker-src 'self' blob:; manifest-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self' https://harvv.com; report-uri /csp-report",
+        "report_only": null,
+        "meta": []
+      },
+      "targets": [
+        {
+          "kind": "form",
+          "host": "harvv.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://connect.facebook.net/en_US/fbevents.js",
+          "src": "https://connect.facebook.net/en_US/fbevents.js",
+          "host": "connect.facebook.net",
+          "kind": "runtime",
+          "sha256": "802349c6c375897a99aa6bdf2b32497c819b5bf9bd63c593bf2c4e4eca54a024",
+          "bytes": 444534,
+          "integrity": null,
+          "names_hosts": [
+            "connect.facebook.net",
+            "developers.facebook.com",
+            "e.droppedrows",
+            "e.rows",
+            "github.com",
+            "gw.conversionsapigateway.com",
+            "schema.org",
+            "wa.me",
+            "www.facebook.com",
+            "www.instagram.com"
+          ]
+        },
+        {
+          "key": "https://connect.facebook.net/signals/config/440375447683016?domain=harvv.com&r=stable",
+          "src": "https://connect.facebook.net/signals/config/440375447683016?v=2.9.451&r=stable&domain=harvv.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI",
+          "host": "connect.facebook.net",
+          "kind": "runtime",
+          "sha256": "3111cbc8b0dcac2291647cd70cadc70d4b72c1d5c5fe10dff0921235b5c5c746",
+          "bytes": 224893,
+          "integrity": null,
+          "names_hosts": [
+            "bot.ims.ca",
+            "developers.facebook.com",
+            "developers.google.com"
+          ]
+        },
+        {
+          "key": "https://harvv.com/dist/cookie-banner.js",
+          "src": "https://harvv.com/dist/cookie-banner.js?v=0b0da408",
+          "host": "harvv.com",
+          "kind": "classic",
+          "sha256": "0b0da4086d82994a9c4e86e69b7281314b10908d81bf5d3002fd63122bbbf734",
+          "bytes": 19773,
+          "integrity": null,
+          "names_hosts": [
+            "globalprivacycontrol.org"
+          ]
+        },
+        {
+          "key": "https://harvv.com/px/5abaa759db95fcf4/pixel.js",
+          "src": "https://harvv.com/px/5abaa759db95fcf4/pixel.js",
+          "host": "harvv.com",
+          "kind": "classic",
+          "sha256": "55ad8fcd5e8e69a66bdb42cbb10c09f916af5f4ebe5258dbb7eeebb9dcc93b76",
+          "bytes": 147314,
+          "integrity": null,
+          "names_hosts": [
+            "harvv-spillover.cloudflare-spillover.workers.dev",
+            "harvv.com"
+          ]
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "1f6de6d92770fd8821bde0ab2fbe29a45861b8a4802153f4ce35fb4012b95cb0",
+          "bytes": 1869,
+          "kind": "classic"
+        },
+        {
+          "sha256": "21d64a0478dbf02e60935d949edfb2633ad7446abc5deecce4a47ddbd3581472",
+          "bytes": 296,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b70ca65ddf5b10a37245bf11912e974cd60480fa4b3e64dac509de6d656251ea",
+          "bytes": 1805,
+          "kind": "classic"
+        },
+        {
+          "sha256": "fd41a86819cd1e6927187653136422ee97543b96d4cf80fa606c34fa743937fa",
+          "bytes": 1806,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "connect.facebook.net"
+      ]
+    },
+    "https://harvv.com/signup": {
+      "final_url": "https://harvv.com/signup",
+      "base": null,
+      "csp": {
+        "header": "frame-ancestors 'self' https://admin.harvv.com https://harvv.com default-src 'self'; script-src 'self' https://harvv.com 'sha256-tYXRnJ17KCIOf+BBunv6PVfMWs/B8FpbNMsaDuqNhMY=' 'sha256-/R9fTNsWvqC0GXQznAr6RfmaASSirsloWylsW+nQjIU=' 'sha256-A0JmED4t6MV+OL/L8uElXfulXvJQdb0+Z2a2uuVJ93I=' 'sha256-cqDf2mh2lc3iKN+ZivgiWrKdmj4/NBw/TcebSXwvEaY='; connect-src 'self' https://harvv.com https://harvv-spillover.cloudflare-spillover.workers.dev; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; frame-src 'self' https:; worker-src 'self' blob:; manifest-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self' https://harvv.com; report-uri /csp-report",
+        "report_only": null,
+        "meta": []
+      },
+      "targets": [
+        {
+          "kind": "form",
+          "host": "harvv.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://harvv.com/dist/cookie-banner.js",
+          "src": "https://harvv.com/dist/cookie-banner.js?v=0b0da408",
+          "host": "harvv.com",
+          "kind": "classic",
+          "sha256": "0b0da4086d82994a9c4e86e69b7281314b10908d81bf5d3002fd63122bbbf734",
+          "bytes": 19773,
+          "integrity": null,
+          "names_hosts": [
+            "globalprivacycontrol.org"
+          ]
+        },
+        {
+          "key": "https://harvv.com/dist/mfa-step.js",
+          "src": "https://harvv.com/dist/mfa-step.js",
+          "host": "harvv.com",
+          "kind": "classic",
+          "sha256": "c7a5f809080f18c75aabe952e12a6dabb80e416005fe603f3896e550cced233b",
+          "bytes": 22125,
+          "integrity": null,
+          "names_hosts": []
+        },
+        {
+          "key": "https://harvv.com/px/5abaa759db95fcf4/pixel.js",
+          "src": "https://harvv.com/px/5abaa759db95fcf4/pixel.js",
+          "host": "harvv.com",
+          "kind": "classic",
+          "sha256": "55ad8fcd5e8e69a66bdb42cbb10c09f916af5f4ebe5258dbb7eeebb9dcc93b76",
+          "bytes": 147314,
+          "integrity": null,
+          "names_hosts": [
+            "harvv-spillover.cloudflare-spillover.workers.dev",
+            "harvv.com"
+          ]
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "034266103e2de8c57e38bfcbf2e1255dfba55ef25075bd3e6766b6bae549f772",
+          "bytes": 250,
+          "kind": "classic"
+        },
+        {
+          "sha256": "72a0dfda687695cde228df998af8225ab29d9a3e3f341c3f4dc79b497c2f11a6",
+          "bytes": 378,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b585d19c9d7b28220e7fe041ba7bfa3d57cc5acfc1f05a5b34cb1a0eea8d84c6",
+          "bytes": 508,
+          "kind": "classic"
+        },
+        {
+          "sha256": "fd1f5f4cdb16bea0b41974339c0afa45f99a0124a2aec9685b296c5be9d08c85",
+          "bytes": 47264,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": []
+    }
+  },
+  "browser": true
+}
