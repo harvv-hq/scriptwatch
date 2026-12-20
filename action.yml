@@ -1,0 +1,33 @@
+name: scriptwatch
+description: Fail when a script on your pages is added, changed or starts naming a new host.
+branding:
+  icon: shield
+  color: green
+inputs:
+  lock:
+    description: Path of the lock file in your repository.
+    default: scriptwatch.lock.json
+  webhook:
+    description: Optional Slack, Discord or Teams webhook URL (pass it as a secret).
+    default: ''
+  user-agent:
+    description: Optional User-Agent to send.
+    default: ''
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version: '24'
+    - shell: bash
+      env:
+        SW_LOCK: ${{ inputs.lock }}
+        SW_WEBHOOK: ${{ inputs.webhook }}
+        SW_UA: ${{ inputs.user-agent }}
+      run: |
+        # The one dependency (parse5), pinned by the lock file shipped with the action.
+        npm ci --omit=dev --ignore-scripts --no-audit --no-fund --prefix "$GITHUB_ACTION_PATH" >/dev/null
+        args=(check --lock "$SW_LOCK")
+        [ -n "$SW_WEBHOOK" ] && args+=(--webhook "$SW_WEBHOOK")
+        [ -n "$SW_UA" ] && args+=(--user-agent "$SW_UA")
+        node "$GITHUB_ACTION_PATH/bin/scriptwatch.js" "${args[@]}"
