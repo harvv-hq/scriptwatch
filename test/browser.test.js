@@ -103,3 +103,31 @@ test('browser mode: reload, popups, renamed-in-place and moved scripts', { skip:
     });
   } finally { srv.close(); }
 });
+
+test('browser mode learns, when the lock is written, what changes on every load', { skip: !puppeteer && 'Puppeteer is not installed' }, async () => {
+  const st = { n: 0, names: ['sync-a.example', 'sync-b.example'], evil: false };
+  const srv = http.createServer((req, res) => {
+    const p = req.url.split('?')[0];
+    if (p === '/checkout') { res.writeHead(200, { 'content-type': 'text/html' }); return res.end(`<!doctype html><html><head><script>var s=document.createElement('script');s.src='/rt.js?cb='+Math.random();document.head.appendChild(s)</script></head><body>Pay</body></html>`); }
+    if (p === '/rt.js') {
+      st.n++;
+      const host = st.evil ? 'collect.evil.shop' : st.names[st.n % 2];
+      res.writeHead(200, { 'content-type': 'application/javascript' });
+      return res.end(`var k="${Math.random().toString(36).slice(2)}${'x'.repeat(st.n % 3)}";var u="https://${host}/p"`);
+    }
+    res.writeHead(404); res.end();
+  });
+  await new Promise(r => srv.listen(0, '127.0.0.1', r));
+  const url = `http://127.0.0.1:${srv.address().port}/checkout`;
+  const opts = { browser: true, allowPrivate: true, settleMs: 300, puppeteer, strict: true };
+  try {
+    const lock = await snapshot([url], { ...opts, learn: true });
+    for (let i = 0; i < 2; i++) {
+      const f = compare(lock, await snapshot([url], opts));
+      assert.ok(!f.some(x => x.level !== 'info'), f.map(x => x.level + ':' + x.code).join(', '));
+    }
+    st.evil = true;
+    const f = compare(lock, await snapshot([url], opts));
+    assert.ok(f.some(x => x.code === 'runtime_names_new_host'), f.map(x => x.level + ':' + x.code).join(', '));
+  } finally { srv.close(); }
+});

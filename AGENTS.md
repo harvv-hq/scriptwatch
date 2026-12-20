@@ -19,7 +19,7 @@ passwords, API keys or store admin access; scriptwatch needs none.
    A `bot_challenge` error means their bot protection blocked the check: tell them, and suggest allowing it
    or running it from their own server.
 3. In the repository they want to keep it in (their site's repository, or a new private one):
-   `npx github:harvv-hq/scriptwatch setup <url> [<url>...] --strict`
+   `npx github:harvv-hq/scriptwatch setup <url> [<url>...] --strict --compare-agents`
    This writes `scriptwatch.lock.json` and `.github/workflows/scriptwatch.yml`. Add `--browser` when the pages
    load a tag manager (Google Tag Manager, Segment, Tealium); the workflow then installs Chrome itself.
 4. Write a reason for each script, which PCI DSS 6.4.3 asks for. Run `npx github:harvv-hq/scriptwatch inventory`,
@@ -33,11 +33,23 @@ passwords, API keys or store admin access; scriptwatch needs none.
 Give them the workflow in the README section "Set it up with no code" with their pages filled in, and the
 four clicks there. The first run records the scripts and commits the lock file by itself.
 
+## Hearing from real browsers (optional, recommended for payment pages)
+
+`npx github:harvv-hq/scriptwatch csp --report-uri <their report address>` prints a Report-Only policy built from
+the lock file. It blocks nothing. Explain that, and that adding a response header is a change to their site they
+approve. `reports serve` runs the receiver; `reports check --since 24h` reads it. Never switch the policy to
+enforcing (`Content-Security-Policy` without `-Report-Only`) for them.
+
+## When a site answers 429
+
+The site limits how fast it is downloaded. Wait, and add `--concurrency 2` (it is saved in the lock file).
+
 ## When strict mode is noisy
 
 If a run is red only because a vendor's config file loaded while the page ran changed (for example Meta's
 `connect.facebook.net/signals/config/...`), explain it, and with the person's yes add that URL prefix to
-`volatile:` in the workflow. Never mark a payment provider's script volatile.
+`volatile:` in the workflow. Never mark a payment provider's script volatile. A value in a script address that is a token, not an id, goes in
+`accept --ignore-param <name>` with their yes.
 
 ## When a check fails
 

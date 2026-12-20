@@ -79,9 +79,9 @@ test('second review: headers, a new CSP, unlisted ids, exit 3', async (t) => {
       reset();
       const old = JSON.parse(JSON.stringify(lock));
       old.version = 2;
-      for (const p of Object.values(old.pages)) { delete p.csp; delete p.headers; delete p.varying_params; for (const s of p.scripts) delete s.masked; }
+      for (const p of Object.values(old.pages)) { delete p.csp; delete p.headers; delete p.varying_params; delete p.read_twice; for (const s of p.scripts) delete s.masked; }
       const f = compare(old, await snapshot([url], P));
-      assert.deepStrictEqual(codes(f), ['info:csp_not_in_lock']);
+      assert.deepStrictEqual(codes(f), ['info:baseline_predates']);
     });
   } finally { srv.close(); }
 });
@@ -90,7 +90,10 @@ test('the webhook hears once, then a reminder, then all clear', async () => {
   reset();
   const { srv, url } = await server();
   const got = [];
-  const hook = http.createServer((req, res) => { let b = ''; req.on('data', c => { b += c; }); req.on('end', () => { got.push(JSON.parse(b).text); res.end('ok'); }); });
+  // Only well-formed alerts are counted: an empty or stray request (a proxy, a
+  // keep-alive probe) must not crash the catcher or the count (outside review, 0.2.1).
+  const stray = [];
+  const hook = http.createServer((req, res) => { let b = ''; req.on('data', c => { b += c; }); req.on('end', () => { try { const j = JSON.parse(b); if (j && typeof j.text === 'string') got.push(j.text); else stray.push(b); } catch (_) { stray.push(b); } res.end('ok'); }); });
   await new Promise(r => hook.listen(0, '127.0.0.1', r));
   const hookUrl = `http://127.0.0.1:${hook.address().port}/`;
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sw-hook-'));

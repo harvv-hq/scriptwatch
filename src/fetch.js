@@ -30,7 +30,8 @@ async function privateAddress(host) {
   }
   return null;
 }
-const MAX_BYTES = 5 * 1024 * 1024;
+// Large single-page apps ship one script over 5 MB (seen on a public store, 2026-12-20).
+const MAX_BYTES = 16 * 1024 * 1024;
 const MAX_REDIRECTS = 5;
 
 async function readCapped(res, max) {
@@ -61,8 +62,10 @@ async function fetchText(url, opts = {}) {
     try { u = new URL(current); } catch (_) { return { ok: false, error: 'bad_url', url: current }; }
     if (u.protocol !== 'https:' && u.protocol !== 'http:') return { ok: false, error: 'not_http', url: current };
     if (hop > 0 && opts.startedHttps && u.protocol === 'http:') return { ok: false, error: 'redirect_to_http', url: current };
-    if (!opts.allowPrivate && await privateAddress(u.hostname)) return { ok: false, error: 'private_address', url: current };
+    const priv = !opts.allowPrivate && await privateAddress(u.hostname);
+    if (priv) return { ok: false, error: /^198\.1[89]\./.test(priv) ? `private_address ${priv}: a proxy or VPN app on this machine answers for this site ("fake IP" mode); run on GitHub, or turn that off` : 'private_address', url: current };
     let res;
+    for (let attempt = 0; ; attempt++) {
     try {
       res = await doFetch(u.href, {
         redirect: 'manual',
@@ -76,6 +79,16 @@ async function fetchText(url, opts = {}) {
       });
     } catch (e) {
       return { ok: false, error: e.name === 'TimeoutError' ? 'timeout' : (e.cause && e.cause.code) || e.message, url: u.href };
+    }
+    // A store that rate-limits a burst of downloads (429) or is briefly busy
+    // (503) is asked again, at most twice, waiting what it asks for (up to 10 s).
+    if ((res.status === 429 || res.status === 503) && attempt < 2 && !opts.noRetry) {
+      const ra = Number(res.headers.get('retry-after'));
+      try { await res.arrayBuffer(); } catch (_) {}
+      await new Promise(rs => setTimeout(rs, Math.min(10, ra > 0 ? ra : 1.5 * 2 ** attempt) * 1000));
+      continue;
+    }
+    break;
     }
     if (res.status >= 300 && res.status < 400 && res.headers.get('location')) {
       current = new URL(res.headers.get('location'), u).href;

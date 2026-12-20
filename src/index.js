@@ -13,6 +13,10 @@ const { fetchText, DEFAULT_UA } = require('./fetch');
 const { hostsIn, OPEN_CDN, pathKey } = require('./hosts');
 
 const LOCK_VERSION = 3;
+// --compare-agents reads every page and script a second time as this phone. A
+// skimmer that targets phones, or serves a clean copy to desktop scanners,
+// shows up as a script that differs, or one that only phones are given.
+const MOBILE_UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1';
 const LEVELS = { critical: 3, high: 2, info: 1 };
 const MAX_SCRIPTS = 1500;
 // Query parameters that only bust caches. Anything else in a script URL
@@ -57,6 +61,10 @@ function looksRandom(v) {
 // lock so a value that stays put while the page is read twice, then changes,
 // can be told apart from a per-visit session id (an account id under a name
 // ID_PARAMS does not know, such as ?wid=).
+// A value that is a hash, a hex token or a timestamp is never an account id,
+// even when it stays put between two reads (a per-hour token, a content hash).
+const notAnId = (v) => /^[0-9a-f]{24,}$/i.test(v) || /^\d{10,}$/.test(v) || /^[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{10,}\./.test(v);
+
 function maskedParams(abs, extraIgnore = []) {
   let u;
   try { u = new URL(abs); } catch (_) { return {}; }
@@ -65,6 +73,72 @@ function maskedParams(abs, extraIgnore = []) {
   return out;
 }
 
+// The code with what changes per visitor taken out: string contents and
+// numbers. Request ids, session ids, CSRF tokens, prices and timestamps live
+// there; code a skimmer adds does not. Hosts are still read from the raw text.
+function codeShape(text) {
+  // Only what looks generated is taken out: tokens of 16 or more letters mixed
+  // with digits (UUIDs included), hex ids of 6 or more, numbers, and string
+  // literals over 200 characters (page data such as Next.js payloads). Words
+  // in code and short strings stay, so a selector moved from the newsletter
+  // field to the card field is still a change. A plain loop: a regex over a
+  // multi-megabyte run overflows V8's stack.
+  const t = String(text);
+  const n = Math.min(t.length, 16 * 1024 * 1024);
+  const out = [];
+  const word = (c) => (c >= 48 && c <= 57) || (c >= 65 && c <= 90) || (c >= 97 && c <= 122) || c === 95 || c === 45;
+  const pushRun = (run, digit, letter) => {
+    if (digit && letter && (run.length >= 16 || (run.length >= 6 && /^[0-9a-f]+$/i.test(run)))) out.push('T');
+    else if (digit && !letter) out.push('0');
+    else if (digit) out.push(run.replace(/[0-9]+/g, '0'));
+    else out.push(run);
+  };
+  let i = 0;
+  while (i < n) {
+    const c = t.charCodeAt(i);
+    if (c === 34 || c === 39 || c === 96) {
+      // A string: " and ' end at the line's end at the latest, ` at 100,000 characters.
+      let k = i + 1;
+      const lim = c === 96 ? Math.min(n, i + 100000) : n;
+      while (k < lim) { const d = t.charCodeAt(k); if (d === 92) { k += 2; continue; } if (d === c || (c !== 96 && d === 10)) break; k++; }
+      if (k - i - 1 > 200) { out.push('"L"'); i = k + 1; continue; }
+      out.push(t[i]); i++;
+      continue;
+    }
+    if (!word(c)) { out.push(t[i]); i++; continue; }
+    const s0 = i; let digit = false, letter = false;
+    while (i < n && word(t.charCodeAt(i))) { const d = t.charCodeAt(i); if (d >= 48 && d <= 57) digit = true; else if (d !== 95 && d !== 45) letter = true; i++; }
+    pushRun(t.slice(s0, i), digit, letter);
+  }
+  return out.join('');
+}
+const shapeOf = (text) => sha256(Buffer.from(codeShape(text)));
+
+// Loaders their vendors rebuild several times a day. A change is a note unless
+// it names a website the page never used. Turn off with --no-default-volatile.
+const DEFAULT_VOLATILE = [
+  'https://www.googletagmanager.com/gtag/js',
+  'https://www.googletagmanager.com/gtm.js',
+  'https://connect.facebook.net/signals/config/',
+  'https://connect.facebook.net/en_US/fbevents.js',
+  'https://bat.bing.com/bat.js',
+  'https://analytics.tiktok.com/i18n/pixel/',
+];
+
+// Bot protection served from the store's own address, rebuilt every few
+// minutes: Kasada (/<uuid>/<uuid>/p.js or ips.js) and Akamai Bot Manager (five
+// or more random path segments, no file name). Treated like DEFAULT_VOLATILE.
+function isBotDefense(src, pageHost) {
+  let u; try { u = new URL(src); } catch (_) { return false; }
+  if (pageHost && siteOf(u.host) !== siteOf(pageHost)) return false;
+  if (/^\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\/(p|ips)\.js$/i.test(u.pathname)) return true;
+  const segs = u.pathname.split('/').filter(Boolean);
+  return !u.search && segs.length >= 5 && !/\.[a-z0-9]{1,5}$/i.test(u.pathname) && segs.every(x => /^[A-Za-z0-9_-]{2,24}$/.test(x)) && segs.filter(x => /[A-Z]/.test(x) && /[a-z]/.test(x)).length >= 3;
+}
+
+// A path segment that is only a long number (a build time) is a cache-buster.
+const PATH_BUSTER = /^v?\d{10,}$/;
+
 function scriptKey(abs, extraIgnore = [], keepRandom = false) {
   let u;
   try { u = new URL(abs); } catch (_) { return abs; }
@@ -72,7 +146,8 @@ function scriptKey(abs, extraIgnore = [], keepRandom = false) {
   for (const [k, v] of u.searchParams) if (!CACHE_PARAMS.has(k.toLowerCase()) && !extraIgnore.includes(k) && (keepRandom || ID_PARAMS.has(k.toLowerCase()) || !looksRandom(v))) keep.push([k, v]);
   keep.sort((a, b) => (a[0] + '=' + a[1] < b[0] + '=' + b[1] ? -1 : 1));
   const q = keep.map(([k, v]) => encodeURIComponent(k) + '=' + encodeURIComponent(v)).join('&');
-  return u.origin + u.pathname + (q ? '?' + q : '');
+  const pathname = u.pathname.split('/').map(seg => (PATH_BUSTER.test(seg) ? '*' : seg)).join('/');
+  return u.origin + pathname + (q ? '?' + q : '');
 }
 
 function hostOf(abs) { try { return new URL(abs).host; } catch (_) { return ''; } }
@@ -154,7 +229,25 @@ function looksLikeChallenge(html) {
   return /cf-chl-|challenge-platform|<title>just a moment\.\.\.|attention required! \| cloudflare|px-captcha|_incapsula_resource|captcha-delivery\.com/.test(head);
 }
 
+// Code that puts a web address together from pieces or decodes one at run
+// time, the way a skimmer hides where it sends the card from a text search.
+function buildsAddress(text) {
+  const t = String(text).slice(0, 200000);
+  return /["'`](?:https?:)?\/\/["'`]\s*\+/.test(t) || /\batob\s*\(/.test(t) || /String\.fromCharCode\s*\(/.test(t)
+    || /\.join\(\s*["'`]\.["'`]\s*\)/.test(t) || /\beval\s*\(/.test(t) || /new\s+Function\s*\(/.test(t)
+    || /(?:\\x[0-9a-f]{2}){6,}/i.test(t) || /(?:\\u00[0-9a-f]{2}){6,}/i.test(t) || /\.reverse\(\)\.join\(\s*["'`]{2}\s*\)/.test(t);
+}
+
 // Nonces change on every load by design; the rest of a policy should not.
+// What one response says about the page's security headers and CSP.
+function headerReading(raw, csp) {
+  const out = {};
+  for (const h of SECURITY_HEADERS) out[h] = raw && raw[h] ? String(raw[h]).replace(/\s+/g, ' ').trim().toLowerCase() : null;
+  out['csp:header'] = normCsp(csp && csp.header);
+  out['csp:report_only'] = normCsp(csp && csp.report_only);
+  return out;
+}
+
 function normCsp(v) {
   if (!v) return null;
   return String(v).replace(/'nonce-[^']*'/gi, "'nonce-*'").replace(/\s+/g, ' ').trim() || null;
@@ -179,8 +272,8 @@ function cspHosts(policy) {
   return out;
 }
 
-function scriptRow(s, body, finalUrl, integrity) {
-  const masked = maskedParams(s.src);
+function scriptRow(s, body, finalUrl, integrity, ignore) {
+  const masked = maskedParams(s.src, ignore);
   const row = { key: s.key, src: s.src, host: hostOf(s.src), kind: s.kind, ...(Object.keys(masked).length ? { masked } : {}) };
   const finalHost = hostOf(finalUrl || s.src);
   const sri = sriMatches(integrity, body);
@@ -192,6 +285,8 @@ function scriptRow(s, body, finalUrl, integrity) {
     integrity: integrity || null,
     ...(sri === false ? { integrity_mismatch: true } : {}),
     names_hosts: [...hostsIn(body.toString('latin1'))].sort(),
+    shape: shapeOf(body.toString('latin1')),
+    ...(buildsAddress(body.toString('latin1')) ? { builds_address: true } : {}),
   };
 }
 
@@ -200,6 +295,13 @@ async function snapshotPage(url, opts) {
   let loaded = null;
   if (opts.browser) {
     try { loaded = await require('./browser').browserLoad(url, opts); } catch (e) { return { error: 'browser: ' + e.message.slice(0, 200), final_url: url }; }
+    // Chrome sometimes drops the page's own HTML after it loads (a redirect to
+    // www, a streamed response). The scripts it saw are kept; the HTML, its
+    // headers and CSP are read again directly from where Chrome ended up.
+    if (!loaded.ok && loaded.error === 'page_html_unreadable' && loaded.scripts && loaded.scripts.length) {
+      const direct = await fetchText(loaded.finalUrl || url, { ...opts, accept: 'text/html,application/xhtml+xml' });
+      if (direct.ok) loaded = { ...loaded, ok: true, error: null, status: direct.status, html: direct.body.toString('utf8'), csp: direct.csp, headers: direct.headers, html_read_directly: true };
+    }
     if (!loaded.ok) return { error: loaded.error || `status ${loaded.status}`, final_url: loaded.finalUrl || url };
     page = { url: loaded.finalUrl, body: Buffer.from(loaded.html || '') };
   } else {
@@ -221,12 +323,21 @@ async function snapshotPage(url, opts) {
   // put is part of what runs, so a later change to it is reported.
   let varying = null;
   const again = await fetchText(page.url, { ...opts, accept: 'text/html,application/xhtml+xml' });
+  // Some edges send a header on one response and not the next (Shopify's
+  // Report-Only policy, 2026-12-20). Every value seen in three reads is normal.
+  const third = await fetchText(page.url, { ...opts, accept: 'text/html,application/xhtml+xml', noRetry: true });
+  const readings = [headerReading(rawHeaders, pageCsp), ...[again, third].filter(x => x.ok).map(x => headerReading(x.headers, x.csp))];
+  const headerSeen = {};
+  for (const k of Object.keys(readings[0])) headerSeen[k] = [...new Set(readings.map(x => x[k]))].sort((a, b) => String(a).localeCompare(String(b)));
+  let altInline = [];
+  if (third.ok && !looksLikeChallenge(third.body.toString('utf8'))) altInline.push(...extractScripts(third.body.toString('utf8')).inline);
   if (again.ok && !looksLikeChallenge(again.body.toString('utf8'))) {
     varying = new Set();
     const byPath = new Map();
     const note = (src, from) => { try { const u = new URL(src, from); const k = u.origin + u.pathname; const m = maskedParams(u.href, opts.ignoreParams); if (!byPath.has(k)) byPath.set(k, []); byPath.get(k).push(m); } catch (_) {} };
     for (const sc of external) note(sc.src, resolveFrom);
     const second = extractScripts(again.body.toString('utf8'));
+    altInline.push(...second.inline);
     for (const sc of second.external) note(sc.src, resolveFrom);
     for (const ms of byPath.values()) {
       const names = new Set(ms.flatMap(m => Object.keys(m)));
@@ -249,6 +360,20 @@ async function snapshotPage(url, opts) {
     try { abs = new URL(s.src, resolveFrom).href; } catch (_) { continue; }
     addRow(abs, s.integrity, s.kind);
   }
+  let phoneInline = null;
+  if (opts.compareAgents) {
+    const mob = await fetchText(page.url, { ...opts, userAgent: MOBILE_UA, accept: 'text/html,application/xhtml+xml' });
+    if (mob.ok && !looksLikeChallenge(mob.body.toString('utf8'))) {
+      const mx = extractScripts(mob.body.toString('utf8'));
+      const desk = new Set(inline.map(x => sha256(Buffer.from(x.text))));
+      phoneInline = mx.inline.filter(x => !desk.has(sha256(Buffer.from(x.text)))).map(x => ({ sha256: sha256(Buffer.from(x.text)), bytes: Buffer.byteLength(x.text), ...(buildsAddress(x.text) ? { builds_address: true } : {}) }));
+      for (const sc of mx.external) {
+        let abs;
+        try { abs = new URL(sc.src, resolveFrom).href; } catch (_) { continue; }
+        addRow(abs, sc.integrity, 'mobile');
+      }
+    }
+  }
   // In browser mode, every script Chrome downloaded, including ones added
   // while the page ran, is a row; a script in the HTML that Chrome did not
   // download (a preload, a nomodule copy) is still fetched below.
@@ -268,7 +393,7 @@ async function snapshotPage(url, opts) {
   let truncated = 0;
   if (list.length > MAX_SCRIPTS) { truncated = list.length - MAX_SCRIPTS; list.length = MAX_SCRIPTS; }
   if (loaded && loaded.truncated) truncated += loaded.truncated;
-  const scripts = await pool(list, opts.concurrency || 6, async (s) => {
+  const readOne = async (s) => {
     const row = { key: s.key, src: s.src, host: hostOf(s.src), kind: s.kind };
     if (!/^https?:/.test(s.src)) return { ...row, error: 'not_http' };
     const b = fromBrowser.get(s.full);
@@ -276,15 +401,72 @@ async function snapshotPage(url, opts) {
     // in the HTML is downloaded plainly, as in the plain mode, so cookies and
     // personalised answers do not make it look changed on every run.
     if (s.kind === 'runtime') {
-      if (b && b.body) return scriptRow(s, b.body, b.finalUrl, null);
+      if (b && b.body) return scriptRow(s, b.body, b.finalUrl, null, opts.ignoreParams);
       return { ...row, error: (b && b.error) || 'no_body' };
     }
-    const r = await fetchText(s.src, { ...opts, referer: page.url });
+    const r = await fetchText(s.src, { ...opts, referer: page.url, ...(s.kind === 'mobile' ? { userAgent: MOBILE_UA } : {}) });
+    // A link to a file that is gone (404, 410) is the page's own state, not a
+    // failed check: it is recorded, and reported if it starts serving code.
+    if (!r.ok && (r.status === 404 || r.status === 410) && !r.error) return { ...row, missing: r.status, sha256: null, bytes: 0, names_hosts: [] };
     if (!r.ok) return { ...row, error: r.error || `status ${r.status}` };
-    return scriptRow(s, r.body, r.url, s.integrity);
-  });
+    const out = scriptRow(s, r.body, r.url, s.integrity, opts.ignoreParams);
+    if (opts.compareAgents && s.kind !== 'mobile') {
+      const m = await fetchText(s.src, { ...opts, referer: page.url, userAgent: MOBILE_UA });
+      // Only a difference a second desktop download does not also show: a file
+      // that differs on every request is not treating phones differently.
+      const d2 = m.ok && sha256(m.body) !== out.sha256 ? await fetchText(s.src, { ...opts, referer: page.url, noRetry: true }) : null;
+      if (d2 && d2.ok && sha256(d2.body) === out.sha256 && shapeOf(m.body.toString('latin1')) !== out.shape) out.differs_by_agent = { bytes_desktop: out.bytes, bytes_phone: m.body.length, phone_names_hosts: [...hostsIn(m.body.toString('latin1'))].filter(h => !out.names_hosts.includes(h)).sort() };
+    }
+    return out;
+  };
+  const scripts = await pool(list, opts.concurrency || 6, readOne);
+  // Rate-limited in the burst (a CDN's bot rule): read those again one at a
+  // time, with a pause, before calling the run incomplete.
+  const limited = scripts.map((r, i) => (r && /status (429|503)/.test(r.error || '') ? i : -1)).filter(i => i >= 0);
+  if (limited.length && !opts.noRetry) {
+    await new Promise(rs => setTimeout(rs, 4000));
+    for (const i of limited) { scripts[i] = await readOne(list[i]); await new Promise(rs => setTimeout(rs, 750)); }
+  }
+  // When a lock is written (init, accept): download each file once more. One
+  // that differs at once is rebuilt per visitor, and a later change to it is a
+  // note unless it names a website the page never used.
+  if (opts.learn) {
+    await pool(scripts.map((x, i) => i).filter(i => scripts[i] && scripts[i].sha256 && list[i].kind !== 'runtime' && list[i].kind !== 'mobile'), opts.concurrency || 6, async (i) => {
+      const r2 = await fetchText(list[i].src, { ...opts, referer: page.url, noRetry: true });
+      if (r2.ok && sha256(r2.body) !== scripts[i].sha256 && shapeOf(r2.body.toString('latin1')) !== scripts[i].shape) scripts[i].changes_every_load = true;
+    });
+  }
+  // In browser mode the page is loaded in Chrome once more when a lock is
+  // written. A script Chrome got differently the second time is rebuilt per
+  // visitor; hosts the second load reached, or its scripts name, count as
+  // known, so an ad network's rotating sync chain is learned, not reported.
+  let runtimeAltHosts = [];
+  if (opts.learn && loaded) {
+    let again2 = null;
+    try { again2 = await require('./browser').browserLoad(url, opts); } catch (_) { again2 = null; }
+    if (again2 && again2.ok) {
+      const second = new Map();
+      for (const b of again2.scripts) if (b.body) { second.set(scriptKey(b.url, opts.ignoreParams, true), b.body); const k = scriptKey(b.url, opts.ignoreParams); if (!second.has(k)) second.set(k, b.body); }
+      for (let i = 0; i < scripts.length; i++) {
+        const row = scripts[i]; if (!row || !row.sha256 || list[i].kind !== 'runtime') continue;
+        const b2 = second.get(list[i].full) || second.get(list[i].key);
+        if (b2 && sha256(b2) !== row.sha256 && shapeOf(b2.toString('latin1')) !== row.shape) row.changes_every_load = true;
+      }
+      const alt = new Set();
+      for (const b of again2.scripts) {
+        if (!/^https?:/.test(b.url)) continue;
+        alt.add(hostKey(b.url));
+        if (b.body) for (const h of hostsIn(b.body.toString('latin1'))) alt.add(h);
+      }
+      runtimeAltHosts = [...alt].sort().slice(0, 2000);
+    }
+  }
   const inlineHosts = new Set();
-  for (const s of inline) for (const h of hostsIn(s.text)) inlineHosts.add(h);
+  // Code in the page from both reads: a script injected into some responses
+  // only (an APM agent) is known from the start.
+  for (const s of [...inline, ...altInline]) for (const h of hostsIn(s.text)) inlineHosts.add(h);
+  const firstShapes = new Set(inline.map(x => shapeOf(x.text)));
+  const inlineAlt = [...new Set(altInline.map(x => shapeOf(x.text)).filter(x => !firstShapes.has(x)))];
   const targetRows = new Map();
   for (const t of targets) {
     let host;
@@ -299,13 +481,18 @@ async function snapshotPage(url, opts) {
     base: base || null,
     csp,
     headers,
+    read_twice: !!varying,
+    ...(phoneInline ? { phone_only_inline: phoneInline } : {}),
     ...(varying ? { varying_params: [...varying].sort() } : {}),
     ...(truncated ? { truncated } : {}),
     targets: [...targetRows.values()].sort((a, b) => (a.kind + a.host < b.kind + b.host ? -1 : 1)),
     scripts: scripts.sort((a, b) => (a.key < b.key ? -1 : 1)),
-    inline: inline.map(s => ({ sha256: sha256(Buffer.from(s.text)), bytes: Buffer.byteLength(s.text), kind: s.kind }))
+    inline: inline.map(s => ({ sha256: sha256(Buffer.from(s.text)), shape: shapeOf(s.text), bytes: Buffer.byteLength(s.text), kind: s.kind, ...(buildsAddress(s.text) ? { builds_address: true } : {}) }))
       .sort((a, b) => (a.sha256 < b.sha256 ? -1 : 1)),
     inline_names_hosts: [...inlineHosts].sort(),
+    header_seen: headerSeen,
+    ...(inlineAlt.length ? { inline_alt: inlineAlt } : {}),
+    ...(runtimeAltHosts.length ? { runtime_alt_hosts: runtimeAltHosts } : {}),
   };
 }
 
@@ -319,6 +506,7 @@ async function snapshot(urls, opts = {}) {
     user_agent: opts.userAgent || (opts.browser ? null : DEFAULT_UA),
     ...(opts.volatile && opts.volatile.length ? { volatile: opts.volatile } : {}),
     ...(opts.strict ? { strict: true } : {}),
+    ...(opts.compareAgents ? { compare_agents: true } : {}),
     pages,
   };
 }
@@ -329,12 +517,36 @@ function isVolatile(prefixes, key) {
   return prefixes.some(prefix => key.startsWith(prefix));
 }
 
+/**
+ * A script reported as changed is downloaded up to twice more. If a copy
+ * matches the lock exactly, the file is served in more than one version (CDN
+ * edges, A/B builds) and the change is a note, as long as the new version
+ * names no new website and decodes nothing the old one did not. A skimmer in
+ * some loads that names its website, or decodes one, stays an alarm.
+ */
+async function confirmChanges(lock, now, findings, opts = {}) {
+  const out = [];
+  for (const f of findings) {
+    if (!(f.level === 'high' && (f.code === 'script_changed' || f.code === 'runtime_script_changed') && f.script)) { out.push(f); continue; }
+    const old = ((lock.pages[f.page] || {}).scripts || []).find(x => x.src === f.script);
+    const cur = ((now.pages[f.page] || {}).scripts || []).find(x => x.src === f.script);
+    if (!old || !cur || (cur.builds_address && !old.builds_address)) { out.push(f); continue; }
+    let match = false;
+    for (let i = 0; i < 2 && !match; i++) {
+      const r = await fetchText(f.script, { allowPrivate: opts.allowPrivate === true || lock.allow_private === true, userAgent: opts.userAgent || lock.user_agent || undefined, referer: f.page, noRetry: true });
+      if (r.ok && sha256(r.body) === old.sha256) match = true;
+    }
+    out.push(match ? { ...f, level: 'info', code: 'script_served_in_versions', detail: `${f.script} is served in more than one version: one download matched the lock, another did not, and the other version names no new website (CDN edges or an A/B build)` } : f);
+  }
+  return out;
+}
+
 /** What a snapshot could not read: pages and scripts. An empty list means it is complete. */
 function incomplete(snap) {
   const out = [];
   for (const [url, p] of Object.entries(snap.pages || {})) {
     if (p.error) { out.push(`${url}: the page (${p.error})`); continue; }
-    for (const s of p.scripts || []) if (s.error) out.push(`${url}: ${s.src} (${s.error})`);
+    for (const s of p.scripts || []) if (s.error) out.push(`${url}: ${s.src} (${s.error}${/429/.test(s.error) ? ': the site limits how fast it is downloaded; run again later, or with --concurrency 2' : ''})`);
   }
   return out;
 }
@@ -345,7 +557,7 @@ function compare(lock, now) {
   if (!Object.keys(lock.pages || {}).length) throw new Error('the lock file lists no pages');
   const out = [];
   // --volatile on this run counts, not only what the lock file saved.
-  const volatile = [...new Set([...(lock.volatile || []), ...(now.volatile || [])])];
+  const volatile = [...new Set([...(lock.volatile || []), ...(now.volatile || []), ...((lock.no_default_volatile || now.no_default_volatile) ? [] : DEFAULT_VOLATILE)])];
   // --strict (payment pages): a change no rule can explain is HIGH, not a note.
   const strict = lock.strict === true || now.strict === true;
   for (const [url, cur] of Object.entries(now.pages)) {
@@ -362,7 +574,7 @@ function compare(lock, now) {
     const curByKey = new Map(cur.scripts.map(s => [s.key, s]));
     if (cur.truncated) out.push(finding('high', 'too_many_scripts', url, `the page loaded more scripts than scriptwatch keeps (${cur.truncated} over the limit), so some were not checked`));
     const pageHost = hostOf(cur.final_url || url);
-    const knownHosts = knownSet([pageHost, hostOf(old.final_url || url), ...old.scripts.map(s => hostKey(s.src)), ...old.inline_names_hosts, ...(old.targets || []).map(t => t.host)]);
+    const knownHosts = knownSet([pageHost, hostOf(old.final_url || url), ...old.scripts.map(s => hostKey(s.src)), ...old.inline_names_hosts, ...(old.targets || []).map(t => t.host), ...(old.runtime_alt_hosts || [])]);
     for (const s of old.scripts) { for (const h of s.names_hosts || []) knownHosts.add(h); if (s.served_from) knownHosts.add(s.served_from); }
 
     // Scripts added at run time (browser mode): ad and tag scripts load new
@@ -380,7 +592,8 @@ function compare(lock, now) {
       if (s.error) continue;
       const fresh = (s.names_hosts || []).filter(h => !knownHosts.has(h));
       if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length) {
-        out.push(finding(strict && !isVolatile(volatile, s.key) ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes) and names no new host`, { script: s.src }));
+        const onlyValues = prev.shape && s.shape && prev.shape === s.shape && !s.builds_address;
+        out.push(finding(strict && !onlyValues && !prev.changes_every_load && !isVolatile(volatile, s.key) ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes) and names no new host`, { script: s.src }));
       }
       if (fresh.length) out.push(finding('high', 'runtime_names_new_host', url, `a script added while the page ran names ${fresh.slice(0, 5).join(', ')}${fresh.length > 5 ? ' and more' : ''} ${NAMED}: ${s.src}`, { script: s.src, new_hosts: fresh }));
     }
@@ -403,11 +616,29 @@ function compare(lock, now) {
         }
         continue;
       }
+      if (s.missing) {
+        if (!o.missing) out.push(finding('info', 'script_now_missing', url, `${s.src} now answers ${s.missing}: the page links a file that is gone`, { script: s.src }));
+        continue;
+      }
+      if (o.missing && !s.error) {
+        const fresh = (s.names_hosts || []).filter(h => !knownHosts.has(h));
+        out.push(finding(fresh.length ? 'critical' : 'high', 'script_now_serves_code', url, `${s.src} answered ${o.missing} when the lock was written and now serves code (${s.bytes} bytes)${fresh.length ? `, naming ${fresh.join(', ')} ${NAMED}` : ''}; a skimmer can take over a dead link`, { script: s.src, ...(fresh.length ? { new_hosts: fresh } : {}) }));
+        continue;
+      }
       if (s.error) { out.push(finding('high', 'script_not_checked', url, `${s.src}: could not download it (${s.error}), so it was not checked`, { script: s.src })); continue; }
-      if (o.masked && s.masked && cur.varying_params && old.varying_params) {
+      if (o.masked && s.masked && cur.read_twice && old.read_twice) {
+        old.varying_params = old.varying_params || []; cur.varying_params = cur.varying_params || [];
         const varies = new Set([...old.varying_params, ...cur.varying_params]);
-        const swapped = Object.keys(o.masked).filter(k => k in s.masked && s.masked[k] !== o.masked[k] && !varies.has(k));
-        if (swapped.length) out.push(finding('high', 'script_id_changed', url, `${s.src}: ${swapped.join(', ')} changed from ${swapped.map(k => o.masked[k]).join(', ')}, a value that stayed the same when the page was read twice; an account or pixel id may have been swapped`, { script: s.src, params: swapped }));
+        const swapped = Object.keys(o.masked).filter(k => k in s.masked && s.masked[k] !== o.masked[k] && !varies.has(k) && !notAnId(o.masked[k]) && !notAnId(s.masked[k]));
+        if (swapped.length) out.push(finding('high', 'script_id_changed', url, `${s.src}: ${swapped.join(', ')} changed from ${swapped.map(k => o.masked[k]).join(', ')}, a value that stayed the same when the page was read twice; an account or pixel id may have been swapped. If it is a token that changes every hour or day, run: scriptwatch accept --ignore-param ${swapped[0]}`, { script: s.src, params: swapped }));
+      }
+      if (s.differs_by_agent && !o.differs_by_agent) {
+        const d = s.differs_by_agent;
+        // The store's own code treating phones differently is suspicious; a
+        // vendor shipping a phone build (Google Pay does) is not, unless the
+        // phone's copy names a new website.
+        const ownCode = siteOf(hostOf(s.src)) === siteOf(hostOf(old.final_url || url));
+        out.push(finding(d.phone_names_hosts.length ? 'critical' : ownCode ? 'high' : 'info', 'script_differs_by_browser', url, `${s.src} is now served differently to a phone than to a desktop browser (${d.bytes_desktop} and ${d.bytes_phone} bytes)${d.phone_names_hosts.length ? `, and the phone's copy names ${d.phone_names_hosts.join(', ')} ${NAMED}` : ''}; skimmers do this to hide from scanners`, { script: s.src, ...(d.phone_names_hosts.length ? { new_hosts: d.phone_names_hosts } : {}) }));
       }
       if (o.integrity && !s.integrity) out.push(finding('high', 'integrity_removed', url, `${s.src} lost its integrity attribute, so a browser will now run it even if its bytes change`, { script: s.src }));
       if (s.integrity_mismatch && !o.integrity_mismatch) out.push(finding('info', 'integrity_mismatch', url, `${s.src} no longer matches its integrity attribute; browsers will refuse to run it`, { script: s.src }));
@@ -422,6 +653,9 @@ function compare(lock, now) {
         const extra = { script: s.src, bytes_before: o.bytes, bytes_now: s.bytes };
         if (fresh.length && fresh.every(isDocHost)) out.push(finding('high', 'script_changed_names_doc_host', url, `${s.src} changed and now names ${fresh.join(', ')} (usually documentation or a licence, not a destination)`, { ...extra, new_hosts: fresh }));
         else if (fresh.length) out.push(finding('critical', 'script_changed_names_new_host', url, `${s.src} changed and now names ${fresh.join(', ')} ${NAMED}`, { ...extra, new_hosts: fresh }));
+        else if (o.shape && s.shape && o.shape === s.shape && !s.builds_address) out.push(finding('info', 'script_values_changed', url, `${s.src} changed only in its strings and numbers (tokens, ids, prices); its code is the same`, extra));
+        else if (!(lock.no_default_volatile || now.no_default_volatile) && isBotDefense(s.src, hostOf(old.final_url || url))) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it is bot protection served from the store's own address (Akamai, Kasada), rebuilt every few minutes, and it names no new host`, extra));
+        else if (o.changes_every_load) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it also changed between two downloads when the lock was written, so it is rebuilt per visitor (bot protection does this), and it names no new host`, extra));
         else if (isVolatile(volatile, s.key)) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes); it is on your list of scripts that change often, and it names no new host`, extra));
         else out.push(finding('high', 'script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes)`, extra));
       }
@@ -443,29 +677,39 @@ function compare(lock, now) {
     }
 
     // The page's Content-Security-Policy, as the server sent it and in <meta> tags.
+    const seen = (p, k, single) => (p.header_seen && k in p.header_seen ? p.header_seen[k] : [single || null]);
     const oc = old.csp || {}, cc = cur.csp || {};
-    const allowedBefore = new Set([oc.header, oc.report_only, ...(oc.meta || [])].flatMap(p => [...cspHosts(p)]));
-    const allowedNow = [...new Set([cc.header, cc.report_only, ...(cc.meta || [])].flatMap(p => [...cspHosts(p)]))];
+    // Only an enforcing policy lets a page load or send anything; Report-Only does not.
+    const allowedBefore = new Set([...seen(old, 'csp:header', oc.header), ...(oc.meta || [])].flatMap(p => [...cspHosts(p)]));
+    const allowedNow = [...new Set([...seen(cur, 'csp:header', cc.header), ...(cc.meta || [])].flatMap(p => [...cspHosts(p)]))];
     const cspFresh = allowedNow.filter(h => !allowedBefore.has(h) && (h === '*' || !knownHosts.has(h.replace(/^\*\./, ''))));
-    const hadPolicy = !!(oc.header || oc.report_only || (oc.meta || []).length);
+    const hadPolicy = !!(seen(old, 'csp:header', oc.header).some(Boolean) || (oc.meta || []).length);
     if (old.csp && cspFresh.length) {
       // An edited policy is how current kits get their host in. A policy that
       // appears on a page that had none is usually hardening, but one that
       // names a website the page never used is not, so it still fails the build.
       out.push(finding(hadPolicy ? 'critical' : 'high', 'csp_allows_new_host', url, `the page's Content-Security-Policy ${hadPolicy ? 'now lets' : 'appeared, and lets'} it load from or send to ${cspFresh.join(', ')}, a website it never used`, { new_hosts: cspFresh }));
     }
-    if (old.csp === undefined) out.push(finding('info', 'csp_not_in_lock', url, 'the lock file was written by scriptwatch 0.1 and has no Content-Security-Policy or security headers; run accept to start watching them'));
+    const notYet = [old.csp === undefined && 'the Content-Security-Policy', old.headers === undefined && 'security headers (HSTS, Permissions-Policy, X-Frame-Options and others)', old.read_twice === undefined && 'account ids in script addresses', (old.inline || []).some(x => !x.shape) && 'code compared by its shape, so tokens in the page are notes'].filter(Boolean);
+    if (notYet.length) out.push(finding('info', 'baseline_predates', url, `your lock file was written by an older scriptwatch, so these are not watched yet: ${notYet.join('; ')}. Look at the page, then run scriptwatch accept to start watching them`, { not_watched: notYet }));
     if (old.headers) {
       for (const h of SECURITY_HEADERS) {
-        const a = (old.headers || {})[h] || null, b = (cur.headers || {})[h] || null;
-        if (a === b) continue;
+        const was = seen(old, h, (old.headers || {})[h]), now = seen(cur, h, (cur.headers || {})[h]);
+        const nv = now.filter(v => !was.includes(v));
+        if (!nv.length) continue;
+        const a = was.find(v => v) || null, b = nv[0];
         out.push(finding(a ? 'high' : 'info', 'header_changed', url, `the ${h} header ${!b ? 'was removed' : !a ? 'was added' : `changed from "${a.slice(0, 120)}" to "${b.slice(0, 120)}"`}`, { header: h, before: a, now: b }));
       }
     }
     for (const [k, label] of (old.csp ? [['header', 'Content-Security-Policy header'], ['report_only', 'Content-Security-Policy-Report-Only header']] : [])) {
-      if ((oc[k] || null) === (cc[k] || null)) continue;
-      const what = !cc[k] ? 'was removed' : !oc[k] ? 'was added' : 'changed';
-      out.push(finding(cc[k] && !oc[k] ? 'info' : 'high', 'csp_changed', url, `the page's ${label} ${what}${cc[k] && oc[k] ? `: ${cc[k].slice(0, 300)}` : ''}`, { before: oc[k] || null, now: cc[k] || null }));
+      const was = seen(old, 'csp:' + k, oc[k]), nowSeen = seen(cur, 'csp:' + k, cc[k]);
+      const nv = nowSeen.filter(v => !was.includes(v));
+      if (!nv.length) continue;
+      const ok_ = was.find(v => v) || null, ck = nv[0];
+      const what = !ck ? 'was removed' : !ok_ ? 'was added' : 'changed';
+      // Report-Only blocks nothing: an added or edited one is a note.
+      const lvl = k === 'report_only' ? (ck ? 'info' : 'high') : (ck && !ok_ ? 'info' : 'high');
+      out.push(finding(lvl, 'csp_changed', url, `the page's ${label} ${what}${ck && ok_ ? `: ${ck.slice(0, 300)}` : ''}`, { before: ok_, now: ck }));
     }
     if (old.csp && JSON.stringify(oc.meta || []) !== JSON.stringify(cc.meta || [])) {
       const added = !(oc.meta || []).length;
@@ -476,10 +720,24 @@ function compare(lock, now) {
     const freshInline = cur.inline_names_hosts.filter(h => !oldInlineHosts.has(h) && !knownHosts.has(h));
     if (freshInline.length && freshInline.every(isDocHost)) out.push(finding('high', 'inline_names_doc_host', url, `code written into the page now names ${freshInline.join(', ')} (usually documentation, not a destination)`, { new_hosts: freshInline }));
     else if (freshInline.length) out.push(finding('critical', 'inline_names_new_host', url, `code written into the page now names ${freshInline.join(', ')} ${NAMED}`, { new_hosts: freshInline }));
-    const oldInline = new Set(old.inline.map(s => s.sha256));
-    const curInline = new Set(cur.inline.map(s => s.sha256));
-    const addedRows = cur.inline.filter(s => !oldInline.has(s.sha256));
+    // Compared by shape when both sides have it (0.3.0 on), so a new request id
+    // or token inside the page's code is not a change; new code still is.
+    const byShape = old.inline.every(x => x.shape) && cur.inline.every(x => x.shape);
+    const ik = (x) => (byShape ? x.shape : x.sha256);
+    const oldInline = new Set([...old.inline.map(ik), ...(byShape ? old.inline_alt || [] : [])]);
+    const curInline = new Set(cur.inline.map(ik));
+    const addedRows = cur.inline.filter(s => !oldInline.has(ik(s)));
     const gone = [...oldInline].filter(h => !curInline.has(h)).length;
+    if (cur.phone_only_inline && old.phone_only_inline) {
+      const was = new Set(old.phone_only_inline.map(x => x.sha256));
+      const hid = cur.phone_only_inline.filter(x => x.builds_address && !was.has(x.sha256));
+      if (hid.length) out.push(finding('high', 'phone_inline_differs', url, `the page given to a phone has ${hid.length} script(s) a desktop browser is not given, and they put a web address together from pieces or decode one; skimmers do this to hide from scanners`));
+    }
+    // Counted, not matched: inline code that already did this and only changed
+    // its tokens is not new, but one more script doing it is.
+    const nb = (rows) => rows.filter(x => x.builds_address).length;
+    const extraBuilders = nb(cur.inline) - nb(old.inline);
+    if (extraBuilders > 0 && old.read_twice !== undefined) out.push(finding('high', 'inline_builds_address', url, `${extraBuilders} more script(s) in the page now put a web address together from pieces or decode one at run time (string joins, atob, fromCharCode, eval); a skimmer does this to hide where it sends the card`));
     const loaders = addedRows.filter(s => /importmap|data|srcdoc/.test(s.kind));
     if (loaders.length) out.push(finding('high', 'inline_loader_changed', url, `${loaders.length} new or changed ${[...new Set(loaders.map(s => s.kind))].join(', ')} script(s) in the page`));
     if (addedRows.length || gone) out.push(finding(strict && addedRows.length ? 'high' : 'info', 'inline_changed', url, `scripts written into the page: ${addedRows.length} new or changed, ${gone} gone (often normal: tokens, prices, A/B tests)`));
@@ -504,4 +762,4 @@ function findingId(f) {
   return sha256(Buffer.from([f.code, f.page, f.script || '', (f.new_hosts || []).join(','), f.header || '', (f.params || []).join(',')].join('|'))).slice(0, 12);
 }
 
-module.exports = { snapshot, compare, exitCodeFor, findingId, INCOMPLETE_CODES, incomplete, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };
+module.exports = { confirmChanges, snapshot, compare, exitCodeFor, findingId, INCOMPLETE_CODES, incomplete, hostKey, extractScripts, isBotDefense, shapeOf, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };

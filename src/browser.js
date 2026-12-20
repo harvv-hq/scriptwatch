@@ -9,7 +9,7 @@
 
 const { privateAddress } = require('./fetch');
 
-const MAX_BYTES = 5 * 1024 * 1024;
+const MAX_BYTES = 16 * 1024 * 1024;
 const MAX_ROWS = 1500;
 
 function loadPuppeteer() {

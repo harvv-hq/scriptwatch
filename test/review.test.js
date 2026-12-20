@@ -95,10 +95,11 @@ test('every bypass the outside reviews found is caught', async (t) => {
       assert.deepStrictEqual(f.map(x => x.level + ':' + x.code), ['high:script_changed_names_doc_host']);
     });
 
-    await t.test('--strict makes code that hides its host HIGH (Grok, flaw 5)', async () => {
+    await t.test('code that hides its host is HIGH, with or without --strict (Grok, flaw 5)', async () => {
       reset(); st.extra = '<script>fetch("https://" + ["evil","example"].join("."))</script>';
       const plain = compare(lock, await snapshot([url], opts));
-      assert.strictEqual(exitCodeFor(plain), 0, 'documented: without --strict this is a note');
+      // Since 0.3.0 code that builds an address is HIGH without --strict too (third review).
+      assert.ok(plain.some(x => x.level === 'high' && x.code === 'inline_builds_address'), plain.map(x => x.code).join(','));
       const strict = compare(lock, await snapshot([url], { ...opts, strict: true }));
       assert.ok(strict.some(x => x.level === 'high' && x.code === 'inline_changed'), strict.map(x => x.code).join(','));
     });

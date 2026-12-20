@@ -1,4 +1,5 @@
 'use strict';
+const TLDS = require('./tlds');
 // Which hosts does a piece of JavaScript name? A skimmer has to send the card
 // somewhere, and the usual tell is a script that starts naming a host it never
 // named before. This finds plain "https://host" and "//host" text; code that
@@ -54,7 +55,8 @@ function hostsIn(text) {
 function looksLikeHost(h) {
   if (h.length < 4 || h.indexOf('.') < 1 || h.startsWith('-')) return false;
   const tld = h.slice(h.lastIndexOf('.') + 1);
-  return /^[a-z]{2,24}$/.test(tld) || /^\d{1,3}$/.test(tld);
+  // A real domain ending (IANA's list), or the last part of an IP address.
+  return TLDS.has(tld) || /^\d{1,3}$/.test(tld);
 }
 
 module.exports = { hostsIn, OPEN_CDN, pathKey };

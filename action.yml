@@ -27,9 +27,18 @@ inputs:
   strict:
     description: "'true' for payment pages: any script change no rule explains is HIGH, not a note."
     default: 'false'
+  compare-agents:
+    description: "'true' also reads every page and script as an iPhone: a script served differently to phones (a way skimmers hide from scanners) is reported. Doubles the downloads."
+    default: 'false'
   remind-hours:
     description: Hours between webhook reminders for a problem still open (0 = every run). The webhook also hears once when a problem is new and once when all is clear.
     default: '24'
+  state:
+    description: >
+      Where alert history (what the webhook already heard about) is kept between runs: 'cache' (GitHub's
+      cache; if GitHub clears it, an open problem is announced once more), 'commit' (committed next to the
+      lock file, only when it changes; needs `permissions: contents: write`), or 'none'.
+    default: cache
   volatile:
     description: Script URL prefixes that change often, one per line; a change there is a note unless it names a new website.
     default: ''
@@ -71,7 +80,8 @@ runs:
           fi
         fi
     # Alert history (which problems the webhook already heard about), kept between runs in GitHub's cache.
-    - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+    - if: inputs.state == 'cache'
+      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
         path: ${{ inputs.lock }}.state
         key: scriptwatch-state-${{ inputs.lock }}-${{ github.run_id }}
@@ -85,8 +95,10 @@ runs:
         SW_UA: ${{ inputs.user-agent }}
         SW_BROWSER: ${{ inputs.browser }}
         SW_STRICT: ${{ inputs.strict }}
+        SW_AGENTS: ${{ inputs.compare-agents }}
         SW_VOLATILE: ${{ inputs.volatile }}
         SW_REMIND: ${{ inputs.remind-hours }}
+        SW_STATE: ${{ inputs.state }}
       run: |
         set +e
         if [ "$SW_BROWSER" != "true" ] && [ -f "$SW_LOCK" ] && node -e 'process.exit(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).browser===true?0:1)' "$SW_LOCK" 2>/dev/null; then SW_BROWSER=true; fi
@@ -95,6 +107,7 @@ runs:
         [ -n "$SW_UA" ] && common+=(--user-agent "$SW_UA")
         [ "$SW_BROWSER" = "true" ] && common+=(--browser)
         [ "$SW_STRICT" = "true" ] && common+=(--strict)
+        [ "$SW_AGENTS" = "true" ] && common+=(--compare-agents)
         while IFS= read -r v; do v="${v//[[:space:]]/}"; [ -n "$v" ] && common+=(--volatile "$v"); done <<< "$SW_VOLATILE"
 
         if [ ! -f "$SW_LOCK" ]; then
@@ -123,11 +136,17 @@ runs:
           exit 0
         fi
 
-        args=(check "${common[@]}" --state "$SW_LOCK.state" --remind-hours "${SW_REMIND:-24}")
+        args=(check "${common[@]}" --remind-hours "${SW_REMIND:-24}")
+        [ "$SW_STATE" != "none" ] && args+=(--state "$SW_LOCK.state")
         [ -n "$SW_WEBHOOK" ] && args+=(--webhook "$SW_WEBHOOK")
         node "$bin" "${args[@]}" > "$RUNNER_TEMP/scriptwatch.txt" 2>&1
         code=$?
         cat "$RUNNER_TEMP/scriptwatch.txt"
+        if [ "$SW_STATE" = "commit" ] && [ -f "$SW_LOCK.state" ] && [ -n "$(git status --porcelain -- "$SW_LOCK.state")" ]; then
+          git config user.name "scriptwatch"
+          git config user.email "scriptwatch@users.noreply.github.com"
+          git add "$SW_LOCK.state" && git commit -q -m "scriptwatch: alert history [skip ci]" && (git push -q || echo "::warning::could not commit the alert history; the next run may announce an open problem again")
+        fi
         case $code in
           0) echo "result=clean" >> "$GITHUB_OUTPUT" ;;
           1) echo "result=findings" >> "$GITHUB_OUTPUT" ;;
@@ -149,7 +168,7 @@ runs:
           fi
         } >> "$GITHUB_STEP_SUMMARY"
         exit $code
-    - if: always()
+    - if: always() && inputs.state == 'cache' && hashFiles(format('{0}.state', inputs.lock)) != ''
       uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
         path: ${{ inputs.lock }}.state

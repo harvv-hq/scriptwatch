@@ -1,5 +1,58 @@
 # Changelog
 
+## 0.3.0 (2026-12-20)
+
+Hearing from real shoppers' browsers, and quiet on real stores. What the third round of outside reviews found
+is in `test/review3.test.js`; what a run on 27 public stores found is in `test/bench.test.js`.
+
+New:
+- `csp` builds a Report-Only Content-Security-Policy from the lock file; `reports serve` receives the reports
+  real browsers send (no IP, no query strings); `reports check` makes a website real browsers reached, that the
+  page never used, CRITICAL once two reports name it. Free, and nothing added to the page.
+- `--compare-agents` (Action: `compare-agents: true`) reads every page and script as an iPhone too: a script
+  served differently to phones is HIGH, CRITICAL if the phone's copy names a new website.
+- `sri` prints integrity attributes for outside scripts whose address names a version.
+- Code in the page that builds an address from pieces or decodes one (`atob`, `fromCharCode`, string joins,
+  `eval`) is HIGH without `--strict` when one more script does it.
+- A linked file that answers 404 is recorded; if it starts serving code it is HIGH, CRITICAL if it names a new
+  website (a dead link is something a skimmer can take over).
+- The Action's `state` input: `cache` (default), `commit` (survives a cleared cache) or `none`.
+
+Quieter on real stores (the benchmark):
+- Code is compared without generated tokens (16+ letters mixed with digits, UUIDs) and numbers. Words stay, so
+  a selector moved to the card field is still HIGH; a file that decodes or runs text is still compared byte for byte.
+- `init` and `accept` download each file twice; one rebuilt per visitor (bot protection) is marked, and a later
+  change to it is a note.
+- Google tag and Tag Manager, Meta's pixel and config, Bing and TikTok loaders change often: a change is a note
+  unless it names a new website (`--no-default-volatile` turns this off).
+- A build number in a path (`/v1797790871326/`) is not part of a script's name.
+- Each page is read three times for its headers: a header sent on some responses only is not an alarm.
+- Only an enforcing policy decides "the CSP now allows a new website"; a Report-Only policy blocks nothing.
+- Code in either of the first two reads counts as known, so an agent injected into some responses is not new.
+- A website name must end in a real domain ending (IANA's list): `custom.transaction` is code.
+- A download answered 429 or 503 is asked again, then read slowly at the end; `--concurrency` lowers the rate.
+- Scripts up to 16 MB are read (was 5 MB).
+- Short hex ids (6+ characters with a digit) count as tokens.
+- Bot protection served from the store's own address (Kasada's `/<uuid>/<uuid>/p.js`, Akamai Bot Manager's
+  random path) is rebuilt every few minutes: a change is a note unless it names a new website.
+- `--compare-agents` calls a file phone-only only when a second desktop download matches the first.
+- Browser mode reads the page's HTML directly when Chrome drops it (a redirect to www).
+- String literals over 200 characters (page data, such as a Next.js payload) are compared as data.
+- A script reported changed is downloaded twice more; if a copy matches the lock it is a note (served in
+  versions by CDN edges or A/B builds). A version that names a new website or decodes text is never a note.
+- Browser mode loads each page in Chrome a second time when the lock is written: a script added while the page
+  runs that differs between the two loads is marked, and hosts the second load reached count as known (an ad
+  network's rotating sync chain).
+- A vendor's phone build (Google Pay ships one) is a note unless the phone copy names a new website; the
+  store's own code served differently to phones stays HIGH.
+
+Fixed from the third reviews:
+- An old lock (0.2.0) now says, in one note, which checks it has no record for; `accept` turns them on.
+- An incomplete check says "Check incomplete ... Your lock file is unchanged", not "run accept".
+- A token that is a hash or a timestamp is never called an account id; `--ignore-param` for any other token.
+- The webhook test's receiver no longer fails on an empty request.
+- The alert history changes only when something happens, so it can be committed.
+
 ## 0.2.1 (2026-12-20)
 
 What the second round of outside reviews found in 0.2.0. Each is a test in `test/review2.test.js`.
