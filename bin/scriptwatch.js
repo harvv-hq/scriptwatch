@@ -112,7 +112,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: harvv-hq/scriptwatch@v0
         with:
           lock: ${lock}${o.browser ? '\n          browser: true' : ''}${o.strict ? '\n          strict: true' : ''}

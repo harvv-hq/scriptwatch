@@ -33,6 +33,12 @@ passwords, API keys or store admin access; scriptwatch needs none.
 Give them the workflow in the README section "Set it up with no code" with their pages filled in, and the
 four clicks there. The first run records the scripts and commits the lock file by itself.
 
+## When strict mode is noisy
+
+If a run is red only because a vendor's config file loaded while the page ran changed (for example Meta's
+`connect.facebook.net/signals/config/...`), explain it, and with the person's yes add that URL prefix to
+`volatile:` in the workflow. Never mark a payment provider's script volatile.
+
 ## When a check fails
 
 Read the findings to them in plain words. Never run `accept --yes` for a CRITICAL finding on your own: a

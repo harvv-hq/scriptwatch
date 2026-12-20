@@ -77,6 +77,13 @@ test('browser mode: reload, popups, renamed-in-place and moved scripts', { skip:
       st.gtm = 'gtm v2 republished';
       const f = compare(lock, await snapshot([url], opts));
       assert.ok(f.some(x => x.code === 'runtime_script_changed'), f.map(x => x.level + ':' + x.code).join(', ') || 'nothing');
+      // --strict makes it HIGH; --volatile on that script brings it back to a note (vendor config files).
+      const strict = compare(lock, await snapshot([url], { ...opts, strict: true }));
+      const rt = strict.find(x => x.code === 'runtime_script_changed');
+      assert.strictEqual(rt.level, 'high');
+      const prefix = rt.script.split('?')[0];
+      const vol = compare(lock, await snapshot([url], { ...opts, strict: true, volatile: [prefix] }));
+      assert.strictEqual(vol.find(x => x.code === 'runtime_script_changed').level, 'info');
       st.gtm = 'gtm v1';
     });
     await t.test('a script moved from the HTML to run time is still compared byte for byte', async () => {

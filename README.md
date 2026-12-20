@@ -40,7 +40,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: harvv-hq/scriptwatch@v0
         with:
           pages: |
@@ -162,6 +162,7 @@ If you need it every 15 minutes, run it from cron on a server you control:
 Read this before you rely on it.
 
 - **Scripts added while the page runs, in plain mode.** A tag manager or a script can add another script after the page loads, and a module's own `import` lines load more files. Plain mode does not run anything, so it sees those only when the script that adds them changes. Browser mode sees them, by host: new code from a host the page already uses (a republished tag manager container loading from googletagmanager.com) is only a note there, unless you use `--strict`, which makes it HIGH.
+- **Vendor config files in `--strict` mode.** Some tags load a config file that changes by region or day while the page runs; Meta's pixel loads `connect.facebook.net/signals/config/<id>`, which differed between two machines an hour apart in our own check. With `--strict` that is HIGH. If you expect it, mark it: `--volatile https://connect.facebook.net/signals/config/` (in the Action, the `volatile` input). It stays HIGH if it starts naming a new website.
 - **Scripts that change on every visit.** Any change to a script's bytes is HIGH, even one that only swaps a token, because swapping a selector or an encoded payload looks the same. If a script on your page really does change every time, list it with `--volatile <url prefix>`; its changes become notes unless it starts naming a new host.
 - **A skimmer that hides from checks.** Some only load for one country, a logged-in shopper, a real browser, or one visit in ten. scriptwatch sends a desktop Chrome User-Agent but none of the other headers a real Chrome sends, and GitHub's machines use published address ranges. Skimmers already serve a clean copy to scanners. Running it from your own server makes that harder, not impossible. **This is the biggest gap:** 11.6.1 is about what the shopper's browser received, and no check from outside is that. See [What sees the shopper's browser](#what-sees-the-shoppers-browser).
 - **Hosts built from pieces.** A host written as `"col"+"lect"`, base64 or another encoding is not found. In a script file the bytes still changed, so you still get a HIGH finding; in code written into the page it is only a note, because that code changes all the time, unless you use `--strict`.

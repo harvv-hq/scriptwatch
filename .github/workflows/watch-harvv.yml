@@ -11,7 +11,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: ./
         with:
           lock: examples/harvv.com.lock.json
@@ -20,3 +20,7 @@ jobs:
             https://harvv.com/signup
           browser: true
           strict: true
+          # Meta's pixel loads a config file that changes by region and day; a change there is a note
+          # unless it starts naming a new website.
+          volatile: |
+            https://connect.facebook.net/signals/config/

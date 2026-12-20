@@ -380,7 +380,7 @@ function compare(lock, now) {
       if (s.error) continue;
       const fresh = (s.names_hosts || []).filter(h => !knownHosts.has(h));
       if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length) {
-        out.push(finding(strict ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes) and names no new host`, { script: s.src }));
+        out.push(finding(strict && !isVolatile(volatile, s.key) ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes) and names no new host`, { script: s.src }));
       }
       if (fresh.length) out.push(finding('high', 'runtime_names_new_host', url, `a script added while the page ran names ${fresh.slice(0, 5).join(', ')}${fresh.length > 5 ? ' and more' : ''} ${NAMED}: ${s.src}`, { script: s.src, new_hosts: fresh }));
     }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-20T17:27:04.822Z",
+  "taken_at": "2026-12-20T17:47:48.307Z",
   "user_agent": null,
   "strict": true,
   "pages": {
@@ -12,6 +12,15 @@
         "report_only": null,
         "meta": []
       },
+      "headers": {
+        "strict-transport-security": "max-age=63072000; includesubdomains; preload",
+        "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()",
+        "x-frame-options": "sameorigin",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "varying_params": [],
       "targets": [
         {
           "kind": "form",
@@ -45,8 +54,12 @@
           "src": "https://connect.facebook.net/signals/config/440375447683016?v=2.9.451&r=stable&domain=harvv.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI",
           "host": "connect.facebook.net",
           "kind": "runtime",
-          "sha256": "3111cbc8b0dcac2291647cd70cadc70d4b72c1d5c5fe10dff0921235b5c5c746",
-          "bytes": 224893,
+          "masked": {
+            "hme": "2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329",
+            "ex_mb": "________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI"
+          },
+          "sha256": "0d404e5118b87291225f66640c578e2d0c0a257bce8aca4dcdbf2976635a0ca7",
+          "bytes": 224806,
           "integrity": null,
           "names_hosts": [
             "bot.ims.ca",
@@ -114,6 +127,15 @@
         "report_only": null,
         "meta": []
       },
+      "headers": {
+        "strict-transport-security": "max-age=31536000; includesubdomains",
+        "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=()",
+        "x-frame-options": "sameorigin",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "cross-origin-opener-policy": "same-origin"
+      },
+      "varying_params": [],
       "targets": [
         {
           "kind": "form",

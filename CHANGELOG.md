@@ -23,6 +23,9 @@ What the second round of outside reviews found in 0.2.0. Each is a test in `test
 - Lock files from 0.1 load again; the first check notes that CSP and headers are not recorded yet.
 - `inventory` lists the code written into each page; one reason per page with `note "<url>#inline"`.
 - The Action changes the Chrome sandbox setting only on GitHub's own runners, and warns on self-hosted ones.
+- `--volatile` now also applies to scripts added while the page runs, so a vendor config file (Meta's
+  `signals/config`) can be a note in `--strict` mode.
+- Examples use `actions/checkout@v7`.
 
 ## 0.2.0 (2026-12-20)
 
