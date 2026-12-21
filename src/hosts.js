@@ -45,6 +45,16 @@ const AUTH_END = /[\/?#\\\s"'`()<>,;{}\[\]|^]/;
 // punycode. Returns { host, hidden } where hidden says the address used a
 // form that a text search misses (userinfo, percent-encoding).
 function readAuthority(s, i) {
+  // An IPv6 literal, [2001:db8::1]: read to the closing bracket and check it as an address.
+  if (s[i] === '[') {
+    const close = s.indexOf(']', i);
+    const inner = close > i ? s.slice(i + 1, close) : '';
+    if (close > i && close - i < 60 && require('net').isIP(inner) === 6) {
+      let k = close + 1;
+      if (s[k] === ':') { k++; while (/\d/.test(s[k] || '')) k++; }
+      return { host: '[' + inner.toLowerCase() + ']', hidden: false, end: k };
+    }
+  }
   let k = i;
   while (k < s.length && k - i < 300 && !AUTH_END.test(s[k])) k++;
   let auth = s.slice(i, k), hidden = false;
@@ -54,7 +64,8 @@ function readAuthority(s, i) {
   if (/%[0-9a-f]{2}/i.test(auth)) { try { auth = decodeURIComponent(auth); hidden = true; } catch (_) {} }
   auth = auth.replace(/\.+$/, '').toLowerCase();
   let host = auth;
-  if (/[^\x00-\x7f]/.test(auth)) host = require('url').domainToASCII(auth) || '';
+  // Full-width and ideographic dots (U+3002, U+FF0E, U+FF61) are dots to the URL parser.
+  if (/[^\x00-\x7f]/.test(auth)) host = require('url').domainToASCII(auth.replace(/[\u3002\uff0e\uff61]/g, '.')) || '';
   if (!/^[a-z0-9.-]+$/.test(host)) host = '';
   return { host, hidden, end: k };
 }
@@ -111,6 +122,7 @@ function scan(text, decoded) {
 function hostsIn(text) { return addressScan(text).hosts; }
 
 function looksLikeHost(h) {
+  if (/^\[[0-9a-f:.]+\]$/.test(h)) return true;
   if (h.length < 4 || h.indexOf('.') < 1 || h.startsWith('-')) return false;
   const tld = h.slice(h.lastIndexOf('.') + 1);
   // A real domain ending (IANA's list), or the last part of an IP address.

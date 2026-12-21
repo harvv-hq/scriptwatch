@@ -57,7 +57,68 @@ async function privateAddress(host) {
 const MAX_BYTES = 16 * 1024 * 1024;
 const MAX_REDIRECTS = 5;
 
+// A download that connects to the address it checked. fetch() resolves the name again when it
+// connects, so a name that answers with a public address for the check and a private one for the
+// connection would get through; here the check is the lookup the connection itself uses.
+function checkedLookup(opts) {
+  const resolve = opts._lookup || ((h, o, cb) => require('dns').lookup(h, o, cb));
+  return (hostname, o, cb) => {
+    resolve(hostname, { all: true }, (err, addrs) => {
+      if (err) return cb(err);
+      const list = (Array.isArray(addrs) ? addrs : [{ address: addrs, family: net.isIP(addrs) }]);
+      if (!opts.allowPrivate) {
+        for (const a of list) {
+          const v4 = embeddedV4(a.address) || a.address;
+          if (PRIVATE.check(v4, net.isIP(v4) === 6 ? 'ipv6' : 'ipv4')) { const e = new Error(privateMessage(v4)); e.code = 'private_address'; e.refused = v4; return cb(e); }
+        }
+      }
+      if (!list.length) { const e = new Error('no address'); e.code = 'ENOTFOUND'; return cb(e); }
+      if (o && o.all) return cb(null, list.map(a => ({ address: a.address, family: a.family || net.isIP(a.address) })));
+      return cb(null, list[0].address, list[0].family || net.isIP(list[0].address));
+    });
+  };
+}
+
+function pinnedFetch(href, init, opts) {
+  return new Promise((resolve, reject) => {
+    const u = new URL(href);
+    const mod = u.protocol === 'https:' ? require('https') : require('http');
+    const zlib = require('zlib');
+    const req = mod.request({
+      protocol: u.protocol, hostname: u.hostname.replace(/^\[|\]$/g, ''), port: u.port || undefined, path: u.pathname + u.search, method: 'GET',
+      headers: { ...init.headers, 'Accept-Encoding': 'gzip, deflate, br' }, lookup: checkedLookup(opts), agent: false,
+    }, (res) => {
+      const headers = new Headers();
+      for (const [k, v] of Object.entries(res.headers)) headers.set(k, Array.isArray(v) ? v.join(', ') : String(v));
+      const enc = String(res.headers['content-encoding'] || '').toLowerCase();
+      const stream = enc === 'gzip' ? res.pipe(zlib.createGunzip()) : enc === 'br' ? res.pipe(zlib.createBrotliDecompress()) : enc === 'deflate' ? res.pipe(zlib.createInflate()) : res;
+      resolve({
+        status: res.statusCode, headers,
+        // Read with a cap, as readCapped does for fetch().
+        _read: (max) => new Promise((ok, bad) => {
+          const chunks = []; let total = 0;
+          stream.on('data', (c) => { total += c.length; if (total > max) { req.destroy(); bad(new Error(`larger than ${Math.round(max / 1048576)} MB`)); } else chunks.push(c); });
+          stream.on('end', () => ok(Buffer.concat(chunks)));
+          stream.on('error', bad);
+        }),
+        arrayBuffer: () => new Promise((ok) => { stream.resume(); stream.on('end', () => ok(new ArrayBuffer(0))); stream.on('error', () => ok(new ArrayBuffer(0))); }),
+      });
+    });
+    const timer = setTimeout(() => { const e = new Error('timeout'); e.name = 'TimeoutError'; req.destroy(e); }, opts.timeoutMs || 15000);
+    req.on('error', (e) => { clearTimeout(timer); reject(e.name === 'TimeoutError' ? e : Object.assign(e, { cause: { code: e.code } })); });
+    req.on('close', () => clearTimeout(timer));
+    req.end();
+  });
+}
+
+// 198.18.0.0/15 and 192.0.0.0/24 for a public name: a proxy, VPN or filtering app on this machine
+// answers for it. Refused all the same; the message says why.
+function privateMessage(addr) {
+  return addr && /^(198\.1[89]|192\.0\.0)\./.test(addr) ? `private_address ${addr}: a proxy, VPN or filtering app on this machine answers for this site; run on GitHub, or turn that off` : 'private_address';
+}
+
 async function readCapped(res, max) {
+  if (res._read) return res._read(max);
   const reader = res.body && res.body.getReader ? res.body.getReader() : null;
   if (!reader) return Buffer.from(await res.arrayBuffer()).subarray(0, max);
   const chunks = [];
@@ -77,7 +138,7 @@ async function readCapped(res, max) {
  * -> { ok, status, url (final), contentType, body (Buffer), error }
  */
 async function fetchText(url, opts = {}) {
-  const doFetch = opts.fetchImpl || fetch;
+  const doFetch = opts.fetchImpl || ((href, init) => pinnedFetch(href, init, opts));
   let current = url;
   try { opts = { ...opts, startedHttps: new URL(url).protocol === 'https:' }; } catch (_) {}
   for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
@@ -86,7 +147,7 @@ async function fetchText(url, opts = {}) {
     if (u.protocol !== 'https:' && u.protocol !== 'http:') return { ok: false, error: 'not_http', url: current };
     if (hop > 0 && opts.startedHttps && u.protocol === 'http:') return { ok: false, error: 'redirect_to_http', url: current };
     const priv = !opts.allowPrivate && await privateAddress(u.hostname);
-    if (priv) return { ok: false, error: /^198\.1[89]\./.test(priv) ? `private_address ${priv}: a proxy or VPN app on this machine answers for this site ("fake IP" mode); run on GitHub, or turn that off` : 'private_address', url: current };
+    if (priv) return { ok: false, error: privateMessage(priv), url: current };
     let res;
     for (let attempt = 0; ; attempt++) {
     try {
@@ -101,6 +162,7 @@ async function fetchText(url, opts = {}) {
         signal: AbortSignal.timeout(opts.timeoutMs || 15000),
       });
     } catch (e) {
+      if (e.code === 'private_address' || (e.cause && e.cause.code === 'private_address')) return { ok: false, error: privateMessage(e.refused), url: u.href };
       return { ok: false, error: e.name === 'TimeoutError' ? 'timeout' : (e.cause && e.cause.code) || e.message, url: u.href };
     }
     // A store that rate-limits a burst of downloads (429) or is briefly busy

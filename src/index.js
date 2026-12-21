@@ -11,6 +11,7 @@ const crypto = require('crypto');
 const { extractScripts } = require('./html');
 const { fetchText, DEFAULT_UA } = require('./fetch');
 const { hostsIn, addressScan, OPEN_CDN, pathKey } = require('./hosts');
+const { registrable } = require('./psl');
 
 const LOCK_VERSION = 3;
 // --compare-agents reads every page and script a second time as this phone. A
@@ -78,7 +79,7 @@ function maskedParams(abs, extraIgnore = []) {
 // The code with what changes per visitor taken out: string contents and
 // numbers. Request ids, session ids, CSRF tokens, prices and timestamps live
 // there; code a skimmer adds does not. Hosts are still read from the raw text.
-function codeShape(text) {
+function codeShape(text, keepStrings = false) {
   // Only what looks generated is taken out: tokens of 16 or more letters mixed
   // with digits (UUIDs included), hex ids of 6 or more, numbers, and string
   // literals over 200 characters (page data such as Next.js payloads). Words
@@ -103,6 +104,9 @@ function codeShape(text) {
       let k = i + 1;
       const lim = c === 96 ? Math.min(n, i + 100000) : n;
       while (k < lim) { const d = t.charCodeAt(k); if (d === 92) { k += 2; continue; } if (d === c || (c !== 96 && d === 10)) break; k++; }
+      // keepStrings (the strict shape of a script file): a long string, or a token over 40
+      // characters, is kept as it is, so a payload swapped into one is a code change.
+      if (keepStrings && (k - i - 1 > 40)) { out.push(t.slice(i, k + 1)); i = k + 1; continue; }
       if (k - i - 1 > 200) { out.push('"L"'); i = k + 1; continue; }
       // A short string that is one generated token (base64 of a timestamp,
       // a signed value): 12 or more token characters with a digit, no spaces.
@@ -119,6 +123,7 @@ function codeShape(text) {
   return out.join('');
 }
 const shapeOf = (text) => sha256(Buffer.from(codeShape(text)));
+const strictShapeOf = (text) => sha256(Buffer.from(codeShape(text, true)));
 
 // Loaders their vendors rebuild several times a day. A change is a note unless
 // it names a website the page never used. Turn off with --no-default-volatile.
@@ -194,10 +199,8 @@ function scriptKey(abs, extraIgnore = [], keepRandom = false) {
 
 function hostOf(abs) { try { return new URL(abs).host; } catch (_) { return ''; } }
 
-// The registrable part of a host (b.clarity.ms -> clarity.ms), so a vendor's
-// own subdomains are not a new host. Close enough for an alarm, not a
-// public-suffix list: a few two-part endings are known.
-const TWO_PART = new Set(['co.uk', 'org.uk', 'ac.uk', 'gov.uk', 'com.au', 'net.au', 'org.au', 'co.jp', 'ne.jp', 'or.jp', 'co.nz', 'com.br', 'com.mx', 'co.in', 'co.za', 'com.sg', 'com.tr', 'co.kr', 'com.cn', 'com.hk', 'com.tw', 'co.id', 'com.my', 'com.ph']);
+// The registrable part of a host (b.clarity.ms -> clarity.ms), from the Public Suffix List, so a
+// vendor's own subdomains are not a new host (src/psl.js).
 // Hosts where anyone can sign up for a subdomain: evil.myshopify.com is not
 // the same company as shop.myshopify.com. A subset of the public suffix
 // list's private section, the platforms skimmers are known to use.
@@ -228,13 +231,12 @@ function hostKey(abs) {
 
 function siteOf(host) {
   if (String(host).includes('/')) return String(host);
-  const h = String(host).split(':')[0].toLowerCase();
+  const raw = String(host).toLowerCase();
+  if (raw.startsWith('[')) return raw.slice(0, raw.indexOf(']') + 1) || raw;
+  const h = raw.split(':')[0];
   if (SHARED.some(sfx => h === sfx || h.endsWith('.' + sfx))) return h;
   if (/^[\d.]+$/.test(h) || h.includes(']')) return h;
-  const parts = h.split('.');
-  if (parts.length <= 2) return h;
-  const last2 = parts.slice(-2).join('.');
-  return TWO_PART.has(last2) ? parts.slice(-3).join('.') : last2;
+  return registrable(h);
 }
 function knownSet(hosts) {
   const exact = new Set(hosts);
@@ -275,7 +277,9 @@ function looksLikeChallenge(html) {
 // time, the way a skimmer hides where it sends the card from a text search.
 function buildsAddress(text) {
   const t = String(text).slice(0, 200000);
-  return /["'`](?:https?:)?\/\/["'`]\s*\+/.test(t) || /\batob\s*\(/.test(t) || /String\.fromCharCode\s*\(/.test(t)
+  return /["'`](?:https?:)?\/\/["'`]\s*\+/.test(t) || /\batob\s*\(/.test(t) || /String\.fromCharCode\s*\(/.test(t) || /\bfromCodePoint\s*\(/.test(t)
+    // A quoted address cut off inside its host ('https://ev' + 'il.example'): the rest is added at run time.
+    || /["'`](?:https?:|wss?:)?\/\/[a-z0-9-]{1,63}["'`]/i.test(t)
     || /\.join\(\s*["'`]\.["'`]\s*\)/.test(t) || /\beval\s*\(/.test(t) || /new\s+Function\s*\(/.test(t)
     || /(?:\\x[0-9a-f]{2}){6,}/i.test(t) || /(?:\\u00[0-9a-f]{2}){6,}/i.test(t) || /\.reverse\(\)\.join\(\s*["'`]{2}\s*\)/.test(t);
 }
@@ -326,9 +330,10 @@ function scriptRow(s, body, finalUrl, integrity, ignore) {
     bytes: body.length,
     integrity: integrity || null,
     ...(sri === false ? { integrity_mismatch: true } : {}),
-    ...(() => { const a = addressScan(body.toString('latin1')); return { names_hosts: [...a.hosts].sort(), ...(a.hidden.length ? { hides_address: a.hidden } : {}) }; })(),
+    ...(() => { const a = addressScan(body.toString('utf8')); return { names_hosts: [...a.hosts].sort(), ...(a.hidden.length ? { hides_address: a.hidden } : {}) }; })(),
     shape: shapeOf(body.toString('latin1')),
-    ...(buildsAddress(body.toString('latin1')) ? { builds_address: true } : {}),
+    shape_strict: strictShapeOf(body.toString('latin1')),
+    ...(buildsAddress(body.toString('utf8')) ? { builds_address: true } : {}),
   };
 }
 
@@ -459,7 +464,12 @@ async function snapshotPage(url, opts) {
       // Only a difference a second desktop download does not also show: a file
       // that differs on every request is not treating phones differently.
       const d2 = m.ok && sha256(m.body) !== out.sha256 ? await fetchText(s.src, { ...opts, referer: page.url, noRetry: true }) : null;
-      if (d2 && d2.ok && sha256(d2.body) === out.sha256 && shapeOf(m.body.toString('latin1')) !== out.shape) out.differs_by_agent = { bytes_desktop: out.bytes, bytes_phone: m.body.length, phone_names_hosts: [...hostsIn(m.body.toString('latin1'))].filter(h => !out.names_hosts.includes(h)).sort() };
+      // Websites only the phone's copy names, not either desktop copy: reported even when the
+      // desktop file changes on every download, since that is no reason to stop looking.
+      const deskHosts = new Set([...out.names_hosts, ...(d2 && d2.ok ? hostsIn(d2.body.toString('utf8')) : [])]);
+      const phoneOnly = m.ok && sha256(m.body) !== out.sha256 ? [...hostsIn(m.body.toString('utf8'))].filter(h => !deskHosts.has(h)).sort() : [];
+      if (d2 && d2.ok && sha256(d2.body) === out.sha256 && shapeOf(m.body.toString('latin1')) !== out.shape) out.differs_by_agent = { bytes_desktop: out.bytes, bytes_phone: m.body.length, phone_names_hosts: phoneOnly };
+      else if (phoneOnly.length) out.differs_by_agent = { bytes_desktop: out.bytes, bytes_phone: m.body.length, phone_names_hosts: phoneOnly, desktop_varies: true };
     }
     return out;
   };
@@ -582,6 +592,9 @@ async function confirmChanges(lock, now, findings, opts = {}) {
       const r = await fetchText(f.script, { allowPrivate: opts.allowPrivate === true || lock.allow_private === true, userAgent: opts.userAgent || lock.user_agent || undefined, referer: f.page, noRetry: true });
       if (r.ok && sha256(r.body) === old.sha256) match = true;
     }
+    // Strict: a copy that matches the lock means the new version is served some of the time, which
+    // is how a skimmer that loads on some visits looks. It stays HIGH and says so.
+    if (match && (lock.strict === true || now.strict === true)) { out.push({ ...f, detail: f.detail + '; it also served the recorded version on a later download, so the new version is served only some of the time', served_in_versions: true }); continue; }
     out.push(match ? { ...f, level: 'info', code: 'script_served_in_versions', detail: `${f.script} is served in more than one version: one download matched the lock, another did not, and the other version names no new website (CDN edges or an A/B build)` } : f);
   }
   return out;
@@ -602,10 +615,15 @@ function compare(lock, now) {
   if (!lock || ![2, LOCK_VERSION].includes(lock.version)) throw new Error('not a scriptwatch lock file this version can read (version ' + (lock && lock.version) + '). Run init again.');
   if (!Object.keys(lock.pages || {}).length) throw new Error('the lock file lists no pages');
   const out = [];
-  // --volatile on this run counts, not only what the lock file saved.
-  const volatile = [...new Set([...(lock.volatile || []), ...(now.volatile || []), ...((lock.no_default_volatile || now.no_default_volatile) ? [] : DEFAULT_VOLATILE)])];
   // --strict (payment pages): a change no rule can explain is HIGH, not a note.
   const strict = lock.strict === true || now.strict === true;
+  // Your own --volatile list is your choice; the default vendor list is ours, and in strict mode a
+  // code change in one of those files is HIGH (only a change of strings and numbers is a note).
+  const userVolatile = [...new Set([...(lock.volatile || []), ...(now.volatile || [])])];
+  const defaultsOn = !(lock.no_default_volatile || now.no_default_volatile);
+  // Same code: the same shape, and in strict mode the same long strings and long tokens too (a
+  // lock from before 0.4.5 has no strict shape, so it is compared by shape until it is accepted).
+  const sameCode = (o, s) => !!(o.shape && s.shape && o.shape === s.shape && !s.builds_address && (!strict || !o.shape_strict || !s.shape_strict || o.shape_strict === s.shape_strict));
   for (const [url, cur] of Object.entries(now.pages)) {
     const old = lock.pages[url];
     if (!old) { out.push(finding('info', 'page_new', url, 'page is not in the lock file yet; run accept to add it')); continue; }
@@ -642,10 +660,11 @@ function compare(lock, now) {
       } else if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length && newlyBuilds(prev, s)) {
         out.push(finding('high', 'script_now_builds_address', url, `${s.src}, added while the page ran, changed and now puts a web address together from pieces or decodes text at run time, which it did not do before`, { script: s.src }));
       } else if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length) {
-        const onlyValues = prev.shape && s.shape && prev.shape === s.shape && !s.builds_address;
         const pageHost = hostOf(((lock.pages[url] || {}).final_url) || url);
-        const vendorRebuilt = !(lock.no_default_volatile || now.no_default_volatile) && (isBotDefense(s.src, pageHost) || isFirstPartyTagManager(s.src, pageHost));
-        out.push(finding(strict && !onlyValues && !prev.changes_every_load && !vendorRebuilt && !isVolatile(volatile, s.key) ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes) and names no new host`, { script: s.src }));
+        // Rebuilt on every download (bot protection, a learned per-visit file): its code cannot be
+        // compared, so only new websites and decoding are watched (listed in the run's coverage).
+        const rebuilt = prev.changes_every_load || (defaultsOn && isBotDefense(s.src, pageHost));
+        out.push(finding(strict && !sameCode(prev, s) && !rebuilt && !isVolatile(userVolatile, s.key) ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes)${sameCode(prev, s) ? ' in its strings and numbers only' : ''} and names no new host`, { script: s.src, ...(rebuilt ? { rebuilt: true } : {}) }));
       }
       if (fresh.length) out.push(finding('high', 'runtime_names_new_host', url, `a script added while the page ran names ${fresh.slice(0, 5).join(', ')}${fresh.length > 5 ? ' and more' : ''} ${NAMED}: ${s.src}`, { script: s.src, new_hosts: fresh }));
     }
@@ -684,8 +703,10 @@ function compare(lock, now) {
         const swapped = Object.keys(o.masked).filter(k => k in s.masked && s.masked[k] !== o.masked[k] && !varies.has(k) && !notAnId(o.masked[k]) && !notAnId(s.masked[k]));
         if (swapped.length) out.push(finding('high', 'script_id_changed', url, `${s.src}: ${swapped.join(', ')} changed from ${swapped.map(k => o.masked[k]).join(', ')}, a value that stayed the same when the page was read twice; an account or pixel id may have been swapped. If it is a token that changes every hour or day, run: scriptwatch accept --ignore-param ${swapped[0]}`, { script: s.src, params: swapped }));
       }
-      if (s.differs_by_agent && !o.differs_by_agent) {
-        const d = s.differs_by_agent;
+      // New when the lock had no difference, or when the phone's copy names a website it did not.
+      const phoneNew = s.differs_by_agent && (!o.differs_by_agent || s.differs_by_agent.phone_names_hosts.some(h => !(o.differs_by_agent.phone_names_hosts || []).includes(h)));
+      if (phoneNew) {
+        const d = { ...s.differs_by_agent, phone_names_hosts: s.differs_by_agent.phone_names_hosts.filter(h => !knownHosts.has(h) || !o.differs_by_agent) };
         // The store's own code treating phones differently is suspicious; a
         // vendor shipping a phone build (Google Pay does) is not, unless the
         // phone's copy names a new website.
@@ -711,11 +732,18 @@ function compare(lock, now) {
         // together from pieces is how a skimmer hides where it sends data.
         else if (newlyHides(o, s).length) out.push(finding('high', 'script_hides_address', url, `${s.src} changed and now names ${newlyHides(o, s).join(', ')} in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host), which it did not before; a text search would miss it`, { ...extra, hidden_hosts: newlyHides(o, s) }));
         else if (newlyBuilds(o, s)) out.push(finding('high', 'script_now_builds_address', url, `${s.src} changed and now puts a web address together from pieces or decodes text at run time (atob, fromCharCode, string joins, eval), which it did not do before; a skimmer does this to hide where it sends data`, extra));
-        else if (o.shape && s.shape && o.shape === s.shape && !s.builds_address) out.push(finding('info', 'script_values_changed', url, `${s.src} changed only in its strings and numbers (tokens, ids, prices); its code is the same`, extra));
-        else if (!(lock.no_default_volatile || now.no_default_volatile) && isBotDefense(s.src, hostOf(old.final_url || url))) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it is bot protection served from the store's own address (Akamai, Kasada), rebuilt every few minutes, and it names no new host`, extra));
-        else if (!(lock.no_default_volatile || now.no_default_volatile) && isFirstPartyTagManager(s.src, hostOf(old.final_url || url))) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it is a Google Tag Manager container served from the store's own address, which changes whenever someone publishes in Tag Manager, and it names no new host`, extra));
-        else if (o.changes_every_load) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it also changed between two downloads when the lock was written, so it is rebuilt per visitor (bot protection does this), and it names no new host`, extra));
-        else if (isVolatile(volatile, s.key)) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes); it is on your list of scripts that change often, and it names no new host`, extra));
+        else if (sameCode(o, s)) out.push(finding('info', 'script_values_changed', url, `${s.src} changed only in its strings and numbers (tokens, ids, prices); its code is the same`, extra));
+        else if (defaultsOn && isBotDefense(s.src, hostOf(old.final_url || url))) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it is bot protection served from the store's own address (Akamai, Kasada), rebuilt on every download, so only new websites and decoding are watched in it`, { ...extra, rebuilt: true }));
+        else if (o.changes_every_load) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it also changed between two downloads when the lock was written, so it is rebuilt per visitor and only new websites and decoding are watched in it`, { ...extra, rebuilt: true }));
+        else if (isVolatile(userVolatile, s.key)) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes); it is on your --volatile list, and it names no new host`, extra));
+        else if (defaultsOn && (isFirstPartyTagManager(s.src, hostOf(old.final_url || url)) || isVolatile(DEFAULT_VOLATILE, s.key))) {
+          const what = isFirstPartyTagManager(s.src, hostOf(old.final_url || url)) ? 'a Google Tag Manager container served from the store\'s own address' : 'a vendor file that is often rebuilt';
+          // In strict mode new code is new code, whoever usually ships it: a tag manager or an A/B
+          // tool is how a skimmer reaches a checkout. Without --strict it stays a note.
+          out.push(strict
+            ? finding('high', 'vendor_script_code_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes) and its code is not the same; it is ${what}, so this is often a publish or a vendor update, but new code is checked whoever ships it`, extra)
+            : finding('info', 'volatile_script_changed', url, `${s.src} changed; it is ${what}, and it names no new host`, extra));
+        }
         else out.push(finding('high', 'script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes)`, extra));
       }
     }
@@ -824,4 +852,4 @@ function findingId(f) {
   return sha256(Buffer.from([f.code, f.page, f.script || '', (f.new_hosts || []).join(','), f.header || '', (f.params || []).join(',')].join('|'))).slice(0, 12);
 }
 
-module.exports = { confirmChanges, snapshot, compare, exitCodeFor, findingId, INCOMPLETE_CODES, incomplete, hostKey, extractScripts, isBotDefense, isFirstPartyTagManager, DEFAULT_VOLATILE, shapeOf, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };
+module.exports = { scriptRow, confirmChanges, snapshot, compare, exitCodeFor, findingId, INCOMPLETE_CODES, incomplete, hostKey, extractScripts, isBotDefense, isFirstPartyTagManager, DEFAULT_VOLATILE, shapeOf, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };

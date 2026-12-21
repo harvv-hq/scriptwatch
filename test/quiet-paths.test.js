@@ -211,11 +211,13 @@ test('a script that starts building an address is HIGH on every quiet path', asy
       assert.deepStrictEqual(codesOf(compare(lock, quiet)), [], name + ' should be a note without the flip');
     });
   }
-  await t.test('added while the page runs, strict: Bing, Akamai and first-party Tag Manager are notes, and still flip', () => {
+  await t.test('added while the page runs, strict: new code in Bing or first-party Tag Manager is HIGH (0.4.5); Akamai, rebuilt per download, is a note', () => {
     for (const src of ['https://bat.bing.com/p/action/175017889.js', 'https://shop.example/mtrx9k/?id=GTM-NTF2X45&l=dl', 'https://shop.example/mtrx9k/uFj3l8bZFkgvGqZs53j5LalU-9BDc9F6cthpEd1_0-lBuKaK5oUlBDIviV3dB9YXxWT72wpzjTx8i34fgpCF']) {
       const sc = row(src, { kind: 'runtime' });
       const lock = { ...page(sc), strict: true };
-      assert.deepStrictEqual(codesOf(compare(lock, page({ ...flip(sc), builds_address: undefined }))), [], src);
+      const rebuilt = /uFj3l8/.test(src);
+      assert.deepStrictEqual(codesOf(compare(lock, page({ ...flip(sc), builds_address: undefined }))), rebuilt ? [] : ['high:runtime_script_changed'], src);
+      assert.deepStrictEqual(codesOf(compare(lock, page({ ...flip(sc), builds_address: undefined, shape: 'S1' }))), [], src + ': values only');
       assert.deepStrictEqual(codesOf(compare(lock, page(flip(sc)))), ['high:script_now_builds_address'], src);
     }
     const other = row('https://shop.example/assets/app.js', { kind: 'runtime' });
