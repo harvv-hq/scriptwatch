@@ -37,7 +37,7 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund --prefix browser
       - run: browser/node_modules/.bin/puppeteer browsers install "chrome@$(cat browser/CHROME_BUILD)"
       - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0   # let Chrome's sandbox run on Ubuntu 24+
-      - run: npm test 2>&1 | tee test-output.txt
+      - run: npm test 2>&1 | tee test-output.txt; test "${PIPESTATUS[0]}" = 0
       - name: the browser tests ran
         run: |
           if grep -q 'Puppeteer is not installed' test-output.txt; then echo "::error::browser tests were skipped"; exit 1; fi
