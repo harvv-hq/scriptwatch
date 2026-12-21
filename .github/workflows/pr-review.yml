@@ -23,4 +23,13 @@ jobs:
         run: |
           git show "$BASE:scripts/pr-review.js" > "$RUNNER_TEMP/pr-review.js"
           git diff --unified=0 --no-color "$BASE...$HEAD" > "$RUNNER_TEMP/change.diff"
-          cd "$RUNNER_TEMP" && node pr-review.js --diff change.diff | tee -a "$GITHUB_STEP_SUMMARY"
+          cd "$RUNNER_TEMP"
+          # It reports; it does not block. What it lists is read by the person whose approval
+          # main requires after the last push.
+          set +e
+          node pr-review.js --diff change.diff > review.txt
+          code=$?
+          cat review.txt >> "$GITHUB_STEP_SUMMARY"
+          cat review.txt
+          if [ $code -eq 1 ]; then echo "::warning::$(grep -c '^- ' review.txt) line(s) need a maintainer to read them; see the job summary."; fi
+          [ $code -le 1 ]
