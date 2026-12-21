@@ -10,7 +10,7 @@
 const crypto = require('crypto');
 const { extractScripts } = require('./html');
 const { fetchText, DEFAULT_UA } = require('./fetch');
-const { hostsIn, OPEN_CDN, pathKey } = require('./hosts');
+const { hostsIn, addressScan, OPEN_CDN, pathKey } = require('./hosts');
 
 const LOCK_VERSION = 3;
 // --compare-agents reads every page and script a second time as this phone. A
@@ -142,6 +142,14 @@ const DEFAULT_VOLATILE = [
 // A file that did not decode text or build addresses when the lock was
 // written and does now. Locks from before 0.3 recorded no shape and so no
 // verdict either; for them this stays quiet (the upgrade note says so).
+// An address this version names in a hidden form (userinfo, string escapes, backslashes, a
+// percent-encoded host) that the recorded version did not. Checked before every rule that makes a
+// change a note, even when the host itself is known: hiding an address is the skimmer's move.
+function newlyHides(o, s) {
+  const was = new Set(o.hides_address || []);
+  return (s.hides_address || []).filter(h => !was.has(h));
+}
+
 function newlyBuilds(o, s) {
   return !!(s.builds_address && !o.builds_address && o.shape !== undefined);
 }
@@ -201,7 +209,7 @@ const SHARED = ['myshopify.com', 'cloudfront.net', 'github.io', 'githubuserconte
   'gitlab.io', 'bitbucket.io', 'cloudfunctions.net', 'run.app', 'digitaloceanspaces.com', 'ondigitalocean.app', 'up.railway.app',
   'railway.app', 'supabase.co', 'cyclic.app', 'pythonanywhere.com', 'weebly.com', 'tumblr.com', 'jimdosite.com', 'shopifypreview.com',
   // Cloud storage and static hosting anyone can rent (googleapis.com would otherwise make evil.storage.googleapis.com
-  // the same company as ajax.googleapis.com). Found by an outside review, 2026-12-20.
+  // the same company as ajax.googleapis.com). Added 2026-12-20.
   'googleapis.com', 'googleusercontent.com', 'storage.cloud.google.com', 'firebasestorage.app', 'web.core.windows.net', 'file.core.windows.net',
   'dfs.core.windows.net', 'queue.core.windows.net', 'table.core.windows.net', 'azurestaticapps.net', 'azurefd.net', 'trafficmanager.net',
   'cloudapp.net', 'cloudapp.azure.com', 'r2.cloudflarestorage.com', 'backblazeb2.com', 'wasabisys.com', 'linodeobjects.com',
@@ -318,7 +326,7 @@ function scriptRow(s, body, finalUrl, integrity, ignore) {
     bytes: body.length,
     integrity: integrity || null,
     ...(sri === false ? { integrity_mismatch: true } : {}),
-    names_hosts: [...hostsIn(body.toString('latin1'))].sort(),
+    ...(() => { const a = addressScan(body.toString('latin1')); return { names_hosts: [...a.hosts].sort(), ...(a.hidden.length ? { hides_address: a.hidden } : {}) }; })(),
     shape: shapeOf(body.toString('latin1')),
     ...(buildsAddress(body.toString('latin1')) ? { builds_address: true } : {}),
   };
@@ -402,7 +410,7 @@ async function snapshotPage(url, opts) {
       // By shape: per-visit tokens in the page (a session blob, a visit id, a
       // bot-protection token) differ on every load and are not phone-only code.
       const desk = new Set(inline.map(x => shapeOf(x.text)));
-      phoneInline = mx.inline.filter(x => !desk.has(shapeOf(x.text))).map(x => ({ sha256: sha256(Buffer.from(x.text)), shape: shapeOf(x.text), bytes: Buffer.byteLength(x.text), ...(buildsAddress(x.text) ? { builds_address: true } : {}) }));
+      phoneInline = mx.inline.filter(x => !desk.has(shapeOf(x.text))).map(x => ({ sha256: sha256(Buffer.from(x.text)), shape: shapeOf(x.text), bytes: Buffer.byteLength(x.text), ...((buildsAddress(x.text) || addressScan(x.text).hidden.length > 0) ? { builds_address: true } : {}) }));
       for (const sc of mx.external) {
         let abs;
         try { abs = new URL(sc.src, resolveFrom).href; } catch (_) { continue; }
@@ -500,7 +508,8 @@ async function snapshotPage(url, opts) {
   const inlineHosts = new Set();
   // Code in the page from both reads: a script injected into some responses
   // only (an APM agent) is known from the start.
-  for (const s of [...inline, ...altInline]) for (const h of hostsIn(s.text)) inlineHosts.add(h);
+  const inlineHidden = new Set();
+  for (const s of [...inline, ...altInline]) { const a = addressScan(s.text); for (const h of a.hosts) inlineHosts.add(h); for (const h of a.hidden) inlineHidden.add(h); }
   const firstShapes = new Set(inline.map(x => shapeOf(x.text)));
   const inlineAlt = [...new Set(altInline.map(x => shapeOf(x.text)).filter(x => !firstShapes.has(x)))];
   const targetRows = new Map();
@@ -526,6 +535,7 @@ async function snapshotPage(url, opts) {
     inline: inline.map(s => ({ sha256: sha256(Buffer.from(s.text)), shape: shapeOf(s.text), bytes: Buffer.byteLength(s.text), kind: s.kind, ...(buildsAddress(s.text) ? { builds_address: true } : {}) }))
       .sort((a, b) => (a.sha256 < b.sha256 ? -1 : 1)),
     inline_names_hosts: [...inlineHosts].sort(),
+    ...(inlineHidden.size ? { inline_hides_address: [...inlineHidden].sort() } : {}),
     header_seen: headerSeen,
     ...(inlineAlt.length ? { inline_alt: inlineAlt } : {}),
     ...(runtimeAltHosts.length ? { runtime_alt_hosts: runtimeAltHosts } : {}),
@@ -627,7 +637,9 @@ function compare(lock, now) {
       }
       if (s.error) continue;
       const fresh = (s.names_hosts || []).filter(h => !knownHosts.has(h));
-      if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length && newlyBuilds(prev, s)) {
+      if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length && newlyHides(prev, s).length) {
+        out.push(finding('high', 'script_hides_address', url, `${s.src}, added while the page ran, changed and now names ${newlyHides(prev, s).join(', ')} in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host), which it did not before`, { script: s.src, hidden_hosts: newlyHides(prev, s) }));
+      } else if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length && newlyBuilds(prev, s)) {
         out.push(finding('high', 'script_now_builds_address', url, `${s.src}, added while the page ran, changed and now puts a web address together from pieces or decodes text at run time, which it did not do before`, { script: s.src }));
       } else if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length) {
         const onlyValues = prev.shape && s.shape && prev.shape === s.shape && !s.builds_address;
@@ -697,6 +709,7 @@ function compare(lock, now) {
         // bot protection, rebuilt per visitor, your --volatile list, served in
         // versions): a file that starts decoding text or putting an address
         // together from pieces is how a skimmer hides where it sends data.
+        else if (newlyHides(o, s).length) out.push(finding('high', 'script_hides_address', url, `${s.src} changed and now names ${newlyHides(o, s).join(', ')} in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host), which it did not before; a text search would miss it`, { ...extra, hidden_hosts: newlyHides(o, s) }));
         else if (newlyBuilds(o, s)) out.push(finding('high', 'script_now_builds_address', url, `${s.src} changed and now puts a web address together from pieces or decodes text at run time (atob, fromCharCode, string joins, eval), which it did not do before; a skimmer does this to hide where it sends data`, extra));
         else if (o.shape && s.shape && o.shape === s.shape && !s.builds_address) out.push(finding('info', 'script_values_changed', url, `${s.src} changed only in its strings and numbers (tokens, ids, prices); its code is the same`, extra));
         else if (!(lock.no_default_volatile || now.no_default_volatile) && isBotDefense(s.src, hostOf(old.final_url || url))) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it is bot protection served from the store's own address (Akamai, Kasada), rebuilt every few minutes, and it names no new host`, extra));
@@ -785,6 +798,8 @@ function compare(lock, now) {
     const nb = (rows) => rows.filter(x => x.builds_address).length;
     const extraBuilders = nb(cur.inline) - nb(old.inline);
     if (extraBuilders > 0 && old.read_twice !== undefined) out.push(finding('high', 'inline_builds_address', url, `${extraBuilders} more script(s) in the page now put a web address together from pieces or decode one at run time (string joins, atob, fromCharCode, eval); a skimmer does this to hide where it sends the card`));
+    const inlineHid = newlyHides({ hides_address: old.inline_hides_address }, { hides_address: cur.inline_hides_address });
+    if (inlineHid.length) out.push(finding('high', 'inline_hides_address', url, `code written into the page now names ${inlineHid.join(', ')} in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text search would miss it`, { hidden_hosts: inlineHid }));
     const loaders = addedRows.filter(s => /importmap|data|srcdoc/.test(s.kind));
     if (loaders.length) out.push(finding('high', 'inline_loader_changed', url, `${loaders.length} new or changed ${[...new Set(loaders.map(s => s.kind))].join(', ')} script(s) in the page`));
     if (addedRows.length || gone) out.push(finding(strict && addedRows.length ? 'high' : 'info', 'inline_changed', url, `scripts written into the page: ${addedRows.length} new or changed, ${gone} gone (often normal: tokens, prices, A/B tests)`));

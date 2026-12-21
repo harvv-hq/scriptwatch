@@ -1,5 +1,5 @@
 'use strict';
-// The fourth round of outside reviews: browser reports that alert once, say
+// Browser reports that alert once, say
 // what they can and cannot show, tell you what to do, keep their storage in
 // bounds and refuse what is not a report; a change record and an evidence
 // report; and a supply chain that does not trust a moving tag.

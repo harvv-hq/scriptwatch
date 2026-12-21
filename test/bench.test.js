@@ -3,6 +3,8 @@
 const test = require('node:test');
 const assert = require('node:assert');
 const http = require('http');
+const fs = require('fs');
+const path = require('path');
 const { snapshot, compare, incomplete } = require('../src');
 
 const st = { gone: null, busy: 0, big: 6 * 1024 * 1024 };
@@ -233,4 +235,32 @@ test('page data in a long string is a note in strict mode; runtime files that ch
   assert.ok(!f.some(x => x.level !== 'info'), codes(f).join(','));
   const g = mk('b', 'y'); g.pages[u].scripts[0].shape = shapeOf('rt("#cardnumber")');
   assert.ok(codes(compare({ ...mk('a', 'x'), strict: true }, { ...g, strict: true })).includes('high:runtime_script_changed'));
+});
+
+test('the benchmark report never counts an AI label as checked by a person', () => {
+  const os = require('os');
+  const { spawnSync } = require('child_process');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'swbench-'));
+  fs.mkdirSync(path.join(dir, 'days'));
+  const day = '2026-12-21';
+  const f = (id) => ({ id, level: 'high', code: 'script_changed' });
+  fs.writeFileSync(path.join(dir, 'days', day + '.json'), JSON.stringify({ day, results: [
+    { step: 'check', mode: 'plain', store: 'https://a.example', platform: 'Shopify', code: 1, critical: 0, high: 3, ms: 1000, findings: [f('x1'), f('x2'), f('x3')] },
+  ] }));
+  const labels = path.join(dir, 'labels.json');
+  {
+    fs.writeFileSync(labels, JSON.stringify({
+      [`${day}|https://a.example|x1`]: { label: 'false', by: 'a maintainer', why: 'checked' },
+      [`${day}|https://a.example|x2`]: { label: 'false', by: 'harvv-agent (AI, from the evidence; not yet checked by a person)', why: 'x' },
+      [`${day}|https://a.example|x3`]: { label: 'real', by: 'some AI', why: 'x' },
+    }));
+    const out = spawnSync(process.execPath, [path.join(__dirname, '..', 'bench', 'report.js'), dir, labels], { encoding: 'utf8' }).stdout;
+    const row = out.split('\n').find(l => l.startsWith('| Plain'));
+    const cells = row.split('|').map(c => c.trim());
+    assert.strictEqual(cells[7], '3');
+    assert.strictEqual(cells[8], '1 (1, 100%)', row);
+    assert.strictEqual(cells[9], '2 (1, 50%)', row);
+    assert.match(out, /not a sign the store was compromised/);
+    assert.match(out, /not affiliated with this project and do not endorse it/);
+  }
 });

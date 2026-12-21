@@ -1,5 +1,5 @@
 'use strict';
-// What the second round of outside reviews found in 0.2.0 (2026-12-20), kept as tests.
+// Security headers, a newly added CSP, unlisted ids and exit 3 (0.2.0), kept as tests.
 const test = require('node:test');
 const assert = require('node:assert');
 const http = require('http');
@@ -34,7 +34,7 @@ const server = () => new Promise(r => {
 const P = { allowPrivate: true };
 const codes = (f) => f.map(x => x.level + ':' + x.code);
 
-test('second review: headers, a new CSP, unlisted ids, exit 3', async (t) => {
+test('headers, a new CSP, unlisted ids, exit 3', async (t) => {
   reset();
   const { srv, url } = await server();
   try {
@@ -91,7 +91,7 @@ test('the webhook hears once, then a reminder, then all clear', async () => {
   const { srv, url } = await server();
   const got = [];
   // Only well-formed alerts are counted: an empty or stray request (a proxy, a
-  // keep-alive probe) must not crash the catcher or the count (outside review, 0.2.1).
+  // keep-alive probe) must not crash the catcher or the count(0.2.1).
   const stray = [];
   const hook = http.createServer((req, res) => { let b = ''; req.on('data', c => { b += c; }); req.on('end', () => { try { const j = JSON.parse(b); if (j && typeof j.text === 'string') got.push(j.text); else stray.push(b); } catch (_) { stray.push(b); } res.end('ok'); }); });
   await new Promise(r => hook.listen(0, '127.0.0.1', r));

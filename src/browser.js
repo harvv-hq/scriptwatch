@@ -8,6 +8,7 @@
 // lock file and the comparison are the same.
 
 const { privateAddress } = require('./fetch');
+const { startGuardProxy } = require('./guard-proxy');
 
 const MAX_BYTES = 16 * 1024 * 1024;
 const MAX_ROWS = 1500;
@@ -27,7 +28,14 @@ function loadPuppeteer() {
  */
 async function browserLoad(url, opts = {}) {
   const puppeteer = opts.puppeteer || loadPuppeteer();
-  const browser = await puppeteer.launch({ headless: true, args: ['--no-first-run', '--no-default-browser-check'] });
+  // Every connection goes through the guard proxy unless private addresses are allowed: request
+  // interception below does not see WebSockets or what a worker opens. Chrome would skip the proxy
+  // for this machine's own addresses (<-loopback> turns that off), and WebRTC is held to the proxy.
+  const proxy = opts.allowPrivate ? null : await startGuardProxy({ allow: opts._proxyAllow });
+  const args = ['--no-first-run', '--no-default-browser-check'];
+  if (proxy) args.push(`--proxy-server=http://127.0.0.1:${proxy.port}`, '--proxy-bypass-list=<-loopback>', '--disable-quic', '--force-webrtc-ip-handling-policy=disable_non_proxied_udp');
+  let browser;
+  try { browser = await puppeteer.launch({ headless: true, args }); } catch (e) { if (proxy) await proxy.close(); throw e; }
   const seen = new Map();
   try {
     // Popups open with no request blocking of their own: close every page
@@ -45,7 +53,7 @@ async function browserLoad(url, opts = {}) {
     page.on('request', async (req) => {
       try {
         const u = new URL(req.url());
-        if ((u.protocol === 'http:' || u.protocol === 'https:') && !opts.allowPrivate && await privateAddress(u.hostname)) {
+        if ((u.protocol === 'http:' || u.protocol === 'https:') && !opts.allowPrivate && !(opts._proxyAllow && opts._proxyAllow(u.host)) && await privateAddress(u.hostname)) {
           if (req.resourceType() === 'script') seen.set(req.url(), { url: req.url(), error: 'private_address' });
           return req.abort('blockedbyclient');
         }
@@ -98,9 +106,10 @@ async function browserLoad(url, opts = {}) {
     await new Promise(r => setTimeout(r, opts.settleMs === undefined ? 5000 : opts.settleMs));
     const html = docHtml || '';
     const ok = docStatus >= 200 && docStatus < 300 && html.length > 0;
-    return { ok, status: ok ? docStatus : (docStatus || 0), error: ok ? null : (html ? null : 'page_html_unreadable'), finalUrl: page.url(), html, csp: docCsp, headers: docHeaders, truncated, scripts: [...seen.values()] };
+    return { ok, status: ok ? docStatus : (docStatus || 0), error: ok ? null : (html ? null : 'page_html_unreadable'), finalUrl: page.url(), html, csp: docCsp, headers: docHeaders, truncated, scripts: [...seen.values()], ...(proxy && proxy.refused.length ? { refused_private: [...new Set(proxy.refused)] } : {}) };
   } finally {
     await browser.close().catch(() => {});
+    if (proxy) await proxy.close();
   }
 }
 

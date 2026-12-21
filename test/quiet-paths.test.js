@@ -1,5 +1,5 @@
 'use strict';
-// The third round of outside reviews (2026-12-20), and what 0.3.0 adds toward
+// What 0.3.0 adds toward
 // the shopper's browser, kept as tests.
 const test = require('node:test');
 const assert = require('node:assert');
@@ -44,7 +44,7 @@ const server = () => new Promise(r => {
   srv.listen(0, '127.0.0.1', () => r({ srv, url: `http://127.0.0.1:${srv.address().port}/checkout` }));
 });
 
-test('third review and the shopper-side checks', async (t) => {
+test('quiet paths and the shopper-side checks', async (t) => {
   reset();
   const { srv, url } = await server();
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sw3-'));
@@ -178,7 +178,7 @@ test('third review and the shopper-side checks', async (t) => {
   } finally { srv.close(); }
 });
 
-// Review 4: a file that starts decoding or building an address stays HIGH,
+// A file that starts decoding or building an address stays HIGH,
 // whatever rule would otherwise make its change a note.
 test('a script that starts building an address is HIGH on every quiet path', async (t) => {
   const { compare, confirmChanges } = require('../src');

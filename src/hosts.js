@@ -5,7 +5,6 @@ const TLDS = require('./tlds');
 // named before. This finds plain "https://host" and "//host" text; code that
 // builds the name from pieces will not be seen (see the README).
 
-const HOST_CHARS = /[a-z0-9.-]/;
 const PATH_CHARS = /[a-z0-9@._~%\/+-]/;
 
 // Hosts that serve anyone's code or files: the package or bucket after the
@@ -28,29 +27,88 @@ function unescape(t) {
   return t.replace(/\\\//g, '/').replace(/\\u002f/gi, '/').replace(/\\x2f/gi, '/');
 }
 
-function hostsIn(text) {
-  const s = unescape(String(text).toLowerCase()).replace(/(https?|wss?):(?!\/)/g, '$1://');
-  const out = new Set();
+// What a JavaScript string literal means once it runs: \xNN, \uNNNN, \u{N} and \\.
+function decodeJs(t) {
+  return t.replace(/\\(x[0-9a-fA-F]{2}|u[0-9a-fA-F]{4}|u\{[0-9a-fA-F]{1,6}\}|\\|\/)/g, (m, e) => {
+    if (e === '\\' || e === '/') return e;
+    const n = parseInt(e[1] === '{' ? e.slice(2, -1) : e.slice(1), 16);
+    try { return n > 0x10ffff ? m : String.fromCodePoint(n); } catch (_) { return m; }
+  });
+}
+
+// The end of an address's authority: what the URL parser stops at, plus the
+// characters that end a string or an argument in code.
+const AUTH_END = /[\/?#\\\s"'`()<>,;{}\[\]|^]/;
+
+// Read the host the way a browser's URL parser does: after the last @ of the
+// authority, without the port, percent-decoded, and an international name as
+// punycode. Returns { host, hidden } where hidden says the address used a
+// form that a text search misses (userinfo, percent-encoding).
+function readAuthority(s, i) {
+  let k = i;
+  while (k < s.length && k - i < 300 && !AUTH_END.test(s[k])) k++;
+  let auth = s.slice(i, k), hidden = false;
+  const at = auth.lastIndexOf('@');
+  if (at >= 0) { auth = auth.slice(at + 1); hidden = true; }
+  auth = auth.replace(/:\d*$/, '');
+  if (/%[0-9a-f]{2}/i.test(auth)) { try { auth = decodeURIComponent(auth); hidden = true; } catch (_) {} }
+  auth = auth.replace(/\.+$/, '').toLowerCase();
+  let host = auth;
+  if (/[^\x00-\x7f]/.test(auth)) host = require('url').domainToASCII(auth) || '';
+  if (!/^[a-z0-9.-]+$/.test(host)) host = '';
+  return { host, hidden, end: k };
+}
+
+// Every address a piece of code names, read as a browser would read it.
+// `hidden` lists the addresses (as host) that only show up after decoding
+// string escapes or backslashes, or that carry userinfo or a percent-encoded
+// host: ways a skimmer hides where it sends data from a plain text search.
+function addressScan(text) {
+  const raw = String(text);
+  const plain = scan(unescape(raw), false);
+  const decoded = decodeJs(raw);
+  const full = decoded === raw ? plain : scan(decoded, true);
+  const hidden = new Set(full.hidden);
+  for (const h of full.hosts) if (!plain.hosts.has(h)) hidden.add(h);
+  for (const h of plain.hosts) full.hosts.add(h);
+  return { hosts: full.hosts, hidden: [...hidden].filter(Boolean).sort() };
+}
+
+function scan(text, decoded) {
+  // Browsers read a backslash after http(s): or ws(s): as a slash.
+  // "https:host" (no slashes) is a valid URL to fetch(). In decoded text (what the string is when
+  // it runs), browsers also read a backslash after http(s): or ws(s): as a slash; in the raw source
+  // a backslash starts an escape, which only the decoded pass can read.
+  const slashes = decoded ? /(https?|wss?):[\\\/]*(?=[^\\\/])/gi : /(https?|wss?):\/*(?=[^\/])/gi;
+  let s = text.replace(slashes, (m, p) => p + '://');
+  const backslashed = decoded && s !== text.replace(/(https?|wss?):\/*(?=[^\/])/gi, (m, p) => p + '://');
+  if (decoded) s = s.replace(/(["'`(])\\[\\\/]|(["'`(])\/\\/g, (m, a, b) => (a || b) + '//');
+  const out = new Set(), hidden = new Set();
   let i = 0;
   for (;;) {
     const j = s.indexOf('//', i);
     if (j < 0) break;
     i = j + 2;
-    const before = s.slice(Math.max(0, j - 6), j);
+    const before = s.slice(Math.max(0, j - 6), j).toLowerCase();
     // "https://x", "http://x", "wss://x", or a quoted protocol-relative "//x".
     if (!/(https?|wss?):$/.test(before) && !/["'`(]$/.test(before)) continue;
-    let k = i;
-    while (k < s.length && k - i < 253 && HOST_CHARS.test(s[k])) k++;
-    const host = s.slice(i, k).replace(/\.+$/, '');
+    const r = readAuthority(s, i);
+    const host = r.host;
     if (!looksLikeHost(host)) continue;
+    if (r.hidden || backslashed) hidden.add(host);
+    const k = r.end;
     if (OPEN_CDN[host] && s[k] === '/') {
       let e = k;
-      while (e < s.length && e - k < 300 && PATH_CHARS.test(s[e])) e++;
-      out.add(pathKey(host, s.slice(k, e)));
+      const low = s.toLowerCase();
+      while (e < s.length && e - k < 300 && PATH_CHARS.test(low[e])) e++;
+      const key = pathKey(host, low.slice(k, e));
+      out.add(key); if (hidden.has(host)) hidden.add(key);
     } else out.add(host);
   }
-  return out;
+  return { hosts: out, hidden: [...hidden] };
 }
+
+function hostsIn(text) { return addressScan(text).hosts; }
 
 function looksLikeHost(h) {
   if (h.length < 4 || h.indexOf('.') < 1 || h.startsWith('-')) return false;
@@ -59,4 +117,4 @@ function looksLikeHost(h) {
   return TLDS.has(tld) || /^\d{1,3}$/.test(tld);
 }
 
-module.exports = { hostsIn, OPEN_CDN, pathKey };
+module.exports = { hostsIn, addressScan, decodeJs, OPEN_CDN, pathKey };

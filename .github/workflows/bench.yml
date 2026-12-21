@@ -1,5 +1,7 @@
 # The public benchmark: every day, check each store in bench/stores.txt against the day before,
 # then write the results and BENCHMARK.md to the bench-data branch (never to main).
+# Two jobs on purpose: 'check' loads 27 outside sites in Chrome and can write nothing; 'save'
+# can write to bench-data and loads no page, runs no package and no test.
 name: bench
 on:
   schedule:
@@ -8,11 +10,11 @@ on:
 permissions: {}
 concurrency: bench
 jobs:
-  bench:
+  check:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     permissions:
-      contents: write
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -22,6 +24,7 @@ jobs:
         with:
           ref: bench-data
           path: data
+          persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
@@ -32,10 +35,35 @@ jobs:
       - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
       - run: node sw/bench/run.js data
       - run: node sw/bench/report.js data >> "$GITHUB_STEP_SUMMARY"
+      - run: rm -rf data/.git
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bench-data
+          path: data
+          include-hidden-files: false
+          retention-days: 3
+  save:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: bench-data
+          path: data
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: bench-data
+          path: new
       - name: save to bench-data
-        working-directory: data
         run: |
+          # Only the benchmark's own files are copied: results, lock files and the report.
+          for d in days locks; do mkdir -p "data/$d" && [ -d "new/$d" ] && cp -R "new/$d/." "data/$d/"; done
+          [ -f new/BENCHMARK.md ] && cp new/BENCHMARK.md data/BENCHMARK.md
+          cd data
           git config user.name "scriptwatch-bench"
           git config user.email "scriptwatch@users.noreply.github.com"
-          git add -A
-          git commit -q -m "bench $(date -u +%F)" && git push -q origin HEAD:bench-data
+          git add -A days locks BENCHMARK.md
+          git commit -q -m "bench $(date -u +%F)" && git push -q origin HEAD:bench-data || echo "nothing new"

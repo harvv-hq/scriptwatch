@@ -20,6 +20,7 @@ const GUARDED = [
   [/^(package\.json|package-lock\.json|browser\/)/, 'dependencies and what gets installed'],
   [/^src\/pins\.js$/, 'the pinned action commits'],
   [/^scripts\/pr-review\.js$/, 'this check itself'],
+  [/^test\//, 'tests, which run in CI and in the release'],
   [/^\.npmrc$|^\.gitattributes$/, 'install and checkout behaviour'],
 ];
 
@@ -65,7 +66,9 @@ function review(diffText) {
   const out = [];
   for (const [file, added] of files) {
     for (const [re, why] of GUARDED) if (re.test(file)) out.push({ file, line: null, why: `changes ${why}` });
-    if (file === 'scripts/pr-review.js' || /^test\//.test(file)) continue; // the check's own patterns and its tests
+    // Only the check's own patterns and its list of attack lines are not read; tests run in CI and
+    // in the release, so they are read like any other code.
+    if (file === 'scripts/pr-review.js' || file === 'test/fixtures/pr-review-cases.js') continue;
     added.forEach((text, i) => {
       for (const r of RULES) if (r.where.test(file) && r.re.test(text)) out.push({ file, line: i + 1, why: r.why, text: text.trim().slice(0, 160) });
     });

@@ -26,6 +26,7 @@ const HELP = `scriptwatch: did a script on your page change?
   scriptwatch sri                        integrity="..." attributes for scripts that are safe to pin
 
 Options:
+  -v, --version        print the version and exit
   --lock <file>        lock file (default scriptwatch.lock.json)
   --json               print findings as JSON
   --user-agent <ua>    send this User-Agent (default: a current desktop Chrome)
@@ -80,6 +81,7 @@ function parseArgs(argv) {
       if (i + 1 >= argv.length) throw new Error(`${a} needs a value`);
       o[a.slice(2).replace(/-([a-z])/g, (_, c) => c.toUpperCase())] = argv[++i];
     } else if (a === '-h' || a === '--help') o.help = true;
+    else if (a === '-v' || a === '--version') o.version = true;
     else if (a.startsWith('--')) throw new Error(`unknown option ${a}`);
     else o._.push(a);
   }
@@ -236,6 +238,7 @@ function audit(lock, action, detail) {
 async function main() {
   const o = parseArgs(process.argv.slice(2));
   const cmd = o._.shift();
+  if (o.version || cmd === 'version') { console.log(VERSION); return 0; }
   if (o.help || !cmd) { console.log(HELP); return 0; }
   // setup writes the checks a payment page needs: strict code checks and the phone comparison.
   // On 25 public stores they were quiet 10 minutes later on 23; the other 2 were real changes.
