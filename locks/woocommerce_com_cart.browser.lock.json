@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:14:59.938Z",
+  "taken_at": "2026-12-21T05:49:02.914Z",
   "user_agent": null,
   "strict": true,
   "compare_agents": true,
@@ -1305,7 +1305,7 @@
           "src": "https://www.googletagmanager.com/gtag/js?id=AW-878432221&cx=c&gtm=4e6cg1",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "946f2d21fb0052253a383895757c3d29623095dbc5308a3dcac15aeffa06e91f",
+          "sha256": "5afcba8bd55fa80fa66bd65b050f51730b276382a37c324bc8bd677fcf51bffe",
           "bytes": 498684,
           "integrity": null,
           "names_hosts": [
@@ -1321,7 +1321,7 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "14635e69cfbf410c1e9b46d44648e1254e6ec7e221feb76db2f8afa2c2992a7f",
+          "shape": "2133b290446d0f10406884780667cab1489fe4be6c697f952a8b207ee09a5c53",
           "builds_address": true
         },
         {
@@ -1329,7 +1329,7 @@
           "src": "https://www.googletagmanager.com/gtag/js?id=G-98K30SHWB2&cx=c&gtm=4e6cg1",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "504a10d39ec6e57fd10ad5d5550cc73166e34b5020cc43234a4806d5d3eb8a53",
+          "sha256": "f57d7cea30998d60e34a6d79787224add96cf6ed62a6936aa5be03a6c95b86e9",
           "bytes": 601698,
           "integrity": null,
           "names_hosts": [
@@ -1346,7 +1346,7 @@
             "www.merchant-center-analytics.goog",
             "www.youtube.com"
           ],
-          "shape": "15d6d0fa36a2fccad98d27428db54e57f1653d2a8a396ddbe81834de17dad6f6",
+          "shape": "90bf4822f5b31e8adf642c05c6adfe003b70d0a8d49f8bb63a3afd3fa3fba39e",
           "builds_address": true
         },
         {
@@ -1354,7 +1354,7 @@
           "src": "https://www.googletagmanager.com/gtm.js?id=GTM-W64W8Q",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "3460b3aa765e1c1b1525578166501d6e293c309208760596f34bc19c0a00729b",
+          "sha256": "1f02cd2d1e8976e846f58f20f17877bf27edc47d44614ba2ce329d7978925075",
           "bytes": 639434,
           "integrity": null,
           "names_hosts": [
@@ -1382,8 +1382,9 @@
             "www.redditstatic.com",
             "www.youtube.com"
           ],
-          "shape": "3da1e654a3a455ca6bfc4276b1e11dd327a2c421dcad548394cda08d15fc9ea9",
-          "builds_address": true
+          "shape": "d38c352c2a57d41874e8861868c6186e453b8883f442fee3f55dc072fa717a82",
+          "builds_address": true,
+          "changes_every_load": true
         },
         {
           "key": "https://www.paypal.com/sdk/js?commit=false&components=messages%2Cbuttons%2Csaved-payment-methods&currency=USD&disable-funding=bancontact%2Cblik%2Ceps%2Cideal%2Cmybank%2Cp24%2Ctrustly%2Cmultibanco%2Coxxo%2Cvenmo%2Ccard%2Csepa%2Cpaylater&integration-date=2026-11-26&intent=capture",
@@ -1456,18 +1457,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "22f4ee82fb0c6d2708b9685fa329ed0b5ac9613852cd4704b5951b622ad1996c",
-          "shape": "02c77fb35d0b6c5abbb01b63023df87219e150847e4af1c28b81ca9a892facba",
-          "bytes": 5840,
-          "kind": "classic"
-        },
-        {
-          "sha256": "27cd26b180f3373f1306ef2f388b0e5cd1f42e9a4de4fe52e67d86391c8b467f",
-          "shape": "76d66dc340681d3a065225b2c7174c14a779c32e70b9f8fecba6c5612be91a6a",
-          "bytes": 159545,
-          "kind": "classic"
-        },
-        {
           "sha256": "2b0684163e9cba030cebd2331513d2af019785d8bf8cf6f5081ac201dbcd4b5a",
           "shape": "c4aa8cc2711a303a381a701b8851e732a1f52c3f0add25c98499a23b8ac87a9e",
           "bytes": 393,
@@ -1504,21 +1493,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "5620611b9cbd5f9a6c12a2e2bfddf9d02ee57c0cd49fa45c866e97a7808a246f",
-          "shape": "f7ddb6878b45c5ef716d7ad67a7afcebf96d594050f6a07e7cd190f830769789",
-          "bytes": 432,
+          "sha256": "48f065c1c021e6a41da60a52525feb2d1d811aa36078bb85493bc097a833b81a",
+          "shape": "6a55a2be151646c47a13c50a4487777b3410fe9177df606d46c31c481362e4c7",
+          "bytes": 5707,
           "kind": "classic"
         },
         {
           "sha256": "5a91db5532bea63942a28d7213878935efad84ce5b535850c14e4c754ce31049",
           "shape": "02410d4d7ec7a5a6e7900eff3806a00b3e3c67291f655d3af8eb13705be47e17",
           "bytes": 8515,
-          "kind": "classic"
-        },
-        {
-          "sha256": "5cfdff050349537ef1e1f35e3b468345b13ede154a18fdc56d7eb1b007d66e9a",
-          "shape": "6a55a2be151646c47a13c50a4487777b3410fe9177df606d46c31c481362e4c7",
-          "bytes": 5714,
           "kind": "classic"
         },
         {
@@ -1555,6 +1538,12 @@
           "sha256": "76d9ab1fc9999540d0f7167df3325f71fbd86160eda576cb60f285b0e65d89a9",
           "shape": "76d9ab1fc9999540d0f7167df3325f71fbd86160eda576cb60f285b0e65d89a9",
           "bytes": 32,
+          "kind": "classic"
+        },
+        {
+          "sha256": "78c771e2ee11edc7eb0d7fd4f5ab0221db71572cb1d589d519ad9de2c3ef27e6",
+          "shape": "76d66dc340681d3a065225b2c7174c14a779c32e70b9f8fecba6c5612be91a6a",
+          "bytes": 159537,
           "kind": "classic"
         },
         {
@@ -1612,6 +1601,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "b4e33a5b0047ad58cdee21aadab1bbc997861847021a61459b27c8c315cb82b0",
+          "shape": "f7ddb6878b45c5ef716d7ad67a7afcebf96d594050f6a07e7cd190f830769789",
+          "bytes": 432,
+          "kind": "classic"
+        },
+        {
           "sha256": "c2ff6df28bea9c7e1ac95692e3a2eb68b33be87031c45f96ebe5319876d9ea82",
           "shape": "cf40ab60d084a0c2f706f7619cf6b8c08041624c146f3733df9e8cece84e1bd3",
           "bytes": 99,
@@ -1624,9 +1619,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "c88728cd03a0d234736faecfa62685015f52a354fc81edb9f8317df3649c7e63",
-          "shape": "8fbf89443bf3bb52551bcb768eb99359279f8af2a1e1642a676eb053352c644c",
-          "bytes": 168,
+          "sha256": "c5282834b84b6cf57586b90213b10a4b209b165eee46c320fcdb51db3ba223ea",
+          "shape": "3eb48aeb15582e6183d7bf1c0a04523dd092e13eb5cb14ec7066324ab7477088",
+          "bytes": 534,
           "kind": "classic"
         },
         {
@@ -1639,6 +1634,12 @@
           "sha256": "cca09495c5885f8fe3e82e826093ab1fba78888e4933916b8e2f1d63c161f879",
           "shape": "16e070d6fb1164646f851c608e83646fc0fd00fb712432552570ccec071fc546",
           "bytes": 140,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d19b1531dc631dd7e05ec8d8901082e958a14756680cb0bd5acfa0197e1fe176",
+          "shape": "8fbf89443bf3bb52551bcb768eb99359279f8af2a1e1642a676eb053352c644c",
+          "bytes": 168,
           "kind": "classic"
         },
         {
@@ -1672,6 +1673,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "dbdb8356aa3e8e1366a86714297cf696a1081421211fbfe3c8c75e9f1591609a",
+          "shape": "66caa51826c0e4fc2b4e81a46b7b4e8a07545f5e4138264a95e17035aa6ff9ac",
+          "bytes": 35,
+          "kind": "classic"
+        },
+        {
           "sha256": "dd6a74ec30e58cb3555a6803794029abda2057a5b374e9aecc7b74035e38e9bc",
           "shape": "c32659d212a48a3dce9b43c28402c1a148b985c9bd17ee70da31548298254826",
           "bytes": 2254,
@@ -1690,15 +1697,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "eb414b341f149997e027f9c0853ec318768986889799f42fdb4934cafec30788",
-          "shape": "66caa51826c0e4fc2b4e81a46b7b4e8a07545f5e4138264a95e17035aa6ff9ac",
-          "bytes": 35,
-          "kind": "classic"
-        },
-        {
-          "sha256": "f350f8ee155230c03ac27930fb83bd9722a372a0662e62548625b32c00e9b003",
-          "shape": "3eb48aeb15582e6183d7bf1c0a04523dd092e13eb5cb14ec7066324ab7477088",
-          "bytes": 534,
+          "sha256": "eb64d4c792dc73edd2d22ae21eca1776cb17317b8eb34a4f954a255bc5154112",
+          "shape": "02c77fb35d0b6c5abbb01b63023df87219e150847e4af1c28b81ca9a892facba",
+          "bytes": 5840,
           "kind": "classic"
         },
         {
@@ -1716,8 +1717,6 @@
       ],
       "inline_names_hosts": [
         "cdn.sift.com",
-        "github.com",
-        "js-agent.newrelic.com",
         "woocommerce.com",
         "www.googletagmanager.com",
         "www.paypal.com"
@@ -1754,10 +1753,6 @@
           null
         ]
       },
-      "inline_alt": [
-        "37651d08f5d2251077c0afce04f539011ebf9c63e2166d8e840980e6a706bfa8",
-        "f3d41555d3439cf75a97614f698efb5b21e13c842758b306013eeb3944ef6f87"
-      ],
       "runtime_alt_hosts": [
         "a.klaviyo.com",
         "acs.capitalone.com",
@@ -1890,14 +1885,20 @@
       ]
     }
   },
-  "browser": true,
   "concurrency": 3,
+  "browser": true,
   "audit": [
     {
       "at": "2026-12-21T03:14:59.939Z",
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 99 script files"
+    },
+    {
+      "at": "2026-12-21T05:49:02.920Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "notes only; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

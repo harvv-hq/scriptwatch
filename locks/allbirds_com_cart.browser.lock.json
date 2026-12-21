@@ -1,0 +1,2742 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T05:44:49.088Z",
+  "user_agent": null,
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://allbirds.com/cart": {
+      "final_url": "https://www.allbirds.com/?openCartDrawer=true",
+      "base": null,
+      "csp": {
+        "header": "block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;",
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=7889238",
+        "x-frame-options": "deny",
+        "x-content-type-options": "nosniff"
+      },
+      "read_twice": true,
+      "phone_only_inline": [
+        {
+          "sha256": "503ff60a8a65bcca120be5099327ba941bff263704373faed4ecfaf6687758bc",
+          "shape": "9c9793680ab5e2c64c04dce23f89f3544c24ea73957d84a908da6da898b1b8b8",
+          "bytes": 2360
+        },
+        {
+          "sha256": "b42addf0dae49cddd5fca7c1d79e4b61ee1355d3bf4861ce5ed2a41e63bc7343",
+          "shape": "6b5f50f3a9a7507d8da75e449f6d70549bd549dbcb28d23955023738cbc07f36",
+          "bytes": 290
+        },
+        {
+          "sha256": "c12c1bed2d9852121032aa013d5b1cac3bb68bcf2379d427bbbf1f3c32bb5d2e",
+          "shape": "0b913076e380cc3e36603026305d64e325d6f78cad9d13c08ffdcebfa0fc985e",
+          "bytes": 179
+        },
+        {
+          "sha256": "0d4d3f2c036368de66b6a83561a9aefdd456960712f1b365ac34842aa1f1cda3",
+          "shape": "1e131b18ede26a3bd83d189a5c118196fb14c7ce86208ddde7cba57c9481b788",
+          "bytes": 34529
+        },
+        {
+          "sha256": "b72a7c67184142b49189fdb497f2cf0d719c95a24e52a21927cd9f9753a45c93",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367
+        },
+        {
+          "sha256": "653d1b1b22917e0d0c898621ff76954fa3ffb00f51d20c77d3d33e6da587475a",
+          "shape": "90cc06bc8bf6d6420f94a3fe64977df81c31d79bdaff09bd4de0d56a2dfc7396",
+          "bytes": 4054
+        }
+      ],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.allbirds.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-App-mIfyNyZ7.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-App-mIfyNyZ7.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "a9bc4103492e7b849969375bfac7630f2a9b4efd29f1c106933e81431d39c6c5",
+          "bytes": 4585,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0b8358283cf1607e80294a2b16a09bbe12cf871c6461b2906974881603a711d6"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-Consumer-mFPjqvy8.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-Consumer-mFPjqvy8.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "d6d14d28c85163a12e1df1c0879efed7503b4f995c44d53d38fe55a1191b883b",
+          "bytes": 115,
+          "integrity": null,
+          "names_hosts": [
+            "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net"
+          ],
+          "shape": "8b4c55f7bbe8b6c23846111f28d7c3e741a14c1be6ad0013d3cc02b161850f28"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-api-telemetry-BiC2YfAD.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-api-telemetry-BiC2YfAD.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "5a6e43504de472d8c99966dff78d3862bd3b721259a542a0f967f536cc978414",
+          "bytes": 3052,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4b398de2199181a32f7becafa78baeea32e3a3ee6aa7ce49b5ac865a2aa2fbee"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-cart-service-q6ztm4TO.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-cart-service-q6ztm4TO.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "d2ce303989b250e5f8387a7044b9380ef699820d8aff8d220be78e167d4e6417",
+          "bytes": 33080,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3e6dee4b7e8e2f8408a93f518f9d89922f366117f545f1514d7707398962c28c"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-chat-B436HmZH.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-chat-B436HmZH.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "dd802c9845dad11f3f70aa821e28c35f055640c3a20df7950e0804e533977054",
+          "bytes": 373186,
+          "integrity": null,
+          "names_hosts": [
+            "fonts.googleapis.com",
+            "github.com"
+          ],
+          "shape": "283b4c4c57336c93fcd7d6eab9b88e0218a4ba4f417b719044d41588e8e7ac1c",
+          "builds_address": true
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-clarity-BSkRWzE7.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-clarity-BSkRWzE7.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "19fc9e4ecbe3d710527d061dfa98bd7aab4608a32148fb43fd163c4d4d0f7476",
+          "bytes": 81943,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "5a425ed1d7d59f1dbf9dd0e353e269790305fa0a51359aba58f48a80d27f889d",
+          "builds_address": true
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-client-DUseS0pa.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-client-DUseS0pa.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "352058b68d66b4f8b0a0095cb84e769817b840f3fe0c1275e33221f065f8a336",
+          "bytes": 178408,
+          "integrity": null,
+          "names_hosts": [
+            "react.dev",
+            "www.w3.org"
+          ],
+          "shape": "59e3e77668511306fd695ac4d14f5bf58c63289b37479fea2fe4ec6d6ea5a2cd",
+          "builds_address": true
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-config-CSBABrGf.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-config-CSBABrGf.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "4a10916dcbc299a491659c3e8d1a55e1edd831af169bb652f938cc0d1754e5e1",
+          "bytes": 3211,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "475a9d809932ce71ebeb1aae7be5d57b5fb47da1684a54c88300c9fb9b55ab4b"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-config-storage-ibWzpJBY.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-config-storage-ibWzpJBY.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "3d0551dfe953c00a6f6adf4af74b5105d705803ffab69d017194f4a792a0ffc8",
+          "bytes": 7149,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8db17728b047070c1691bbd309391f017c24f1ba7b90ef4e69c30a28c3dfe599"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-connection-factories-BfnbT0tG.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-connection-factories-BfnbT0tG.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "499c791b41a74694db52eec8055558c59b7e13e1ea6669e3d1918b8e281e1a50",
+          "bytes": 41300,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "7e46b44ed6d5a38fa0cea21cfc37267c3a72de15d265b830a5450764ae18e8d5"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-constants-CcS1i2mz.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-constants-CcS1i2mz.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "98c3a1e84f96dd6355ee7e980f6d6d26566cc58f0891903a0a27cbdd3457929e",
+          "bytes": 4451,
+          "integrity": null,
+          "names_hosts": [
+            "adsagent-staging-h6dkaeghazhegee0.b01.azurefd.net",
+            "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+            "adsagentserverprod-ekd5fygyhpbvh9bd.b01.azurefd.net"
+          ],
+          "shape": "f97053d1f16e77f4a9bbb89d40cb9adfc588268418c968b8576badc6abf269a5"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-events-CseRqKNQ.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-events-CseRqKNQ.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "e7242634957edc5263287019a276fb0a3c4cf23ff113b62abc26c423257ea4ea",
+          "bytes": 3733,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e8841250442583900484fee6e8157a12373b3eb1edc4d134355a8f34307b915e"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18n-D_uEkAWC.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18n-D_uEkAWC.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "f9df0d7328bae6cbb04520f569bdc18778b19a8b792bef2b3bc4d8407dc7270c",
+          "bytes": 7822,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "60ecd6be07ae31a36efaad2f17b7bc97e2bd9ccd9d25458ae726dc79252da5ba"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18n-diagnostics-BcHyXMfp.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18n-diagnostics-BcHyXMfp.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "9344016e4aabba523e623f4cf4362bc064d067a795abe4395837425792e1a913",
+          "bytes": 1108,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "07b5b1f1c0fb86999fc5541a5267a7b235c16fdb3c4b05d5fcae0e3672114def"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18nInstance-C7bBA1jU.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18nInstance-C7bBA1jU.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "e92c8a4672817ad4af18e61072d88f279d9fb668c4fb351097280944ba1e6381",
+          "bytes": 681,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e9f40300d9a948e9cb1e6917834d2c47e4d65fdfdf3ef16a46c23e264a51d8ea"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18next-Cb5Ptlmo.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18next-Cb5Ptlmo.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "04ffb42220f0ca0efe540588c7daa6fd5050f8d177b10435cc481398e01af1bf",
+          "bytes": 41931,
+          "integrity": null,
+          "names_hosts": [
+            "www.i18next.com"
+          ],
+          "shape": "b0136f28fdd13c31b3bd754ca70c44dae267dcedad95bb432e0a67a38811cb90",
+          "builds_address": true
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-jsx-runtime-CZABt23W.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-jsx-runtime-CZABt23W.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "360f1e906f15bc48871d7fee7b18f85311a1a330948f5635996a3d7664c558f9",
+          "bytes": 437,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "dfde7cf5bb581004e355747a38af127140b704647989d72c36a74eb514685a53"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-loading-DL9yBF6S.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-loading-DL9yBF6S.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "9d805fb572bbf288889e43fbf1d166e6306bbf31267987c9ea8a5fe01e25a319",
+          "bytes": 274626,
+          "integrity": null,
+          "names_hosts": [
+            "clarity.microsoft.com",
+            "fonts.googleapis.com",
+            "hrlaunchbox.com",
+            "usefusion.com.br",
+            "www.w3.org"
+          ],
+          "shape": "27e05299530d1ba32decb658d9c8c77a13be82a739c15f1a267d444977cca704"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-loading-content-CdvXx_6Y.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-loading-content-CdvXx_6Y.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "992288338084676626c9e8775c0ad6cb2e44259bd8358d377caa118a1604b66d",
+          "bytes": 74209,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "9f55fc8bb608c13879e208e5cf4e1552f48c73ee04ca2906a227811fa488a1be"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-locale-resolution-s7qsWhTX.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-locale-resolution-s7qsWhTX.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "50eb37e021fdf1ea0428cf7093c4619fbf1c46e521358dedb8ae5a2226b49d20",
+          "bytes": 16346,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8deb6b52a976b8bf926b78df4834cceeaa1ee6047074b2b0b7bb3bcbe1075c9d"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-merchant-entrypoint-C5soBIkC.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-merchant-entrypoint-C5soBIkC.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "6851f62e5f52a235b81c228d6e24cdaf0012fdae8c9cc47bd85beb942e94a9bd",
+          "bytes": 557,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "7c2c51c60dbcc9efffce3e0df945039f5c2147a5ab53fa7e693e508fc7ba65bd"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-overlay-C9edjya7.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-overlay-C9edjya7.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "bda64c8a4fb6e0b1bc63a7db6071a9b38401683823c50753dce966f7d487520d",
+          "bytes": 72772,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8b2d2c2d2834e69f04c669722751c26eade08a78ee6c5c2c9377561a165fc644"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-platform-PqGJCFEh.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-platform-PqGJCFEh.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "b5546082da5c31fef6eec01dd63cd1f50b145907c394aa31bac39ad53ca338df",
+          "bytes": 25260,
+          "integrity": null,
+          "names_hosts": [
+            "api.w.org"
+          ],
+          "shape": "c716877abf74c6b2a18c8edf087799b4b282f23e80c52a1e548eaa40ae04ca59"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-pre-config-gate-fJdimzOD.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-pre-config-gate-fJdimzOD.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "5edb93a746a8c9b00b161a3196b363ffb3d02a9db070f54adba074ce13cf6b6b",
+          "bytes": 2928,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "378c20e3259d757e01bc812ad809d58fe3278304cbededfbc39e51339759a104"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-preload-helper-DkrJCPlE.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-preload-helper-DkrJCPlE.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "73e045cc92f40787f5f4ad717bda25355c300cf6b496f14d34f3f4286ed92efd",
+          "bytes": 2670,
+          "integrity": null,
+          "names_hosts": [
+            "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net"
+          ],
+          "shape": "b63a4baad01b39403f3f02330fdac11dba2517d5139c1006364c5f74a49d6776"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-FzyWIiIe.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-FzyWIiIe.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "b1e834783bcb3f8d3211e5a97584e9a257a893034f11a3c5f617edadb946be14",
+          "bytes": 1509,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "18654166e36bb971b89a028b255c19a4201dcaf07306e90ff53f10beca193d77"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-dom-B5nKIa4m.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-dom-B5nKIa4m.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "a88b94edd12b9238061a810a539209787a445d28d168100b7df50db6555a86d9",
+          "bytes": 3579,
+          "integrity": null,
+          "names_hosts": [
+            "react.dev"
+          ],
+          "shape": "9f11dc4eadf45967f6fe3927a5b90d7f7e85f57894600574e0039000647690fe"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-l433__Un.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-l433__Un.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "939839e448cc4c04161ae5f61d3b69819d2805996fbedc75de2bb7849031d383",
+          "bytes": 7474,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8330647a4c5776ff436f718592f3adf6352305a2bae6eed9c50084facd1cc385"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-regex-DHqjQSkT.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-regex-DHqjQSkT.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "e93ee2e19bb309803a0b9584ad7aab669cb049f797a399ec658ec574e522748d",
+          "bytes": 3198,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "408d32f1f1b4131678534cb3250c4c8277f9dc9ae8ff8aa856f5bff067d68d59"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-rolldown-runtime-BasYchu3.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-rolldown-runtime-BasYchu3.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "a08e97664ca94720046f3da7579f5a8f19c86be351db62f3923ad095a90d22f0",
+          "bytes": 903,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3bb6407812f8018249d5f15a9ab79a9dc852befbba7127f2cc87c29f4569ca03"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-telemetry-CKDrmjtU.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-telemetry-CKDrmjtU.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "9504fb3d5706f75f2985d07eec8cabefa9242e0b7b5650aae34f089197da52d9",
+          "bytes": 12163,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c63118f83a52550ebb61300c2ed062ae6070d57bc621723f87c627c7143fc7a9"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-telemetry-schema-DKXnJFf0.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-telemetry-schema-DKXnJFf0.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "6c776439aa41ec3a33abef4ac9b90e303ad0bd2b1f2ed753c144d029fbf0ad4b",
+          "bytes": 4617,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6d65bbc93e8f77f845f72ec3d5340b1da8246d8ac79749c609ba6da593d4e846"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-url-builders-CXldDfFi.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-url-builders-CXldDfFi.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "e91db5d9a409f9fb9dabf4086b700fe36c1ff80861c19b543d5afd1979a84b91",
+          "bytes": 6488,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "d0de8e7444ec717035571640e41231c22658919696734ee6991fdaf544e27959"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-url-scrubber-BbEoGJ1g.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-url-scrubber-BbEoGJ1g.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "47815fb68f6d755d31242601de325fe7cb548ff2664ad093442f00fc90c12a1b",
+          "bytes": 1175,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "5b7eaa6fa4f2fc99ed3ec8b25fb75dd56f70863d24a1b085317adac9af3fd1f7"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-use-i18n-diagnostics-ngL16J-q.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-use-i18n-diagnostics-ngL16J-q.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "bca0a6c1cb527869530f7a68d8f09fc4832337215a8739742add1e571cd334a0",
+          "bytes": 3055,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a60a189dbb877db97d95434551e1d48c90e90fd065dbf432ab0c3ab3957c30e3"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-wix-cart-messaging-DlqZMikw.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-wix-cart-messaging-DlqZMikw.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "565c10d25603aed906e9caef62716223bf9b8af18b79e0951eff1e7d73ae9b26",
+          "bytes": 954,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c76a4445a66c60256435570fb24adf9afe28732fdd333d7c59a97ea730a09275"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-wix-commerce-relay-Dg0jiMFQ.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-wix-commerce-relay-Dg0jiMFQ.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "8c7fe8155c9e060abb81d76178fedf7ee6777dcc9df063b7991abfe4ccb3fde5",
+          "bytes": 5013,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "baddc01ad3646e5d75540fb93685a9c1e5180488d70f92303e92e99af0172e7d"
+        },
+        {
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/index-CxCYGDwo.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/index-CxCYGDwo.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+          "kind": "runtime",
+          "sha256": "f222c23f64880c0b9fa419ae28faf77b24daf15b04b52dd1c1445d91882571f8",
+          "bytes": 3602,
+          "integrity": null,
+          "names_hosts": [
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ],
+          "shape": "85b6e733a54b1ce063b8d3c1df724e2a4b296b33c0c4dc4f3e1916847716cf0e"
+        },
+        {
+          "key": "https://cdn.attn.tv/allbirds/dtag.js?shop=weareallbirds.myshopify.com",
+          "src": "https://cdn.attn.tv/allbirds/dtag.js?shop=weareallbirds.myshopify.com",
+          "host": "cdn.attn.tv",
+          "kind": "runtime",
+          "sha256": "4d154b3bfde6c6f2aa711a7e84f0727e1a5b8d67c71741652421923e03dc68d9",
+          "bytes": 10384,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.attn.tv",
+            "events.attentivemobile.com"
+          ],
+          "shape": "c29619f8dc7a917cabc699d3d35224baf40290998e2d3b5643329cc8ebbac33b",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.attn.tv/growth-tag-assets/client-configs/SZj.js",
+          "src": "https://cdn.attn.tv/growth-tag-assets/client-configs/SZj.js",
+          "host": "cdn.attn.tv",
+          "kind": "runtime",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a28995-5ef2-7da0-9c93-12f9a71ce762/gdpr-backpack-1015-d67207de3ded1fa7e32a0118376885b058adedd46e623615d4cfbf33e6ad2889/assets/consentmo_cookie_consent.js",
+          "src": "https://cdn.shopify.com/extensions/01a28995-5ef2-7da0-9c93-12f9a71ce762/gdpr-backpack-1015-d67207de3ded1fa7e32a0118376885b058adedd46e623615d4cfbf33e6ad2889/assets/consentmo_cookie_consent.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "32871a73caaa49cbbb3b0d91644a7aadd9f013986433854fb58fdde725fc9a81",
+          "bytes": 163848,
+          "integrity": null,
+          "names_hosts": [
+            "4nbp277fevb5pvm2ditk5w6swe0biflq.lambda-url.eu-central-1.on.aws",
+            "5ma5p56xtyzgg6xqqy2zih7rku0teqkb.lambda-url.eu-central-1.on.aws",
+            "app.consentmo.com",
+            "fonts.bunny.net",
+            "store.invalid",
+            "wekre6r5lsxxzzbnlltsbyfm6i0dcqrs.lambda-url.eu-central-1.on.aws",
+            "workers.consentmo.com",
+            "www.w3.org"
+          ],
+          "shape": "0468ef5ef13b686971bdc3960a3bd2c48a42cb20352a1ad0521e00e080653f30",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/s/files/1/1104/4168/files/jsEncrypt.js",
+          "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/jsEncrypt.js?v=1756910700",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "7d84efa0d55a8ed1ea76bd4d7cb5d1ff0cc62946d41c69d909aa1cf9a0053aaa",
+          "bytes": 67280,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "582df6ca832ac760ba607fb01c4443d5e5f72aa686272d4eb3ce5f33a5c1e7c1",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.authorize_DF9pVX5v.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.authorize_DF9pVX5v.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "a9d111275685ad921ac266b118a406cb86ee6b66e8036f7f0260b88e8deea296",
+          "bytes": 392,
+          "integrity": null,
+          "names_hosts": [
+            "pay.shopify.com",
+            "shop.app",
+            "shop.com"
+          ],
+          "shape": "a1f58d4a9f352453452d8f31c276672d8030e1673db9876c836d58ae458e1977"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.casing_U_9x-Om3.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.casing_U_9x-Om3.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "549ea67177e11b4c062400d32e40ef5cfbc1790d7ac40779d7166a36bf2d0aa2",
+          "bytes": 11655,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "4ed0f245f822d0e95c1dddbf9bdfd01c25c736a0e3321b9358da392d057b7c61"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.defineInitFunction_DyjeAYT_.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.defineInitFunction_DyjeAYT_.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "8a581617fe346bc99080e1419c8b785063ef7b422390d70edd2e38f0b6add2a3",
+          "bytes": 289,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8a581617fe346bc99080e1419c8b785063ef7b422390d70edd2e38f0b6add2a3"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.document_DMcRsBXN.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.document_DMcRsBXN.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "fe7ba008108a21dd0bab76d29e7fa1b1e795a63d0117470be2f8983f24d96fd4",
+          "bytes": 543,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "40e1254c83ef3793e417a752348d7cd31b27a80b6ef7b59584d8883b89095e08"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.hooks_llwQApgX.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.hooks_llwQApgX.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "94f79fc5748ac700a12f3e489b76e963b9f89ee87bfd23a94211f5c84e3ed688",
+          "bytes": 140,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "30aeb5176908a91ea54e3cd2b3ea93ea02b9214bb99d32f203b7fa0f727fe929"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_Dmu6TLK2.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_Dmu6TLK2.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "76d9a7f69a60f9e3be60bc0d452430a4bd4e0e56a954737faf8328d22f770bb3",
+          "bytes": 656,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1a0b12848ad3a27e7013a2d96463a15adc16406ee2bfd6a4ed388b3dc55ea4ca"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.networkErrorMessages_Du380vAr.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.networkErrorMessages_Du380vAr.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "98fb283570b8938591e065e23991477b24330b608a9111bc4ae574cc02f76d69",
+          "bytes": 381,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "d9b913f2062e97724671b654feec0a2c2e6035462bcbe2a927d0619c434e1ef7"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_ByoCu61X.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_ByoCu61X.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "bcc5b24f754c7444876fbcedc79e518fb6ea5687b9824e33b7c5ded3702667ed",
+          "bytes": 52187,
+          "integrity": null,
+          "names_hosts": [
+            "error-analytics-production.shopifysvc.com",
+            "error-analytics-sessions-production.shopifysvc.com",
+            "github.com",
+            "monorail-edge.shopifysvc.com",
+            "relative.invalid"
+          ],
+          "shape": "21b8c319791e1203c992a64eaf413e9dc4312c2fd3d12df5efe1e52850501a1d",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.reportAssetMetrics_C8gwTmmE.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.reportAssetMetrics_C8gwTmmE.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "e7abacd1b21ba510eb450825d15659a3fe51395c0ed35b5d6f128af903a4a874",
+          "bytes": 3179,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b7671c9e12c52f6cd6eaffd7ef4bf15436481fc11b85d6a6f96459f7b45739b5"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.storage_n5jjEbMM.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.storage_n5jjEbMM.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "03a5b78992afd9cd05b2e0d82ea5cf7700a8239f26c270d82a43621477d7994b",
+          "bytes": 564,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "82a4e88803931147c391e73c7329b232f47d80c55b1ca73e5bb989edca507918"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useEventListener_CuzH5KV0.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useEventListener_CuzH5KV0.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "6fa466b0b382e2ecfaf00a4b919630716aeaa0aa3765af0225b7b324b28bb706",
+          "bytes": 1330,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3e6a16396a9378c54dfc026f39a4dc80ebe4efe58399eeffab13b65e59b51dd9"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useUserRecognitionSignal_DuqHBBBf.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useUserRecognitionSignal_DuqHBBBf.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "4f122a9b4fd15797b5bf088a7a672a8040216b0bcaa2dfc6095e1809b1bd524f",
+          "bytes": 970,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a24472fb0266cbfb808e3e96e5f8d425a105b9f48cde70dd31364226499cdc48"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_DutSSBUO.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_DutSSBUO.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "198ac3237871f5124e4904ae3f3f0d58f996a22d3ed087386294855b656f3c65",
+          "bytes": 9567,
+          "integrity": null,
+          "names_hosts": [
+            "otlp-http-production.shopifysvc.com"
+          ],
+          "shape": "043e68037af5c6cfb20f51a3b4bbf5ecc8be6f2c3035193953322c42d96da217"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.v4_C3N_0s0v.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.v4_C3N_0s0v.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "b9bd49e5ca3dafbb8c6be8f64d12d94a1178aa5ef72c31b1ffb09e155d00acbe",
+          "bytes": 1197,
+          "integrity": null,
+          "names_hosts": [
+            "github.com"
+          ],
+          "shape": "4b348d456c359cd58cb15e8fe1f9b9a6e779e11725897e1c369e74357558d6c9"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.validators_BbO3UEjF.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.validators_BbO3UEjF.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "c67112438a62c1077074df97537ab7718392a2beab295701af515a12dab2d5bb",
+          "bytes": 1042,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6916aa813432680075d195f81fb2f43eddd1290cf23e0d8d773144fdd9826c9a"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.window_CAbVMZox.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.window_CAbVMZox.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "03c808aa6ff1e8f96e92db8922bfa343e2da39ef4abb758d07aede14af95800a",
+          "bytes": 1264,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "845de584177a11ee971c0a45f4eb0f462aee963ce3b55834d541f750a169c703"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_D54MEqFx.en.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_D54MEqFx.en.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "47d745dcc21a730ca949dab25696866ebcf5d7c249285331710ad52871f7bb54",
+          "bytes": 2269,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "afdf450a6673873abb98a183f0767cb898912f45111752c264e3b6b27456a1e4",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_oPQC6hI3.en.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_oPQC6hI3.en.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "0f7526a8ee1d1337ce7b38e3e5b924be99c6a5f9b2ef0441f919056df8cd79ef",
+          "bytes": 11046,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "325e4d1f3a83a1770f467f2e05a4aab0e51808888cf2358b468fe1a98402fd7e"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "module",
+          "sha256": "6b3bc6ce762bce6291925240aec618e1dd482d04e5c2dcaa66c15b8bdb13c2f7",
+          "bytes": 751,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4438bf6c5accc34011f815d130a7438fbcbd0079bb06633ee146d48a973c0785"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
+          "src": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "9afd55527428b29940a8f1aa716d96788e44d5c242c53382b41ce85a3a0c9e18",
+          "bytes": 1406,
+          "integrity": "sha256-mv1VUnQosplAqPGqcW2WeI5E1cJCxTOCtBzoWjoMnhg=",
+          "names_hosts": [],
+          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43"
+        },
+        {
+          "key": "https://cdn.shopify.com/storefront/standard-actions.js",
+          "src": "https://cdn.shopify.com/storefront/standard-actions.js",
+          "host": "cdn.shopify.com",
+          "kind": "module",
+          "sha256": "f3477cc15f0e2a60c9965aa59deb5e3b389d5bbcce1df0d1459ff0fa52b453b9",
+          "bytes": 11389,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29"
+        },
+        {
+          "key": "https://connect.facebook.net/en_US/fbevents.js",
+          "src": "https://connect.facebook.net/en_US/fbevents.js",
+          "host": "connect.facebook.net",
+          "kind": "runtime",
+          "sha256": "802349c6c375897a99aa6bdf2b32497c819b5bf9bd63c593bf2c4e4eca54a024",
+          "bytes": 444534,
+          "integrity": null,
+          "names_hosts": [
+            "connect.facebook.net",
+            "developers.facebook.com",
+            "github.com",
+            "gw.conversionsapigateway.com",
+            "schema.org",
+            "wa.me",
+            "www.facebook.com",
+            "www.instagram.com"
+          ],
+          "shape": "34d47d1fd8d098eccab84fe51f19e4e0bd762494bb4a18df74754c844f930329",
+          "builds_address": true
+        },
+        {
+          "key": "https://connect.facebook.net/signals/config/*?domain=www.allbirds.com&r=stable",
+          "src": "https://connect.facebook.net/signals/config/1689016458013442?v=2.9.451&r=stable&domain=www.allbirds.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI",
+          "host": "connect.facebook.net",
+          "kind": "runtime",
+          "masked": {
+            "hme": "2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329",
+            "ex_mb": "________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI"
+          },
+          "sha256": "f2fcc2d965033ae4971fb971b1a7e31dfaeb6efcfd50e82075908b2dfda64c46",
+          "bytes": 566759,
+          "integrity": null,
+          "names_hosts": [
+            "bot.ims.ca",
+            "developers.facebook.com",
+            "developers.google.com",
+            "schema.org"
+          ],
+          "shape": "b018139cb9c074c06c8127998323f5788cdcf54aa0f116e7b85429211cc5cfda",
+          "builds_address": true
+        },
+        {
+          "key": "https://creatives.attn.tv/creatives-dynamic/multiPage/assets/index-Dq50vHsH.js",
+          "src": "https://creatives.attn.tv/creatives-dynamic/multiPage/assets/index-Dq50vHsH.js",
+          "host": "creatives.attn.tv",
+          "kind": "runtime",
+          "sha256": "8bf95969f0d08752f827608068bc11ce8f0bebc219757d93262f06ba01875f5c",
+          "bytes": 433191,
+          "integrity": null,
+          "names_hosts": [
+            "82cc9489abea.edge.sdk.awswaf.com",
+            "connect.facebook.net",
+            "creatives.attn.tv",
+            "fb.me",
+            "fonts.googleapis.com",
+            "github.com",
+            "www.datadoghq-browser-agent.com",
+            "www.facebook.com",
+            "www.googletagmanager.com",
+            "www.w3.org"
+          ],
+          "shape": "50cea40ca06231d0265d1ddd4e9f38c34249cb29a69cbb5df364b0e7d68c8968"
+        },
+        {
+          "key": "https://id-shop.govx.com/app/weareallbirds.myshopify.com/govx.js?shop=weareallbirds.myshopify.com",
+          "src": "https://id-shop.govx.com/app/weareallbirds.myshopify.com/govx.js?shop=weareallbirds.myshopify.com",
+          "host": "id-shop.govx.com",
+          "kind": "runtime",
+          "sha256": "4215ee25eceb7b542e674193db6523bb1717a4c994cbb76c080145198fe0e9a4",
+          "bytes": 19939,
+          "integrity": null,
+          "names_hosts": [
+            "auth.govx.com",
+            "i5.govx.net",
+            "id-shop.govx.com",
+            "www.govx.com"
+          ],
+          "shape": "6103019ff4f4477f155c5af70a727a4c4b73e37ae62012544a9e5104969d19ee"
+        },
+        {
+          "key": "https://khmms.allbirds.com/allbirds/load",
+          "src": "https://khmms.allbirds.com/allbirds/load",
+          "host": "khmms.allbirds.com",
+          "kind": "classic",
+          "sha256": "7da4a4a239877337152a320807905b65b6909180075e62c3a1ecc97824c9597f",
+          "bytes": 10421,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.attn.tv",
+            "events.attentivemobile.com"
+          ],
+          "shape": "d0bc1f302f26bb505c3f8c180684e17a9ab3ef06b172d306b2de5b83def9e667",
+          "builds_address": true
+        },
+        {
+          "key": "https://khmms.allbirds.com/eat/core",
+          "src": "https://khmms.allbirds.com/eat/core",
+          "host": "khmms.allbirds.com",
+          "kind": "runtime",
+          "sha256": "8904657e6aab1cef1f3aba8fa3ffdf24fbb10c32582e8bca5438da3b0b52f2f8",
+          "bytes": 164090,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.attn.tv",
+            "connect.facebook.net",
+            "creatives.attn.tv",
+            "events.attentivemobile.com",
+            "www.facebook.com",
+            "www.google-analytics.com"
+          ],
+          "shape": "6aaf45ed8955a35084e9ae7593c72dc253d0942b5d2a07b5838006db4e679b8e",
+          "builds_address": true
+        },
+        {
+          "key": "https://shop.app/checkouts/internal/preloads.js?locale=en-US&shop_id=11044168",
+          "src": "https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2737373264&shop_id=11044168",
+          "host": "shop.app",
+          "kind": "classic",
+          "masked": {
+            "default_configuration_id": "2737373264"
+          },
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/1627-cc1cc1d0.js",
+          "src": "https://shopify-extension.getredo.com/1627-cc1cc1d0.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "6a5ee495e4a6b0994e104184f98fc61bc1aef629e5e1fe79586e5fba35ed97db",
+          "bytes": 19117,
+          "integrity": null,
+          "names_hosts": [
+            "assets.getredo.com",
+            "www.w3.org"
+          ],
+          "shape": "1c63c03ebd44cd5f855d55caf3bd2e1b15a6ab9ec7e721fb9eb1f8d340f5ecf2"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/1902-0e450301.js",
+          "src": "https://shopify-extension.getredo.com/1902-0e450301.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "69681a9cdff3972b3f82a95ace08db39e876b47fca18a8d08cedfcacce274902",
+          "bytes": 92746,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "39ae3fc5b8c534e528a0a98ba5458f5be852c78d397e5104237bd665a8efd7d7"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/20-8a6b32dc.js",
+          "src": "https://shopify-extension.getredo.com/20-8a6b32dc.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "5ec85391a41cda42e7bee2f6cf79f89062a260b8fe1d3a2eec1ca66b796a668f",
+          "bytes": 21309,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "891f40a1d9bb88796d7dfeccd3637450c4a633d626729f473af9a4935b28fa9e"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/2225-ee2a2cf1.js",
+          "src": "https://shopify-extension.getredo.com/2225-ee2a2cf1.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "766bbb61cba186258d201b727b172076299b2fecfbb18891a8b1da2e8840e987",
+          "bytes": 16809,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "31d2e9529520d590a1605a6c2138dac012c357f30df0125e599cd13938e74689"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/2825-e3d98b3b.js",
+          "src": "https://shopify-extension.getredo.com/2825-e3d98b3b.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "e5b18e96dd0e75132b9401e2bdb47730c82d145688ad4bf19ec82ee187d9aab0",
+          "bytes": 49897,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "3690c22d12c7d9292e81e2d35d3986b85ff62a16246044ebdae522ae7341c79a"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/289-534875c9.js",
+          "src": "https://shopify-extension.getredo.com/289-534875c9.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "1e2d25e798c55a494adc1a57c303e273e3cf9d96c60f3b38dd99eb6d8a39db16",
+          "bytes": 20396,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4b73d407c7c2eddf7ba6e6643b6edcbcfe52e95fa1bb17a99c6dde2a3b8679a3",
+          "builds_address": true
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/2948-bee8885a.js",
+          "src": "https://shopify-extension.getredo.com/2948-bee8885a.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "0452349a4c73e3f7e2c7c7eb2fabaebbb8f8b1c09d1be5d439ba0cc3895578e2",
+          "bytes": 22443,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4fd391edb439f170025b1159233c5470b627f1164c0b56470ecd19f5be458c54"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/343-699a3fd6.js",
+          "src": "https://shopify-extension.getredo.com/343-699a3fd6.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "4463ac5cace66c81b9358e59ab323f91203edd5337c42afa2399897fad569aac",
+          "bytes": 140367,
+          "integrity": null,
+          "names_hosts": [
+            "assets.getredo.com",
+            "shopify-cdn.getredo.com",
+            "shopify-server.getredo.com",
+            "www.w3.org"
+          ],
+          "shape": "8ea1cafaa7c9bb165f890fcc2f341522d52e4c3b4bfcc1478724d766d8fc445b"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/4157-3d6c9095.js",
+          "src": "https://shopify-extension.getredo.com/4157-3d6c9095.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "b1570024c19dcbb62f945cfafe4c581a72d28bc97ddf979f2c0934abd5264b01",
+          "bytes": 52989,
+          "integrity": null,
+          "names_hosts": [
+            "mui.com"
+          ],
+          "shape": "e64829449a92e8b68e5bf4b26267b4daa9e482aa94cdb65409466769a1d039d3"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/4339-1ceb99b1.js",
+          "src": "https://shopify-extension.getredo.com/4339-1ceb99b1.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "d58c164b5cb66024805eded81cd71eede473103150d00276e5575ce25a820535",
+          "bytes": 10543,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8d4ee83988b91e2774ed163dbc63d525370bc184a3e78867e192770b31db5882"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/4479-494ff6ad.js",
+          "src": "https://shopify-extension.getredo.com/4479-494ff6ad.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "8f33fbd89204a0c629b6086ef3325793dfe03f03111f52e512aa74b3afd9bc4b",
+          "bytes": 73072,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "034784d395b2addbd661c8e3bb2ec5cbc575ecc601134ffc83f818853aef3499"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/5168-23142e20.js",
+          "src": "https://shopify-extension.getredo.com/5168-23142e20.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "21e377f3c06933cea8719e5550b8874784cc42017112db62be8de990766a07a8",
+          "bytes": 133659,
+          "integrity": null,
+          "names_hosts": [
+            "reactjs.org",
+            "www.w3.org"
+          ],
+          "shape": "0b01b05d47190309a7b70f72e75c154bf859162beaf5bc63342a816344272d47",
+          "builds_address": true
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/5273-424432c3.js",
+          "src": "https://shopify-extension.getredo.com/5273-424432c3.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "5010dd2f7f236e3df626cbfff690dfa40637e45af1b7acea9472da16ca50d3e9",
+          "bytes": 4664,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "44352b46d983fd7d03bfe6fce12688a7362fb8f9e304fc98f3f1ac4be1fcfddf"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/5558-0bbfee6d.js",
+          "src": "https://shopify-extension.getredo.com/5558-0bbfee6d.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "32d4273d24a8c77421334456347c9c25cdda2ed43dc2988ea1d5103665d23b42",
+          "bytes": 13997,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "9e7e3d5758491432393fcb435696e65c8e22bb3e7bd4f8e06faea29778242593"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/6745-0ec60286.js",
+          "src": "https://shopify-extension.getredo.com/6745-0ec60286.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "a96e6e992175e82b9e3f123c6b0e11b0cc0d9d0939df20e8f69e32e58274a74e",
+          "bytes": 10231,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "5049c6701188c510c8ac764ee5eec8d097045775b24c526890373a7987afcb79"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/7586-b6924545.js",
+          "src": "https://shopify-extension.getredo.com/7586-b6924545.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "6e43bc77f544c560bc0d2550734c2ef627e89e4b6e524d8832fdc7923a2255fd",
+          "bytes": 15136,
+          "integrity": null,
+          "names_hosts": [
+            "shopify-cdn.getredo.com"
+          ],
+          "shape": "fe7cd2565e8d727419e45630d2f1468fab7873d3126466e3278de7c56a362fa7"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/8107-167d95f8.js",
+          "src": "https://shopify-extension.getredo.com/8107-167d95f8.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "66529a82b1bb20ca9a5e4c8f47fe242ac85bf453ca84875ccbf77fe86f1c78d5",
+          "bytes": 24891,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e85b883392d8f3bd466ae2be66757a5ac1abc318075fa1cc1b9a4d5841bf1f95"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/8604-0b31b13f.js",
+          "src": "https://shopify-extension.getredo.com/8604-0b31b13f.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "6fef40d74a2ded6e1b459ebf6b2fd62931dbf7e46c52773cafff934fb9abe2bd",
+          "bytes": 85846,
+          "integrity": null,
+          "names_hosts": [
+            "json-schema.org"
+          ],
+          "shape": "f7da562d35356bd8a28545ee9c0b3a679e327aae63aea96db3c5a550af886e30",
+          "builds_address": true
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/8803-cfa3d3e6.js",
+          "src": "https://shopify-extension.getredo.com/8803-cfa3d3e6.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "6deeb9cf2c4f8b25287bcdbd0f25fcc15374a1d67b4a5e30ac9676d990f988f0",
+          "bytes": 160,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "839fab1045542ee54198f057ac0c4ed3daa7952dcd3813676fe933412fc0c651"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/8889-90126be1.js",
+          "src": "https://shopify-extension.getredo.com/8889-90126be1.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "f489ca09fe5a37e37e75a3b7d13ffe450bbd62e270000bd404c71b5cde174191",
+          "bytes": 12883,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3333903736e0e5a40feb17dcb59c6e3d0586803d33d886df8632c61a1f2eaf55"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/9600-0ae11500.js",
+          "src": "https://shopify-extension.getredo.com/9600-0ae11500.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "80121d17ff8649130ba1f7dd07566c0eed135912cf251927a242da73796088cd",
+          "bytes": 9778,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1a323b5d00dfc38243a81b2e4b952d341bf5d1e4ca947e0517707b4445af8c73"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/9952-f4e2a9bf.js",
+          "src": "https://shopify-extension.getredo.com/9952-f4e2a9bf.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "96637887f9d8f18b6f3d5dc70804b4b99ab388a6f5f830596b976df106b9ce21",
+          "bytes": 42940,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0bf669da787fd5783df17df49cd196167f15267317e859bcbd76a655e5bb5995"
+        },
+        {
+          "key": "https://shopify-extension.getredo.com/v/2.382113/main.js",
+          "src": "https://shopify-extension.getredo.com/v/2.382113/main.js",
+          "host": "shopify-extension.getredo.com",
+          "kind": "runtime",
+          "sha256": "8a45610029f83a1a1120ab77325b1487a30b3f9e77bcfbab01855149eb581b5e",
+          "bytes": 438104,
+          "integrity": null,
+          "names_hosts": [
+            "bigcommerce-checkout-extension.getredo.com",
+            "bigcommerce-server.getredo.com",
+            "chat-widget.getredo.com",
+            "locize.com",
+            "shopify-cdn.getredo.com",
+            "shopify-extension.getredo.com",
+            "shopify-server.getredo.com",
+            "www.i18next.com"
+          ],
+          "shape": "91ca81dc05bd7bed1bd21cbb054a37bd3cbbc38324e8d7315d967ab634376b90",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/3x-promo-tiles.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/3x-promo-tiles.js",
+          "host": "www.allbirds.com",
+          "kind": "mobile",
+          "sha256": "43674bcab950eccdee7edcf220c3734007063f3bc2021a7a0ef8fbf5822b4767",
+          "bytes": 1410,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b1d8ffb7860b3f1fcc910a28a1f306e1233c77e957bb6c13fbbe59b3314e3d69"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/ScrollTrigger.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/ScrollTrigger.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "56d20bdb8936eaeb6f61c50f34cfad2330e1eb0df470f4c4a54d88501400a586",
+          "bytes": 176768,
+          "integrity": null,
+          "names_hosts": [
+            "d20xtzwzcl0ceb.cloudfront.net",
+            "d3uc069fcn7uxw.cloudfront.net",
+            "docs.datadoghq.com",
+            "gsap.com",
+            "www.datad0g-browser-agent.com",
+            "www.datadoghq-browser-agent.com",
+            "www.w3.org"
+          ],
+          "shape": "b6d14c5dd5fe648b2b75622b0c7b690ec76515aaaa05b6b8c7befeb220cf8aa5"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/_commonjsHelpers.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/_commonjsHelpers.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "df711f06c8ecd70bc0a4c0a00936e7be2473fef133ba86c470caaed4bd438455",
+          "bytes": 755,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "85e750f5842aa58609fa1578f075c02384545730cf85b437c4f46dddbbb39654"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/ab-carousel-wheel.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/ab-carousel-wheel.js?v=150288950629158605871792547992",
+          "host": "www.allbirds.com",
+          "kind": "classic",
+          "sha256": "c4130e83742b67c0a473571419cb0f481403c16b0b4a5e32bc2086e75a5969f6",
+          "bytes": 1468,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "f8315373e7324a9540e4166251c862dc4519b79e1cfbc6e95417332bb65e6b07"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/ab-quick-add.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/ab-quick-add.js?v=166828410069460832911792547895",
+          "host": "www.allbirds.com",
+          "kind": "mobile",
+          "sha256": "5405596e9e5e76e4297880c2599b33eebc52829ef952a86599a82d2af24ed130",
+          "bytes": 13793,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "27b0399485fad41ab2a6e6e1cccb0c42c5ed224ea0cdba6927c1fd70f3d7a34c"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/analytics-data.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/analytics-data.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "8f6ea9c6a9d6d462a1491531a798e6b3767df9aaf598a45612b88c74994f077f",
+          "bytes": 18651,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e8ba68fa3ed896b80393b602d3e843a22e2d0ce6792706b06bd99428d232b461"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/animations.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/animations.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "dc69b0175b594b4a5de904ea947114b1696a13427b224a0c999c4153c574ba36",
+          "bytes": 2003,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "bee7a5cf1ac70515cbcde86be7614d0e8b65d93493f06f3b2f7e126370e85ed7"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/autoplay.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/autoplay.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "2cc84e4a9d6e6e2aa14d934c14837ee740035f57afc8df4e8db8045c6102c581",
+          "bytes": 4011,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "511b72414aa33e80602edff907abfb09a45a7fea51d0983651b3eaf4ee637c09"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/base-section.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/base-section.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "fa35514af0ca99cf5fa2fce351cfd7f0035d96b2e29742b6979d207b39a4119b",
+          "bytes": 7087,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c955f8786f71338f32d5c2142cfe3957c74b4886744784fd907c9102a2ed93c0"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/cart-drawer-section.perf1.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/cart-drawer-section.perf1.js",
+          "host": "www.allbirds.com",
+          "kind": "module",
+          "sha256": "71496657fe2f7c03701e0a0933faac1cce10e6bfbc65245dc878746013ead9be",
+          "bytes": 44666,
+          "integrity": null,
+          "names_hosts": [
+            "images.ctfassets.net"
+          ],
+          "shape": "b2666f906a7359bed25b878bf3583f4a6738f718080b928213d363ab28e02c36"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/category-row.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/category-row.js",
+          "host": "www.allbirds.com",
+          "kind": "mobile",
+          "sha256": "fc6541bc1b242ba24c84951c4754bcb5129b10023c96483543c9210cf7ad6436",
+          "bytes": 3863,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "ab812b13c884706eddbc24f1b1762a711ee899a675fd9793ff7169facfe4d4b7"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/classes-to-selector.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/classes-to-selector.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "6c1fb67e5878978eefa8afddf47107ba425fb96d7256a5992f8c4684c0fc0d32",
+          "bytes": 124,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "ee72098dd1566f95785c031604ef81c57b9af169803729e27519876b7b8e3440"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/cookies.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/cookies.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "03e7a879fc382f5e873608f0752b3f2c7808f1c5c4a1abb4523d74c9cae0fe76",
+          "bytes": 1521,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "654ba5dc50d320a2968d4b8d407abd265ccb53469d9c52a59fab522397c88659"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/create-element-if-not-defined.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/create-element-if-not-defined.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "af9e20b484f0f8f8f54ecbed7bde1db6c274286c26ea1eec568946931ed1cfdc",
+          "bytes": 262,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "af9e20b484f0f8f8f54ecbed7bde1db6c274286c26ea1eec568946931ed1cfdc"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/currency.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/currency.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "a3cb699f2d1286dc01e38b8faa7c7b45bf5b0ab2166eab635f24e5200e73dbbc",
+          "bytes": 1463,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3518c4d93fcd01dbaa931a254ad511bfa66828016d2ce2b218778cb4212fb861"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/effect-fade.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/effect-fade.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "b93500d58561fa5bb8cf6aa23cce220ddc095cb1339a51893d5046cd7b78ff0e",
+          "bytes": 925,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e7ede2d7defa39e6469a9704d007d50f4db95076f5daa490e2419f4b5c1b65de"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/effect-virtual-transition-end.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/effect-virtual-transition-end.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "c484570867606d2f44b716afab744cd370115981bb103e20ef14229d62245594",
+          "bytes": 1460,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6481722c65e10eb95ac25ff715780445da2dc9b45f6876cbe21cb098703c9479"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/footer.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/footer.js",
+          "host": "www.allbirds.com",
+          "kind": "module",
+          "sha256": "0f7157ef9016ef6e3e6d15c50cdbb98b8ee86feea9a3088c30db3e2b9240f2d8",
+          "bytes": 2435,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8ab8e8a48a7a372b28754037d462100d87b34fd50c396e1647fee1de2e8d2475"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/full-bleed-hero.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/full-bleed-hero.js",
+          "host": "www.allbirds.com",
+          "kind": "mobile",
+          "sha256": "7bafe8e61d7e9144095347850d0e8d1f7c71d5b0b2ae9735d771d96d6acb4594",
+          "bytes": 2509,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "5c65f85d5e8ac47a8b0bfd0406f28b673be02ea7deed6ea3c233bfa39325df95"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/geofencing.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/geofencing.js",
+          "host": "www.allbirds.com",
+          "kind": "module",
+          "sha256": "307ca3f2cb1bb64a7d3b800103604d0f05144a799981c4a826239c3ffc7d57e7",
+          "bytes": 2614,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6a223876887a03190f644915fa026ed59e57d50e4b2f4da69fe84431c19d0c5b"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/geofencing2.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/geofencing2.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "19f87c45fc89362b1252736cb3582ceb2657c155c9f6b94776895080f2b3aacd",
+          "bytes": 3728,
+          "integrity": null,
+          "names_hosts": [
+            "allbirds.com.my",
+            "allbirds.com.ph",
+            "allbirds.com.sg",
+            "www.allbirds.ae",
+            "www.allbirds.at",
+            "www.allbirds.ca",
+            "www.allbirds.ch",
+            "www.allbirds.cn",
+            "www.allbirds.co.kr",
+            "www.allbirds.co.nz",
+            "www.allbirds.co.uk",
+            "www.allbirds.com",
+            "www.allbirds.com.au",
+            "www.allbirds.com.kw",
+            "www.allbirds.com.pl",
+            "www.allbirds.cz",
+            "www.allbirds.de",
+            "www.allbirds.dk",
+            "www.allbirds.ee",
+            "www.allbirds.eu",
+            "www.allbirds.fr",
+            "www.allbirds.is",
+            "www.allbirds.it",
+            "www.allbirds.jp",
+            "www.allbirds.li",
+            "www.allbirds.lt",
+            "www.allbirds.lv",
+            "www.allbirds.mt",
+            "www.allbirds.no",
+            "www.allbirds.sa",
+            "www.allbirds.sm",
+            "www.allbirdsbenelux.nl",
+            "www.allbirdsfinland.fi",
+            "www.allbirdssweden.se"
+          ],
+          "shape": "16653be51c27ccda6d7189f354243b793055e3a69ba9ea73a351a05fb8bb5fe5"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/global-banner.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/global-banner.js",
+          "host": "www.allbirds.com",
+          "kind": "module",
+          "sha256": "c71ed3002e87a6aa358f51643a3948ee690435a7a7ea0aea024bf27d929a1e2e",
+          "bytes": 2640,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "eee43fb87f7e5b66ae8bb5343aac3c2e73886ed3240e77f7fc891fd9f8c68e27"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/header.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/header.js",
+          "host": "www.allbirds.com",
+          "kind": "module",
+          "sha256": "1c0d181dad069cd039a0a691cbb4e52e58bea72e59be1153ef38873665af89a6",
+          "bytes": 26036,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0c1fb1eec1f4ecbbb158476d2a67e8ac23df31b2078e41fb43366cb844ce165a"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/icon-svg.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/icon-svg.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "964b69bb8944a52b3b4c9ecb6cbf68d129e5952cf99a0247c7aa8663a1c00991",
+          "bytes": 7824,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "85f03bb43cd16425221334896f4e438e7349bb71d295dcb323df0625059f404d"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/item-cart-properties.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/item-cart-properties.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "7c8f2c10d15401de6d29fa2bea23f6d796bab172e3bcd973ce70c6e7058765ff",
+          "bytes": 234,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "7c8f2c10d15401de6d29fa2bea23f6d796bab172e3bcd973ce70c6e7058765ff"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/iterable.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/iterable.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "d6386c2f480e94db7cbd129ffd4a35c1e8f78bb97a62f3a37bda5fb3beec6fb1",
+          "bytes": 2111,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3be9490feb046bd827729b7f2f0c76e4e07b4fca7b5cb04a2b733cc4b67a249b"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/keyboard.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/keyboard.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "2e79a40d19e791ced7da430b0d9a33c1dd6e731b0964ba6a09436b4ffdc3ac70",
+          "bytes": 1995,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e96e98e46d353322ca9a660e6d7c7180b571edf9fb1f22cdbe9cd3a8cb9610f7"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/navigation.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/navigation.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "72029c027f17a5a3134d23c902982def591b7c27614f8de4826962a31a685de8",
+          "bytes": 4121,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "c573ec264a23c776231c813c6b83390b6c6473b8f6e4c6c1ab2fa635deddbb41"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/pagination.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/pagination.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "5a94a7eb3de6e411a56c93737294256ce4541179d036a292e0d70badeed0924d",
+          "bytes": 8838,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "5dd0d37c86d0c78ad231c1409f5b079ac131675e7496bad7709abd515a17faaf"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/post-atc-modal-section.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/post-atc-modal-section.js",
+          "host": "www.allbirds.com",
+          "kind": "module",
+          "sha256": "40a1906496435978808120e070da158f8f7381a25e14ed11a2279291daf85d0b",
+          "bytes": 3388,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6ae24ed951f60e497f19632f0d1aa344eb7503ad7d9dd6617f1cb81213aa1f22"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/returns-insurance.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/returns-insurance.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "4d037a7b9e39cde39f5580cc429d063a47d579b20804284a8854eaf90853594e",
+          "bytes": 1705,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "12fd8d07e2285a5b0173e234980dedaf7d15514170dad7b16c2582da75f59d95"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/scrollbar.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/scrollbar.js",
+          "host": "www.allbirds.com",
+          "kind": "mobile",
+          "sha256": "6b275e893b24388e29371d9f5c47092e278a05812dd71d01c9235df5cade090d",
+          "bytes": 5782,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "92172d3eb6adcd2b75870e0f2a61f70ba78deda799821bb857fcb0036da5b7d2"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/standard-product-carousel.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/standard-product-carousel.js",
+          "host": "www.allbirds.com",
+          "kind": "mobile",
+          "sha256": "789bb2a15a8917b7b04ec4a13e9d7549b05683daecd600a7d4a505952dcafc9f",
+          "bytes": 3909,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "670dee1432419bbe659aa27956312b3fadd299f61ff689d584b52f9ad88be345"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/swiper-core.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/swiper-core.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "900c08ed08ac4e69385d3fb46651853d59132b4ce1f92ce6c0f050cf9ef98a83",
+          "bytes": 69879,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "68e108c55e2b905023fd32ec9e28f2845c3a9787e66fc28695f76ffc82c73ed5",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/swiper.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/swiper.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "21997f3470e250be53a310098c9bb38e9763c4feb61e171631516c185bdefbc4",
+          "bytes": 1351,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "cbc7a9a9f6a92daf320520a2aa0ca6b94d7d8e6a794f6546ea9bdc78684d47c4"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/theme2.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/theme2.js",
+          "host": "www.allbirds.com",
+          "kind": "module",
+          "sha256": "f84a0368d82fa31e5ddd3874749867a69f95a591ccba31987e409a1d3735ea49",
+          "bytes": 115834,
+          "integrity": null,
+          "names_hosts": [
+            "api-sr.amplitude.com",
+            "api-sr.eu.amplitude.com",
+            "api-sr.stag2.amplitude.com",
+            "api.eu.amplitude.com",
+            "api2.amplitude.com",
+            "app.amplitude.com",
+            "app.eu.amplitude.com",
+            "apps.stag2.amplitude.com",
+            "cdn.amplitude.com",
+            "sr-client-cfg.amplitude.com",
+            "sr-client-cfg.eu.amplitude.com"
+          ],
+          "shape": "711c4977a974f3725428b71543a70bae68778f1d08f6177c7d184ee0539bc7b3",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-amplitude-experiment.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-amplitude-experiment.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "3efee533d0f3d5e0b59bfc11dee66e24e187d235ed7ed8881c63c965a2088714",
+          "bytes": 84161,
+          "integrity": null,
+          "names_hosts": [
+            "api.lab.amplitude.com",
+            "api.lab.eu.amplitude.com",
+            "flag.lab.amplitude.com",
+            "flag.lab.eu.amplitude.com"
+          ],
+          "shape": "d33d329c67eed7b30a65016e871e41306c9bf885cc117d49b368539d53f28697",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-focus-management.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-focus-management.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "94fccfc73c107c4f57210711589d4160c006bc193c9f14b458784588eca35839",
+          "bytes": 5119,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3b3c5ace5d284f8b36f35a89789f13133cf1cb1392eed88c270d7c3141729e6b"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-master-product-card.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-master-product-card.js",
+          "host": "www.allbirds.com",
+          "kind": "mobile",
+          "sha256": "491b9f7277d9ee9d48d74131f6b172b75350d0b2a1d614c723aea8408adb4a9d",
+          "bytes": 11486,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "ed13cde0f50e8ead5ac152e6e4cf3f4e40c3690a1854f0a96120a54a90e3473f"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-modal.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-modal.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "33f9ce5afb31d4361811bb2f6735c38ee6b3589454ae87c4df36ca02a32e99e6",
+          "bytes": 627,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "01cc7ffacee7fa51512d59402edb2b43a16469e52f7a4793b99dc111b6f3b4a3"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-post-atc-modal.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-post-atc-modal.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "070ae51429e5019a44b6b9f5ce33e8c845fb9bffb63499e4ea5670eacc3726d1",
+          "bytes": 3763,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "db2b2b4c2e1c0da48e935b061e742ee011c5f6d3148415480ea1d02e70f477ec"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-product-section-visibility.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-product-section-visibility.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "505722b950e179bdc01b837de5efa3cb1028fb4c356bdafd9c5cb965fae4c253",
+          "bytes": 2088,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2fdadd4a8e61facbc4b137e80bbbb521e98d687f0472704563f839162387faad"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-recently-viewed.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-recently-viewed.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "1ebefd1a17c12de802b12671e9d8228c5208780d85f5295f1dd51a99b204132a",
+          "bytes": 394,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "123f848b6fbb83d073c9c3c75de5069a8b23b3c692ccd28abd0573c39af7c264"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-safe-navigation.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-safe-navigation.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "51ce545156ed612170df4e566d24be7cb5e6c360bbcc6ff84df0032f6b5ec792",
+          "bytes": 772,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "cd919ef3be77936d9c970d4e69e5f8246353f3db2db5bb3f1f7695e1f49d596b"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-scroll-jack-section.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-scroll-jack-section.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "bf5faeef2f7f964c3efb414aa72f0d79d351281ea1a4b4fd63d58c19fcfc1fb5",
+          "bytes": 154,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8b803fee9216ec5d69645eacb14582841c9746c132bdaccc314ea98a239ff634"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-scroll-lock.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-scroll-lock.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "0ca3042594edf0413f32c3b519a8dda0e8d5d37a3d9edaeddcae8ae050babc4b",
+          "bytes": 2450,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "40e87f5cc64e48a529a7d98d8ad4184a367422cfd6fed0002fde795dcd05c8b8"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-sticky-scroll-behavior.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-sticky-scroll-behavior.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "1311a422d3bb041b0a6307356a93a43e9ee9d9a54f770659aca040e8fa797549",
+          "bytes": 1340,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "ff26de0c636a5cd53338fd70c798e9a184e7731839c158363db24d9ce2e91bf5"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-video.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-video.js",
+          "host": "www.allbirds.com",
+          "kind": "mobile",
+          "sha256": "ecc4ee1b1acae32d1f49976a9db1aca3e30e5a0eb6b80422280160b484806099",
+          "bytes": 1495,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e598a030ceffae671c247ffc9b818efac033f0a22c7f342cdfe76a3325425326"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-viewport-size.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-viewport-size.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "1a990e27e6d9d759782fa6fdcfb754573425299ead9cc603e283de39ef777bd3",
+          "bytes": 1438,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "5400412f5bdcbd11001113d433239f5ec91ca2c68520550d091e38749b824c88"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/validator.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/validator.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "e0a9003816892120a841d6e8df198b7b3d6ec8ea62d038fc03ba015dc542a44a",
+          "bytes": 918,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4c3bafc41857806de1be52a57ac7bc066bc3c41dc99a23890f4d046cac93b7dd"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/vue.esm-bundler.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/vue.esm-bundler.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "9cc228910bbf878636acd219146ce164dc134919f8fa41fe662f5a1d93a93fb2",
+          "bytes": 174095,
+          "integrity": null,
+          "names_hosts": [
+            "vuejs.org",
+            "www.w3.org"
+          ],
+          "shape": "e6cf4f78d6fd044798a880ebadf6c75fd69ab18d207484daf7d1540f2d205236",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/wunderkind-api.js",
+          "src": "https://www.allbirds.com/cdn/shop/t/4159/assets/wunderkind-api.js",
+          "host": "www.allbirds.com",
+          "kind": "preload",
+          "sha256": "d37290aa67794f78b59b1b6f87a773d2026019195e7ff5d8df3623c21c4dd54b",
+          "bytes": 63012,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "54f2a2b22b0a712aaf518404503902b3530e4428b4f7ab0b00850ed8b672cdc4"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shopifycloud/consent-tracking-api/v0.1/consent-tracking-api.js",
+          "src": "https://www.allbirds.com/cdn/shopifycloud/consent-tracking-api/v0.1/consent-tracking-api.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "630a0a41c00a7b0aec57dcf194ea284a00cfbf960617819abdf82dbbcbf8aad3",
+          "bytes": 23438,
+          "integrity": null,
+          "names_hosts": [
+            "error-analytics-production.shopifysvc.com",
+            "monorail-edge.shopifysvc.com",
+            "shopify.dev"
+          ],
+          "shape": "d8b82f009bb2660c6589913bc79896dc38873ad932a1012c8dce4200bbafa484",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
+          "src": "https://www.allbirds.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
+          "host": "www.allbirds.com",
+          "kind": "classic",
+          "sha256": "2ae2623fc7f63403fd5ba6a7654e99857716419b19d01abeb8ac653bc0d4626b",
+          "bytes": 113292,
+          "integrity": null,
+          "names_hosts": [
+            "frontend-event-collector-staging.shopifysvc.com",
+            "frontend-event-collector.shopifysvc.com",
+            "monorail-edge-ca.shopifycloud.com",
+            "monorail-edge-staging.shopifycloud.com",
+            "monorail-edge.shopifysvc.com",
+            "otlp-http-production.shopifysvc.com"
+          ],
+          "shape": "f1da8258f19845311ddc4cff91ee5c71924f2d98c620fb686ec19d2fae1b9410",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js",
+          "src": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "1c44f5190e295b413b2203ed42b2c6fbf7647338558816d42b3f2c8f1b711789",
+          "bytes": 13896,
+          "integrity": null,
+          "names_hosts": [
+            "shopify.com"
+          ],
+          "shape": "d5dba5b422e63076c0cc71aa02e2539bc006db15283c9d2482e2fa70b141881c",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js",
+          "src": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js?v=20250812",
+          "host": "www.allbirds.com",
+          "kind": "classic",
+          "sha256": "5a9a02d73211f2a00e28389890e60bc9febd8e71a95058446f69ddcc318c15ef",
+          "bytes": 44312,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter_origin_attribution-2b56bd7e.js",
+          "src": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter_origin_attribution-2b56bd7e.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "1b73c83d5adb4fa70297360c05a41cc76daaea778f45411d619dbf2e47d31748",
+          "bytes": 6607,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b6e26d4c898c9c81e981691060718ba6a05bd884445be51da1fb43a699628196"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+          "src": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+          "host": "www.allbirds.com",
+          "kind": "classic",
+          "sha256": "1581f38daff95d29b3923cfacc78fbb38ac0089185b95a1865dba68283b611cb",
+          "bytes": 14007,
+          "integrity": "sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=",
+          "names_hosts": [],
+          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe"
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
+          "src": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
+          "host": "www.allbirds.com",
+          "kind": "classic",
+          "sha256": "ab4e91daaab3708f395368c86324eb333851683d399018fae97dd0935158b85d",
+          "bytes": 42715,
+          "integrity": "sha256-q06R2qqzcI85U2jIYyTrMzhRaD05kBj66X3Qk1FYuF0=",
+          "names_hosts": [],
+          "shape": "5126154c39f097acbd1e9ee8af56debe85b7f14b3e9758d399694267effdba8f",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/wpm/b1213a1c2wc659c192pbb476f8cmde3b20dcm.js",
+          "src": "https://www.allbirds.com/cdn/wpm/b1213a1c2wc659c192pbb476f8cmde3b20dcm.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "d7b291712c80be25f9dcbe9d7078bc70e87d5ee6242d966636f3b5b81bb3ab04",
+          "bytes": 310292,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.shopify.com",
+            "error-analytics-production.shopifysvc.com",
+            "github.com",
+            "monorail-edge-staging.shopifysvc.com",
+            "monorail-edge.shopifysvc.com",
+            "otlp-http-production.shopifysvc.com",
+            "shopify.com",
+            "shopify.dev"
+          ],
+          "shape": "260340bcd30b604a775e8d2b897ac5833f7a1dbda6fc41654f5ba7a26cc5a4b9",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.allbirds.com/cdn/wpm/s1213a1c2wc659c192pbb476f8cmde3b20dcm.js",
+          "src": "https://www.allbirds.com/cdn/wpm/s1213a1c2wc659c192pbb476f8cmde3b20dcm.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "6f9219a6cdc1752f28ef0a1ecb4c9a845b222c1266c9ba030e8840b23142e7fb",
+          "bytes": 77253,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.shopify.com",
+            "error-analytics-production.shopifysvc.com",
+            "github.com"
+          ],
+          "shape": "c92ca961fb7fc680e581b976fb44755729f5105f1947ede90c9f56f10452e15f",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.allbirds.com/checkouts/internal/preloads.js?locale=en-US",
+          "src": "https://www.allbirds.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2737373264",
+          "host": "www.allbirds.com",
+          "kind": "classic",
+          "masked": {
+            "default_configuration_id": "2737373264"
+          },
+          "sha256": "87377c3c292c96a9dece612045cbe4f430ecd09ce033762df037fa49cc9b973a",
+          "bytes": 16838,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.shopify.com",
+            "extensions.shopifycdn.com"
+          ],
+          "shape": "31d7f6725bfd977bfde6a8578422304bb9d7da2212d0bd494485730628f183e4"
+        },
+        {
+          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/app/web-pixel-1126039632@7c462d7c43e27d81552f0952a7483978~2/pixel.modern.js",
+          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/app/web-pixel-1126039632@7c462d7c43e27d81552f0952a7483978~2/pixel.modern.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "008071dc57be5bd98b67732aed3dfce75906abff32e08dcf5081ee9b945f0200",
+          "bytes": 13139,
+          "integrity": null,
+          "names_hosts": [
+            "connect.facebook.net"
+          ],
+          "shape": "5ba32c762190f07cfb07a7437598bdc6551601d75adee1d83de0bf6af852fecf"
+        },
+        {
+          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1006829648@91bddec8ebff813a840c53b77216cb26/sandbox/worker.modern.js",
+          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1006829648@91bddec8ebff813a840c53b77216cb26/sandbox/worker.modern.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "68d7a192b9fb87244fc96331909864cd37c05203fafa961f679fca744371bd1d",
+          "bytes": 298,
+          "integrity": null,
+          "names_hosts": [
+            "www.allbirds.com"
+          ],
+          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
+        },
+        {
+          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1039007824@563e0053ed5256caadf8f5b3d1a9fcec/sandbox/worker.modern.js",
+          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1039007824@563e0053ed5256caadf8f5b3d1a9fcec/sandbox/worker.modern.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "3e0fa9eef79841c5efbe3e512edd1a3f25755234b474d7bee889e38ef4209ae2",
+          "bytes": 298,
+          "integrity": null,
+          "names_hosts": [
+            "www.allbirds.com"
+          ],
+          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
+        },
+        {
+          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1056473168@2066bff610c5c92c0538059190a8d779/sandbox/worker.modern.js",
+          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1056473168@2066bff610c5c92c0538059190a8d779/sandbox/worker.modern.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "15c9a7a3beb464aadb4ea013829df15fb13a2bea9bd9c61ca5d94e531994dea3",
+          "bytes": 298,
+          "integrity": null,
+          "names_hosts": [
+            "www.allbirds.com"
+          ],
+          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
+        },
+        {
+          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1061847120@56b3af4aeb2b284e80da0e7e739e9669/sandbox/worker.modern.js",
+          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1061847120@56b3af4aeb2b284e80da0e7e739e9669/sandbox/worker.modern.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "dbfcba711ac1e9abf16233c644bbcc68f60a31381d4ae88be84de496a3ca14c7",
+          "bytes": 298,
+          "integrity": null,
+          "names_hosts": [
+            "www.allbirds.com"
+          ],
+          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
+        },
+        {
+          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-855048272@1acdf0d97f9185a2c575e8798960f614/sandbox/worker.modern.js",
+          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-855048272@1acdf0d97f9185a2c575e8798960f614/sandbox/worker.modern.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "634f919976d71f99b50501e3da2942ae67fe9d067000a309ee844081af0b7159",
+          "bytes": 296,
+          "integrity": null,
+          "names_hosts": [
+            "www.allbirds.com"
+          ],
+          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
+        },
+        {
+          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-982777936@7a4b146e507fcdfa9610d134a4f51725/sandbox/worker.modern.js",
+          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-982777936@7a4b146e507fcdfa9610d134a4f51725/sandbox/worker.modern.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "ec64cc664505523703daacb841b92ea9b42dcd6bf5c65e171ae6e7e0c9053bf2",
+          "bytes": 296,
+          "integrity": null,
+          "names_hosts": [
+            "www.allbirds.com"
+          ],
+          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
+        },
+        {
+          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-shopify-app-pixel@0541/sandbox/worker.modern.js",
+          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-shopify-app-pixel@0541/sandbox/worker.modern.js",
+          "host": "www.allbirds.com",
+          "kind": "runtime",
+          "sha256": "ff7e154c397611bca3948c47d9426537053385841dc5ffad485d31c0efc3bf4a",
+          "bytes": 284,
+          "integrity": null,
+          "names_hosts": [
+            "www.allbirds.com"
+          ],
+          "shape": "d595b12d54ef9bece8398cb3d574c9e59a561656fcd0d403ee762488001514b6"
+        },
+        {
+          "key": "https://www.datadoghq-browser-agent.com/datadog-logs.js",
+          "src": "https://www.datadoghq-browser-agent.com/datadog-logs.js",
+          "host": "www.datadoghq-browser-agent.com",
+          "kind": "runtime",
+          "sha256": "912bc848d461e328a48863196601323b69ed445926c856f23a426efe674e67eb",
+          "bytes": 33510,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3cc9664ed735fac6b87e06c96e5537f91f1e0b2f8bf47abd0965b709abcb29cb",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.googletagmanager.com/gtag/js?cx=c&gtm=4e6cg1&id=AW-736740096",
+          "src": "https://www.googletagmanager.com/gtag/js?id=AW-736740096&cx=c&gtm=4e6cg1",
+          "host": "www.googletagmanager.com",
+          "kind": "runtime",
+          "sha256": "4ecfc89019034087bb822340b0748f186fa31229865df4dee8e6c4383b5aff3d",
+          "bytes": 501755,
+          "integrity": null,
+          "names_hosts": [
+            "ad.doubleclick.net",
+            "ade.googlesyndication.com",
+            "adservice.google.com",
+            "cct.google",
+            "m.youtube.com",
+            "pagead2.googlesyndication.com",
+            "www.facebook.com",
+            "www.google.com",
+            "www.googleadservices.com",
+            "www.googletagmanager.com",
+            "www.youtube.com"
+          ],
+          "shape": "d574981638b1f957cf297e5140b6bc5784242c175a3c9b2f451ec537c38e4cd8",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.googletagmanager.com/gtag/js?cx=c&gtm=4e6cg1&id=AW-786649265",
+          "src": "https://www.googletagmanager.com/gtag/js?id=AW-786649265&cx=c&gtm=4e6cg1",
+          "host": "www.googletagmanager.com",
+          "kind": "runtime",
+          "sha256": "06ccb03b15a35d67de8a0e94a1d99cf1bbe7882c6dd10c57062d190acf4f43ed",
+          "bytes": 501755,
+          "integrity": null,
+          "names_hosts": [
+            "ad.doubleclick.net",
+            "ade.googlesyndication.com",
+            "adservice.google.com",
+            "cct.google",
+            "m.youtube.com",
+            "pagead2.googlesyndication.com",
+            "www.facebook.com",
+            "www.google.com",
+            "www.googleadservices.com",
+            "www.googletagmanager.com",
+            "www.youtube.com"
+          ],
+          "shape": "d574981638b1f957cf297e5140b6bc5784242c175a3c9b2f451ec537c38e4cd8",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.googletagmanager.com/gtm.js?id=GTM-TH8KRSBJ",
+          "src": "https://www.googletagmanager.com/gtm.js?id=GTM-TH8KRSBJ",
+          "host": "www.googletagmanager.com",
+          "kind": "runtime",
+          "sha256": "e650a0f72bdfbbbf2803e0d39f7562fada070ff070f9755e7e464529468e9539",
+          "bytes": 667298,
+          "integrity": null,
+          "names_hosts": [
+            "ad.doubleclick.net",
+            "ade.googlesyndication.com",
+            "adservice.google.com",
+            "allbirds.com",
+            "amplify.outbrain.com",
+            "analytics.tiktok.com",
+            "api.ipify.org",
+            "bat.bing.com",
+            "c0.adalyser.com",
+            "c5.adalyser.com",
+            "cct.google",
+            "cdn-widgetsrepository.yotpo.com",
+            "connect.facebook.net",
+            "dynamic.criteo.com",
+            "github.com",
+            "m.youtube.com",
+            "pagead2.googlesyndication.com",
+            "pixel.mathtag.com",
+            "pixel.pointmediatracker.com",
+            "tags.creativecdn.com",
+            "www.facebook.com",
+            "www.google.com",
+            "www.googleadservices.com",
+            "www.googletagmanager.com",
+            "www.youtube.com"
+          ],
+          "shape": "86709da76cc17676c71848b58e7bd3ea419b846db548a9b52255417dcbbe779b",
+          "builds_address": true
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "02dbe29b86a536a2134e61e4b5279310c4a91037bdcdad69bb7f019ee6290893",
+          "shape": "26307d56b77716459238b6cc406382d67ce2bd78a9e715b2a296065df39fedd5",
+          "bytes": 2178,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0780004ea10037e7ab51e178e060ca5e7d7afe9ec985cf7a03452a89aba52ca0",
+          "shape": "2586cb5bd85b2e5b26a4c6526d8b5429b004ccb56f5eb4668c5d290ab0524145",
+          "bytes": 313,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0cf7bdfe33ffc2323790a920da3b0589965d83d1bfa89e31cb9712a9570dce2a",
+          "shape": "5f1df4925267861a9648f4e1411ef96dfdebf6e028ba479f74eab3769d1a34f0",
+          "bytes": 366,
+          "kind": "classic"
+        },
+        {
+          "sha256": "104264e0887dc96d33b9d2d3dae3842a269d5b1dc678305b8a5c9c88f2b1ca0a",
+          "shape": "104264e0887dc96d33b9d2d3dae3842a269d5b1dc678305b8a5c9c88f2b1ca0a",
+          "bytes": 59,
+          "kind": "module"
+        },
+        {
+          "sha256": "15052a94a912ce722866c44ff093237c10192080f51cdeddaa291bffefdc54c2",
+          "shape": "9aedb476f7bc514a5c8432cce0846976183fa86ea5f514a44e70ef542e2b5121",
+          "bytes": 48,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1802689e28bf6a6664a23020093fbaf240fb62c87b4469d982c60417be27b002",
+          "shape": "1802689e28bf6a6664a23020093fbaf240fb62c87b4469d982c60417be27b002",
+          "bytes": 669,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1a5f985c5f44a9e0d966d3c0e54a74ad8d7a3021995e68a53f28a32a2dd0225c",
+          "shape": "607269114048ea8c91201a5ddb5b310e8f35a3c0f3116f3d387dc6668513f23e",
+          "bytes": 15675,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
+          "sha256": "1ab4a47d9ea2884ee463035434bc3eb7426f46e05b4d09e99fb8c0fdddc877e5",
+          "shape": "7085bbf66446d4316b773578fac04abd39f5c9c5e326e512219b4d317d39dd84",
+          "bytes": 1269,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
+          "shape": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
+          "bytes": 352,
+          "kind": "classic"
+        },
+        {
+          "sha256": "2142e9f17d4413ab85006563a5fc745e73df94b248e5499a6e7d3c149f32385f",
+          "shape": "29088172c4bb0efcd6e8db571191813f3fae0f3bbc0fc7b32a6a04c4a1678d52",
+          "bytes": 1812,
+          "kind": "classic"
+        },
+        {
+          "sha256": "225075b529e3181aeea0f19f75ec693eb718bb621567954dd09b0ffb14cfd676",
+          "shape": "5d85b7d642f1278dc1a50424b9c89bfd01c1971bf6deaf0e3fff5a973171a29f",
+          "bytes": 277,
+          "kind": "module"
+        },
+        {
+          "sha256": "23588fd8c6d434dce8b2f677d634c72afb9c1fd8c345caf7b8e1b0cc5fcf8bf7",
+          "shape": "b50bcc2ae1cf638a40e6becce434c4686212b97492769d1ea0823d603ad252ae",
+          "bytes": 435,
+          "kind": "classic"
+        },
+        {
+          "sha256": "2508e3cdaa882122e0a4cce2c2408edb6fa913b38538c35a1602dfa0041de9f1",
+          "shape": "c0266daae8e2f3642ea9da8a81ebf10362c09d9687e95b3bdf05f41cc7bf0205",
+          "bytes": 22481,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3124b678b0c5e1b76bc3a450e77cb65069109335a7bb28dc3c40892d594926f3",
+          "shape": "3124b678b0c5e1b76bc3a450e77cb65069109335a7bb28dc3c40892d594926f3",
+          "bytes": 319,
+          "kind": "classic"
+        },
+        {
+          "sha256": "334d5d35b5c75329739c8307f8d11318d5059705ec1ea9a0e10057ac51ab214f",
+          "shape": "334d5d35b5c75329739c8307f8d11318d5059705ec1ea9a0e10057ac51ab214f",
+          "bytes": 159,
+          "kind": "handler"
+        },
+        {
+          "sha256": "33a64738e4dc9a6dc79e8f3825fa038d9fdcfcf265d2997679f54aa6bcb67097",
+          "shape": "9aa2e35ebf9b0fad4cac74488cd0d8bc89e435d937938c1e54ac34013e0ce8b3",
+          "bytes": 1262,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3b7a84cfb06b2a389174da84638b395597b36a89f57df3fc3e57999695afb475",
+          "shape": "0e62baa9e5c0702bbc99120d2ecd2a3c86422b10f3a97144df45e4a824bef616",
+          "bytes": 1297,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3b938cc8cde7f2f78107ff7ca1747640c0abdc06a4b7f487d09bba996a9e9cff",
+          "shape": "ae69fe581ba5018bd7fdb9f0b42a25c6105cbc5bc7c035f753f2369fb944640a",
+          "bytes": 3377,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4001605dc87a9c39e7f64a0c5a256eedf7816e3afc76fcde4108e87cc2004e27",
+          "shape": "4001605dc87a9c39e7f64a0c5a256eedf7816e3afc76fcde4108e87cc2004e27",
+          "bytes": 326,
+          "kind": "classic"
+        },
+        {
+          "sha256": "453e5d0eb00b2b299ee05f152484df4289918e1ba8ff0b6d4f462b044da18642",
+          "shape": "dae05a3bf92462a5244e6ea3eea56d04239fa730d297959cfd1535275fdeead4",
+          "bytes": 4054,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4badd0fb5a46f91c13adf68613210d10b335363679d21201cb651dd3db8a01e2",
+          "shape": "4badd0fb5a46f91c13adf68613210d10b335363679d21201cb651dd3db8a01e2",
+          "bytes": 111,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6e59412ef306427e01c7871f5f34bdd757929f97ee9af34aa1af200c9345f945",
+          "shape": "6e59412ef306427e01c7871f5f34bdd757929f97ee9af34aa1af200c9345f945",
+          "bytes": 89,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7a27243d81f84a55f976096c772a64569d1de616177da513ca6f83e171d88654",
+          "shape": "d9deb28e0092f4e219be8b712f5fbb9951b129fc32fd1e05ffc34dcc41fc2060",
+          "bytes": 231,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "shape": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "bytes": 39,
+          "kind": "handler"
+        },
+        {
+          "sha256": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "shape": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "bytes": 39,
+          "kind": "handler"
+        },
+        {
+          "sha256": "814de9fbba61fd8de0970a989adc3016607b3023eea462b150dfe27a6b26b143",
+          "shape": "249f16904f5ee5e3319f184cc5c51432814fa1c874bbab37e0bc59890fb03ed2",
+          "bytes": 2352,
+          "kind": "classic"
+        },
+        {
+          "sha256": "82091488863909741b29bbc8d68ca3a686b6cf958ae3f91e094870a0346cfea0",
+          "shape": "b314d427821d5f1d7268be2dc6a8ad04df0bc3d907480bbfe71257c15c7a8428",
+          "bytes": 1577,
+          "kind": "classic"
+        },
+        {
+          "sha256": "825f6631ae31828e5a3e34cf466e994a51914d04303a1755c9a5f32d653087c7",
+          "shape": "825f6631ae31828e5a3e34cf466e994a51914d04303a1755c9a5f32d653087c7",
+          "bytes": 120,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8d105ba31de46042d30656c7e4c52e6dadee793f5b54a2766de8a1fd6980e570",
+          "shape": "8d105ba31de46042d30656c7e4c52e6dadee793f5b54a2766de8a1fd6980e570",
+          "bytes": 50,
+          "kind": "classic"
+        },
+        {
+          "sha256": "91f9d4211e82772e725f33b85a421c0d5e5ff803cbc8e2d05ba414adcbf86ad0",
+          "shape": "91f9d4211e82772e725f33b85a421c0d5e5ff803cbc8e2d05ba414adcbf86ad0",
+          "bytes": 1299,
+          "kind": "classic"
+        },
+        {
+          "sha256": "973eed1b7a985c083b92f717fa0e79f531b86fde5e03c8885be3a7cfe13cd012",
+          "shape": "38aeeb19f15336fd1ebcc03ee18b1329ec7b83fd822b5a1b3a794b0a448a63c1",
+          "bytes": 367,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
+          "shape": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
+          "bytes": 68,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9ed3b3a422cc975bddce0284e38f1c06e89f4a1ced7f065e5ab4e080e2a053f5",
+          "shape": "1d4ea10f375c2dee7df1dd3f9ce08930062d9a04d268a6e4f255510b94fb2020",
+          "bytes": 2590,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
+          "shape": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
+          "bytes": 109,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a5d961f2547279a7c9a2892391120b9f25f07f0fbd79989169d8e83567e2fbe4",
+          "shape": "a5d961f2547279a7c9a2892391120b9f25f07f0fbd79989169d8e83567e2fbe4",
+          "bytes": 348,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ae32df6f1f13c80e1628f5d60b3081e574bd8eaa099bc0770e5d7700b59b62fa",
+          "shape": "ae32df6f1f13c80e1628f5d60b3081e574bd8eaa099bc0770e5d7700b59b62fa",
+          "bytes": 89,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b271d960eef287a3432f3701bb094bf0c0d1d9f937a09e4c1715e7a6798e2b76",
+          "shape": "58e0bd2621a2a2c5b531034bf0a05b257321568d3a25777f9e4e01c7ee8a2f08",
+          "bytes": 20166,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
+          "shape": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
+          "bytes": 75,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd2d219e2ac4290121dc9a900e62db77920e2f756c3b68ee4b35d898b77b833b",
+          "shape": "bd2d219e2ac4290121dc9a900e62db77920e2f756c3b68ee4b35d898b77b833b",
+          "bytes": 191,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd54ad3de6b743f97fe9df3a61d075b7eaf117d5827e8c55bd0795f7b8be5aeb",
+          "shape": "9bbbd4db11c9a6c8cc3f09e4fb4a17c277e586071a248f29aae934014e36732d",
+          "bytes": 1601,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c420dd42c68731e178c1f045fb41d1dc545aa9649982a35feea70e6afa1bbabf",
+          "shape": "c420dd42c68731e178c1f045fb41d1dc545aa9649982a35feea70e6afa1bbabf",
+          "bytes": 107,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c51753aed4e5350819139bb6556a3fdf189fe3bdff9c9982aab040527414483d",
+          "shape": "dbe86017db0633040f4ac7c0ec843174fcbc7dd5684536755357386b75986e17",
+          "bytes": 289,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c800a679eeef15927b7fcbb61e194473c4ec93c7e91f4d393c500948c92a737c",
+          "shape": "c800a679eeef15927b7fcbb61e194473c4ec93c7e91f4d393c500948c92a737c",
+          "bytes": 735,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c8212bd0f4c25320c068f043b49ae28413ad951892cf596f4f950f25119e95a4",
+          "shape": "c8212bd0f4c25320c068f043b49ae28413ad951892cf596f4f950f25119e95a4",
+          "bytes": 137,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d6c712db15c21be0d679e1c1b142b1783eacafa1f0230db80c75778f8ce18f28",
+          "shape": "5ddb5558a3889cd41b6158e93e946644b9e5f795f88742cfef65af37b9417528",
+          "bytes": 1090,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d70cdca91fbc599a214567fe2ecc6d03457c91899616f9a7137b514632d56f20",
+          "shape": "1ea7b1481dec5b83372aeed987fa646f2ce32e77565e7fb6e7fd92af5c79be5b",
+          "bytes": 163,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f4a0aa46af553c8e4e82374aff7f6b78c05b2282720d8d0a3e0c17dc074e2fff",
+          "shape": "a18581d0cb3910a3987b858a1c6fbe617191aeaf329a77f320b12162f1d8fb58",
+          "bytes": 8228,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f67a1f47671c796e1d8ed36778c18b5f39dbe8441a096fdbe6c73e3a47e31b27",
+          "shape": "31e7127e57a4f4b29cfeae7653b84d488416d7c8410ea2b32424578e7924807e",
+          "bytes": 1140,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+        "cdn.attn.tv",
+        "cdn.shopify.com",
+        "chat-widget.getredo.com",
+        "extensions.shopifycdn.com",
+        "github.com",
+        "id-shop.govx.com",
+        "returns.getredo.com",
+        "shopify-cdn.getredo.com",
+        "shopify-extension.getredo.com",
+        "shopify-server.getredo.com",
+        "www.allbirds.com",
+        "www.googletagmanager.com",
+        "www.w3.org"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=7889238"
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          "deny"
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          "block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;"
+        ],
+        "csp:report_only": [
+          null
+        ]
+      },
+      "inline_alt": [
+        "9c9793680ab5e2c64c04dce23f89f3544c24ea73957d84a908da6da898b1b8b8",
+        "6b5f50f3a9a7507d8da75e449f6d70549bd549dbcb28d23955023738cbc07f36",
+        "0b913076e380cc3e36603026305d64e325d6f78cad9d13c08ffdcebfa0fc985e",
+        "1e131b18ede26a3bd83d189a5c118196fb14c7ce86208ddde7cba57c9481b788",
+        "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+        "90cc06bc8bf6d6420f94a3fe64977df81c31d79bdaff09bd4de0d56a2dfc7396"
+      ],
+      "runtime_alt_hosts": [
+        "4nbp277fevb5pvm2ditk5w6swe0biflq.lambda-url.eu-central-1.on.aws",
+        "5ma5p56xtyzgg6xqqy2zih7rku0teqkb.lambda-url.eu-central-1.on.aws",
+        "82cc9489abea.edge.sdk.awswaf.com",
+        "ad.doubleclick.net",
+        "ade.googlesyndication.com",
+        "adsagent-staging-h6dkaeghazhegee0.b01.azurefd.net",
+        "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+        "adsagentserverprod-ekd5fygyhpbvh9bd.b01.azurefd.net",
+        "adservice.google.com",
+        "allbirds.com",
+        "allbirds.com.my",
+        "allbirds.com.ph",
+        "allbirds.com.sg",
+        "amplify.outbrain.com",
+        "analytics.tiktok.com",
+        "api-sr.amplitude.com",
+        "api-sr.eu.amplitude.com",
+        "api-sr.stag2.amplitude.com",
+        "api.eu.amplitude.com",
+        "api.ipify.org",
+        "api.lab.amplitude.com",
+        "api.lab.eu.amplitude.com",
+        "api.w.org",
+        "api2.amplitude.com",
+        "app.amplitude.com",
+        "app.consentmo.com",
+        "app.eu.amplitude.com",
+        "apps.stag2.amplitude.com",
+        "assets.getredo.com",
+        "auth.govx.com",
+        "bat.bing.com",
+        "bigcommerce-checkout-extension.getredo.com",
+        "bigcommerce-server.getredo.com",
+        "bot.ims.ca",
+        "c0.adalyser.com",
+        "c5.adalyser.com",
+        "cct.google",
+        "cdn-widgetsrepository.yotpo.com",
+        "cdn.amplitude.com",
+        "cdn.attn.tv",
+        "cdn.shopify.com",
+        "chat-widget.getredo.com",
+        "clarity.microsoft.com",
+        "connect.facebook.net",
+        "creatives.attn.tv",
+        "d20xtzwzcl0ceb.cloudfront.net",
+        "d3uc069fcn7uxw.cloudfront.net",
+        "developers.facebook.com",
+        "developers.google.com",
+        "docs.datadoghq.com",
+        "dynamic.criteo.com",
+        "error-analytics-production.shopifysvc.com",
+        "error-analytics-sessions-production.shopifysvc.com",
+        "events.attentivemobile.com",
+        "extensions.shopifycdn.com",
+        "fb.me",
+        "flag.lab.amplitude.com",
+        "flag.lab.eu.amplitude.com",
+        "fonts.bunny.net",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "frontend-event-collector-staging.shopifysvc.com",
+        "frontend-event-collector.shopifysvc.com",
+        "github.com",
+        "gsap.com",
+        "gw.conversionsapigateway.com",
+        "hrlaunchbox.com",
+        "i5.govx.net",
+        "id-shop.govx.com",
+        "images.ctfassets.net",
+        "json-schema.org",
+        "khmms.allbirds.com",
+        "locize.com",
+        "m.youtube.com",
+        "monorail-edge-ca.shopifycloud.com",
+        "monorail-edge-staging.shopifycloud.com",
+        "monorail-edge-staging.shopifysvc.com",
+        "monorail-edge.shopifysvc.com",
+        "mui.com",
+        "otlp-http-production.shopifysvc.com",
+        "pagead2.googlesyndication.com",
+        "pay.shopify.com",
+        "pixel.mathtag.com",
+        "pixel.pointmediatracker.com",
+        "react.dev",
+        "reactjs.org",
+        "relative.invalid",
+        "schema.org",
+        "shop.app",
+        "shop.com",
+        "shopify-cdn.getredo.com",
+        "shopify-extension.getredo.com",
+        "shopify-server.getredo.com",
+        "shopify.com",
+        "shopify.dev",
+        "sr-client-cfg.amplitude.com",
+        "sr-client-cfg.eu.amplitude.com",
+        "store.invalid",
+        "tags.creativecdn.com",
+        "usefusion.com.br",
+        "vuejs.org",
+        "wa.me",
+        "wekre6r5lsxxzzbnlltsbyfm6i0dcqrs.lambda-url.eu-central-1.on.aws",
+        "workers.consentmo.com",
+        "www.allbirds.ae",
+        "www.allbirds.at",
+        "www.allbirds.ca",
+        "www.allbirds.ch",
+        "www.allbirds.cn",
+        "www.allbirds.co.kr",
+        "www.allbirds.co.nz",
+        "www.allbirds.co.uk",
+        "www.allbirds.com",
+        "www.allbirds.com.au",
+        "www.allbirds.com.kw",
+        "www.allbirds.com.pl",
+        "www.allbirds.cz",
+        "www.allbirds.de",
+        "www.allbirds.dk",
+        "www.allbirds.ee",
+        "www.allbirds.eu",
+        "www.allbirds.fr",
+        "www.allbirds.is",
+        "www.allbirds.it",
+        "www.allbirds.jp",
+        "www.allbirds.li",
+        "www.allbirds.lt",
+        "www.allbirds.lv",
+        "www.allbirds.mt",
+        "www.allbirds.no",
+        "www.allbirds.sa",
+        "www.allbirds.sm",
+        "www.allbirdsbenelux.nl",
+        "www.allbirdsfinland.fi",
+        "www.allbirdssweden.se",
+        "www.datad0g-browser-agent.com",
+        "www.datadoghq-browser-agent.com",
+        "www.facebook.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleadservices.com",
+        "www.googletagmanager.com",
+        "www.govx.com",
+        "www.i18next.com",
+        "www.instagram.com",
+        "www.w3.org",
+        "www.youtube.com"
+      ]
+    }
+  },
+  "browser": true,
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T05:44:49.088Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 167 script files"
+    }
+  ]
+}

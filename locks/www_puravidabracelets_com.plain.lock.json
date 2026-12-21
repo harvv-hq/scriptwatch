@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:13:17.880Z",
+  "taken_at": "2026-12-21T05:46:21.061Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -32,8 +32,8 @@
           "src": "https://cdn.intelligems.io/esm/74f1b220e7d6/bundle.js",
           "host": "cdn.intelligems.io",
           "kind": "module",
-          "sha256": "e06d72dc8eb3a90acaa253e7ad4ef3d12eb4ea28ea06930e63d5b4b4a5bf1824",
-          "bytes": 277977,
+          "sha256": "8a14fd8b5d63626d000dcfc34248aef9a0eb4a4c6a70dc4b93ef954b0e472f4e",
+          "bytes": 277983,
           "integrity": null,
           "names_hosts": [
             "ai.intelligems.io",
@@ -188,7 +188,7 @@
           "src": "https://www.puravidabracelets.com/apps/cm/v1/load?source=embed",
           "host": "www.puravidabracelets.com",
           "kind": "classic",
-          "sha256": "45f55a17721affedfdcea0aef456aa8e6a133b62d290e9e7f9eba91064555e80",
+          "sha256": "df8ade1252643460d1c92560a5daa56c345b5ae4543e34c60df43bc8861ea6a1",
           "bytes": 840,
           "integrity": null,
           "names_hosts": [
@@ -352,6 +352,12 @@
       ],
       "inline": [
         {
+          "sha256": "056e2adbace853f9f68cd6e05f17df51851a262e5ff4f89317940dd0fa668ccd",
+          "shape": "41375fe28be1ab3589a78f3a1afcbdbfda6f0f9fc8099d0bfb5c1957b8503da6",
+          "bytes": 167,
+          "kind": "classic"
+        },
+        {
           "sha256": "0a5db13c699faa0eb44b124881f80807dd3293d8e1734d807e25508f2386f961",
           "shape": "0a5db13c699faa0eb44b124881f80807dd3293d8e1734d807e25508f2386f961",
           "bytes": 1213,
@@ -394,6 +400,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "2247d3480d05614d1893a8259af51797c62bfd0e9b3b8528117c847b8de68679",
+          "shape": "917480aaee45d1b530e7e88116a1b24465dd48b4a6108f2b3ee8ee4386ac9359",
+          "bytes": 4059,
+          "kind": "classic"
+        },
+        {
           "sha256": "23588fd8c6d434dce8b2f677d634c72afb9c1fd8c345caf7b8e1b0cc5fcf8bf7",
           "shape": "b50bcc2ae1cf638a40e6becce434c4686212b97492769d1ea0823d603ad252ae",
           "bytes": 435,
@@ -403,6 +415,12 @@
           "sha256": "257d6f6776d726bb77edfdd6ba6d92acd4dba345c8f9377be7564ea5d964f62f",
           "shape": "f768b6925424687774bcbb9ad2c26d1162e97945a70e02935df40939a920c688",
           "bytes": 956,
+          "kind": "classic"
+        },
+        {
+          "sha256": "25f111c11a8231ecd242e08605199cb72f6960bda99078ee42b011553f6d107d",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
           "kind": "classic"
         },
         {
@@ -436,15 +454,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "4cc0e95dd656c41deb9148d7bd619408473793ebbc07f2ab56603ce158546f61",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
-          "kind": "classic"
-        },
-        {
           "sha256": "4fa96a9b8b262c3d735aadded3bbcbe1e1e0fad4255bfb727028bb5de17897a3",
           "shape": "d34053bb70621a51d5aa8153b3fc300bf241370903d24d463bb9ae471322313d",
           "bytes": 92,
+          "kind": "classic"
+        },
+        {
+          "sha256": "500bd7190fe17c122494c8df721f12adf863ca0eec41ac4ed3635b2c8ac32b69",
+          "shape": "591b18e460869b6e99712cc410fe9126f8e2918c42bc30099e9bf6ad9cdd5661",
+          "bytes": 79482,
           "kind": "classic"
         },
         {
@@ -3910,12 +3928,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "aa5a9a23fe40a5d738149e142893cf30b73adb387736d04af332775194e81fe2",
-          "shape": "917480aaee45d1b530e7e88116a1b24465dd48b4a6108f2b3ee8ee4386ac9359",
-          "bytes": 4059,
-          "kind": "classic"
-        },
-        {
           "sha256": "aef033f84c1f45e54864d42487b2732ed068f1c9d59c2e31914242501dd7b328",
           "shape": "aef033f84c1f45e54864d42487b2732ed068f1c9d59c2e31914242501dd7b328",
           "bytes": 190,
@@ -4024,12 +4036,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "d2e7d4b8a6df3f1a11356c0c5beabb5255ac690507be727b4b91f78ad229f3fc",
-          "shape": "591b18e460869b6e99712cc410fe9126f8e2918c42bc30099e9bf6ad9cdd5661",
-          "bytes": 79482,
-          "kind": "classic"
-        },
-        {
           "sha256": "d40a5428f0581896990976ea900e2960c9212ec3bc1c263de747b3aa218c0f28",
           "shape": "f177cd4657eeb179c6c4cbe3ef84ddf5dda1fa5ff9636a5e4ac8c9c3ecf76432",
           "bytes": 543,
@@ -4087,12 +4093,6 @@
           "sha256": "faa65f6109f1e71a3818dd0867602ade22d26ee2519494fccf81fdea640ed09a",
           "shape": "9aa2e35ebf9b0fad4cac74488cd0d8bc89e435d937938c1e54ac34013e0ce8b3",
           "bytes": 1270,
-          "kind": "classic"
-        },
-        {
-          "sha256": "fec38e8efd36edd53fb53333559f1e78e46afb8ed27fb9f1228936f05b196950",
-          "shape": "41375fe28be1ab3589a78f3a1afcbdbfda6f0f9fc8099d0bfb5c1957b8503da6",
-          "bytes": 167,
           "kind": "classic"
         }
       ],
@@ -4159,6 +4159,7 @@
           "block-all-mixed-content; frame-ancestors *; upgrade-insecure-requests;"
         ],
         "csp:report_only": [
+          "default-src 'self' puravidabracelets.com *.puravidabracelets.com puravidabracelets.myshopify.com cdn.shopify.com *.ad-srv.net *.api.fpjs.io *.api.kustomerapp.com *.captcha-delivery.com *.cdninstagram.com *.clarity.ms *.conversionsapigateway.com *.doubleclick.net *.facebook.com *.facebook.net *.fbcdn.net *.getelevar.com *.gstatic.com *.hcaptcha.com *.judge.me *.judgeme.com *.klaviyo.com *.kustomer.help *.kustomer.support *.locationiq.com *.pinimg.com *.pndsn.com *.pxf.io *.sentry.io *.sjv.io *.stockist.co *.stockist.workers.dev *.tiktokcdn-eu.com *.tiktokcdn-us.com *.tiktokcdn.com *.ttwstatic.com *.zdassets.com *.zendesk.com 7rm50022.ibosscloud.com 9g4f50fp7c.execute-api.us-east-1.amazonaws.com a.impactradius-go.com a.pandect.es a.tribalfusion.com a6.pinterest.com aa.agkn.com aa.trkn.us accounts.google.com acsbapp.com/apps/app/dist/js/ ad4m.at admin.rechargeapps.com ads.tiktok.com adsagent-staging-h6dkaeghazhegee0.b01.azurefd.net adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net adsagentsclientbundles.blob.core.windows.net adsagentserverfalconfleet-bngehndwc9auegh4.b01.azurefd.net adsagentserverprod-ekd5fygyhpbvh9bd.b01.azurefd.net adsaiagents.z5.web.core.windows.net adservice.google.com aff.neuronic.online agenticapplications-webchannel.clients6.google.com agenticapplications.googleapis.com ai.intelligems.io alb.reddit.com alocdn.com analytics-event.com analytics-ipv6.tiktokw.us analytics.tiktok.com api-js.datadome.co api-js.mixpanel.com api.airtable.com api.bounce-commerce.de api.config-security.com api.contester.net api.fillr.com api.fpjs.io api.getredo.com api.intelligems.io api.knocommerce.com api.loopreturns.com api.mapbox.com api.okendo.io api.rechargeapps.com api.stripe.com api.whaledb.io api.wonderment.com api2.amplitude.com app.referralsaasquatch.com app.triplewhale.com app.uptick.com apps.rokt-api.com arrive-assets-storage-production.storage.googleapis.com assets.getredo.com assets.gocertify.me assets.loopreturns.com assets.soreto.com atlas.shopifysvc.cn atlas.shopifysvc.com awin.etagdigital.com bat.bing.com bat.bing.net bingshoppingtool-t2app-prod.trafficmanager.net blocked.goguardian.com blocks.getredo.com bot-dot-envolvetech-001.appspot.com brand-merchant-to-merchant.shopifyapps.com browser-intake-datadoghq.com brwskit.com business-api.tiktok.com bzrcdn.openai.com c.amazon-adsystem.com c.bing.com cdn-images.foursixty.com cdn.accentuate.cloud cdn.acsbapp.com cdn.aggle.net cdn.honey.io cdn.iintf.co cdn.intelligems.io cdn.ivaws.com cdn.joinhoney.com cdn.klaviyomail.com cdn.kustomerapp.com cdn.kustomerhostedcontent.com cdn.plyr.io cdn.prod2.kustomerhostedcontent.com cdn.prod4.kustomerhostedcontent.com cdn.savedby.io cdn.tangoo.it cdn.trustpilot.net cdn.wonderment.com cdnjs.cloudflare.com ces.googleapis.com chat-widget.getredo.com checkout-blocks.shopifyapps.com checkoutv1.withgale.com clarity.microsoft.com conf.config-security.com consents-v2.pandect.es consents.pandect.es core.spreedly.com ct.pinterest.com customer-portal-server.getredo.com d156mf39fd9d2v.cloudfront.net d15d3imw3mjndz.cloudfront.net d16fk4ms6rqz1v.cloudfront.net d1j8rwxgpgcjdg.cloudfront.net d1y4yqugo2tfyu.cloudfront.net d1zcmvsklxjbur.cloudfront.net d275fvz7g8rvo.cloudfront.net d29hm6pmdzqmnv.cloudfront.net d2wwqiiniiw4dk.cloudfront.net d2wy8f7a9ursnm.cloudfront.net d2y3gqic1gic9.cloudfront.net d3k81ch9hvuctc.cloudfront.net d3ukx5sonr7d06.cloudfront.net d4yxl4pe8dqlj.cloudfront.net d6y5cd3imay52.cloudfront.net data.getredo.com delivery.shopifyapps.com dr4qe3ddw9y32.cloudfront.net e.postpilot.com ecocart-public-images.s3.amazonaws.com ecocart-widget.s3.amazonaws.com edwardjoneslive.pc.cdn.bitgravity.com effect-api.getredo.com ei.rlcdn.com engine.saasler.com error-analytics-production.shopifysvc.com eu-agenticapplications-websdk-webchannel.googleapis.com evts.ecocart.io fast.ssqt.io finorchlayer.ecocart.io flow.shopifyapps.com foursixty.com fpnpmcdn.net gdpr-requests.pandect.es geo.pandect.es goto.backdrop.com gstatic.com hal9000.redintelligence.net hcaptcha.com http-intake.logs.datadoghq.com i.liadm.com idme-marketplace.s3.amazonaws.com iframe.mediadelivery.net image-complainer.foursixty.com images.falconlabs.us images.pandect.es img.foursixty.com img.freepik.com img.magnific.com img.youtube.com impact-offers.com inference.intelligems.io joincheckmate.com js.stripe.com judge.me klaviyo-attachments.s3.amazonaws.com klaviyo-reviews.s3.amazonaws.com klaviyo.s3.amazonaws.com kno-insights-images.s3.amazonaws.com kno-insights-images.s3.us-east-1.amazonaws.com kno-insights-video-prod.s3.amazonaws.com kno-insights-video-prod.s3.us-east-1.amazonaws.com kustomer-prod1-attachments-repl.s3.us-east-2.amazonaws.com kustomer-prod1-attachments.s3.amazonaws.com kustomer-prod1-attachments.s3.us-east-1.amazonaws.com kustomer-prod2-attachments-repl.s3.eu-north-1.amazonaws.com kustomer-prod2-attachments.s3.eu-west-1.amazonaws.com kustomer-prod4-attachments-repl.s3.ap-south-2.amazonaws.com kustomer-prod4-attachments.s3.ap-south-1.amazonaws.com lantern.roeye.com lantern.roeyecdn.com launchcheck.shopifyapps.com lh3.googleusercontent.com login.dotomi.com loyalty-api.rivo.io loyalty.rivo.io lsrelay-config-production.s3.amazonaws.com m.stripe.network manage.kmail-lists.com maps.googleapis.com matrixify-files.s3.us-west-2.amazonaws.com mcp.triplewhale.com media-dynamic.okendo.io merchant-analytics-api.shopifyapps.com merchant-opportunities-app.shopifyapps.com merchant.ecocart.io merchants.getcontextual.io metrics.foursixty.com noembed.com notify.bugsnag.com ntfy.sh oirt.aggle.net otlp-http-production-edge.shopifysvc.com p.alocdn.com p.gsitrix.com p.typekit.net pagead2.googlesyndication.com partners.rovelab.com pippio.com pix.hyj.mobi places.googleapis.com platform-lookaside.fbsbx.com player.vimeo.com pos-channel.shopifyapps.com pr-api.falconlabs.us pro.ip-api.com profiling.veoxa.com px.ads.linkedin.com pxdrop.lijit.com rc-refer.com rc.rlcdn.com requests.pandect.es res.cloudinary.com res4.applovin.com returns-server-2.getredo.com returns.getredo.com s.axon.ai s.pandect.es saasler-impact.herokuapp.com safesearchinc.com sase.merck.com sc-static.net secure.gravatar.com seller-us.tiktok.com server.shop.app shdid.me shop-server.shopifysvc.cn shop.assets.loopreturns.com shopforward.eu shopify-audiences.shopifyapps.com shopify-cdn.getredo.com shopify-delivery-app-storage.s3.amazonaws.com shopify-extension.getredo.com shopify-pre.bytegration.com shopify-server.getredo.com shopify-staged-uploads.storage.googleapis.com shopify-video-production-core-originals.storage.googleapis.com shopify-video-production-core-restricted-originals.storage.googleapis.com shopify.bytegration.com shopify.ecocart.tools smct.co solution.tiktokshop.com st-prod-assets.storage.googleapis.com st.pandect.es start.aftersell.app static.assets.loopreturns.com static.cloudflareinsights.com static.deledao.com static.rakuten.com static.rechargecdn.com static.redbrain.com static.stage.rechargecdn.com static.wonderment.com stockist.co sync.graph.bluecava.com t.nunami.ai tags.creativecdn.com tcf.pandect.es the.sciencebehindecommerce.com tr.snapchat.com tr6.snapchat.com track.randolphusa.com translate.google.com trello-avatars.s3.amazonaws.com trkapi.impact.com tvspix.com unpkg.com us-agenticapplications-websdk-webchannel.googleapis.com us-central1-api-project-539888104971.cloudfunctions.net us-central1-stockist-prod.cloudfunctions.net use.typekit.net utt.impactcdn.com web-analytics-receiver.prod.rechargeapps.com web-analytics.prod.rechargeapps.com widget.ecocart.tools widget.envolvetech.com widget2.disconetwork.com ws.intelligems.io www.awin1.com www.dwin1.com www.google.ae www.google.be www.google.ca www.google.co.cr www.google.co.in www.google.co.jp www.google.co.ke www.google.co.nz www.google.co.th www.google.co.uk www.google.co.za www.google.com.au www.google.com.br www.google.com.do www.google.com.mx www.google.com.pa www.google.com.pe www.google.com.ph www.google.com.pr www.google.com.tr www.google.cz www.google.de www.google.es www.google.fr www.google.ie www.google.it www.google.jo www.google.no www.google.pl www.google.pt www.google.sh www.gravatar.com www.mainadv.com www.puravidabracelets.pro www.redditstatic.com www.shdid.me www.tiktok.com www.upsellit.com www.usemaxserver.de www.wepowerconnections.com www.youtube-nocookie.com www.youtube.com www.zenaps.com xp2023-pix.s3.amazonaws.com wss://*.zendesk.com wss://*.zopim.com wss://ws.intelligems.io shop.app shop.com pay.shopify.com otlp-http-production.shopifysvc.com monorail-edge.shopifysvc.com error-analytics-sessions-production.shopifysvc.com forms.shopifyapps.com www.shopify.com cdn.shopifycdn.net *.shopifycdn.com *.shopifycloud.com fonts.googleapis.com www.googletagmanager.com *.google-analytics.com analytics.google.com *.analytics.google.com www.google.com www.googleadservices.com www.merchant-center-analytics.goog www.paypal.com www.paypalobjects.com pay.google.com google.com 'unsafe-inline' 'unsafe-eval' data: blob:; report-uri https://security-reports.shopifysvc.com/csp-reports?source_app=storefront_renderer&source_shop_id=2976313&source_section=index&policy_id=sfr-v23&sample_reason=random&sample_rate=0.01; report-to shopify-csp",
           null
         ]
       }
@@ -4171,6 +4172,12 @@
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 24 script files"
+    },
+    {
+      "at": "2026-12-21T05:46:21.065Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:script_changed; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:13:36.547Z",
+  "taken_at": "2026-12-21T05:46:48.010Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -236,8 +236,8 @@
           "src": "https://js.squarecdn.com/square-marketplace.js",
           "host": "js.squarecdn.com",
           "kind": "classic",
-          "sha256": "edfefc013577375aac86f350c3f075288e96c2106985105c42a3e28e0f1dc711",
-          "bytes": 517980,
+          "sha256": "b8b7741f596388d38a41ca00aa664daaf5b16c9d43f4241af9c9d3cca0b5aaff",
+          "bytes": 518712,
           "integrity": null,
           "names_hosts": [
             "api-plus.us-sandbox.afterpay.com",
@@ -329,7 +329,7 @@
             "www.clearpay.co.uk",
             "www.w3.org"
           ],
-          "shape": "7239164d37c4d4a422856f6aed9d5b2c744a77a0243780a26427cb8f43941c7f",
+          "shape": "aac9f2121ad09e5fd621507a6e605bc41706cca3afb66d76ef5a01d5d05d9cb3",
           "builds_address": true
         },
         {
@@ -337,8 +337,8 @@
           "src": "https://pay.google.com/gp/p/js/pay.js",
           "host": "pay.google.com",
           "kind": "classic",
-          "sha256": "d0548cadda2890cd2a051ae18461bedb145e2272be609fcea490622f5f41024a",
-          "bytes": 257949,
+          "sha256": "0ccf03afe4889dfabbcf89db57e20d41bed089e29133dafcaaf9e871043b0075",
+          "bytes": 257642,
           "integrity": null,
           "names_hosts": [
             "example.com",
@@ -353,8 +353,9 @@
             "www.gstatic.com",
             "www.w3.org"
           ],
-          "shape": "403eee420437ef50344f39c6512da6bb2960b012bce69e65eb01641cf990f314",
-          "builds_address": true
+          "shape": "b283421c83cb4e62d80a240de1fe55d16b71e8935d149b85cbbf26043c61f2c4",
+          "builds_address": true,
+          "changes_every_load": true
         },
         {
           "key": "https://rapid-cdn.yottaa.com/rapid/lib/IdZnwZh8NJM5XA.js",
@@ -415,12 +416,7 @@
             "www.google.com",
             "www.gstatic.com"
           ],
-          "shape": "1015f703379ab7dc41fd500c6a39154481d27f196d86930d079d7ea3087f6b95",
-          "differs_by_agent": {
-            "bytes_desktop": 1582,
-            "bytes_phone": 1010,
-            "phone_names_hosts": []
-          }
+          "shape": "1015f703379ab7dc41fd500c6a39154481d27f196d86930d079d7ea3087f6b95"
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/custom/cybersource-custom.js",
@@ -647,6 +643,12 @@
       ],
       "inline": [
         {
+          "sha256": "0767a0223989b1dd216e2ac594a71122cbddda361089aca0b22377b29a7dc3fe",
+          "shape": "0ac4cb71e1e4f42caafe0fbf6274e35be5b7f73f684bc6be5498b5aea5feebec",
+          "bytes": 231,
+          "kind": "classic"
+        },
+        {
           "sha256": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
           "shape": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
           "bytes": 11,
@@ -803,21 +805,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "50056fc923ae9ac2d5bb07314b2885ad4cb262079661b4985e4463908bc07d7f",
-          "shape": "0ac4cb71e1e4f42caafe0fbf6274e35be5b7f73f684bc6be5498b5aea5feebec",
-          "bytes": 231,
-          "kind": "classic"
-        },
-        {
-          "sha256": "514ebae50d50cbcbc96ee62d313562996a4c6e6c799a80b059982c651ec7b7a7",
-          "shape": "db3e3c80540f6d12c381477504cd5c3d7450ef4fec8ef3101b5815e8a33bb327",
-          "bytes": 790,
-          "kind": "classic"
-        },
-        {
           "sha256": "616767cfa123c4595d337c0a21e7bdcf8e60682edc5eb0209e694f83626d2297",
           "shape": "616767cfa123c4595d337c0a21e7bdcf8e60682edc5eb0209e694f83626d2297",
           "bytes": 17,
+          "kind": "classic"
+        },
+        {
+          "sha256": "84d079b28651880b10321b9a57753a3ef1fa5e3790f800293dd2154785640251",
+          "shape": "db3e3c80540f6d12c381477504cd5c3d7450ef4fec8ef3101b5815e8a33bb327",
+          "bytes": 790,
           "kind": "classic"
         },
         {
@@ -947,6 +943,12 @@
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 34 script files"
+    },
+    {
+      "at": "2026-12-21T05:46:48.015Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "2 high:script_changed; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

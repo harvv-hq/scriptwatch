@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:15:36.500Z",
+  "taken_at": "2026-12-21T05:49:48.501Z",
   "user_agent": null,
   "strict": true,
   "compare_agents": true,
@@ -621,7 +621,7 @@
           "src": "https://consent.cookiebot.com/3753511b-377f-4ac9-a07f-46307a1ba7c6/cc.js?renew=false&referer=www.berlinpackaging.com&dnt=false&init=false",
           "host": "consent.cookiebot.com",
           "kind": "runtime",
-          "sha256": "4dc57853bfe89b4a3d64973faa5d5dfca31e118f9604c3e40d0cfc9fa103b429",
+          "sha256": "9780e759a8bb0d8157c42900970329ebdebf0ba6aece9e4644a86e8c1f37d08f",
           "bytes": 494032,
           "integrity": null,
           "names_hosts": [
@@ -853,17 +853,17 @@
         },
         {
           "key": "https://www.berlinpackaging.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js",
-          "src": "https://www.berlinpackaging.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js?ray=a6d3b8c3f9408e2a",
+          "src": "https://www.berlinpackaging.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js?ray=a6d49a961d7777a3",
           "host": "www.berlinpackaging.com",
           "kind": "runtime",
           "masked": {
-            "ray": "a6d3b8c3f9408e2a"
+            "ray": "a6d49a961d7777a3"
           },
-          "sha256": "fabfa9668360cd38c6f9c78f1b5d55ff8e44ad5ff11a37c3de41b77d5ecee8c9",
-          "bytes": 70858,
+          "sha256": "8012d859de48a58c703e8d6187f64e2f62fea6efe35060b28cdd061907588c67",
+          "bytes": 71510,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7ed5106c0d01e091da0139a8a86fb154974f34d633e093b1a312bfeaadf1b9be",
+          "shape": "a9eb302c3ac6e39c3de1ae5ebaa578222c84880ac1796e93b77c62a615c3409b",
           "builds_address": true,
           "changes_every_load": true
         },
@@ -872,7 +872,7 @@
           "src": "https://www.googletagmanager.com/gtag/js?id=AW-1069689824&cx=c&gtm=4e6cg1",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "a8bd1d3e5a8664122ec406dd4e74c4b802729d01750bf7da3ddde96eabfaa53c",
+          "sha256": "a5f1c3f57750400e1bf4f13aa562c87d851f4ba0bd9bb7ca191b4cf2108ac95c",
           "bytes": 501807,
           "integrity": null,
           "names_hosts": [
@@ -888,7 +888,30 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "4d635ea4f3fc47083a2b337d9c6b9c6376d564d37330b240536cae8e54fd4fad",
+          "shape": "dc95c3ba8691c3489ac50ccdd459cc84b100c9d1933ecd96f501143df9ba1545",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.googletagmanager.com/gtag/js?cx=c&gtm=4e6cg1&id=DC-10286813",
+          "src": "https://www.googletagmanager.com/gtag/js?id=DC-10286813&cx=c&gtm=4e6cg1",
+          "host": "www.googletagmanager.com",
+          "kind": "runtime",
+          "sha256": "8200122e85e6f495a6056a4d9666b5e45113f4dcf5f6de49f0b875b37f02fc3c",
+          "bytes": 428836,
+          "integrity": null,
+          "names_hosts": [
+            "ad.doubleclick.net",
+            "ade.googlesyndication.com",
+            "adservice.google.com",
+            "cct.google",
+            "m.youtube.com",
+            "pagead2.googlesyndication.com",
+            "www.google.com",
+            "www.googleadservices.com",
+            "www.googletagmanager.com",
+            "www.youtube.com"
+          ],
+          "shape": "1ac2be819afd9cb391c3045aa833be89b44fa8dc3f67a9e86b9ed091c9ff3d93",
           "builds_address": true
         },
         {
@@ -896,7 +919,7 @@
           "src": "https://www.googletagmanager.com/gtag/js?id=DC-10286813",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "6e7f1fad9e615635092a28ab0a878ec2d8e03d865e657c15d6c9b0dc996a2248",
+          "sha256": "89ffe03e3b13c4927d9b613174fb02c3bcefe66a352942826544a552717423ca",
           "bytes": 428825,
           "integrity": null,
           "names_hosts": [
@@ -911,7 +934,7 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "bba0f3d814c90e7e78498318bb5207a9fe39cb9157a54c5ac3392a20fd18dc19",
+          "shape": "0d58732a8355e3c9ed949f6ce0ba8ba079aaf876001524995f94c7cd8f674920",
           "builds_address": true
         },
         {
@@ -919,7 +942,7 @@
           "src": "https://www.googletagmanager.com/gtm.js?id=GTM-MSCTNT",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "9bc225fbfee7cab4b2da0d65794514a948a949455d7834ccdded0c52f09299b9",
+          "sha256": "331108c5764ba350e5424fc7f3ba5adff5e48b92de92ed0f0823f95116de2273",
           "bytes": 674379,
           "integrity": null,
           "names_hosts": [
@@ -948,7 +971,7 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "2f57c40b97ea87a2928544d5d5c1f2fa2bc4f03b79c4d86c5894a89f2a28d2ca",
+          "shape": "c17854e0b3d1b06374d1a6c14c91fe7341a4d7ba994a453917efea3fcd2b025f",
           "builds_address": true
         },
         {
@@ -1057,6 +1080,13 @@
           "kind": "classic"
         },
         {
+          "sha256": "4b2d0668cc910b0b629c288eb76e026f886e7239fcd2c37cf21d647a65614f79",
+          "shape": "7cb31baf514d0744221754e284ecda817d1605e34ebdfe074fc55b38b528953b",
+          "bytes": 896,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
           "sha256": "4e38c5b03d1804b081d15ac4ef6de90ebb24d0e3e5492589b66932ceba5afdde",
           "shape": "cb8035579693d27b47d0d2976077758c248765e720b9324d0366eb79a9f04c27",
           "bytes": 5431,
@@ -1066,12 +1096,6 @@
           "sha256": "5e6482f3363981575c5f084759664f7193abbfe08752e464f71c2dbf31730c90",
           "shape": "dcaa9ee58851cd65adb590f5e4efc8bb1f8a59417bae226bf89fc3959426722d",
           "bytes": 937,
-          "kind": "classic"
-        },
-        {
-          "sha256": "756371a7ed0807260f340586023da6c13cbf91e7a16d4f46ff3315048675ad01",
-          "shape": "416a6237dda09530ce3c707b23020b74b0893b0e9834f0408ebc6adcc1f626f5",
-          "bytes": 384,
           "kind": "classic"
         },
         {
@@ -1099,6 +1123,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "887632490df28c6ca1d1bf3662906381a78e9ebe028cda4b2bb57c23d4bfda3e",
+          "shape": "450e886bdcc42ebd1032f43a804af678bb95f57a95dd5be487728b6cbffd93aa",
+          "bytes": 649,
+          "kind": "classic"
+        },
+        {
           "sha256": "894c33fb16a62ff47e3e5cf23265ca1b54d8871331000333b29e68254b8fa7e7",
           "shape": "bf3af460d96b2c721a64b4e9f22f15f9d1fc0bfbb6b40d16ec86530552b37347",
           "bytes": 2573,
@@ -1115,13 +1145,6 @@
           "shape": "a85fa72b0f9c29fb28c6f1010440678092d48f2980a7e6050d93ba1833cce745",
           "bytes": 4635,
           "kind": "classic"
-        },
-        {
-          "sha256": "936567bd463f8e9e1bec5db79075c1b81fa1bcfeda37ee291651e6b486ce75e4",
-          "shape": "7cb31baf514d0744221754e284ecda817d1605e34ebdfe074fc55b38b528953b",
-          "bytes": 896,
-          "kind": "classic",
-          "builds_address": true
         },
         {
           "sha256": "980aaecde8db5aafe58893858f4518b94e591449c61bc976c4ac7fa97315fff0",
@@ -1178,12 +1201,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "c8a49cfd926d3f793efb391064e9ccabac557a37fb3d89924c2a8e70baed24ab",
-          "shape": "450e886bdcc42ebd1032f43a804af678bb95f57a95dd5be487728b6cbffd93aa",
-          "bytes": 649,
-          "kind": "classic"
-        },
-        {
           "sha256": "c9b4d8bdb43102ae72c6821ed1cdb556b10fce456be802aee1b50a984518d671",
           "shape": "c9b4d8bdb43102ae72c6821ed1cdb556b10fce456be802aee1b50a984518d671",
           "bytes": 263,
@@ -1193,6 +1210,12 @@
           "sha256": "cb4427924a1a0b58f212a53d92867a28970c9c0fe728f8234a9f8bb5c1d5e00f",
           "shape": "cb4427924a1a0b58f212a53d92867a28970c9c0fe728f8234a9f8bb5c1d5e00f",
           "bytes": 152,
+          "kind": "classic"
+        },
+        {
+          "sha256": "cc3636d3ea70f59cb357bceb2c6b6cdd55777497766fc8129d139f6417137082",
+          "shape": "416a6237dda09530ce3c707b23020b74b0893b0e9834f0408ebc6adcc1f626f5",
+          "bytes": 384,
           "kind": "classic"
         },
         {
@@ -1453,14 +1476,20 @@
       ]
     }
   },
-  "browser": true,
   "concurrency": 3,
+  "browser": true,
   "audit": [
     {
       "at": "2026-12-21T03:15:36.501Z",
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 60 script files"
+    },
+    {
+      "at": "2026-12-21T05:49:48.507Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:runtime_script_changed; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:13:06.296Z",
+  "taken_at": "2026-12-21T05:46:01.669Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -160,7 +160,7 @@
           "src": "https://config.gorgias.chat/bundle-loader/shopify/burton-na-production.myshopify.com",
           "host": "config.gorgias.chat",
           "kind": "classic",
-          "sha256": "c950756b5bfa76749f1ce559c0367bdd3b84463e65c7fed1731c54e5c5400648",
+          "sha256": "669aead06537f1901eb98b57aa9f45618e7c2d35b4915f6789d6017f43cf55d2",
           "bytes": 1869,
           "integrity": null,
           "names_hosts": [
@@ -228,7 +228,7 @@
           "src": "https://static.runconverge.com/pixels/zkBsBF.js",
           "host": "static.runconverge.com",
           "kind": "classic",
-          "sha256": "5d748c0cf4ece63f4d14582d7e9263f0ce11668153612da74676814c9830a329",
+          "sha256": "3fc12d1d03e22a697dc22b72419c7559b85d67bc6d62afc296dfdbc52ca3aae9",
           "bytes": 234703,
           "integrity": null,
           "names_hosts": [
@@ -1113,6 +1113,12 @@
       ],
       "inline": [
         {
+          "sha256": "04d6a0d24fcf2c368734093d557b701091b60338d2b5258ff28ad0857eb9ba9c",
+          "shape": "8007ccbeda542e195fad01cba329becd6a684a4de0fa2258412ddc48187de85a",
+          "bytes": 23203,
+          "kind": "classic"
+        },
+        {
           "sha256": "06ce9cf3fe370dd008cd0c08c98b2656e6a04e087d3ccbc3d29543e4e5550eb2",
           "shape": "06ce9cf3fe370dd008cd0c08c98b2656e6a04e087d3ccbc3d29543e4e5550eb2",
           "bytes": 346,
@@ -1140,6 +1146,12 @@
           "sha256": "15052a94a912ce722866c44ff093237c10192080f51cdeddaa291bffefdc54c2",
           "shape": "9aedb476f7bc514a5c8432cce0846976183fa86ea5f514a44e70ef542e2b5121",
           "bytes": 48,
+          "kind": "classic"
+        },
+        {
+          "sha256": "185af4db12f429f64efcfa8a36dbaa08844a8a67625078fc52c89338b1c1aa89",
+          "shape": "221f58bab58ceb998ca077001728713685ded9ad8c6de0745f72aa77278279ae",
+          "bytes": 4050,
           "kind": "classic"
         },
         {
@@ -1209,13 +1221,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "698a5669f3e87e1043c54926455c134866eb833f427c9ed6c5071f2a41c9d959",
-          "shape": "cfb7e615011c20a5d97263add26506d36cbcf1bcca3c4216f815dd1ae1d80184",
-          "bytes": 170732,
-          "kind": "classic",
-          "builds_address": true
-        },
-        {
           "sha256": "6e0d486c41b05f8a5f985a37394a2e6fda801bea9fcbf69870142932ff42a8c3",
           "shape": "16890a3156df728cbe439cd86729fccfb7b4d8ce75c1374bd5f0a64655519948",
           "bytes": 732,
@@ -1264,21 +1269,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "920e863dfca272e2375665101bc5e58521f6d4193013692fefa09baef535f5e5",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
+          "sha256": "91f00c51e0baf724bd524b3563e68d1150b111e5dc714c8ed15d8ad198a62341",
+          "shape": "66134fec6cc79416bfd0b40d3cca8f086e7ebf24e4375f7a0fb2f76872eda9c5",
+          "bytes": 165,
           "kind": "classic"
         },
         {
           "sha256": "9231fdb227cc4f46781998671767516348a4f289d526b8cc1c629413766f7f7a",
           "shape": "188991920f6a3ac211e839f4605fd7c99894de10f91b211d05469cb570166a00",
           "bytes": 773,
-          "kind": "classic"
-        },
-        {
-          "sha256": "979874caad01d77e8def4d3cfb30154efd1da1dc84fadc160c25a0ccafa762d9",
-          "shape": "66134fec6cc79416bfd0b40d3cca8f086e7ebf24e4375f7a0fb2f76872eda9c5",
-          "bytes": 165,
           "kind": "classic"
         },
         {
@@ -1300,9 +1299,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "ab159ceb8dc1b44574c428d0686adc750a927a43a850b71c3928f9a21c83493b",
-          "shape": "221f58bab58ceb998ca077001728713685ded9ad8c6de0745f72aa77278279ae",
-          "bytes": 4050,
+          "sha256": "ac6b3af00cc9347081ebf0e4bc99d500955de0f528130dc0f9515fbe6025e256",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
           "kind": "classic"
         },
         {
@@ -1336,12 +1335,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "bd3654835375bdfecf37c1607d2f414a55b7f692b401de99879d87a82dc7f186",
-          "shape": "8007ccbeda542e195fad01cba329becd6a684a4de0fa2258412ddc48187de85a",
-          "bytes": 23203,
-          "kind": "classic"
-        },
-        {
           "sha256": "bd4adb05ab746d47c0be895fcf9266e02f8fafa7131c034ecc60c42ca8387b33",
           "shape": "c0266daae8e2f3642ea9da8a81ebf10362c09d9687e95b3bdf05f41cc7bf0205",
           "bytes": 22486,
@@ -1364,6 +1357,13 @@
           "shape": "c420dd42c68731e178c1f045fb41d1dc545aa9649982a35feea70e6afa1bbabf",
           "bytes": 107,
           "kind": "classic"
+        },
+        {
+          "sha256": "c78ab863eb342e482e493f8cea5aa877fd0edd5897d0a6019155165459d6adf1",
+          "shape": "cfb7e615011c20a5d97263add26506d36cbcf1bcca3c4216f815dd1ae1d80184",
+          "bytes": 170732,
+          "kind": "classic",
+          "builds_address": true
         },
         {
           "sha256": "c8212bd0f4c25320c068f043b49ae28413ad951892cf596f4f950f25119e95a4",
@@ -1473,6 +1473,12 @@
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 88 script files"
+    },
+    {
+      "at": "2026-12-21T05:46:01.674Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:script_changed; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

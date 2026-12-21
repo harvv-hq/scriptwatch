@@ -1,30 +1,38 @@
 {
  "day": "2026-12-21",
- "scriptwatch": "0.4.0",
+ "scriptwatch": "0.4.2",
  "results": [
   {
    "store": "https://allbirds.com/cart",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 2348
+   "ms": 2038,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://allbirds.com/cart",
    "platform": "Shopify",
    "mode": "browser",
    "step": "record",
-   "code": 3,
-   "ms": 19626
+   "code": 0,
+   "ms": 19069
   },
   {
    "store": "https://gymshark.com",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 833
+   "ms": 968,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://gymshark.com",
@@ -32,119 +40,216 @@
    "mode": "browser",
    "step": "record",
    "code": 3,
-   "ms": 19589
+   "ms": 22562
   },
   {
    "store": "https://kyliecosmetics.com",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 2216
+   "ms": 3284,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://brooklinen.com",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 2424
+   "ms": 3092,
+   "critical": 0,
+   "high": 0,
+   "notes": 2,
+   "findings": []
   },
   {
    "store": "https://brooklinen.com",
    "platform": "Shopify",
    "mode": "browser",
-   "step": "record",
-   "code": 0,
-   "ms": 19300
+   "step": "check",
+   "code": 1,
+   "ms": 11668,
+   "critical": 0,
+   "high": 1,
+   "notes": 9,
+   "findings": [
+    {
+     "id": "7ae227e2d905",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://bat.bing.com/p/action/5152131.js, added while the page ran, changed (399 to 400 bytes) and names no new host"
+    }
+   ]
   },
   {
    "store": "https://www.skullcandy.com",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 2703
+   "ms": 2891,
+   "critical": 0,
+   "high": 0,
+   "notes": 1,
+   "findings": []
   },
   {
    "store": "https://www.burton.com",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
-   "code": 0,
-   "ms": 3883
+   "step": "check",
+   "code": 1,
+   "ms": 3476,
+   "critical": 0,
+   "high": 1,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "0e55b7466773",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.runconverge.com/pixels/zkBsBF.js changed (234703 to 234703 bytes)"
+    }
+   ]
   },
   {
    "store": "https://www.mvmt.com",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 1800
+   "ms": 2191,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://www.olivela.com",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
-   "code": 0,
-   "ms": 4145
+   "step": "check",
+   "code": 1,
+   "ms": 4489,
+   "critical": 0,
+   "high": 1,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "1d0f07acdba7",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.intelligems.io/esm/10bcf7d8ec7b/bundle.js changed (269866 to 269872 bytes)"
+    }
+   ]
   },
   {
    "store": "https://www.ruggable.com",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 1596
+   "ms": 1817,
+   "critical": 0,
+   "high": 0,
+   "notes": 1,
+   "findings": []
   },
   {
    "store": "https://www.puravidabracelets.com",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
-   "code": 0,
-   "ms": 4053
+   "step": "check",
+   "code": 1,
+   "ms": 3833,
+   "critical": 0,
+   "high": 1,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "2002a5e16cd3",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.intelligems.io/esm/74f1b220e7d6/bundle.js changed (277977 to 277983 bytes)"
+    }
+   ]
   },
   {
    "store": "https://www.liquidiv.com",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 2426
+   "ms": 2231,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://www.burrow.com",
    "platform": "Shopify",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 1846
+   "ms": 1856,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://store.ubi.com",
    "platform": "SFCC",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 3619
+   "ms": 3802,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://www.camelbak.com",
    "platform": "SFCC",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 2795
+   "ms": 2141,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://www.helzberg.com",
    "platform": "SFCC",
    "mode": "plain",
-   "step": "record",
-   "code": 0,
-   "ms": 7966
+   "step": "check",
+   "code": 1,
+   "ms": 8522,
+   "critical": 0,
+   "high": 2,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "c965c8226964",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://js.squarecdn.com/square-marketplace.js changed (517980 to 518712 bytes)"
+    },
+    {
+     "id": "60bad0c2dccb",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://pay.google.com/gp/p/js/pay.js changed (257949 to 257633 bytes)"
+    }
+   ]
   },
   {
    "store": "https://www.helzberg.com",
@@ -152,143 +257,270 @@
    "mode": "browser",
    "step": "record",
    "code": 3,
-   "ms": 23164
+   "ms": 25769
   },
   {
    "store": "https://www.loft.com",
    "platform": "SFCC",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 2326
+   "ms": 2557,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://www.paulaschoice.com",
    "platform": "SFCC",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 1330
+   "ms": 1494,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://www.ty.com",
    "platform": "SFCC",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 3176
+   "ms": 3293,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://www.heinz.com",
    "platform": "Next.js",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 1621
+   "ms": 2038,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://www.nike.com",
    "platform": "Next.js",
    "mode": "plain",
-   "step": "record",
-   "code": 0,
-   "ms": 3750
+   "step": "check",
+   "code": 1,
+   "ms": 5296,
+   "critical": 0,
+   "high": 1,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "7b8e1848778d",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://www.nike.com",
    "platform": "Next.js",
    "mode": "browser",
-   "step": "record",
-   "code": 0,
-   "ms": 24311
+   "step": "check",
+   "code": 1,
+   "ms": 16317,
+   "critical": 0,
+   "high": 5,
+   "notes": 3,
+   "findings": [
+    {
+     "id": "abf158a3a80d",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://bat.bing.com/p/action/175017889.js, added while the page ran, changed (398 to 399 bytes) and names no new host"
+    },
+    {
+     "id": "aa9e628a9ac1",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.nike.com/mtrx9k/?id=GTM-NTF2X45&l=marketingClientDataLayer, added while the page ran, changed (740634 to 740634 bytes) and names no new host"
+    },
+    {
+     "id": "56b762f87476",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.nike.com/mtrx9k/uFj3l8bZFSZTesEPnhaDW95r4NEfbNttbdRzH_B0-eBGqYyf1oUdBAcrgh7MWYgM3mCp0UMq1T562iyQhQ, added while the page ran, changed (466882 to 466882 bytes) and names no new host"
+    },
+    {
+     "id": "e5be6ac3f264",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.nike.com/mtrx9k/uFj3l8bZFkgvGqZs53j5LalU-9BDc9F6cthpEd1_0-lBuKaK5oUlBDIviV3dB9YXxWT72wpzjTx8i34fgpCF, added while the page ran, changed (615220 to 615220 bytes) and names no new host"
+    },
+    {
+     "id": "7b8e1848778d",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://www.nintendo.com/us/",
    "platform": "Next.js",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 1530
+   "ms": 1470,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://woocommerce.com/cart/",
    "platform": "WooCommerce",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 4239
+   "ms": 6975,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://woocommerce.com/cart/",
    "platform": "WooCommerce",
    "mode": "browser",
-   "step": "record",
-   "code": 0,
-   "ms": 17946
+   "step": "check",
+   "code": 1,
+   "ms": 12855,
+   "critical": 0,
+   "high": 1,
+   "notes": 3,
+   "findings": [
+    {
+     "id": "735a1f4ab56e",
+     "level": "high",
+     "code": "phone_inline_differs",
+     "detail": "the page given to a phone has 1 script(s) a desktop browser is not given, and they put a web address together from pieces or decode one; skimmers do this to hide from scanners"
+    }
+   ]
   },
   {
    "store": "https://www.natoli.com",
    "platform": "WordPress",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 2135
+   "ms": 2444,
+   "critical": 0,
+   "high": 0,
+   "notes": 2,
+   "findings": []
   },
   {
    "store": "https://www.coca-colastore.com",
    "platform": "Magento",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 1225
+   "ms": 1436,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://www.coca-colastore.com",
    "platform": "Magento",
    "mode": "browser",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 14271
+   "ms": 8466,
+   "critical": 0,
+   "high": 0,
+   "notes": 2,
+   "findings": []
   },
   {
    "store": "https://www.berlinpackaging.com",
    "platform": "BigCommerce",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 2291
+   "ms": 2946,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://www.berlinpackaging.com",
    "platform": "BigCommerce",
    "mode": "browser",
-   "step": "record",
-   "code": 0,
-   "ms": 16637
+   "step": "check",
+   "code": 1,
+   "ms": 11101,
+   "critical": 0,
+   "high": 1,
+   "notes": 4,
+   "findings": [
+    {
+     "id": "b3a384854175",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://consent.cookiebot.com/3753511b-377f-4ac9-a07f-46307a1ba7c6/cc.js?renew=false&referer=www.berlinpackaging.com&dnt=false&init=false, added while the page ran, changed (494032 to 494032 bytes) and names no new host"
+    }
+   ]
   },
   {
    "store": "https://www.lacoste.com/us/",
    "platform": "Custom",
    "mode": "plain",
-   "step": "record",
-   "code": 0,
-   "ms": 3147
+   "step": "check",
+   "code": 1,
+   "ms": 3344,
+   "critical": 0,
+   "high": 1,
+   "notes": 3,
+   "findings": [
+    {
+     "id": "358ea8805578",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.lacoste.com/akam/13/59af23dc"
+    }
+   ]
   },
   {
    "store": "https://www.patagonia.com",
    "platform": "Custom",
    "mode": "plain",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 1924
+   "ms": 2092,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
   },
   {
    "store": "https://www.patagonia.com",
    "platform": "Custom",
    "mode": "browser",
-   "step": "record",
+   "step": "check",
    "code": 0,
-   "ms": 13173
+   "ms": 7961,
+   "critical": 0,
+   "high": 0,
+   "notes": 1,
+   "findings": []
   }
  ]
 }

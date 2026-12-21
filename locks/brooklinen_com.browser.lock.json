@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:12:59.704Z",
+  "taken_at": "2026-12-21T05:45:52.130Z",
   "user_agent": null,
   "strict": true,
   "compare_agents": true,
@@ -62,11 +62,11 @@
           "src": "https://bat.bing.com/p/action/5152131.js",
           "host": "bat.bing.com",
           "kind": "runtime",
-          "sha256": "8e11b49adf25510b7ffeeccb4ff9ca70f6a3a01dc40d06d6d64d61ed62c7664a",
-          "bytes": 399,
+          "sha256": "bdf7e8df0518722ea200689642b5630aaf6b912cc5e336628cf7696ebcf983e6",
+          "bytes": 400,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8e11b49adf25510b7ffeeccb4ff9ca70f6a3a01dc40d06d6d64d61ed62c7664a"
+          "shape": "bdf7e8df0518722ea200689642b5630aaf6b912cc5e336628cf7696ebcf983e6"
         },
         {
           "key": "https://browser.sentry-cdn.com/10.78.2/bundle.tracing.replay.min.js",
@@ -809,7 +809,7 @@
         },
         {
           "key": "https://www.brooklinen.com/apps/cm/unified.js?source=embed",
-          "src": "https://www.brooklinen.com/apps/cm/unified.js?cb=1797822900000&source=embed",
+          "src": "https://www.brooklinen.com/apps/cm/unified.js?cb=1797831900000&source=embed",
           "host": "www.brooklinen.com",
           "kind": "runtime",
           "sha256": "ace8ed0aa4a654a0f2e48ae3fbb502bc9e24c6e0e22734311ab30db7bdbe71fb",
@@ -830,7 +830,7 @@
           "src": "https://www.brooklinen.com/apps/cm/v1/load?source=embed",
           "host": "www.brooklinen.com",
           "kind": "classic",
-          "sha256": "a78fe6c086148be2297ffb5fc0db3d5b1c44c7d87fad9be62ad3fbe658932d23",
+          "sha256": "ef69c9731f808d2c57194b5e8159439e12e18ead2a094dfb777bd30132f6d9f7",
           "bytes": 826,
           "integrity": null,
           "names_hosts": [
@@ -1128,7 +1128,7 @@
           "src": "https://www.googletagmanager.com/gtag/js?id=AW-973522331&cx=c&gtm=4e6cg1",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "5b0de024145aeb5ba7541fb885d5851ec42b628a3238f7e80c732e213ecfff15",
+          "sha256": "dbf4c575a44d11df8ec6a232af323af4096e6ee200969256f7ae7c806da6a0ee",
           "bytes": 462265,
           "integrity": null,
           "names_hosts": [
@@ -1143,7 +1143,7 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "ff24c55d4c1280978bc525917b238bb022983a5759d50ea2e0810b1d49550d86",
+          "shape": "e104ac743996914a745d282000e93b8b0e96eb3bfab070276fb49e98d4e4f646",
           "builds_address": true
         },
         {
@@ -1151,7 +1151,7 @@
           "src": "https://www.googletagmanager.com/gtag/js?id=DC-11096279&cx=c&gtm=4e6cg1",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "8bdbe10434575ceaf2b846fadbebcb070352d8c49b154e726e8646675cf85b33",
+          "sha256": "86da268bd7777c1e169256c17df03b4668f01c741dabfaf9bf14d5db7708356b",
           "bytes": 436329,
           "integrity": null,
           "names_hosts": [
@@ -1166,7 +1166,7 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "66a0545843b4bb39e353c4b95345f701b5ac50e612dca4260627f27d797008ff",
+          "shape": "67af72416a5ea4478e5da8570c87a2b0d9f9bbb5c027b874f4c6bad908943f4f",
           "builds_address": true
         },
         {
@@ -1174,7 +1174,7 @@
           "src": "https://www.googletagmanager.com/gtag/js?id=G-80JGCF4NMJ&cx=c&gtm=4e6cg1",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "aad5e993985f29be7ed4865d3da3d6f6651f76300cc9946ac267a4536703f797",
+          "sha256": "32a68025bfce9a276171946295cdd77cb133bdb1b9d66671a1073444bfd6c001",
           "bytes": 598137,
           "integrity": null,
           "names_hosts": [
@@ -1191,7 +1191,7 @@
             "www.merchant-center-analytics.goog",
             "www.youtube.com"
           ],
-          "shape": "20d3573922396385f46c18e885c39151ad725fa4eef991aa704e9249e0451c8d",
+          "shape": "4a84c5365f8499a498c929d1cbbe6714dcae0bd7cc65d30885096c368a218d8a",
           "builds_address": true
         },
         {
@@ -1199,7 +1199,7 @@
           "src": "https://www.googletagmanager.com/gtag/js?id=AW-930458877",
           "host": "www.googletagmanager.com",
           "kind": "classic",
-          "sha256": "286ad427a46eb09c1354f9f835c7b484a7298c2efbb2abf2bb6d823603b708a3",
+          "sha256": "35387767381b5f8d775060bae793639997a963a3694e13888d61453b4783ebbe",
           "bytes": 498584,
           "integrity": null,
           "names_hosts": [
@@ -1215,20 +1215,15 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "2463abbbe794c8f4da4ef11159f1887de5020e688e46e584bfc9a7aac057c656",
-          "builds_address": true,
-          "differs_by_agent": {
-            "bytes_desktop": 498584,
-            "bytes_phone": 499086,
-            "phone_names_hosts": []
-          }
+          "shape": "db3290404e32f322abd006a3bc7269c0ce36f9ef2852745361e5644152993ed6",
+          "builds_address": true
         },
         {
           "key": "https://www.googletagmanager.com/gtag/js?id=AW-973522331",
           "src": "https://www.googletagmanager.com/gtag/js?id=AW-973522331",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "fd6a28d10ab249ef41665531afda8d783079f3aad0b2d76a2e4d5f8281b5201d",
+          "sha256": "19fddce6af54077ce46fccd1032e2ec48cb493bc87c11e137ae3943e072f96af",
           "bytes": 462254,
           "integrity": null,
           "names_hosts": [
@@ -1243,7 +1238,7 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "5dc41a39066bc341603806275c1288a969bb7ebcb52ec5e4e7d41b141ac377f2",
+          "shape": "b044276655b1f2f339d4ec0630cc0d4206a0244cc5c9cde227b0f1638a58e9ab",
           "builds_address": true
         },
         {
@@ -1251,7 +1246,7 @@
           "src": "https://www.googletagmanager.com/gtag/js?id=DC-11096279",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "08f01acbca4b020d6c05a5142d7256486bd986086e26ebe4318ebe9fff546703",
+          "sha256": "c63ccaad31569562c26035d3bfd813618604ca439a16bbb42fd4d85503b966f9",
           "bytes": 436318,
           "integrity": null,
           "names_hosts": [
@@ -1266,7 +1261,7 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "be8e5b3a4728a1af7d5b1fb02a21915f2e18c4a399679c7ff40739340971781d",
+          "shape": "1fdde108b48b2c5379c05ef2ff8c4c448b02e28ce8eb846ce7772e1479f795d4",
           "builds_address": true
         },
         {
@@ -1274,8 +1269,8 @@
           "src": "https://www.googletagmanager.com/gtag/js?id=G-80JGCF4NMJ",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "fa94259798fd8304e14812806b7eadcdba89a9b0cce23be6a21991edbba001e9",
-          "bytes": 598628,
+          "sha256": "e85dae3e66d0d7b518e1ec50a4c8bc5628f3ee94d59360373d6b726a79b5b9cd",
+          "bytes": 598126,
           "integrity": null,
           "names_hosts": [
             "ad.doubleclick.net",
@@ -1291,17 +1286,16 @@
             "www.merchant-center-analytics.goog",
             "www.youtube.com"
           ],
-          "shape": "b1727e877f4b644ec6c7c547a33c1dfcd2cb5c9e49398b9237b9b07618aed2d7",
-          "builds_address": true,
-          "changes_every_load": true
+          "shape": "2547dd9ff1d6278bc72d51571abcab9085be65f2a99c2399cfe69ecc40ccaa03",
+          "builds_address": true
         },
         {
           "key": "https://www.googletagmanager.com/gtm.js?id=GTM-N3WBV32",
           "src": "https://www.googletagmanager.com/gtm.js?id=GTM-N3WBV32",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "9f6c1aa3dbea2307628d2e7e78987b2c274dc758be83377bd15b8c1f4e411bf9",
-          "bytes": 684474,
+          "sha256": "94df37acbc21ed63fbc4371b3d687ca8dbe0ce5214a56211dd54b833ebd82ddb",
+          "bytes": 683972,
           "integrity": null,
           "names_hosts": [
             "ad.doubleclick.net",
@@ -1336,16 +1330,15 @@
             "www.youtube.com",
             "xp2023-pix.s3.amazonaws.com"
           ],
-          "shape": "c64ad2b6644f74c578cc5ad6b3b3a52506ef4ec9879b6f80a527ed2b11ea7d4f",
-          "builds_address": true,
-          "changes_every_load": true
+          "shape": "9d30678531504c9f3657a45ec3500b9f2d398a1d6e7f9283886ab8a2aef9ee6a",
+          "builds_address": true
         }
       ],
       "inline": [
         {
-          "sha256": "0832630c1952ea1a2c3209eb6604e02d7fe8138f314d6e7702385fe9f5383cbb",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
+          "sha256": "0ab04c020d667bf36fafc089d73c174c9f0722c588483dfa53510bcc18093cc6",
+          "shape": "735dfd5233eb6ee30d92c844c8696c0d8f7855e03a8f17edda38a384f70c0d80",
+          "bytes": 4051,
           "kind": "classic"
         },
         {
@@ -1385,6 +1378,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "2dcd7aa78add411ea5080c60fc211cfca9ff5337001f9d0bd5f14b5ceec169d2",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
+          "kind": "classic"
+        },
+        {
           "sha256": "308c3172f0722f7efb41f7f9c026f8432b18ed0546b718385adf4916c289e0cd",
           "shape": "ea975f8aa483aba6f4b1fe7bcfdb887c9d3c71d47c7325481f653be6a4f7940d",
           "bytes": 1284055,
@@ -1406,12 +1405,6 @@
           "sha256": "465dd35bcec354bc388dbaa9ddafe83433b4f7ada926b62d045b41c903001e0a",
           "shape": "1d4ea10f375c2dee7df1dd3f9ce08930062d9a04d268a6e4f255510b94fb2020",
           "bytes": 2592,
-          "kind": "classic"
-        },
-        {
-          "sha256": "4a03856f0b829e5051751d32385552bec11180105015435be008c597411dc250",
-          "shape": "84186abf67a767fba1a87a9f1304d2123c23929553b2bde4eac2a3c19bb4b9de",
-          "bytes": 160,
           "kind": "classic"
         },
         {
@@ -1494,6 +1487,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "a404678eecf0d87fd34b70102bd070f53beaac1ebb54597f970ec1ee6c2afbea",
+          "shape": "84186abf67a767fba1a87a9f1304d2123c23929553b2bde4eac2a3c19bb4b9de",
+          "bytes": 160,
+          "kind": "classic"
+        },
+        {
           "sha256": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
           "shape": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
           "bytes": 109,
@@ -1512,12 +1511,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "aaf0faff4c336f80746210cedbf0645d71a568c373f94af4cd3fc51a6de78304",
-          "shape": "85186bb48c69690353225c08b14c72e66ebb2e75cd45810767eebb498cf5d3aa",
-          "bytes": 27833,
-          "kind": "classic"
-        },
-        {
           "sha256": "b1dd49f668531a564ffc3520ce741654b10c3b6974ee5072782d8823cc855df4",
           "shape": "998971c309336f781cf8d69b55bda3029c4adbac8a5d4a78125c428fd1927f0f",
           "bytes": 41,
@@ -1527,6 +1520,12 @@
           "sha256": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
           "shape": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
           "bytes": 75,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bc65130461543318649eea413f4503d95b9f74ef88218157087bfbd0ec7f09a3",
+          "shape": "85186bb48c69690353225c08b14c72e66ebb2e75cd45810767eebb498cf5d3aa",
+          "bytes": 27833,
           "kind": "classic"
         },
         {
@@ -1563,12 +1562,6 @@
           "sha256": "c8ec197078b2ace7484f9dd1fa881d343d09cde9afa2097bdccc4403d42d108f",
           "shape": "44ac9bbc1c6c8ebfcec75abc0be16b6c1d4826748ccc60c369a84eacf8b42fd1",
           "bytes": 8119,
-          "kind": "classic"
-        },
-        {
-          "sha256": "d1cd8952263dcddfb93005b3aa036cc20bbca790ba7335ec6e6d47056b4ce8c4",
-          "shape": "735dfd5233eb6ee30d92c844c8696c0d8f7855e03a8f17edda38a384f70c0d80",
-          "bytes": 4051,
           "kind": "classic"
         },
         {
@@ -1788,14 +1781,20 @@
       ]
     }
   },
-  "browser": true,
   "concurrency": 3,
+  "browser": true,
   "audit": [
     {
       "at": "2026-12-21T03:12:59.705Z",
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 85 script files"
+    },
+    {
+      "at": "2026-12-21T05:45:52.137Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:runtime_script_changed; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

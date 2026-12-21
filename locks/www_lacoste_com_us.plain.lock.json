@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:15:39.649Z",
+  "taken_at": "2026-12-21T05:49:55.033Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -230,23 +230,23 @@
           "src": "https://www.lacoste.com/1tQSUG/ZW1/CAE/PqPygg/3kOObLw1ifkit2/EGtHdV0efQs/HzB7eHo/vABA",
           "host": "www.lacoste.com",
           "kind": "classic",
-          "sha256": "9d988915fbeca5dd0085c4d01b833b612f5e6fa63390e15af4c10260a8722860",
-          "bytes": 696998,
+          "sha256": "b026ad6f158f1e450924b914f9fe6a2bb624d3781394597b885afc8429b9ccfa",
+          "bytes": 672953,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8f49ec0cfc6fb0c445aa2fd10227a270c78f66732a8f26aa4e18084c70c17daa",
+          "shape": "e93e507144ee25598863e7d9122510fcb66dd6bad1dedee92f3ee641dca403fe",
           "builds_address": true
         },
         {
-          "key": "https://www.lacoste.com/akam/13/46065e12",
-          "src": "https://www.lacoste.com/akam/13/46065e12",
+          "key": "https://www.lacoste.com/akam/13/59af23dc",
+          "src": "https://www.lacoste.com/akam/13/59af23dc",
           "host": "www.lacoste.com",
           "kind": "classic",
-          "sha256": "066f4cf31f3ce696ce6e44c6d9339c3f9cf1b576107ca79888b11d3319febd48",
-          "bytes": 26720,
+          "sha256": "452dd0b7c2bf8d8638f5ad9df22d9261f31651a79e2778c5984554ceef4f92e5",
+          "bytes": 26729,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4998c936119d92b81763894742cc735b426b12fb80ccc8277c108f26ee06bb4f",
+          "shape": "1941e346c33ebadb830feb4ff692a2deeb913931f8fbb6aff9c68d7a3ba6cd74",
           "builds_address": true
         },
         {
@@ -254,7 +254,7 @@
           "src": "https://www.lacoste.com/on/demandware.store/Sites-FlagShip-Site/en_US/ResourceController-All?format=jsonp&version=light&callback=provideResourceData",
           "host": "www.lacoste.com",
           "kind": "classic",
-          "sha256": "906e4e787ebc04b112c481cd8b9abe0e8907045104986332fde37b4ddc573495",
+          "sha256": "9ffd6ab412d1aa75d00d48ae315984c97b7cfd796b02a8ed53b87d32e0cdde5b",
           "bytes": 13046,
           "integrity": null,
           "names_hosts": [
@@ -310,6 +310,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "407f24b593448ce8f6a0b2a28cf4fac8c6e4af418a5a026e28cb38ea9c95c03c",
+          "shape": "45f6f2f9fd1853ea749bac24f37f0d38e0bf2bbdcca7a725a325070fea3e5197",
+          "bytes": 33,
+          "kind": "classic"
+        },
+        {
           "sha256": "4663057a447fe52b9dbbf526e8e485ff52d0d5f7e881e5cd499b372a2f75c858",
           "shape": "dc2b2b08d49d250844b52e71c6853a9467a8bc2339c02b5077c315cc186d87bd",
           "bytes": 2142,
@@ -319,12 +325,6 @@
           "sha256": "4673269522ecfc6e2fad4242711fa9bb21560ba4c14a8b12fc4d75110efbcda2",
           "shape": "4049b37e5fffbce8c845286bc6bd747b1172b15564cbe50f598d0efa6a95f782",
           "bytes": 386,
-          "kind": "classic"
-        },
-        {
-          "sha256": "61932530d8916e847f72ff484c5b2303c3ed2f55d2019daa453f0ff5781cb1db",
-          "shape": "45f6f2f9fd1853ea749bac24f37f0d38e0bf2bbdcca7a725a325070fea3e5197",
-          "bytes": 33,
           "kind": "classic"
         },
         {
@@ -487,8 +487,7 @@
           "frame-ancestors 'self' https://static1.lacoste.com https://*.omni.manh.com https://*.sharinpix.com https://lacoste.eu.pagescdn.com"
         ],
         "csp:report_only": [
-          null,
-          "script-src 'unsafe-inline' 'unsafe-eval'; connect-src https://www.lacoste.com/akam/13/ https://www.lacoste.com/1tQSUG/ZW1/CAE/PqPygg/3kOObLw1ifkit2/EGtHdV0efQs/HzB7eHo/vABA 'none'; report-uri https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=dQyXDZ4KREUBdWgoADLgVnglfcB3aoMJX5oDW4a61Vk-1797822937.4254668-1.0.1.1-JRJBjf7GpJDCR6RoHgIA2FlLiASTVtmJQfQSItw2IdcEvg57i0nvPJdrZ._PFZfOFCB1LCVDiCVOBIfjD11Y6lwcmDGrYqyUGjNWkJHlS3Puc.6cCPSi29j_b.gn4JuUZb.YYUtR5uLVruaQe86fup7.xrcn2CGHShjIhW4iAIU; report-to cf-csp-endpoint"
+          null
         ]
       }
     }
@@ -500,6 +499,12 @@
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 19 script files"
+    },
+    {
+      "at": "2026-12-21T05:49:55.037Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:script_added; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }
