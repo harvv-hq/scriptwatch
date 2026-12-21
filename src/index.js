@@ -110,7 +110,10 @@ function codeShape(text, keepStrings = false) {
       // only runs if the file decodes it, and a file that starts decoding is HIGH on every path.
       if (keepStrings && (k - i - 1 > 40)) {
         const inner = t.slice(i + 1, k);
-        out.push(/^[A-Za-z0-9+\/_=.-]+$/.test(inner) && /\d/.test(inner) && /[A-Za-z]/.test(inner) ? t[i] + 'T' + t[i] : t.slice(i, k + 1));
+        // Inside a kept string, numbers and generated tokens are taken out as in code (a cache-buster
+        // in a URL, ?cb=1797841200000, changes every five minutes on a Shopify app proxy).
+        const masked = inner.replace(/[A-Za-z0-9_-]+/g, (run) => { const d = /\d/.test(run), l = /[A-Za-z]/.test(run); return d && l && (run.length >= 16 || (run.length >= 6 && /^[0-9a-f]+$/i.test(run))) ? 'T' : d && !l ? '0' : d ? run.replace(/[0-9]+/g, '0') : run; });
+        out.push(/^[A-Za-z0-9+\/_=.-]+$/.test(inner) && /\d/.test(inner) && /[A-Za-z]/.test(inner) ? t[i] + 'T' + t[i] : t[i] + masked + t[i]);
         i = k + 1; continue;
       }
       if (k - i - 1 > 200) { out.push('"L"'); i = k + 1; continue; }

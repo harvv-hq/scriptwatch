@@ -69,6 +69,11 @@ test('a first-party file in strict mode: a replaced long string is HIGH; a repla
   assert.deepStrictEqual(codesOf(compare(lt, page(rowOf(src, tok('CoywfWQ17ZWtMX4EJSp1dZ9uizf6zbpnDlDUa7DIOrjamBM-CsUJdTvDbdI5u'))))), []);
   // ...unless the file now decodes it.
   assert.deepStrictEqual(codesOf(compare(lt, page(rowOf(src, tok('CoywfWQ17ZWtMX4EJSp1dZ9uizf6zbpnDlDUa7DIOrjamBM-CsUJdTvDbdI5u') + ';eval(atob(t))')))), ['high:script_now_builds_address']);
+  // A cache-buster inside a long URL string (a Shopify app proxy, every five minutes) is a note.
+  const cb = (n) => `let src="https://shop.myshopify.com/apps/cm/unified.js?cb=${n}&source=embed";load(src)`;
+  assert.deepStrictEqual(codesOf(compare(page(rowOf(src, cb(1797841200000)), { strict: true }), page(rowOf(src, cb(1797841500000))))), []);
+  // A new host inside the same string is not.
+  assert.ok(codesOf(compare(page(rowOf(src, cb(1)), { strict: true }), page(rowOf(src, cb(1).replace('shop.myshopify.com', 'evil.example'))))).includes('critical:script_changed_names_new_host'));
   const n = page(rowOf(src, 'pay(1001)'), { strict: true });
   assert.deepStrictEqual(codesOf(compare(n, page(rowOf(src, 'pay(2002)')))), []);
 });
