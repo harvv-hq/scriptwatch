@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1 (2026-12-21)
+
+- The release workflow attaches the packed release to a draft and then publishes it: releases here are
+  immutable, and 0.4.0's was published before its file could be attached. 0.4.0 has a build-provenance
+  attestation but no file on its release page; use 0.4.1.
+
 ## 0.4.0 (2026-12-21)
 
 For any third-party script, not only checkout, and safe to run on a schedule in someone else's repository.

@@ -43,6 +43,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
         run: |
-          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --verify-tag --title "$TAG" --notes "See CHANGELOG.md."
-          gh release upload "$TAG" scriptwatch-*.tgz --clobber
+          # Releases here are immutable once published, so the file goes on a draft first.
+          gh release create "$TAG" scriptwatch-*.tgz --draft --verify-tag --title "$TAG" --notes "Commit $GITHUB_SHA. See CHANGELOG.md. Verify: gh attestation verify scriptwatch-${TAG#v}.tgz --repo $GITHUB_REPOSITORY"
+          gh release edit "$TAG" --draft=false
           echo "Commit: $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
