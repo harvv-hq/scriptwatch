@@ -113,4 +113,4 @@ async function browserLoad(url, opts = {}) {
   }
 }
 
-module.exports = { browserLoad };
+module.exports = { browserLoad, loadPuppeteer };

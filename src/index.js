@@ -610,6 +610,42 @@ function incomplete(snap) {
   return out;
 }
 
+/**
+ * How well this run watched, kept apart from what it found: how much was read, under which rules,
+ * and which scripts can only be watched for new websites and decoding (rebuilt on every download).
+ * A run with no findings and a short read is not a clean run, and this says so.
+ */
+function coverage(lock, snap) {
+  let pagesRead = 0, scriptsRead = 0, scriptsTotal = 0;
+  const rebuilt = new Set();
+  const defaultsOn = !(lock.no_default_volatile || snap.no_default_volatile);
+  const userVolatile = [...new Set([...(lock.volatile || []), ...(snap.volatile || [])])];
+  for (const [url, p] of Object.entries(snap.pages || {})) {
+    if (!p.error) pagesRead++;
+    const old = (lock.pages || {})[url] || {};
+    const pageHost = hostOf(p.final_url || url);
+    const before = new Map((old.scripts || []).map(x => [x.key, x]));
+    for (const sc of p.scripts || []) {
+      scriptsTotal++;
+      if (!sc.error) scriptsRead++;
+      const o = before.get(sc.key) || {};
+      if (sc.changes_every_load || o.changes_every_load || (defaultsOn && isBotDefense(sc.src, pageHost)) || isVolatile(userVolatile, sc.key)) rebuilt.add(sc.src);
+    }
+  }
+  const notRead = incomplete(snap);
+  return {
+    complete: notRead.length === 0,
+    checked_at: snap.taken_at || null,
+    rules: (lock.strict === true || snap.strict === true) ? 'strict' : 'basic',
+    browser: lock.browser === true || snap.browser === true,
+    phone_compared: lock.compare_agents === true || snap.compare_agents === true,
+    pages: { read: pagesRead, total: Object.keys(snap.pages || {}).length },
+    scripts: { read: scriptsRead, total: scriptsTotal },
+    not_read: notRead,
+    new_websites_only: [...rebuilt].sort(),
+  };
+}
+
 /** Everything that differs between the accepted lock and a new snapshot, worst first. */
 function compare(lock, now) {
   if (!lock || ![2, LOCK_VERSION].includes(lock.version)) throw new Error('not a scriptwatch lock file this version can read (version ' + (lock && lock.version) + '). Run init again.');
@@ -852,4 +888,4 @@ function findingId(f) {
   return sha256(Buffer.from([f.code, f.page, f.script || '', (f.new_hosts || []).join(','), f.header || '', (f.params || []).join(',')].join('|'))).slice(0, 12);
 }
 
-module.exports = { scriptRow, confirmChanges, snapshot, compare, exitCodeFor, findingId, INCOMPLETE_CODES, incomplete, hostKey, extractScripts, isBotDefense, isFirstPartyTagManager, DEFAULT_VOLATILE, shapeOf, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };
+module.exports = { coverage, scriptRow, confirmChanges, snapshot, compare, exitCodeFor, findingId, INCOMPLETE_CODES, incomplete, hostKey, extractScripts, isBotDefense, isFirstPartyTagManager, DEFAULT_VOLATILE, shapeOf, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };

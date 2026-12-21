@@ -1,5 +1,40 @@
 # Changelog
 
+## 0.4.5 (2026-12-21)
+
+New code is the alarm, whatever spelling it uses, and how well a run watched is reported apart from
+what it found.
+
+- **New code on a quiet path stays HIGH in `--strict`** (what `setup` uses). A change to a known
+  vendor loader's code (Google Tag Manager, Meta, Bing, TikTok, a first-party Tag Manager container)
+  is HIGH (`vendor_script_code_changed`); a change to its ids and settings only is still a note.
+  Before, any change there that named no new host was a note, so an address written in a spelling the
+  scanner did not read (an IPv6 literal, a host split across two strings, `String.fromCodePoint`, a
+  full-width dot) came out as info, exit 0. Without `--strict` nothing changes. Bot protection and
+  files rebuilt on every download stay notes, are counted in every run and listed by `status`.
+- **Seeing the old version again no longer cancels new code.** In `--strict`, a changed file whose
+  re-download matched the lock stays HIGH and says the old version was also served.
+- **Long strings are code in `--strict` files.** A string over 40 characters in a script file is
+  compared as code, so a payload swapped into one is HIGH. (Locks from before 0.4.5 have no strict
+  shape: they are compared as before until the next `accept`.)
+- **Hosts the browser would reach.** Scripts are read as UTF-8 (a full-width dot was lost before),
+  IPv6 addresses are read as hosts, and `fromCodePoint` and an address cut off inside its host count
+  as building an address.
+- **One website or two** comes from the Public Suffix List, bundled (MPL 2.0, `src/public-suffix-list.dat`):
+  `skimmer.square.site` beside `shop.square.site`, or a new `*.myshopify.com` or `*.notion.site`, is a
+  new website.
+- **Phone copies.** A phone copy that names a website neither desktop copy names is CRITICAL, even
+  when the desktop file changes on every download (before, that file was not compared at all).
+- **Plain mode connects to the address it checked**, in the lookup the connection uses. Before, a
+  name was checked and then resolved again to connect.
+- **Health apart from findings.** A line under the findings and in every webhook alert: pages and
+  scripts read, rules, browser and phone, files watched for new websites only. `--json` adds a
+  `health` object, with `incomplete_since` kept in the alert history.
+- **`scriptwatch status`** (what is watched and what is open, no download) and **`scriptwatch
+  doctor`** (Node, the lock, Chrome, the first page, alert history; `--json`, `--offline`).
+- **Each release carries a parts list** (`scriptwatch-<version>.cdx.json`, CycloneDX) under the same
+  build record. Rollback steps and what it is tested on: [docs/reference.md](docs/reference.md).
+
 ## 0.4.4 (2026-12-21)
 
 Addresses are read the way the browser reads them, and nothing that loads outside pages can write.
