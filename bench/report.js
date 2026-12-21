@@ -58,6 +58,12 @@ for (const [title, n] of [['Last 7 days', 7], ['Last 30 days', 30]]) {
   }
   L.push('');
 }
+{
+  const all = days.slice(-7).flatMap(d => d.results.filter(r => r.mode === 'browser'));
+  const ok = all.filter(r => r.code === 0 || r.code === 1);
+  L.push(`**Chrome reliability, last 7 days:** ${ok.length} of ${all.length} Chrome loads (recording or checking) finished (${pct(ok.length, all.length)}); the rest were a bot check or a page that did not load, from GitHub's machines.`);
+  L.push('');
+}
 L.push('## By platform, last 7 days (plain)');
 L.push('');
 L.push('| Platform | Stores | Store-days read | Quiet |');

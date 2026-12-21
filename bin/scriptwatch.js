@@ -329,9 +329,10 @@ async function main() {
           store.append(rows.map(x => ({ time: t, ...x })));
         });
       });
+      srv.on('error', (e) => { console.error(`scriptwatch: could not listen on port ${port}: ${e.message}`); process.exit(2); });
       srv.listen(port, o.host || '0.0.0.0', () => {
         const h = store.health();
-        console.log(`scriptwatch: receiving CSP reports on port ${port} at ${base}`);
+        console.log(`scriptwatch: receiving CSP reports on port ${srv.address().port} at ${base}`);
         console.log(`  Report address to put in the policy: https://<this server's public name>${base}   (scriptwatch csp --report-uri <it>)`);
         console.log(`  Keeps the page and blocked address without query strings, the directive and the time; no IP address, cookie or user agent.`);
         console.log(`  Storage: ${where}, one file a day, kept ${h.retention_days} days, at most ${h.max_mb} MB (now ${h.used_mb} MB). /health shows it.`);

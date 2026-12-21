@@ -96,11 +96,11 @@ test('reports are read one line at a time, only from the days asked for', async 
 test('the receiver answers only its own address, only reports, and serves a summary only with the token', async () => {
   const dir = tmp();
   const lockF = lockWith(dir);
-  const port = 30000 + Math.floor(Math.random() * 20000);
-  const child = spawn(process.execPath, [BIN, 'reports', 'serve', '--port', String(port), '--host', '127.0.0.1', '--max-mb', '5'], { cwd: dir, env: { ...process.env, SCRIPTWATCH_READ_TOKEN: 'readtok' } });
+    const child = spawn(process.execPath, [BIN, 'reports', 'serve', '--port', '0', '--host', '127.0.0.1', '--max-mb', '5'], { cwd: dir, env: { ...process.env, SCRIPTWATCH_READ_TOKEN: 'readtok' } });
   try {
     let banner = '';
-    await new Promise(r => child.stdout.on('data', d => { banner += d; if (/read token/.test(banner)) r(); }));
+    await new Promise((r, j) => { child.stdout.on('data', d => { banner += d; if (/read token/.test(banner)) r(); }); child.on('exit', c => j(new Error('receiver exited ' + c + ': ' + banner))); });
+    const port = Number(banner.match(/on port (\d+)/)[1]);
     const secret = fs.readFileSync(path.join(dir, 'scriptwatch-reports', '.path-secret'), 'utf8').trim();
     assert.ok(secret.length >= 20, 'no path secret was made');
     assert.match(banner, new RegExp('/r/' + secret));

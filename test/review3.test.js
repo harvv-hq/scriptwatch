@@ -11,6 +11,14 @@ const { execFile, spawn } = require('child_process');
 const { snapshot, compare, exitCodeFor } = require('../src');
 const { suggestCsp, parseReport, reportFindings } = require('../src/csp');
 
+// Waits for the receiver's first line and reads its port; fails instead of hanging if it exits.
+function listening(child) {
+  return new Promise((res, rej) => {
+    let out = '';
+    child.stdout.on('data', d => { out += d; const m = out.match(/on port (\d+)/); if (m) res(Number(m[1])); });
+    child.on('exit', c => rej(new Error('the receiver exited with ' + c + ': ' + out)));
+  });
+}
 const BIN = path.join(__dirname, '..', 'bin', 'scriptwatch.js');
 const run = (args, cwd) => new Promise(r => execFile(process.execPath, [BIN, ...args], { cwd }, (e, out, err) => r({ code: e ? e.code : 0, out: out + err })));
 const codes = (f) => f.map(x => x.level + ':' + x.code);
@@ -152,10 +160,9 @@ test('third review and the shopper-side checks', async (t) => {
     });
     await t.test('reports serve stores browser reports and reports check finds the skimmer', async () => {
       const store = path.join(dir, 'reports');
-      const port = 30000 + Math.floor(Math.random() * 20000);
-      const child = spawn(process.execPath, [BIN, 'reports', 'serve', '--port', String(port), '--host', '127.0.0.1', '--in', store, '--secret', 'pathkey'], { cwd: dir });
+            const child = spawn(process.execPath, [BIN, 'reports', 'serve', '--port', '0', '--host', '127.0.0.1', '--in', store, '--secret', 'pathkey'], { cwd: dir });
       try {
-        await new Promise(r => child.stdout.once('data', r));
+        const port = await listening(child);
         const post = (body) => fetch(`http://127.0.0.1:${port}/r/pathkey`, { method: 'POST', headers: { 'content-type': 'application/csp-report' }, body });
         for (const b of ['https://evil.example/c', 'https://evil.example/d']) assert.strictEqual((await post(JSON.stringify({ 'csp-report': { 'document-uri': url + '?q=1', 'blocked-uri': b + '?card=4111', 'effective-directive': 'connect-src' } }))).status, 204);
         assert.strictEqual((await post('')).status, 400, 'an empty request is refused, and does not crash the receiver');

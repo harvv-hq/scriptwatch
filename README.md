@@ -309,9 +309,11 @@ Any of these that starts naming a website the page never used is still CRITICAL.
 - The page's `Content-Security-Policy` and `Content-Security-Policy-Report-Only` headers and any CSP `<meta>` tag (nonces aside), and every website they allow.
 - Account and container ids in script addresses (`?id=`, `?sdkid=`, `?pixel_id=` and the like) stay part of the name even when they look random, so a swapped pixel id is a new script.
 
-## Benchmark: 26 public stores
+## Benchmark: public stores, checked every day
 
-On 2026-12-20 we recorded the home or cart page of 26 public online stores with `init --strict --compare-agents`, the strictest setting, and checked each one 10 minutes later. Nothing was changed on any store, so every alarm is a false alarm unless the store itself changed. The stores are not named here.
+**Every day since 2026-12-21**, GitHub checks 27 public stores ([bench/stores.txt](bench/stores.txt): Shopify, Salesforce Commerce Cloud, Next.js, WooCommerce, WordPress, Magento, BigCommerce and custom builds), 9 of them in Chrome too, against the day before, with the strictest setting. The results, written by the run itself: **[BENCHMARK.md](https://github.com/harvv-hq/scriptwatch/blob/bench-data/BENCHMARK.md)** (7 and 30 days: share of quiet days, alerts per store per day, CRITICAL count, false alarms among the alerts a person has labelled, median and p95 check time, and how often Chrome could load the page from GitHub's machines). Every lock file and day is on the [bench-data branch](https://github.com/harvv-hq/scriptwatch/tree/bench-data). The first full week ends on 2026-12-28.
+
+**The first run**, on 2026-12-20: we recorded 26 of those stores with `init --strict --compare-agents` and checked each one 10 minutes later. Nothing was changed on any store, so every alarm is a false alarm unless the store itself changed.
 
 | Platform | Stores | Recorded | Quiet 10 minutes later | What still alarmed |
 |---|---|---|---|---|
