@@ -17,7 +17,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test"
+    "test": "node --test --test-timeout=240000"
   },
   "engines": {
     "node": ">=20"
