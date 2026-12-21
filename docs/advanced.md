@@ -22,7 +22,7 @@ A check from outside sees what a clean machine gets. Code that shows scanners a 
 **1. The receiver**, on a small server behind HTTPS (browsers report only to HTTPS):
 
 ```bash
-SCRIPTWATCH_READ_TOKEN=<a long random string> npx github:harvv-hq/scriptwatch#v0.4.4 reports serve
+SCRIPTWATCH_READ_TOKEN=<a long random string> npx github:harvv-hq/scriptwatch#v0.4.5 reports serve
 # Report address to put in the policy: https://<this server>/r/<path secret>
 ```
 
@@ -31,7 +31,7 @@ It accepts reports only at its secret path, only with a report content type, and
 **2. The header**, built from what the lock file recorded, so it allows exactly what your page uses today:
 
 ```bash
-npx github:harvv-hq/scriptwatch#v0.4.4 csp --report-uri https://<this server>/r/<path secret>
+npx github:harvv-hq/scriptwatch#v0.4.5 csp --report-uri https://<this server>/r/<path secret>
 #   Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://cdn.shopify.com ...
 #   What this cannot see: a skimmer that sends only to a website the policy already allows. Those are your own site and 13: ...
 ```
@@ -57,7 +57,7 @@ npx github:harvv-hq/scriptwatch#v0.4.4 csp --report-uri https://<this server>/r/
 ### Stricter checks for payment pages
 
 ```bash
-npx github:harvv-hq/scriptwatch#v0.4.4 setup <pages> --browser --strict --compare-agents
+npx github:harvv-hq/scriptwatch#v0.4.5 setup <pages> --browser --strict --compare-agents
 ```
 
 (In the workflow: `strict: true`, `compare-agents: true`, `browser: true`.)
@@ -73,8 +73,8 @@ npx github:harvv-hq/scriptwatch#v0.4.4 setup <pages> --browser --strict --compar
 `init`, `accept`, `note` and `reports allow` each add an entry to the lock file's change record: when, who (`GITHUB_ACTOR`, or your login), what changed, and the reason you give with `--reason`. A lock written by 0.4.3 or later refuses an accept with no reason (in the workflow, the reason box), so no entry says "(none given)"; `init --no-require-reason` turns that off. The lock file's git history keeps every version.
 
 ```bash
-npx github:harvv-hq/scriptwatch#v0.4.4 accept --reason "Reviews app update, approved by Sam"
-npx github:harvv-hq/scriptwatch#v0.4.4 evidence --out scriptwatch-evidence.md   # or --json
+npx github:harvv-hq/scriptwatch#v0.4.5 accept --reason "Reviews app update, approved by Sam"
+npx github:harvv-hq/scriptwatch#v0.4.5 evidence --out scriptwatch-evidence.md   # or --json
 ```
 
 `evidence` writes one dated report: the pages and how they are checked, every script with its reason and fingerprint, the websites browser reports may name and why, the change record, what is open, and which controls it supports evidence for (PCI DSS 4.0 6.4.3 and 11.6.1, SOC 2 CC7.1, CC7.2 and CC8.1). It supports evidence; it does not make anyone compliant, and your assessor decides what counts.
@@ -84,16 +84,16 @@ npx github:harvv-hq/scriptwatch#v0.4.4 evidence --out scriptwatch-evidence.md   
 6.4.3 wants a written reason for every script on a payment page. Write one per script, or per vendor by URL prefix; it is kept in the lock file:
 
 ```bash
-npx github:harvv-hq/scriptwatch#v0.4.4 note https://www.googletagmanager.com "Tag Manager: marketing tags. Owner: Sam"
-npx github:harvv-hq/scriptwatch#v0.4.4 note "https://your-site.example/checkout#inline" "Theme code: cart totals, consent banner"
-npx github:harvv-hq/scriptwatch#v0.4.4 inventory                     # a Markdown table: page, script, SRI, SHA-256, reason
-npx github:harvv-hq/scriptwatch#v0.4.4 inventory --require-reasons   # exit 1 while any script has no reason (put it in CI)
+npx github:harvv-hq/scriptwatch#v0.4.5 note https://www.googletagmanager.com "Tag Manager: marketing tags. Owner: Sam"
+npx github:harvv-hq/scriptwatch#v0.4.5 note "https://your-site.example/checkout#inline" "Theme code: cart totals, consent banner"
+npx github:harvv-hq/scriptwatch#v0.4.5 inventory                     # a Markdown table: page, script, SRI, SHA-256, reason
+npx github:harvv-hq/scriptwatch#v0.4.5 inventory --require-reasons   # exit 1 while any script has no reason (put it in CI)
 ```
 
 ### Pin what never changes (`sri`)
 
 ```bash
-npx github:harvv-hq/scriptwatch#v0.4.4 sri
+npx github:harvv-hq/scriptwatch#v0.4.5 sri
 # <script src="https://cdn.example/lib@1.2.3/lib.min.js" integrity="sha384-..." crossorigin="anonymous"></script>
 ```
 
@@ -110,7 +110,7 @@ Prints an `integrity` attribute for each outside script whose address names a ve
 GitHub does not keep a short schedule: [scheduled runs can start late or be dropped when Actions is busy](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule), and a 15-minute schedule often runs hours apart. It turns scheduled workflows off in a public repository with no activity for 60 days, and in a private repository each run costs minutes. For every 15 minutes, use cron on a server you control:
 
 ```bash
-*/15 * * * * cd /srv/scriptwatch && npx github:harvv-hq/scriptwatch#v0.4.4 check --webhook "$SLACK_WEBHOOK"
+*/15 * * * * cd /srv/scriptwatch && npx github:harvv-hq/scriptwatch#v0.4.5 check --webhook "$SLACK_WEBHOOK"
 ```
 
 In Node (`npm install github:harvv-hq/scriptwatch`):
@@ -126,16 +126,16 @@ const findings = compare(lock, await snapshot(Object.keys(lock.pages)));
 Each release is built by the `release` workflow in this repository, from its tag, with a signed build-provenance attestation. To check a download came from this repository at that commit:
 
 ```bash
-gh attestation verify scriptwatch-0.4.4.tgz --repo harvv-hq/scriptwatch
+gh attestation verify scriptwatch-0.4.5.tgz --repo harvv-hq/scriptwatch
 ```
 
 Release tags from 0.4.2 on are signed. GitHub shows them as **Verified**. To check one yourself:
 
 ```bash
 git clone https://github.com/harvv-hq/scriptwatch && cd scriptwatch
-git -c gpg.ssh.allowedSignersFile=.github/release-signers verify-tag v0.4.4
+git -c gpg.ssh.allowedSignersFile=.github/release-signers verify-tag v0.4.5
 ```
 
 It prints `Good "git" signature` for the key in [.github/release-signers](../.github/release-signers). A new release key is a change to that file, and it needs a code owner's approval like any other.
 
-Releases are immutable once published, and a ruleset stops anyone moving or deleting a `v*.*.*` tag (`gh api repos/harvv-hq/scriptwatch/rules/branches/main` and the repository's rulesets are public). So `@v0.4.4` above always means the same code. `setup` goes one step further and writes the release's commit SHA, which is the safest pin; `git rev-list -n 1 v0.4.4` prints it. Every command in this README names `#v0.4.4`, so it runs that release; `npx github:harvv-hq/scriptwatch` with no `#v...` runs the newest code on main, which is not a release. A test fails the build if any command here names another version.
+Releases are immutable once published, and a ruleset stops anyone moving or deleting a `v*.*.*` tag (`gh api repos/harvv-hq/scriptwatch/rules/branches/main` and the repository's rulesets are public). So `@v0.4.5` above always means the same code. `setup` goes one step further and writes the release's commit SHA, which is the safest pin; `git rev-list -n 1 v0.4.5` prints it. Every command in this README names `#v0.4.5`, so it runs that release; `npx github:harvv-hq/scriptwatch` with no `#v...` runs the newest code on main, which is not a release. A test fails the build if any command here names another version.

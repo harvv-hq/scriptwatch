@@ -1,6 +1,6 @@
 {
   "name": "scriptwatch",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "description": "Tells you when any third-party script on your site changes (a tag manager, chat, reviews, analytics, a payment widget), from fingerprints and the CSP, and fails a GitHub Actions run. Nothing added to the page.",
   "main": "src/index.js",
   "bin": {

@@ -8,14 +8,20 @@ Real stores change all day: request ids, session ids and CSRF tokens inside the 
 
 - **Generated values are not code.** Code is compared with its tokens (16 or more letters mixed with digits, hex ids of 6 or more, UUIDs) and numbers taken out. Words stay, so a selector moved from the newsletter field to the card field is still a change, and every website named in the raw text is still checked.
 - **Rebuilt per visitor.** When a lock is written, each file is downloaded twice; one that differs at once is marked, and a later change to it is a note.
-- **Vendor loaders that rebuild themselves** (Google tag and Tag Manager, Meta's pixel and config, Bing, TikTok), and **bot protection served from the store's own address** (Kasada's `/<uuid>/<uuid>/p.js`, Akamai Bot Manager's random path): a change is a note. `--no-default-volatile` turns that off.
-- **Files served in more than one version** (CDN edges, A/B builds): a changed file is downloaded twice more, and a copy that matches the lock makes it a note. Page data in long strings (a Next.js payload) is compared as data.
+- **Vendor loaders that rebuild themselves** (Google tag and Tag Manager, Meta's pixel and config, Bing, TikTok): a change to their ids and settings is a note. With `--strict` (what `setup` uses), a change to their code that uses words the code never used before (a new function, a field name, a new call) is HIGH (`vendor_script_code_changed`): a tag manager is how most skimmers reach a checkout, so new code is checked whoever ships it. Google rebuilding a container renames its short keys and keeps its words, so that stays a note. Without `--strict` it is a note. `--no-default-volatile` makes them ordinary scripts.
+- **Bot protection served from the store's own address** (Kasada's `/<uuid>/<uuid>/p.js`, Akamai Bot Manager's random path) and **files rebuilt on every download**: their code cannot be compared, so a change is a note and only new websites and decoding are watched in them. Every run lists how many such files there are, and `scriptwatch status` names them.
+- **Files served in more than one version** (CDN edges, A/B builds): a changed file is downloaded twice more. Without `--strict`, a copy that matches the lock makes it a note. With `--strict` it stays HIGH and says the old version was also served, because a file that carries new code on some downloads only is what a careful skimmer looks like.
+- **Long strings in strict mode.** In a script file checked with `--strict`, a string over 40 characters is compared as code, so a payload swapped into one is a change. One generated token (letters and digits, no spaces) is still a value: it can only run if the file decodes it, and a file that starts decoding is HIGH. Page data written into the page (a Next.js payload) is still compared as data.
 - **A vendor's phone build** (Google Pay ships one): a note, unless the phone's copy names a new website. The store's own code served differently to phones stays HIGH.
 - **Scripts a page adds while it runs, in browser mode**: `init` and `accept` load the page in Chrome twice, so a script rebuilt per visitor and an ad network's rotating sync hosts are learned.
 - **Code injected into some responses only** (an APM agent such as New Relic) and **headers sent on some responses only** (Shopify's Report-Only policy): each page is read three times, and everything seen counts as normal.
 - **Cache-busters in a path** (`/v1797790871326/`) are not part of a script's name.
 
-Any of these that starts naming a website the page never used is still CRITICAL.
+Any of these that starts naming a website the page never used is still CRITICAL. Two hosts are one website when the [Public Suffix List](https://publicsuffix.org/) says so (the list browsers use), so `fonts.gstatic.com` beside `www.gstatic.com` is not new, while `skimmer.square.site` beside `shop.square.site`, or a new `*.myshopify.com`, `*.github.io` or `*.notion.site`, is.
+
+## How well a run watched
+
+What a run found and how well it watched are reported apart. Under the findings, and in every webhook alert, one line says how many pages and scripts were read, under which rules, and how many files can only be watched for new websites. With `--json` it is the `health` object: `complete`, `pages`, `scripts`, `not_read`, `rules`, `browser`, `phone_compared`, `new_websites_only`, `checked_at`, and `incomplete_since` (the first run in a row that could not read everything, kept in the alert history). A run with no findings and `complete: false` is not a clean run.
 
 ## What it checks
 
@@ -63,6 +69,9 @@ scriptwatch init <url> [<url>...]   record every script these pages load
 scriptwatch check                   read the pages again and report what changed
 scriptwatch accept --reason <why>   record today's scripts as the new normal, with why
 scriptwatch show <url>              list a page's scripts without writing anything
+scriptwatch status [--json]         what is watched, the last change record and what is open, from the files only
+scriptwatch doctor [--json]         can this setup work: Node, the lock, Chrome, the first page, alert history
+                                    (--offline skips the page; it never posts to a webhook)
 scriptwatch note <prefix> <why>     write down why a script is there
 scriptwatch inventory               every script with its reason, as a table
 scriptwatch evidence [--out f.md]   one dated report for an auditor
@@ -76,6 +85,28 @@ scriptwatch sri                            integrity attributes for versioned ou
 --lock <file>   --json   --user-agent <ua>   --webhook <url>   --force   --yes   --reason <text>
 --volatile <url prefix>   --allow-private   --browser   --strict   --compare-agents
 --allow-incomplete   --require-reasons   --no-require-reason   --state <file>   --remind-hours <n>
---ignore-param <name>   --concurrency <n>   --no-default-volatile
+--ignore-param <name>   --concurrency <n>   --no-default-volatile   --offline
 --retention-days <n>   --rotate-mb <n>   --max-mb <n>   --secret <s>   --since <hours>   --min <n>
 ```
+
+## What it runs on
+
+| | Tested on every change |
+|---|---|
+| Node.js | 20, 22 and 24 on Ubuntu (`npm test`); the Chrome tests on Node 24 |
+| Chrome (`--browser`) | the version pinned in [`browser/package-lock.json`](../browser/package-lock.json) through Puppeteer; another Chrome usually works, and `scriptwatch doctor` starts it once to check |
+| GitHub Actions | `ubuntu-latest`; the Action installs its own pinned Chrome |
+| Lock files | version 3 is read and written; version 2 (0.2.x) is read, and the next `accept` writes version 3 |
+
+macOS and Windows are not tested in CI; the plain mode uses only Node.js, so it is expected to work there.
+
+## Going back to an earlier version
+
+Every release is a tag that cannot be moved, with the packed file and its build record attached.
+
+- **GitHub Action:** in the workflow file, change the scriptwatch `uses:` line back to the tag (or commit SHA) you ran before, and commit. Nothing else changes.
+- **npm or npx:** run the older release's file: `npx --yes https://github.com/harvv-hq/scriptwatch/releases/download/v<older>/scriptwatch-<older>.tgz check`, with `<older>` the version you want (the [releases page](https://github.com/harvv-hq/scriptwatch/releases) lists them).
+- **The lock file** needs nothing: an older version reads a lock a newer one wrote, as long as both use lock version 3 (every 0.3 and 0.4 release). A field it does not know is kept and ignored. Run `accept` once after going back only if you want the lock to match what the older version records.
+- **Alert history** (`*.state.json`) works with every version; an older one ignores `incomplete_since`.
+
+Each release also carries a parts list in CycloneDX format (`scriptwatch-<version>.cdx.json`: the packages it installs and their versions), covered by the same build record: `gh attestation verify scriptwatch-0.4.5.cdx.json --repo harvv-hq/scriptwatch`.

@@ -152,7 +152,7 @@ runs:
           code=$?
           cat "$RUNNER_TEMP/scriptwatch.txt"
           if [ $code -ne 0 ]; then
-            { echo "### scriptwatch did not accept"; echo '```'; head -c 30000 "$RUNNER_TEMP/scriptwatch.txt"; echo '```'; echo 'A CRITICAL change is never accepted from here. Look at it, then run `npx github:harvv-hq/scriptwatch#v0.4.4 accept --yes --reason "..."` on your own machine and commit the lock file.'; } >> "$GITHUB_STEP_SUMMARY"
+            { echo "### scriptwatch did not accept"; echo '```'; head -c 30000 "$RUNNER_TEMP/scriptwatch.txt"; echo '```'; echo 'A CRITICAL change is never accepted from here. Look at it, then run `npx github:harvv-hq/scriptwatch#v0.4.5 accept --yes --reason "..."` on your own machine and commit the lock file.'; } >> "$GITHUB_STEP_SUMMARY"
             echo "result=findings" >> "$GITHUB_OUTPUT"; exit $code
           fi
           commit_lock "scriptwatch: accept (${SW_REASON:-by $GITHUB_ACTOR})"

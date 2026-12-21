@@ -3,7 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const VERSION = require('../package.json').version;
-const { snapshot, compare, confirmChanges, exitCodeFor, incomplete, findingId, INCOMPLETE_CODES } = require('../src');
+const { snapshot, compare, confirmChanges, exitCodeFor, incomplete, findingId, INCOMPLETE_CODES, coverage } = require('../src');
 
 const HELP = `scriptwatch: did a script on your page change?
 
@@ -12,6 +12,8 @@ const HELP = `scriptwatch: did a script on your page change?
   scriptwatch check                   read the pages again and report what changed
   scriptwatch accept                  you looked at a change and it is fine: record today's scripts
   scriptwatch show <url>              list the scripts a page loads, without writing anything
+  scriptwatch status                  what is watched and what is open, from the files only (no download)
+  scriptwatch doctor [--offline]      can this setup work: Node, the lock, Chrome, the page, alert history
   scriptwatch note <url prefix> <why> write down why a script is on the page (kept in the lock file)
   scriptwatch inventory               print every script with its reason, as a table (PCI DSS 6.4.3)
   scriptwatch evidence [--out f.md]   one dated report for an auditor: what is watched, why each script is
@@ -82,6 +84,7 @@ function parseArgs(argv) {
       o[a.slice(2).replace(/-([a-z])/g, (_, c) => c.toUpperCase())] = argv[++i];
     } else if (a === '-h' || a === '--help') o.help = true;
     else if (a === '-v' || a === '--version') o.version = true;
+    else if (a === '--offline') o.offline = true;
     else if (a.startsWith('--')) throw new Error(`unknown option ${a}`);
     else o._.push(a);
   }
@@ -90,9 +93,18 @@ function parseArgs(argv) {
 
 const ICON = { critical: 'CRITICAL', high: 'HIGH    ', info: 'info    ' };
 
-function print(findings, json) {
-  if (json) { console.log(JSON.stringify({ findings }, null, 2)); return; }
-  if (!findings.length) { console.log('No change: every script matches the lock file.'); return; }
+// One line on how well the run watched, under the findings (never mixed into them).
+function healthLine(h) {
+  if (!h) return '';
+  const parts = [`Read ${h.pages.read} of ${h.pages.total} page(s) and ${h.scripts.read} of ${h.scripts.total} script(s), ${h.rules} rules${h.browser ? ', in Chrome' : ''}${h.phone_compared ? ', compared with an iPhone' : ''}.`];
+  if (!h.complete && h.incomplete_since) parts.push(`Checking has been incomplete since ${h.incomplete_since.slice(0, 16).replace('T', ' ')} UTC.`);
+  if (h.new_websites_only.length) parts.push(`${h.new_websites_only.length} script(s) are rebuilt on every download, so only new websites and decoding are watched in them (scriptwatch status lists them).`);
+  return parts.join(' ');
+}
+
+function print(findings, json, health) {
+  if (json) { console.log(JSON.stringify({ findings, ...(health ? { health } : {}) }, null, 2)); return; }
+  if (!findings.length) { console.log('No change: every script matches the lock file.'); if (health) console.log(healthLine(health)); return; }
   let page = null;
   for (const f of findings) {
     if (f.page !== page) { page = f.page; console.log(`\n${page}`); }
@@ -109,6 +121,7 @@ function print(findings, json) {
   if (bad.length - unread.length) console.log('\nWhat each finding means: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=cli_findings (scriptwatch is free and open source from Harvv)');
   if (unread.length) console.log(`\nCheck incomplete: ${unread.length} page(s) or script(s) could not be read, so nothing on them was checked. Your lock file is unchanged. Run check again when they answer; accept will refuse until then.`);
   if (!bad.length) console.log('\nOnly notes, nothing to look at.');
+  if (health) console.log('\n' + healthLine(health));
 }
 
 async function webhook(url, text) {
@@ -192,13 +205,16 @@ function writeLock(file, snap) {
 // Print, then tell the webhook once when a problem is new, remind while it
 // stays open, and say "clear" when it is gone. check and reports check share
 // this, each with its own history file.
-async function finish(findings, o, stateFile, footer) {
+async function finish(findings, o, stateFile, footer, health) {
   const code = exitCodeFor(findings);
   const keepState = !!(o.webhook || o.state);
   const state = keepState ? readState(stateFile) : { findings: {} };
   const now = new Date().toISOString();
   const t = trackFindings(findings, state, now);
-  print(findings.concat(t.carried), o.json);
+  // Kept only on a change between complete and incomplete, so the file stays quiet.
+  const incompleteSince = t.complete ? null : (state.incomplete_since || now);
+  if (health) health = { ...health, incomplete_since: keepState ? incompleteSince : null };
+  print(findings.concat(t.carried), o.json, health);
   if (footer && !o.json) console.log(footer);
   if (keepState) {
     const remindMs = (o.remindHours === undefined ? 24 : Number(o.remindHours)) * 3600e3;
@@ -209,12 +225,12 @@ async function finish(findings, o, stateFile, footer) {
     // "All clear" needs a complete run with nothing open; trackFindings keeps problems open otherwise.
     else if (!t.bad.length && t.complete && state.alerting) kind = 'clear';
     let sent = true;
-    if (kind && o.webhook) sent = await webhook(o.webhook, alertText(kind, t.bad, t.fresh, t.cleared, t.resumed));
+    if (kind && o.webhook) sent = await webhook(o.webhook, alertText(kind, t.bad, t.fresh, t.cleared, t.resumed) + (health ? '\n' + healthLine(health) : ''));
     // A failed send is tried again next run: the history is not moved on.
     if (sent) {
       // Only what decides the next alert is kept, so the file changes only when
       // something happens (and can be committed without a commit every run).
-      const next = { findings: t.next, alerting: t.bad.length > 0, last_notified_at: kind ? now : (state.last_notified_at || null) };
+      const next = { findings: t.next, alerting: t.bad.length > 0, last_notified_at: kind ? now : (state.last_notified_at || null), ...(incompleteSince ? { incomplete_since: incompleteSince } : {}) };
       const text = JSON.stringify(next, null, 2) + '\n';
       let prev = null; try { prev = fs.readFileSync(stateFile, 'utf8'); } catch (_) {}
       if (text !== prev) { fs.mkdirSync(path.dirname(stateFile), { recursive: true }); fs.writeFileSync(stateFile, text); }
@@ -514,6 +530,92 @@ async function main() {
     }
     return failed;
   }
+  if (cmd === 'status') {
+    // What the last runs left behind, read from files only: nothing is downloaded.
+    const lock = readLock(file);
+    const stateFile = o.state ? path.resolve(o.state) : file.replace(/\.json$/, '') + '.state.json';
+    let state = null; try { state = JSON.parse(fs.readFileSync(stateFile, 'utf8')); } catch (_) {}
+    const pages = Object.entries(lock.pages || {});
+    const scripts = pages.reduce((n, [, p]) => n + (p.scripts || []).length, 0);
+    const rebuilt = coverage(lock, lock).new_websites_only;
+    const accepts = (lock.audit || []).filter(a => a.action === 'accept' || a.action === 'init');
+    const last = accepts[accepts.length - 1] || null;
+    const open = state ? Object.entries(state.findings || {}).map(([id, f]) => ({ id, ...f })) : null;
+    const ageDays = lock.taken_at ? Math.floor((Date.now() - Date.parse(lock.taken_at)) / 864e5) : null;
+    const out = {
+      lock: o.lock, recorded_at: lock.taken_at || null, recorded_days_ago: ageDays,
+      rules: lock.strict === true ? 'strict' : 'basic', browser: lock.browser === true, phone_compared: lock.compare_agents === true,
+      pages: pages.length, scripts, last_change_record: last,
+      new_websites_only: rebuilt,
+      alert_history: state ? stateFile : null,
+      open_problems: open, incomplete_since: state ? state.incomplete_since || null : null,
+    };
+    if (o.json) { console.log(JSON.stringify(out, null, 2)); return 0; }
+    console.log(`${o.lock}: ${pages.length} page(s), ${scripts} script(s), ${out.rules} rules${out.browser ? ', in Chrome' : ''}${out.phone_compared ? ', compared with an iPhone' : ''}.`);
+    console.log(`Recorded ${lock.taken_at ? lock.taken_at.slice(0, 16).replace('T', ' ') + ' UTC' : 'at an unknown time'}${ageDays !== null ? ` (${ageDays} day(s) ago)` : ''}${last ? `; last change record: ${last.action} by ${last.by} on ${String(last.at).slice(0, 10)}${/reason: \(none given\)/.test(last.detail || '') ? '' : ` (${String(last.detail || '').slice(0, 120)})`}` : ''}.`);
+    if (ageDays !== null && ageDays > 90) console.log(`The recorded scripts are over 90 days old. If check reports nothing, that is fine; if it reports changes you keep accepting, look at what normal now is.`);
+    if (!state) console.log(`No alert history at ${path.relative(process.cwd(), stateFile) || stateFile}: run check with --webhook or --state to keep one (the GitHub Action does).`);
+    else {
+      console.log(open.length ? `${open.length} problem(s) open from the last check:` : 'Nothing open from the last check.');
+      for (const f of open.slice(0, 20)) console.log(`  [${f.level}] ${f.page}: ${f.detail} (since ${String(f.first_seen).slice(0, 16).replace('T', ' ')} UTC)`);
+      if (out.incomplete_since) console.log(`Checking has been incomplete since ${out.incomplete_since.slice(0, 16).replace('T', ' ')} UTC: problems from before then could not be re-checked.`);
+    }
+    if (rebuilt.length) {
+      console.log(`\nRebuilt on every download, so only new websites and decoding are watched in them:`);
+      for (const r of rebuilt.slice(0, 30)) console.log(`  ${r}`);
+    }
+    return 0;
+  }
+
+  if (cmd === 'doctor') {
+    // Can this setup work? Each line is ok, warn or fail, with what to do.
+    const checks = [];
+    const add = (level, what, fix) => checks.push({ level, what, ...(fix ? { fix } : {}) });
+    const major = Number(process.versions.node.split('.')[0]);
+    add(major >= 20 ? 'ok' : 'fail', `Node.js ${process.versions.node}`, major >= 20 ? null : 'scriptwatch needs Node.js 20 or newer');
+    let lock = null;
+    if (!fs.existsSync(file)) add('fail', `no lock file at ${o.lock}`, 'run scriptwatch setup <your checkout URL>, or pass --lock');
+    else {
+      try { lock = readLock(file); add('ok', `${o.lock} reads (version ${lock.version}, ${Object.keys(lock.pages || {}).length} page(s))`); }
+      catch (e) { add('fail', `${o.lock} does not read: ${e.message}`); }
+    }
+    if (lock) {
+      if (lock.strict !== true) add('warn', 'the lock uses basic rules', 'for a payment page, run init again with --strict (setup does this): a code change in a vendor file is then HIGH');
+      const scripts = Object.values(lock.pages || {}).flatMap(p => p.scripts || []).filter(x => x.sha256);
+      if (lock.strict === true && scripts.length && !scripts.some(x => x.shape_strict)) add('warn', 'the lock was written before 0.4.5, so vendor files are not compared as code yet', 'run accept once (or check, then accept) to record what 0.4.5 compares');
+      const bad = incomplete(lock);
+      if (bad.length) add('warn', `the lock was written while ${bad.length} item(s) could not be read`, 'run accept when they answer, so they are watched');
+      if (lock.browser === true) {
+        // The same loader check --browser uses, then Chrome started and closed once.
+        let pup = null; try { pup = require('../src/browser').loadPuppeteer(); } catch (_) {}
+        if (!pup) add('fail', 'the lock uses --browser but Puppeteer is not installed', 'npm install puppeteer (the GitHub Action installs its own pinned copy)');
+        else {
+          try { const b = await pup.launch({ headless: true, args: ['--no-sandbox'] }); const v = await b.version(); await b.close(); add('ok', `Chrome starts (${v})`); }
+          catch (e) { add('fail', `Puppeteer is installed but Chrome does not start: ${String(e.message).split('\n')[0].slice(0, 200)}`, 'npx puppeteer browsers install chrome'); }
+        }
+      }
+      const first = Object.keys(lock.pages || {})[0];
+      if (first && !o.offline) {
+        const { fetchText } = require('../src/fetch');
+        const t0 = Date.now();
+        const r = await fetchText(first, { allowPrivate: lock.allow_private === true, userAgent: lock.user_agent || undefined, timeoutMs: 20000 });
+        add(r.ok ? 'ok' : 'fail', r.ok ? `${first} answers (${r.status}, ${Date.now() - t0} ms)` : `${first} did not answer: ${r.error || r.status}`, r.ok ? null : 'check the address; a proxy or VPN on this machine can also cause this');
+      }
+      const stateFile = o.state ? path.resolve(o.state) : file.replace(/\.json$/, '') + '.state.json';
+      try { fs.accessSync(path.dirname(stateFile), fs.constants.W_OK); add('ok', `alert history can be written at ${path.relative(process.cwd(), stateFile) || stateFile}`); }
+      catch (_) { add('fail', `alert history cannot be written next to ${o.lock}`, 'pass --state <file> in a folder you can write'); }
+    }
+    if (o.webhook) {
+      let u = null; try { u = new URL(o.webhook); } catch (_) {}
+      add(u && u.protocol === 'https:' ? 'ok' : 'fail', u ? `webhook ${u.host}` : 'the webhook is not a URL', u && u.protocol === 'https:' ? null : 'use the https:// URL your chat tool gives you (not sent a test message: doctor never posts)');
+    }
+    const worst = checks.some(c => c.level === 'fail') ? 2 : 0;
+    if (o.json) { console.log(JSON.stringify({ ok: !worst, checks }, null, 2)); return worst; }
+    for (const c of checks) console.log(`${c.level === 'ok' ? 'ok  ' : c.level === 'warn' ? 'warn' : 'FAIL'}  ${c.what}${c.fix ? `\n      ${c.fix}` : ''}`);
+    console.log(worst ? '\nFix the FAIL line(s), then run doctor again.' : '\nReady.');
+    return worst;
+  }
+
   if (cmd === 'check' || cmd === 'accept') {
     const lock = readLock(file);
     if (cmd === 'accept' && lock.require_accept_reason === true && !String(o.reason || '').trim()) {
@@ -552,7 +654,7 @@ async function main() {
       return 0;
     }
     const stateFile = o.state ? path.resolve(o.state) : file.replace(/\.json$/, '') + '.state.json';
-    return await finish(findings, o, stateFile);
+    return await finish(findings, o, stateFile, null, coverage(lock, snap));
   }
   throw new Error(`unknown command ${cmd}`);
 }

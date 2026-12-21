@@ -5,11 +5,11 @@
 **Set it up in two minutes:** [no code](#set-it-up-with-no-code) · [with an AI assistant](#set-it-up-with-an-ai-assistant) · [from a terminal](#set-it-up-from-a-terminal) · [advanced](docs/advanced.md#advanced-setup)
 
 ```bash
-npx github:harvv-hq/scriptwatch#v0.4.4 init https://your-site.example/checkout https://your-site.example/cart
+npx github:harvv-hq/scriptwatch#v0.4.5 init https://your-site.example/checkout https://your-site.example/cart
 # https://your-site.example/checkout: 14 script files, 6 scripts in the page
 # Wrote scriptwatch.lock.json. Commit it, then run scriptwatch check on a schedule.
 
-npx github:harvv-hq/scriptwatch#v0.4.4 check
+npx github:harvv-hq/scriptwatch#v0.4.5 check
 # https://your-site.example/checkout
 #   CRITICAL https://cdn.reviews.example/widget.js changed and now names collect.evil.example
 ```
@@ -24,6 +24,7 @@ Example output; the hosts are made up. One dependency, [parse5](https://github.c
 | **Checkout and payments** | Cart, checkout, payment, order confirmation | Card skimming (Magecart, formjacking): a changed script that sends card details to a new website. Supports evidence for PCI DSS 4.0 6.4.3 and 11.6.1. |
 | **Sign-in and account pages** | Login, sign-up, password reset, account | A script that reads what people type into the password or email field. |
 | **Lead and contact forms** | Quote, contact, booking, application forms | Names, phone numbers and messages are as easy to copy as card numbers. |
+| **Donation, member and patient portals** | Donate, renew, sign-in, forms | The same scripts and the same risk as a checkout, often with fewer people watching them. |
 | **Agencies and freelancers** | Each client's key pages, one lock file each | Hear about a changed script before the client does. |
 | **Change control for an audit** | Any of the above | Every accepted change is kept with when, who and why, and `scriptwatch evidence` prints the report ([change record](docs/advanced.md#change-record-and-evidence)). |
 
@@ -40,7 +41,7 @@ You need a GitHub account (free). Nothing to install.
 # Written by scriptwatch setup: tells you when a script on these pages changes.
 # Docs: https://github.com/harvv-hq/scriptwatch   What a finding means: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=workflow
 # GitHub starts scheduled jobs late (often hours apart); a failed run emails you.
-# scriptwatch is pinned to the release tag v0.4.4, which cannot be moved; scriptwatch setup writes its commit SHA instead. Never change one to @v0 or @main,
+# scriptwatch is pinned to the release tag v0.4.5, which cannot be moved; scriptwatch setup writes its commit SHA instead. Never change one to @v0 or @main,
 # and do not give the 'check' job more permissions: it runs on a schedule, with no one watching.
 name: scriptwatch
 on:
@@ -65,7 +66,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: harvv-hq/scriptwatch@v0.4.4
+      - uses: harvv-hq/scriptwatch@v0.4.5
         with:
           mode: ${{ inputs.action }}
           reason: ${{ inputs.reason }}
@@ -87,7 +88,7 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
           persist-credentials: false
-      - uses: harvv-hq/scriptwatch@v0.4.4
+      - uses: harvv-hq/scriptwatch@v0.4.5
         with:
           lock: scriptwatch.lock.json
           browser: true
@@ -124,7 +125,7 @@ https://your-site.example/checkout
 
 ```bash
 cd your-site-repo
-npx github:harvv-hq/scriptwatch#v0.4.4 setup https://your-site.example/ https://your-site.example/checkout
+npx github:harvv-hq/scriptwatch#v0.4.5 setup https://your-site.example/ https://your-site.example/checkout
 git add scriptwatch.lock.json .github/workflows/scriptwatch.yml && git commit -m "Watch site scripts" && git push
 ```
 
@@ -137,12 +138,14 @@ That is the whole basic setup. Everything below is optional.
 | Level | What happened | What to do |
 |---|---|---|
 | CRITICAL | A script changed and now names a host it never named (a website named in code; scriptwatch cannot see whether data goes there); an existing Content-Security-Policy now allows a website the page never used (current kits add their host to the policy instead of removing it); a new script from a host the page never used (even one the checker could not download); code in the page names a new host; a form now posts to a new host; the page's `<base href>` changed; a script now redirects to a new host | Look now. This is what a skimmer looks like. |
-| HIGH | A script's bytes changed; a new script from a host the page already uses (a second tag manager container counts); a new import map, `data:` script or `srcdoc` frame; a frame, embedded object or meta refresh now points at a new host; a page or script could not be read, or the page answered with a bot check; more scripts than scriptwatch keeps; the CSP header or a CSP `<meta>` tag was loosened, changed or removed, or a policy appeared that allows a website the page never used; another security header was removed or changed; a random-looking id in a script address changed though it stayed put when the page was read twice; a script lost its `integrity` attribute; a linked file that answered 404 now serves code (CRITICAL if it names a new website); a script is served differently to a phone; more code in the page builds an address from pieces; a changed script names only a documentation website (`developer.mozilla.org`); with `--strict`, code in the page or a run-time script changed | Look today. Most are an update by the vendor; confirm it. |
-| info | A script was removed; a linked file now answers 404; only tokens and numbers in a script changed; a script rebuilt per visitor changed; code written into the page changed but names no new host (tokens, prices, tests); a script you marked `--volatile`, or a known vendor loader, changed but names no new host; a file served in more than one version; an integrity attribute no longer matches | Nothing unless it surprises you. |
+| HIGH | A script's bytes changed; a new script from a host the page already uses (a second tag manager container counts); a new import map, `data:` script or `srcdoc` frame; a frame, embedded object or meta refresh now points at a new host; a page or script could not be read, or the page answered with a bot check; more scripts than scriptwatch keeps; the CSP header or a CSP `<meta>` tag was loosened, changed or removed, or a policy appeared that allows a website the page never used; another security header was removed or changed; a random-looking id in a script address changed though it stayed put when the page was read twice; a script lost its `integrity` attribute; a linked file that answered 404 now serves code (CRITICAL if it names a new website); a script is served differently to a phone; more code in the page builds an address from pieces; a changed script names only a documentation website (`developer.mozilla.org`); with `--strict` (what `setup` uses): code in the page or a run-time script changed, a known vendor loader's code gained new words, or a changed file was also served in its old version | Look today. Most are an update by the vendor; confirm it. |
+| info | A script was removed; a linked file now answers 404; only tokens and numbers in a script changed; a script rebuilt per visitor changed; code written into the page changed but names no new host (tokens, prices, tests); a script you marked `--volatile` changed but names no new host; bot protection or a file rebuilt per visitor changed; without `--strict`, a known vendor loader changed or a file was served in more than one version; an integrity attribute no longer matches | Nothing unless it surprises you. |
 
 A finding stays until you accept the change (Actions > scriptwatch > Run workflow > `accept`, or `scriptwatch accept --reason "..."` in a terminal). A CRITICAL one can only be accepted from a terminal, with `--yes`. The run stays red until then. Findings from browser reports are not cleared by accept: the output says what to do.
 
 **Alerts.** With `--webhook`, Slack, Discord or Teams hears about a problem **once** when it is new, a **reminder** every 24 hours while it stays open (`--remind-hours`), and **all clear** once when everything checks out again. Each problem has an id and the time it was first seen. The history is kept in `*.state.json` next to the lock file, apart from the lock, which changes only when you accept. In the Action, `state: cache` (default) keeps it in GitHub's cache: if GitHub clears that, an open problem is announced once more. `state: commit` commits it next to the lock, only when it changes, so it survives anything. When a check is incomplete the output says so in those words, and that the lock file was not changed.
+
+**How well it watched** is reported apart from what it found: a line under the findings and in each alert says how many pages and scripts were read and under which rules (`health` in `--json`). `scriptwatch status` shows what is watched and what is open without downloading anything, and `scriptwatch doctor` checks that the setup can work.
 
 **Exit codes:** **0** nothing to look at · **1** something HIGH or CRITICAL changed · **2** usage or file error · **3** could not check: a page or script could not be read and nothing else changed (also: `init`, `accept` or `show` did not finish) · **4** the webhook could not be told. A red build always means look; exit 3 says it is the check, not your page, that needs attention.
 
@@ -174,10 +177,10 @@ Every day GitHub checks 27 public stores with the strictest settings and publish
 Read this before you rely on it.
 
 - **Scripts added while the page runs, in plain mode.** A tag manager or a script can add another script after the page loads, and a module's own `import` lines load more files. Plain mode does not run anything, so it sees those only when the script that adds them changes. Browser mode sees them, by host: new code from a host the page already uses (a republished tag manager container loading from googletagmanager.com) is only a note there, unless you use `--strict`, which makes it HIGH.
-- **Vendor files no list knows, in `--strict` mode.** Google, Meta, Bing and TikTok loaders, bot protection from the store's own address, and files `init` saw change between two downloads are known to change. Another vendor file that changes by region or day while the page runs is HIGH in `--strict`. If you expect it, mark it: `--volatile <url prefix>` (in the Action, the `volatile` input). It stays an alarm if it starts naming a new website.
+- **Files whose code cannot be compared.** Bot protection from the store's own address and files `init` saw change between two downloads are rebuilt every time, so only new websites and decoding are watched in them; each run says how many there are and `scriptwatch status` names them. A file you mark `--volatile` is treated the same way. Known vendor loaders (Google, Meta, Bing, TikTok) are compared by the words their code uses in `--strict`, so a Tag Manager publish that adds code is HIGH, while Google rebuilding the same container is not: that is the point, since a tag manager is how most skimmers reach a checkout. If your team publishes often, accept each one with a reason, or mark the container `--volatile` and accept the gap.
 - **A payload hidden in a token.** Changes that touch only generated-looking tokens and numbers are notes, except in a file that also decodes or runs text (`atob`, `eval`, `new Function`), where they stay HIGH. A skimmer that hides in a token-shaped string of a file that does not decode it would be a note; it still has to name a website to send to, which is checked.
 - **A skimmer that hides from checks.** Some only load for one country, a logged-in shopper, a real browser, or one visit in ten. `--compare-agents` catches the ones that treat phones differently; GitHub's machines still use published address ranges. **This is the biggest gap for any check from outside.** Browser reports close part of it from real browsers, for free: [Hear from real browsers](docs/advanced.md#hear-from-real-browsers).
-- **Hosts built from pieces.** A host written as `"col"+"lect"`, base64 or another encoding is not found as a host. A script file that changed is still HIGH, and one more piece of code in the page that builds an address from pieces or decodes one is HIGH too, with or without `--strict`. Addresses are read the way the browser reads them: a `user@` part in front of the real host, string escapes (`\x68`, `\u0065`), backslashes for slashes, an international name and a percent-encoded host are all found, and naming a host in one of those forms is HIGH even when the host is known.
+- **Hosts built from pieces.** A host written as `"col"+"lect"`, base64 or another encoding is not found as a host. That is why a change of code is the alarm, not a list of spellings: a script file whose code changed is HIGH, and in `--strict` that holds on every path except files rebuilt on every download and files you mark `--volatile`. Code that starts building an address from pieces (`'https://ev'+'il.example'`, `String.fromCharCode`, `fromCodePoint`, `atob`) is HIGH on every path. Addresses written out are read the way the browser reads them: a `user@` part in front, string escapes, backslashes for slashes, full-width dots (`evil。example`), international names, percent-encoded hosts and IPv6 addresses.
 - **Cookies and headers outside the list.** It watches CSP (header, Report-Only, `<meta>`) and `Strict-Transport-Security`, `Permissions-Policy`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy` and the three `Cross-Origin-*` policies. Not cookies or other headers.
 - **An account id under a name it does not know, when the page cannot be read twice.** Each page is read twice; a random-looking value that stays the same both times is treated as an id (so `?wid=` swapped for another value is HIGH) and one that differs is a session id. If the second read fails, that check is skipped for the run.
 - **Service workers and what code does with a form.** A script that registers a service worker, or reads a card field and sends it with `fetch`, is seen only through the hosts it names and its bytes changing.
@@ -187,7 +190,7 @@ It is an alarm, not a lock. To stop a changed script from running, use [Subresou
 
 **About PCI DSS and SOC 2.** PCI DSS 4.0 6.4.3 asks that every script on a payment page is authorized, has a written reason, and is checked for integrity; 11.6.1 asks for a way to detect unauthorized changes to the security headers and script contents of payment pages *as the shopper's browser receives them*. scriptwatch gives you the list with a reason for each (`inventory`), detects changes to scripts and headers in what a clean machine receives, and with browser reports hears from real browsers for what a policy covers. That makes it the control you can run with nothing on the page; it is not the shopper's browser. SOC 2 asks you to detect changes (CC7.1, CC7.2) and to authorize them (CC8.1): the change record and `evidence` show both. None of this by itself makes anyone compliant; ask your assessor what counts.
 
-**The machine that runs it.** A page can name any address. scriptwatch refuses private and local addresses (cloud metadata, localhost, your office network) and a redirect from https to http, unless you pass `--allow-private`. In browser mode every connection Chrome makes, WebSockets and workers included, goes through a proxy scriptwatch runs on the same machine, which resolves the host itself, refuses a private address and connects to the address it checked. Popups are closed and `window.open` does nothing. In plain mode the address is checked before each request, so a host that changes its DNS answer between the check and the request can still get through; run it somewhere with nothing private to reach if that matters to you.
+**The machine that runs it.** A page can name any address. scriptwatch refuses private and local addresses (cloud metadata, localhost, your office network) and a redirect from https to http, unless you pass `--allow-private`. In browser mode every connection Chrome makes, WebSockets and workers included, goes through a proxy scriptwatch runs on the same machine, which resolves the host itself, refuses a private address and connects to the address it checked. Popups are closed and `window.open` does nothing. In plain mode the address is checked in the lookup the connection itself uses, so a host whose DNS answer changes between a check and the request cannot get through either.
 
 ## Questions
 
@@ -228,6 +231,12 @@ CI runs them on Node 20, 22 and 24, and in Chrome, on every push and pull reques
 
 [Harvv](https://harvv.com/?utm_source=github&utm_medium=scriptwatch&utm_campaign=readme_about) runs a script on its customers' pages, checkout included, which makes it the kind of trusted tag attackers ride in on. scriptwatch is the check we wanted for that kind of script, made general so you can point it at every script on your own pages.
 
+## Maintenance
+
+Harvv maintains scriptwatch and uses it on its own pages. Every release is a signed tag that cannot be moved, with its changes in [CHANGELOG.md](CHANGELOG.md); a change that makes something louder or quieter is called out there, and a lock file written by one 0.3 or 0.4 release is read by every other ([going back](docs/reference.md#going-back-to-an-earlier-version)). It is MIT, so every release stays yours to run and fork whatever happens to us. Security reports: [SECURITY.md](SECURITY.md).
+
+**Using it?** [Tell us where and how it has gone](https://github.com/harvv-hq/scriptwatch/issues/new?template=using-it.md), false alarms included. It is the most useful thing you can send us, and it helps the next person decide whether to trust it.
+
 ## License
 
-MIT.
+MIT. One file is not ours: `src/public-suffix-list.dat` is the [Public Suffix List](https://publicsuffix.org/), under the Mozilla Public License 2.0, with its notice kept at the top of the file.
