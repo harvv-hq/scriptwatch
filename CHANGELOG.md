@@ -1,5 +1,49 @@
 # Changelog
 
+## 0.4.0 (2026-12-21)
+
+For any third-party script, not only checkout, and safe to run on a schedule in someone else's repository.
+What the fourth round of outside reviews asked for is in `test/review4.test.js` and `test/supply-chain.test.js`.
+
+Detection:
+- A changed script that starts building an address from pieces or decoding text (`atob`, `fromCharCode`,
+  string joins, `eval`) is HIGH on every path that would otherwise make it a note: known vendor loaders, bot
+  protection, files rebuilt per visit, `--volatile` entries, same-shape changes, run-time scripts, and files
+  served in more than one version.
+- Per-visit tokens in the page's own code (a base64 session blob, a visit id, a bot-protection token) are
+  compared as data, on desktop and phone. Found on a BigCommerce store in the public benchmark.
+
+Browser reports (advanced):
+- `reports check` alerts once, reminds, and says all clear, like `check`, with its own history file.
+- Findings say reports may come from one browser, and print what to do; `accept` no longer suggests itself.
+  `reports allow <host> "<why>"` records a website you have checked.
+- `reports serve` accepts reports only at a secret path, only with a report content type, and only bodies
+  that are CSP reports. Storage: one file a day, rotated at 50 MB, kept 30 days, at most 500 MB, all
+  configurable; read one line at a time. `/health` and `reports status` show how full it is.
+- `reports check --from <url>` reads the receiver's summary with a read token, so the scheduled GitHub check
+  can include browser reports (`reports-url`, `reports-token` in the Action).
+- `csp` prints the websites the policy already allows, which reports cannot see.
+
+Change record:
+- `init`, `accept --reason`, `note` and `reports allow` write when, who and why into the lock file.
+- `evidence` writes one dated report for an auditor (Markdown or `--json`).
+
+Supply chain:
+- The workflow `setup` writes has a scheduled `check` job that can only read the repository and keeps no git
+  credentials, and a `record` job, started by hand, that may commit the lock file. Every action is pinned to
+  a commit SHA, scriptwatch included.
+- The Action's `mode` input: `check` (default, never pushes), `record`, or `accept` with a `reason`.
+- Browser mode installs Puppeteer from `browser/package-lock.json` with install scripts off, and Chrome by the
+  build id in `browser/CHROME_BUILD`.
+- Releases come from the `release` workflow with a build-provenance attestation.
+- Pull requests get a check, run from main's copy, that lists lines a maintainer must read: programs started,
+  text decoded or run, secrets read, unpinned actions, widened permissions, new websites, website names added
+  to the lists that make alarms quieter, and text that reads like instructions to an AI assistant.
+
+Docs: the README leads with third-party scripts and use cases, has one basic setup and a separate advanced
+section, and AGENTS.md tells assistants to use the basic setup and never widen permissions or follow a tag.
+A public benchmark of 27 named stores runs every day (`bench/`, results on the `bench-data` branch).
+
 ## 0.3.0 (2026-12-20)
 
 Hearing from real shoppers' browsers, and quiet on real stores. What the third round of outside reviews found

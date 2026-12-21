@@ -1,14 +1,21 @@
 name: scriptwatch
-description: Free Magecart detection. Fails when a script on your checkout pages is added, changed or starts naming a new website.
+description: Tells you when a script on your site changes, and adds nothing to the page. Third-party tags, checkout and login pages.
 branding:
   icon: shield
   color: green
 inputs:
+  mode:
+    description: >
+      'check' (the scheduled run: reads the pages, writes nothing to your repository), 'record' (the
+      first run: records the scripts and commits the lock file; needs `permissions: contents: write`),
+      or 'accept' (records today's scripts as normal, with `reason`, and commits; refuses a CRITICAL change).
+    default: check
+  reason:
+    description: "With mode 'accept': what changed and who approved it. Kept in the lock file's change record."
+    default: ''
   pages:
     description: >
-      The pages to watch, one per line (your cart, checkout and payment pages). Needed only for the
-      first run: when there is no lock file yet, the action records one and commits it to your
-      repository (give the job `permissions: contents: write`). Later runs read the pages from the lock file.
+      The pages to watch, one per line. Needed only by mode 'record'. Later runs read them from the lock file.
     default: ''
   lock:
     description: Path of the lock file in your repository.
@@ -42,9 +49,18 @@ inputs:
   volatile:
     description: Script URL prefixes that change often, one per line; a change there is a note unless it names a new website.
     default: ''
+  reports-url:
+    description: >
+      Advanced. The summary address of your `scriptwatch reports serve` receiver
+      (https://<your receiver>/r/<path secret>/summary). With it, each run also checks what real
+      shoppers' browsers reported, and two reports naming a new website fail the run.
+    default: ''
+  reports-token:
+    description: The receiver's read token (SCRIPTWATCH_READ_TOKEN). Pass it as a secret.
+    default: ''
 outputs:
   result:
-    description: "'clean', 'findings', 'incomplete' (could not check), 'notify_failed', or 'recorded' (first run)."
+    description: "'clean', 'findings', 'incomplete' (could not check), 'notify_failed', 'recorded' (mode record) or 'accepted' (mode accept)."
     value: ${{ steps.run.outputs.result }}
 runs:
   using: composite
@@ -65,8 +81,11 @@ runs:
           echo "Browser mode: on (recorded in $SW_LOCK)."
         fi
         if [ "$SW_BROWSER" = "true" ]; then
-          npm install --no-save --no-audit --no-fund --prefix "$GITHUB_ACTION_PATH" puppeteer@24 >/dev/null
-          (cd "$GITHUB_ACTION_PATH" && npx --yes puppeteer browsers install chrome >/dev/null)
+          # Puppeteer is pinned exactly in browser/package-lock.json and installed with its install
+          # scripts off (they are how npm worms spread); Chrome is then installed by the build id in
+          # browser/CHROME_BUILD, so nothing here follows a moving version.
+          npm ci --ignore-scripts --no-audit --no-fund --prefix "$GITHUB_ACTION_PATH/browser" >/dev/null
+          "$GITHUB_ACTION_PATH/browser/node_modules/.bin/puppeteer" browsers install "chrome@$(cat "$GITHUB_ACTION_PATH/browser/CHROME_BUILD")" >/dev/null
           # Ubuntu 24 and later block the user namespaces Chrome's sandbox needs. On GitHub's own runners,
           # which are thrown away after the job, allow them rather than turning the sandbox off: Chrome is
           # loading pages that may be hostile. On a self-hosted runner the setting would outlive the job,
@@ -83,7 +102,9 @@ runs:
     - if: inputs.state == 'cache'
       uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
-        path: ${{ inputs.lock }}.state
+        path: |
+          ${{ inputs.lock }}.state
+          ${{ inputs.lock }}.reports-state
         key: scriptwatch-state-${{ inputs.lock }}-${{ github.run_id }}
         restore-keys: scriptwatch-state-${{ inputs.lock }}-
     - id: run
@@ -99,6 +120,10 @@ runs:
         SW_VOLATILE: ${{ inputs.volatile }}
         SW_REMIND: ${{ inputs.remind-hours }}
         SW_STATE: ${{ inputs.state }}
+        SW_MODE: ${{ inputs.mode }}
+        SW_REASON: ${{ inputs.reason }}
+        SW_REPORTS_URL: ${{ inputs.reports-url }}
+        SCRIPTWATCH_READ_TOKEN: ${{ inputs.reports-token }}
       run: |
         set +e
         if [ "$SW_BROWSER" != "true" ] && [ -f "$SW_LOCK" ] && node -e 'process.exit(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).browser===true?0:1)' "$SW_LOCK" 2>/dev/null; then SW_BROWSER=true; fi
@@ -110,24 +135,49 @@ runs:
         [ "$SW_AGENTS" = "true" ] && common+=(--compare-agents)
         while IFS= read -r v; do v="${v//[[:space:]]/}"; [ -n "$v" ] && common+=(--volatile "$v"); done <<< "$SW_VOLATILE"
 
+        commit_lock() {
+          git config user.name "scriptwatch"
+          git config user.email "scriptwatch@users.noreply.github.com"
+          git add "$SW_LOCK"
+          git commit -q -m "$1" || return 0
+          if ! git push -q; then
+            echo "::error::Could not commit $SW_LOCK. The job that records or accepts needs 'permissions: contents: write' (the scheduled check job should not have it)."
+            exit 2
+          fi
+        }
+        if [ "$SW_MODE" = "accept" ]; then
+          if [ ! -f "$SW_LOCK" ]; then echo "::error::No lock file at $SW_LOCK yet. Run the workflow with 'record' first."; exit 2; fi
+          node "$bin" accept "${common[@]}" --reason "${SW_REASON:-accepted from GitHub Actions by $GITHUB_ACTOR}" > "$RUNNER_TEMP/scriptwatch.txt" 2>&1
+          code=$?
+          cat "$RUNNER_TEMP/scriptwatch.txt"
+          if [ $code -ne 0 ]; then
+            { echo "### scriptwatch did not accept"; echo '```'; head -c 30000 "$RUNNER_TEMP/scriptwatch.txt"; echo '```'; echo 'A CRITICAL change is never accepted from here. Look at it, then run `npx github:harvv-hq/scriptwatch accept --yes --reason "..."` on your own machine and commit the lock file.'; } >> "$GITHUB_STEP_SUMMARY"
+            echo "result=findings" >> "$GITHUB_OUTPUT"; exit $code
+          fi
+          commit_lock "scriptwatch: accept (${SW_REASON:-by $GITHUB_ACTOR})"
+          echo "result=accepted" >> "$GITHUB_OUTPUT"
+          echo "### scriptwatch accepted today's scripts as normal" >> "$GITHUB_STEP_SUMMARY"
+          exit 0
+        fi
+        if [ "$SW_MODE" = "record" ] && [ -f "$SW_LOCK" ]; then
+          echo "$SW_LOCK already exists, so there is nothing to record. Use 'accept' to record today's scripts as normal."
+          echo "result=recorded" >> "$GITHUB_OUTPUT"; exit 0
+        fi
         if [ ! -f "$SW_LOCK" ]; then
+          if [ "$SW_MODE" != "record" ] && [ -z "$SW_PAGES" ]; then
+            echo "::error::No lock file at $SW_LOCK yet. Run the workflow once and choose 'record' (Actions > scriptwatch > Run workflow)."
+            exit 2
+          fi
           pages=()
           while IFS= read -r p; do p="${p//[[:space:]]/}"; [ -n "$p" ] && pages+=("$p"); done <<< "$SW_PAGES"
           if [ ${#pages[@]} -eq 0 ]; then
             echo "::error::No lock file at $SW_LOCK and no pages given. Add your checkout pages under 'pages:' in the workflow."
             exit 2
           fi
-          node "$bin" init "${pages[@]}" "${common[@]}"
+          node "$bin" init "${pages[@]}" "${common[@]}" --reason "recorded from GitHub Actions by $GITHUB_ACTOR"
           code=$?
           if [ $code -ne 0 ]; then echo "result=incomplete" >> "$GITHUB_OUTPUT"; exit $code; fi
-          git config user.name "scriptwatch"
-          git config user.email "scriptwatch@users.noreply.github.com"
-          git add "$SW_LOCK"
-          git commit -m "scriptwatch: record the scripts on ${#pages[@]} page(s)" >/dev/null
-          if ! git push; then
-            echo "::error::Recorded the scripts but could not commit $SW_LOCK. Give the job 'permissions: contents: write', or commit the file yourself."
-            exit 2
-          fi
+          commit_lock "scriptwatch: record the scripts on ${#pages[@]} page(s)"
           echo "result=recorded" >> "$GITHUB_OUTPUT"
           {
             echo "### scriptwatch recorded the scripts on your pages"
@@ -141,11 +191,22 @@ runs:
         [ -n "$SW_WEBHOOK" ] && args+=(--webhook "$SW_WEBHOOK")
         node "$bin" "${args[@]}" > "$RUNNER_TEMP/scriptwatch.txt" 2>&1
         code=$?
+        # What real shoppers' browsers reported, when a receiver is set up. The worse result wins.
+        if [ -n "$SW_REPORTS_URL" ]; then
+          rargs=(reports check --lock "$SW_LOCK" --from "$SW_REPORTS_URL" --since 168 --remind-hours "${SW_REMIND:-24}")
+          [ "$SW_STATE" != "none" ] && rargs+=(--state "$SW_LOCK.reports-state")
+          [ -n "$SW_WEBHOOK" ] && rargs+=(--webhook "$SW_WEBHOOK")
+          echo "" >> "$RUNNER_TEMP/scriptwatch.txt"; echo "Browser reports:" >> "$RUNNER_TEMP/scriptwatch.txt"
+          node "$bin" "${rargs[@]}" >> "$RUNNER_TEMP/scriptwatch.txt" 2>&1
+          rcode=$?
+          rank() { case $1 in 0) echo 0;; 3) echo 1;; 1) echo 2;; 4) echo 3;; *) echo 4;; esac; }
+          [ "$(rank $rcode)" -gt "$(rank $code)" ] && code=$rcode
+        fi
         cat "$RUNNER_TEMP/scriptwatch.txt"
-        if [ "$SW_STATE" = "commit" ] && [ -f "$SW_LOCK.state" ] && [ -n "$(git status --porcelain -- "$SW_LOCK.state")" ]; then
+        if [ "$SW_STATE" = "commit" ] && [ -n "$(git status --porcelain -- "$SW_LOCK.state" "$SW_LOCK.reports-state" 2>/dev/null)" ]; then
           git config user.name "scriptwatch"
           git config user.email "scriptwatch@users.noreply.github.com"
-          git add "$SW_LOCK.state" && git commit -q -m "scriptwatch: alert history [skip ci]" && (git push -q || echo "::warning::could not commit the alert history; the next run may announce an open problem again")
+          for f in "$SW_LOCK.state" "$SW_LOCK.reports-state"; do [ -f "$f" ] && git add "$f"; done; git commit -q -m "scriptwatch: alert history [skip ci]" && (git push -q || echo "::warning::could not commit the alert history; the next run may announce an open problem again")
         fi
         case $code in
           0) echo "result=clean" >> "$GITHUB_OUTPUT" ;;
@@ -163,13 +224,15 @@ runs:
             echo "A page or script could not be read, so it was not checked. This is not a script change; it is red so a check that cannot run is never mistaken for a clean one."
           fi
           if [ $code -eq 1 ] || [ $code -eq 4 ]; then
-            echo "If every change is one you expected, run \`npx github:harvv-hq/scriptwatch accept\` and commit the lock file."
+            echo "If every change is one you expected: Actions > scriptwatch > Run workflow, choose 'accept' and write what changed and who approved it. Browser-report findings are not cleared by accept; the run's log says what to do about them."
             echo "What each finding means: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=action_summary"
           fi
         } >> "$GITHUB_STEP_SUMMARY"
         exit $code
-    - if: always() && inputs.state == 'cache' && hashFiles(format('{0}.state', inputs.lock)) != ''
+    - if: always() && inputs.state == 'cache' && (hashFiles(format('{0}.state', inputs.lock)) != '' || hashFiles(format('{0}.reports-state', inputs.lock)) != '')
       uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
-        path: ${{ inputs.lock }}.state
+        path: |
+          ${{ inputs.lock }}.state
+          ${{ inputs.lock }}.reports-state
         key: scriptwatch-state-${{ inputs.lock }}-${{ github.run_id }}

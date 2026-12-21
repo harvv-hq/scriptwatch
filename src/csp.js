@@ -74,6 +74,12 @@ function strip(u) {
 function parseReport(body, contentType = '') {
   let j;
   try { j = JSON.parse(String(body).slice(0, 65536)); } catch (_) { return []; }
+  // The two shapes browsers send: report-uri posts {"csp-report": {...}} as
+  // application/csp-report; the Reporting API posts an array of
+  // {"type": "csp-violation", "body": {...}} as application/reports+json.
+  const type = String(contentType || '').toLowerCase();
+  if (/reports\+json/.test(type) && !Array.isArray(j)) return [];
+  if (/csp-report/.test(type) && (Array.isArray(j) || !j || !j['csp-report'])) return [];
   const items = Array.isArray(j) ? j : [j];
   const out = [];
   for (const it of items.slice(0, 50)) {
@@ -96,37 +102,54 @@ function parseReport(body, contentType = '') {
  * inject scripts too, usually on one browser: in a sample of 2.3 million page
  * loads, 12 of 27 newly seen script websites appeared on a single load).
  */
-function reportFindings(lock, rows, opts = {}) {
+function reportTally(lock, opts = {}) {
   const min = opts.min || 2;
   const { own, scripts, connect, forms, frames } = hostsOfLock(lock);
-  const known = new Set([...own, ...scripts, ...connect, ...forms, ...frames].map(siteOf));
+  const allowed = Object.keys(lock.report_allowed || {});
+  const known = new Set([...own, ...scripts, ...connect, ...forms, ...frames, ...allowed].map(siteOf));
   const by = new Map();
   let extensions = 0, inline = 0;
-  for (const r of rows) {
-    if (!r.blocked) continue;
-    if (EXTENSION.test(r.blocked)) { extensions++; continue; }
-    if (/^(inline|eval|wasm-eval)$/.test(r.blocked)) { inline++; continue; }
+  const add = (r) => {
+    if (!r || !r.blocked) return;
+    const c = Math.max(1, Math.min(1e9, Number(r.count) || 1));
+    if (EXTENSION.test(r.blocked)) { extensions += c; return; }
+    if (/^(inline|eval|wasm-eval)$/.test(r.blocked)) { inline += c; return; }
     let host;
-    try { host = new URL(r.blocked).host; } catch (_) { continue; }
+    try { host = new URL(r.blocked).host; } catch (_) { return; }
     const hk = hostKeyOf(r.blocked);
-    if (known.has(siteOf(hk)) || known.has(siteOf(host))) continue;
+    if (known.has(siteOf(hk)) || known.has(siteOf(host))) return;
     const k = siteOf(hk);
-    const e = by.get(k) || { host: hk, count: 0, pages: new Set(), directives: new Set(), first: r.time, last: r.time };
-    e.count++; e.pages.add(r.page); e.directives.add(r.directive);
-    if (r.time && (!e.first || r.time < e.first)) e.first = r.time;
-    if (r.time && (!e.last || r.time > e.last)) e.last = r.time;
+    const e = by.get(k) || { host: hk, count: 0, pages: new Set(), directives: new Set(), first: r.first || r.time, last: r.last || r.time };
+    e.count += c; if (e.pages.size < 20) e.pages.add(r.page); e.directives.add(r.directive);
+    const f = r.first || r.time, l = r.last || r.time;
+    if (f && (!e.first || f < e.first)) e.first = f;
+    if (l && (!e.last || l > e.last)) e.last = l;
     by.set(k, e);
-  }
+  };
+  return { add, findings: () => tallyFindings(by, min, extensions, inline) };
+}
+
+function reportFindings(lock, rows, opts = {}) {
+  const t = reportTally(lock, opts);
+  for (const r of rows) t.add(r);
+  return t.findings();
+}
+
+// What to do about a website only shoppers' browsers saw. accept does not
+// apply: it records what scriptwatch downloads, and this was never downloaded.
+const REPORT_STEPS = (host) => `To find it: open the page in Chrome, DevTools > Network, filter by ${host}, and look at the Initiator column for the script that called it (or search your tag manager for it). If it is yours, run: scriptwatch reports allow ${host} "<why>". If it is not, treat it as an incident: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=report_finding`;
+
+function tallyFindings(by, min, extensions, inline) {
   const out = [];
   for (const e of [...by.values()].sort((a, b) => b.count - a.count)) {
     const what = [...e.directives].join(', ');
     const pages = [...e.pages].filter(Boolean).slice(0, 3).join(', ');
-    if (e.count >= min) out.push({ level: 'critical', code: 'browser_reached_new_host', page: pages || '(reports)', detail: `real shoppers' browsers reached ${e.host}, a website the page never used, in ${e.count} reports (${what}; first ${e.first || '?'}, last ${e.last || '?'})`, host: e.host, new_hosts: [e.host], count: e.count });
-    else out.push({ level: 'info', code: 'browser_reached_new_host_once', page: pages || '(reports)', detail: `one browser reached ${e.host} (${what}); often a browser extension, worth a look if it repeats`, host: e.host, count: e.count });
+    if (e.count >= min) out.push({ level: 'critical', code: 'browser_reached_new_host', source: 'reports', page: pages || '(reports)', detail: `browser reports name ${e.host}, a website the page never used: ${e.count} reports (${what}; first ${e.first || '?'}, last ${e.last || '?'}). Reports carry nothing that tells shoppers apart, so they may come from one browser. Look into it.`, steps: REPORT_STEPS(e.host), host: e.host, new_hosts: [e.host], count: e.count });
+    else out.push({ level: 'info', code: 'browser_reached_new_host_once', source: 'reports', page: pages || '(reports)', detail: `one browser report names ${e.host} (${what}); often a browser extension, worth a look if it repeats`, host: e.host, count: e.count });
   }
   if (extensions) out.push({ level: 'info', code: 'browser_extension_reports', page: '(reports)', detail: `${extensions} report(s) came from browser extensions and were left out` });
   if (inline) out.push({ level: 'info', code: 'browser_inline_reports', page: '(reports)', detail: `${inline} report(s) were about code in the page itself (inline or eval); a nonce-based policy would tell them apart` });
   return out;
 }
 
-module.exports = { suggestCsp, parseReport, reportFindings };
+module.exports = { suggestCsp, parseReport, reportFindings, reportTally, REPORT_STEPS };

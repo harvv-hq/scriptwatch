@@ -1,23 +1,25 @@
 # scriptwatch watching harvv.com with this repository's own Action: a live example,
-# and a test that the Action runs on GitHub's machines.
+# and a test that the Action runs on GitHub's machines. It can read the repository and
+# nothing more; the alert history is kept in GitHub's cache.
 name: watch harvv.com
 on:
   schedule:
     - cron: '41 */6 * * *'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   check:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: ./
         with:
           lock: examples/harvv.com.lock.json
-          pages: |
-            https://harvv.com/
-            https://harvv.com/signup
           browser: true
           strict: true
           # Meta's pixel loads a config file that changes by region and day; a change there is a note

@@ -1,0 +1,41 @@
+# The public benchmark: every day, check each store in bench/stores.txt against the day before,
+# then write the results and BENCHMARK.md to the bench-data branch (never to main).
+name: bench
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency: bench
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: sw
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: bench-data
+          path: data
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: sw
+      - run: npm ci --ignore-scripts --no-audit --no-fund --prefix browser && browser/node_modules/.bin/puppeteer browsers install "chrome@$(cat browser/CHROME_BUILD)"
+        working-directory: sw
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - run: node sw/bench/run.js data
+      - run: node sw/bench/report.js data >> "$GITHUB_STEP_SUMMARY"
+      - name: save to bench-data
+        working-directory: data
+        run: |
+          git config user.name "scriptwatch-bench"
+          git config user.email "scriptwatch@users.noreply.github.com"
+          git add -A
+          git commit -q -m "bench $(date -u +%F)" && git push -q origin HEAD:bench-data

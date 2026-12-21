@@ -102,6 +102,10 @@ function codeShape(text) {
       const lim = c === 96 ? Math.min(n, i + 100000) : n;
       while (k < lim) { const d = t.charCodeAt(k); if (d === 92) { k += 2; continue; } if (d === c || (c !== 96 && d === 10)) break; k++; }
       if (k - i - 1 > 200) { out.push('"L"'); i = k + 1; continue; }
+      // A short string that is one generated token (base64 of a timestamp,
+      // a signed value): 12 or more token characters with a digit, no spaces.
+      const inner = t.slice(i + 1, k);
+      if (k < n && inner.length >= 12 && /^[A-Za-z0-9+\/_=.-]+$/.test(inner) && /\d/.test(inner) && /[A-Za-z]/.test(inner) && !/\.[a-z]{2,}(\/|$)/i.test(inner)) { out.push(t[i] + 'T' + t[i]); i = k + 1; continue; }
       out.push(t[i]); i++;
       continue;
     }
@@ -124,6 +128,13 @@ const DEFAULT_VOLATILE = [
   'https://bat.bing.com/bat.js',
   'https://analytics.tiktok.com/i18n/pixel/',
 ];
+
+// A file that did not decode text or build addresses when the lock was
+// written and does now. Locks from before 0.3 recorded no shape and so no
+// verdict either; for them this stays quiet (the upgrade note says so).
+function newlyBuilds(o, s) {
+  return !!(s.builds_address && !o.builds_address && o.shape !== undefined);
+}
 
 // Bot protection served from the store's own address, rebuilt every few
 // minutes: Kasada (/<uuid>/<uuid>/p.js or ips.js) and Akamai Bot Manager (five
@@ -365,8 +376,10 @@ async function snapshotPage(url, opts) {
     const mob = await fetchText(page.url, { ...opts, userAgent: MOBILE_UA, accept: 'text/html,application/xhtml+xml' });
     if (mob.ok && !looksLikeChallenge(mob.body.toString('utf8'))) {
       const mx = extractScripts(mob.body.toString('utf8'));
-      const desk = new Set(inline.map(x => sha256(Buffer.from(x.text))));
-      phoneInline = mx.inline.filter(x => !desk.has(sha256(Buffer.from(x.text)))).map(x => ({ sha256: sha256(Buffer.from(x.text)), bytes: Buffer.byteLength(x.text), ...(buildsAddress(x.text) ? { builds_address: true } : {}) }));
+      // By shape: per-visit tokens in the page (a session blob, a visit id, a
+      // bot-protection token) differ on every load and are not phone-only code.
+      const desk = new Set(inline.map(x => shapeOf(x.text)));
+      phoneInline = mx.inline.filter(x => !desk.has(shapeOf(x.text))).map(x => ({ sha256: sha256(Buffer.from(x.text)), shape: shapeOf(x.text), bytes: Buffer.byteLength(x.text), ...(buildsAddress(x.text) ? { builds_address: true } : {}) }));
       for (const sc of mx.external) {
         let abs;
         try { abs = new URL(sc.src, resolveFrom).href; } catch (_) { continue; }
@@ -591,7 +604,9 @@ function compare(lock, now) {
       }
       if (s.error) continue;
       const fresh = (s.names_hosts || []).filter(h => !knownHosts.has(h));
-      if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length) {
+      if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length && newlyBuilds(prev, s)) {
+        out.push(finding('high', 'script_now_builds_address', url, `${s.src}, added while the page ran, changed and now puts a web address together from pieces or decodes text at run time, which it did not do before`, { script: s.src }));
+      } else if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length) {
         const onlyValues = prev.shape && s.shape && prev.shape === s.shape && !s.builds_address;
         out.push(finding(strict && !onlyValues && !prev.changes_every_load && !isVolatile(volatile, s.key) ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes) and names no new host`, { script: s.src }));
       }
@@ -653,6 +668,11 @@ function compare(lock, now) {
         const extra = { script: s.src, bytes_before: o.bytes, bytes_now: s.bytes };
         if (fresh.length && fresh.every(isDocHost)) out.push(finding('high', 'script_changed_names_doc_host', url, `${s.src} changed and now names ${fresh.join(', ')} (usually documentation or a licence, not a destination)`, { ...extra, new_hosts: fresh }));
         else if (fresh.length) out.push(finding('critical', 'script_changed_names_new_host', url, `${s.src} changed and now names ${fresh.join(', ')} ${NAMED}`, { ...extra, new_hosts: fresh }));
+        // Checked before any rule that makes a change a note (known vendor,
+        // bot protection, rebuilt per visitor, your --volatile list, served in
+        // versions): a file that starts decoding text or putting an address
+        // together from pieces is how a skimmer hides where it sends data.
+        else if (newlyBuilds(o, s)) out.push(finding('high', 'script_now_builds_address', url, `${s.src} changed and now puts a web address together from pieces or decodes text at run time (atob, fromCharCode, string joins, eval), which it did not do before; a skimmer does this to hide where it sends data`, extra));
         else if (o.shape && s.shape && o.shape === s.shape && !s.builds_address) out.push(finding('info', 'script_values_changed', url, `${s.src} changed only in its strings and numbers (tokens, ids, prices); its code is the same`, extra));
         else if (!(lock.no_default_volatile || now.no_default_volatile) && isBotDefense(s.src, hostOf(old.final_url || url))) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it is bot protection served from the store's own address (Akamai, Kasada), rebuilt every few minutes, and it names no new host`, extra));
         else if (o.changes_every_load) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it also changed between two downloads when the lock was written, so it is rebuilt per visitor (bot protection does this), and it names no new host`, extra));
@@ -729,8 +749,9 @@ function compare(lock, now) {
     const addedRows = cur.inline.filter(s => !oldInline.has(ik(s)));
     const gone = [...oldInline].filter(h => !curInline.has(h)).length;
     if (cur.phone_only_inline && old.phone_only_inline) {
-      const was = new Set(old.phone_only_inline.map(x => x.sha256));
-      const hid = cur.phone_only_inline.filter(x => x.builds_address && !was.has(x.sha256));
+      const pk = (x) => x.shape || x.sha256;
+      const was = new Set([...old.phone_only_inline.map(pk), ...old.phone_only_inline.map(x => x.sha256)]);
+      const hid = cur.phone_only_inline.filter(x => x.builds_address && !was.has(pk(x)) && !was.has(x.sha256));
       if (hid.length) out.push(finding('high', 'phone_inline_differs', url, `the page given to a phone has ${hid.length} script(s) a desktop browser is not given, and they put a web address together from pieces or decode one; skimmers do this to hide from scanners`));
     }
     // Counted, not matched: inline code that already did this and only changed

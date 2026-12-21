@@ -1,6 +1,7 @@
 name: test
 on:
   push:
+    branches: [main]
   pull_request:
 permissions:
   contents: read
@@ -11,20 +12,30 @@ jobs:
       matrix:
         node: ['20', '22', '24']
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.node }}
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm test
+  # Required on main: the Chrome tests skip themselves when Chrome is missing, so this job
+  # fails if they did not run.
   browser:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
       - run: npm ci --ignore-scripts --no-audit --no-fund
-      - run: npm install --no-save --no-audit --no-fund puppeteer@24 && npx puppeteer browsers install chrome
+      - run: npm ci --ignore-scripts --no-audit --no-fund --prefix browser
+      - run: browser/node_modules/.bin/puppeteer browsers install "chrome@$(cat browser/CHROME_BUILD)"
       - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0   # let Chrome's sandbox run on Ubuntu 24+
-      - run: npm test
+      - run: npm test 2>&1 | tee test-output.txt
+      - name: the browser tests ran
+        run: |
+          if grep -q 'Puppeteer is not installed' test-output.txt; then echo "::error::browser tests were skipped"; exit 1; fi

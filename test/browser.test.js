@@ -7,7 +7,7 @@ const http = require('http');
 const { snapshot, compare, exitCodeFor } = require('../src');
 
 let puppeteer = null;
-try { puppeteer = require('puppeteer'); } catch (_) {}
+try { puppeteer = require('puppeteer'); } catch (_) { try { puppeteer = require('../browser/node_modules/puppeteer'); } catch (_) {} }
 
 test('browser mode sees a script a loader adds at run time', { skip: !puppeteer && 'Puppeteer is not installed' }, async () => {
   const st = { target: '/assets/widget.js' };

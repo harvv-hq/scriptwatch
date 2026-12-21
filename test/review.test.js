@@ -173,7 +173,9 @@ test('the command line refuses an incomplete baseline and uses its exit codes (A
       fs.rmSync(lockFile);
       r = await run('setup', page, '--allow-private');
       assert.strictEqual(r.code, 0, r.out);
-      assert.match(fs.readFileSync(path.join(dir, '.github/workflows/scriptwatch.yml'), 'utf8'), /harvv-hq\/scriptwatch@v0/);
+      const wf = fs.readFileSync(path.join(dir, '.github/workflows/scriptwatch.yml'), 'utf8');
+      assert.match(wf, /harvv-hq\/scriptwatch@([0-9a-f]{40} # v|v)\d+\.\d+\.\d+/);
+      assert.doesNotMatch(wf.split('\n').filter(l => /^\s*-\s*uses:/.test(l)).join('\n'), /@v0(?![.\d])|@main\b/);
     } finally { mini.close(); }
   } finally { srv.close(); void solo; }
 });

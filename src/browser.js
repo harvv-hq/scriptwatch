@@ -14,6 +14,8 @@ const MAX_ROWS = 1500;
 
 function loadPuppeteer() {
   try { return require('puppeteer'); } catch (_) {}
+  // The pinned copy the GitHub Action installs from browser/package-lock.json.
+  try { return require(require('path').join(__dirname, '..', 'browser', 'node_modules', 'puppeteer')); } catch (_) {}
   try { return require('puppeteer-core'); } catch (_) {}
   throw new Error('browser mode needs Puppeteer: npm install puppeteer');
 }

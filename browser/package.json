@@ -1,0 +1,8 @@
+{
+  "name": "scriptwatch-browser",
+  "private": true,
+  "description": "Browser mode's one dependency, pinned exactly and installed from the lock file with install scripts off (npm ci --ignore-scripts). Chrome is then installed by build id from CHROME_BUILD.",
+  "dependencies": {
+    "puppeteer": "24.43.1"
+  }
+}

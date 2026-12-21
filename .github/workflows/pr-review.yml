@@ -1,0 +1,26 @@
+# Lists the lines in a pull request that a maintainer must read by hand: new dependencies,
+# install scripts, code that starts programs or decodes text, actions not pinned to a SHA,
+# workflow permissions, new websites, and words written for an AI assistant.
+# It runs the copy of the check on main, never the pull request's own copy, never runs the
+# contributed code, and has no secrets and no write access.
+name: pr-review
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: read the change with main's copy of the check
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git show "$BASE:scripts/pr-review.js" > "$RUNNER_TEMP/pr-review.js"
+          git diff --unified=0 --no-color "$BASE...$HEAD" > "$RUNNER_TEMP/change.diff"
+          cd "$RUNNER_TEMP" && node pr-review.js --diff change.diff | tee -a "$GITHUB_STEP_SUMMARY"

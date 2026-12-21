@@ -1,6 +1,6 @@
 {
   "name": "scriptwatch",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Free, open-source Magecart detection: fingerprints every script and the Content-Security-Policy of your checkout pages and fails a build when a script is added, changed or starts naming a new website. Nothing added to the page.",
   "main": "src/index.js",
   "bin": {

@@ -151,17 +151,17 @@ test('third review and the shopper-side checks', async (t) => {
       assert.strictEqual(exitCodeFor(f), 1);
     });
     await t.test('reports serve stores browser reports and reports check finds the skimmer', async () => {
-      const store = path.join(dir, 'reports.ndjson');
+      const store = path.join(dir, 'reports');
       const port = 30000 + Math.floor(Math.random() * 20000);
-      const child = spawn(process.execPath, [BIN, 'reports', 'serve', '--port', String(port), '--host', '127.0.0.1', '--in', store], { cwd: dir });
+      const child = spawn(process.execPath, [BIN, 'reports', 'serve', '--port', String(port), '--host', '127.0.0.1', '--in', store, '--secret', 'pathkey'], { cwd: dir });
       try {
         await new Promise(r => child.stdout.once('data', r));
-        const post = (body) => fetch(`http://127.0.0.1:${port}/`, { method: 'POST', headers: { 'content-type': 'application/csp-report' }, body });
+        const post = (body) => fetch(`http://127.0.0.1:${port}/r/pathkey`, { method: 'POST', headers: { 'content-type': 'application/csp-report' }, body });
         for (const b of ['https://evil.example/c', 'https://evil.example/d']) assert.strictEqual((await post(JSON.stringify({ 'csp-report': { 'document-uri': url + '?q=1', 'blocked-uri': b + '?card=4111', 'effective-directive': 'connect-src' } }))).status, 204);
-        assert.strictEqual((await post('')).status, 204, 'an empty request must not crash the receiver');
+        assert.strictEqual((await post('')).status, 400, 'an empty request is refused, and does not crash the receiver');
         assert.strictEqual((await fetch(`http://127.0.0.1:${port}/health`)).status, 200);
         await new Promise(r => setTimeout(r, 200));
-        const text = fs.readFileSync(store, 'utf8');
+        const text = fs.readdirSync(store).filter(n => n.endsWith('.ndjson')).map(n => fs.readFileSync(path.join(store, n), 'utf8')).join('');
         assert.ok(!/4111|q=1/.test(text), 'a query string was stored: ' + text);
         const r = await run(['reports', 'check', '--lock', path.join(dir, 'inc.lock.json'), '--in', store], dir);
         assert.strictEqual(r.code, 1, r.out);
@@ -169,4 +169,48 @@ test('third review and the shopper-side checks', async (t) => {
       } finally { child.kill(); }
     });
   } finally { srv.close(); }
+});
+
+// Review 4: a file that starts decoding or building an address stays HIGH,
+// whatever rule would otherwise make its change a note.
+test('a script that starts building an address is HIGH on every quiet path', async (t) => {
+  const { compare, confirmChanges } = require('../src');
+  const u = 'https://shop.example/checkout';
+  const row = (src, extra = {}) => ({ key: src, src, host: new URL(src).host, sha256: 'a', bytes: 10, shape: 'S1', names_hosts: [], ...extra });
+  const page = (sc) => ({ version: 3, pages: { [u]: { final_url: u, scripts: [sc], inline: [], inline_names_hosts: [], targets: [], csp: {}, headers: {}, read_twice: true } } });
+  const flip = (sc) => ({ ...sc, sha256: 'b', bytes: 12, shape: 'S2', builds_address: true });
+  const codesOf = (f) => f.filter(x => x.level !== 'info').map(x => x.level + ':' + x.code);
+  const paths = {
+    'Google Tag Manager (known vendor)': row('https://www.googletagmanager.com/gtm.js?id=GTM-1'),
+    'bot protection from the store address': row('https://shop.example/149e9513-01fa-4fb0-aad4-566afd725d1b/2d206a39-8ed7-437e-a3be-862e0f06eea3/p.js'),
+    'rebuilt per visitor (learned)': row('https://cdn.example/rot.js', { changes_every_load: true }),
+    'on your --volatile list': row('https://cdn.example/vol.js'),
+    'only tokens changed (same shape)': row('https://cdn.example/same.js'),
+  };
+  for (const [name, sc] of Object.entries(paths)) {
+    await t.test(name, () => {
+      const lock = page(sc); if (name.includes('--volatile')) lock.volatile = ['https://cdn.example/vol.js'];
+      const now = page(name.includes('same shape') ? { ...flip(sc), shape: 'S1' } : flip(sc));
+      assert.deepStrictEqual(codesOf(compare(lock, now)), ['high:script_now_builds_address']);
+      // Without the flip the same change is a note, so the test bites on the rule order.
+      const quiet = page(name.includes('same shape') ? { ...sc, sha256: 'b' } : { ...flip(sc), builds_address: undefined });
+      if (!name.includes('Google') && !name.includes('same shape') && !name.includes('bot') && !name.includes('learned') && !name.includes('volatile')) return;
+      assert.deepStrictEqual(codesOf(compare(lock, quiet)), [], name + ' should be a note without the flip');
+    });
+  }
+  await t.test('a script added while the page runs', () => {
+    const sc = row('https://cdn.example/rt.js', { kind: 'runtime', changes_every_load: true });
+    const lock = { ...page(sc), strict: true };
+    assert.deepStrictEqual(codesOf(compare(lock, page(flip(sc)))), ['high:script_now_builds_address']);
+  });
+  await t.test('served in two versions does not turn it into a note', async () => {
+    const sc = row('https://cdn.example/two.js');
+    const lock = page(sc), now = page(flip(sc));
+    const f = await confirmChanges(lock, now, compare(lock, now), { allowPrivate: false });
+    assert.deepStrictEqual(codesOf(f), ['high:script_now_builds_address']);
+  });
+  await t.test('a lock from before 0.3 (no shape) does not alarm on upgrade', () => {
+    const sc = row('https://cdn.example/old.js', { shape: undefined });
+    assert.ok(!codesOf(compare(page(sc), page(flip(sc)))).includes('high:script_now_builds_address'));
+  });
 });

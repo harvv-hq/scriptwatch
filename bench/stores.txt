@@ -1,0 +1,30 @@
+# Public online stores rechecked every day by .github/workflows/bench.yml.
+# url  platform  [browser]    (browser = also checked in Chrome)
+# None of these is a Harvv customer, and nothing is changed on any of them: the check only reads public pages.
+https://allbirds.com/cart            Shopify      browser
+https://gymshark.com                 Shopify      browser
+https://kyliecosmetics.com           Shopify
+https://brooklinen.com               Shopify      browser
+https://www.skullcandy.com           Shopify
+https://www.burton.com               Shopify
+https://www.mvmt.com                 Shopify
+https://www.olivela.com              Shopify
+https://www.ruggable.com             Shopify
+https://www.puravidabracelets.com    Shopify
+https://www.liquidiv.com             Shopify
+https://www.burrow.com               Shopify
+https://store.ubi.com                SFCC
+https://www.camelbak.com             SFCC
+https://www.helzberg.com             SFCC         browser
+https://www.loft.com                 SFCC
+https://www.paulaschoice.com         SFCC
+https://www.ty.com                   SFCC
+https://www.heinz.com                Next.js
+https://www.nike.com                 Next.js      browser
+https://www.nintendo.com/us/         Next.js
+https://woocommerce.com/cart/        WooCommerce  browser
+https://www.natoli.com               WordPress
+https://www.coca-colastore.com       Magento      browser
+https://www.berlinpackaging.com      BigCommerce  browser
+https://www.lacoste.com/us/          Custom
+https://www.patagonia.com            Custom       browser

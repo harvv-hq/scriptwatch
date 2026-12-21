@@ -13,11 +13,15 @@ const HELP = `scriptwatch: did a script on your page change?
   scriptwatch show <url>              list the scripts a page loads, without writing anything
   scriptwatch note <url prefix> <why> write down why a script is on the page (kept in the lock file)
   scriptwatch inventory               print every script with its reason, as a table (PCI DSS 6.4.3)
+  scriptwatch evidence [--out f.md]   one dated report for an auditor: what is watched, why each script is
+                                      there, every accepted change with who and why, and what is open
 
  Hearing from real shoppers' browsers (nothing added to the page, a header only):
   scriptwatch csp [--report-uri <url>]   a Report-Only Content-Security-Policy built from the lock file
   scriptwatch reports serve              receive the reports browsers send for that policy
   scriptwatch reports check              websites real browsers reached that the page never used
+  scriptwatch reports allow <host> <why> a website reports may name, with the reason (kept in the lock file)
+  scriptwatch reports status             how full the report folder is
   scriptwatch sri                        integrity="..." attributes for scripts that are safe to pin
 
 Options:
@@ -34,6 +38,7 @@ Options:
   --allow-private      allow pages on private addresses (localhost, 10.x, 192.168.x). Saved in the lock file.
   --ignore-param <n>   a query parameter that is a token, not part of what runs (repeat it). Saved in the lock file.
   --yes                let accept record a change marked CRITICAL
+  --reason <text>      with accept or init: what changed and who approved it (kept in the lock file)
   --allow-incomplete   let init and accept write a lock file although a page or script could not be read
   --no-default-volatile  treat the vendor loaders scriptwatch knows rebuild often (Google tag, Meta config) like any script
   --concurrency <n>    downloads at a time (default 6). Lower it for a site that answers 429. Saved in the lock file.
@@ -68,7 +73,7 @@ function parseArgs(argv) {
     else if (a === '--no-default-volatile') o.noDefaultVolatile = true;
     else if (a === '--ignore-param') { if (i + 1 >= argv.length) throw new Error('--ignore-param needs a value'); (o.ignoreParam = o.ignoreParam || []).push(argv[++i]); }
     else if (a === '--volatile') { if (i + 1 >= argv.length) throw new Error('--volatile needs a value'); o.volatile.push(argv[++i]); }
-    else if (['--lock', '--user-agent', '--webhook', '--state', '--remind-hours', '--report-uri', '--in', '--min', '--port', '--host', '--since', '--concurrency'].includes(a)) {
+    else if (['--lock', '--user-agent', '--webhook', '--state', '--remind-hours', '--report-uri', '--in', '--min', '--port', '--host', '--since', '--concurrency', '--secret', '--from', '--retention-days', '--rotate-mb', '--max-mb', '--reason', '--out'].includes(a)) {
       if (i + 1 >= argv.length) throw new Error(`${a} needs a value`);
       o[a.slice(2).replace(/-([a-z])/g, (_, c) => c.toUpperCase())] = argv[++i];
     } else if (a === '-h' || a === '--help') o.help = true;
@@ -90,8 +95,13 @@ function print(findings, json) {
   }
   const bad = findings.filter(f => f.level !== 'info');
   const unread = bad.filter(f => INCOMPLETE_CODES.has(f.code));
-  const changes = bad.length - unread.length;
-  if (changes) console.log(`\n${changes} change(s) to look at. If every one is a change you expected, run: scriptwatch accept`);
+  const fromReports = bad.filter(f => f.source === 'reports' && !INCOMPLETE_CODES.has(f.code));
+  const changes = bad.length - unread.length - fromReports.length;
+  if (changes) console.log(`\n${changes} change(s) to look at. If every one is a change you expected, run: scriptwatch accept --reason "<what changed and who approved it>"`);
+  for (const f of fromReports) if (f.steps) console.log(`\n${f.steps}`);
+  if (fromReports.length && !changes) console.log('accept does not clear these: they come from shoppers\' browsers, not from what scriptwatch downloads.');
+  // One line, only when there is something to look at: where the findings are explained.
+  if (bad.length - unread.length) console.log('\nWhat each finding means: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=cli_findings (scriptwatch is free and open source from Harvv)');
   if (unread.length) console.log(`\nCheck incomplete: ${unread.length} page(s) or script(s) could not be read, so nothing on them was checked. Your lock file is unchanged. Run check again when they answer; accept will refuse until then.`);
   if (!bad.length) console.log('\nOnly notes, nothing to look at.');
 }
@@ -116,26 +126,7 @@ function refuseIncomplete(snap, o, what) {
   return true;
 }
 
-const WORKFLOW = (lock, o) => `# Written by scriptwatch setup. Checks the scripts on your pages and fails when one changes.
-# GitHub starts scheduled jobs late (often hours apart); run it from cron on a server
-# if you need it every 15 minutes. A failed run emails you through GitHub.
-name: scriptwatch
-on:
-  schedule:
-    - cron: '17 */6 * * *'
-  workflow_dispatch:
-permissions:
-  contents: read
-jobs:
-  check:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: harvv-hq/scriptwatch@v0
-        with:
-          lock: ${lock}${o.browser ? '\n          browser: true' : ''}${o.strict ? '\n          strict: true' : ''}${o.compareAgents ? '\n          compare-agents: true' : ''}
-          # webhook: \${{ secrets.SLACK_WEBHOOK }}   # optional: Slack, Discord or Teams
-`;
+const { WORKFLOW } = require('../src/workflow');
 
 // Alert history, so a webhook hears about a problem once, then a reminder,
 // then "clear" when it goes away. Kept apart from the lock file (it changes
@@ -179,6 +170,50 @@ function writeLock(file, snap) {
   fs.renameSync(tmp, file);
 }
 
+// Print, then tell the webhook once when a problem is new, remind while it
+// stays open, and say "clear" when it is gone. check and reports check share
+// this, each with its own history file.
+async function finish(findings, o, stateFile, footer) {
+  const code = exitCodeFor(findings);
+  const keepState = !!(o.webhook || o.state);
+  const state = keepState ? readState(stateFile) : { findings: {} };
+  const now = new Date().toISOString();
+  const t = trackFindings(findings, state, now);
+  print(findings, o.json);
+  if (footer && !o.json) console.log(footer);
+  if (keepState) {
+    const remindMs = (o.remindHours === undefined ? 24 : Number(o.remindHours)) * 3600e3;
+    let kind = null;
+    if (t.fresh.length) kind = 'new';
+    else if (t.bad.length && (!state.last_notified_at || Date.now() - Date.parse(state.last_notified_at) >= remindMs)) kind = 'remind';
+    else if (!t.bad.length && state.alerting) kind = 'clear';
+    let sent = true;
+    if (kind && o.webhook) sent = await webhook(o.webhook, alertText(kind, t.bad, t.fresh, t.cleared));
+    // A failed send is tried again next run: the history is not moved on.
+    if (sent) {
+      // Only what decides the next alert is kept, so the file changes only when
+      // something happens (and can be committed without a commit every run).
+      const next = { findings: t.next, alerting: t.bad.length > 0, last_notified_at: kind ? now : (state.last_notified_at || null) };
+      const text = JSON.stringify(next, null, 2) + '\n';
+      let prev = null; try { prev = fs.readFileSync(stateFile, 'utf8'); } catch (_) {}
+      if (text !== prev) { fs.mkdirSync(path.dirname(stateFile), { recursive: true }); fs.writeFileSync(stateFile, text); }
+    }
+    if (!sent) return 4;
+  }
+  return code;
+}
+
+// Every change to what counts as normal is written into the lock file with
+// when, who and why, so the lock's own git history is the change record.
+function who() {
+  return process.env.GITHUB_ACTOR || process.env.USER || process.env.USERNAME || 'unknown';
+}
+function audit(lock, action, detail) {
+  const log = Array.isArray(lock.audit) ? lock.audit : [];
+  log.push({ at: new Date().toISOString(), by: who(), action, detail: String(detail).slice(0, 500) });
+  lock.audit = log.slice(-500);
+}
+
 async function main() {
   const o = parseArgs(process.argv.slice(2));
   const cmd = o._.shift();
@@ -200,6 +235,7 @@ async function main() {
       console.log(p.error ? `${url}: could not read it (${p.error})` : `${url}: ${p.scripts.length} script files, ${p.inline.length} scripts in the page`);
     }
     if (refuseIncomplete(snap, o, cmd)) return 3;
+    audit(snap, 'init', `${Object.keys(snap.pages).length} page(s), ${Object.values(snap.pages).reduce((n, p) => n + (p.scripts || []).length, 0)} script files${o.reason ? '; ' + o.reason : ''}`);
     writeLock(file, snap);
     console.log(`Wrote ${o.lock}.`);
     if (cmd === 'setup') {
@@ -207,10 +243,16 @@ async function main() {
       if (fs.existsSync(wf) && !o.force) console.log(`${path.relative(process.cwd(), wf)} already exists; left it as it is.`);
       else {
         fs.mkdirSync(path.dirname(wf), { recursive: true });
-        fs.writeFileSync(wf, WORKFLOW(path.relative(process.cwd(), file) || o.lock, o));
-        console.log(`Wrote ${path.relative(process.cwd(), wf)}.`);
+        const self = await require('../src/pins').selfPin(require('../package.json').version);
+        fs.writeFileSync(wf, WORKFLOW(path.relative(process.cwd(), file) || o.lock, { ...o, pages: o._ }, self));
+        console.log(`Wrote ${path.relative(process.cwd(), wf)}${self.pinned ? ` (scriptwatch pinned to ${self.ref.slice(0, 12)}, v${self.version})` : ` (could not read the release commit; pinned to the tag v${self.version} instead, replace it with the commit SHA)`}.`);
       }
       console.log('Next: commit both files and push. GitHub then checks your pages every 6 hours and emails you when something changes.');
+      console.log('\nOptional, to hear from real shoppers\' browsers too (free, a header only, nothing added to the page):');
+      console.log('  1. On a small server behind HTTPS:  SCRIPTWATCH_READ_TOKEN=<a long random string> npx github:harvv-hq/scriptwatch reports serve');
+      console.log('  2. Add the header it suggests:        npx github:harvv-hq/scriptwatch csp --report-uri https://<that server>/r/<path secret>');
+      console.log('  3. In the workflow, uncomment reports-url and reports-token (a repository secret).');
+      console.log('  It cannot see a skimmer that sends only to a website the page already allows; scriptwatch csp lists those.');
       console.log('What each finding means: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=cli_setup');
     } else console.log('Commit it, then run scriptwatch check on a schedule (or run scriptwatch setup to write the GitHub workflow).');
     return 0;
@@ -223,55 +265,125 @@ async function main() {
     console.log('reports anything the page loads or sends to that is not listed, to the address you give.\n');
     for (const [k, v] of Object.entries(headers)) console.log(`${k}: ${v}\n`);
     if (!o.reportUri) console.log('No --report-uri given, so browsers will not send reports. Run scriptwatch reports serve somewhere public and pass its address.');
+    const allowedHosts = [...new Set(policy.split(';').flatMap(d => d.trim().split(/\s+/).slice(1)).filter(x => /^https:\/\//.test(x)).map(x => x.slice(8)))].sort();
+    console.log(`What this cannot see: a skimmer that sends only to a website the policy already allows. Those are your own site${allowedHosts.length ? ' and ' + allowedHosts.length + ': ' + allowedHosts.slice(0, 12).join(', ') + (allowedHosts.length > 12 ? ', ...' : '') : ''}. scriptwatch check still reports a changed script on them; only code running in the page could see more.`);
     if (inline) console.log("The pages have code written into them, so script-src includes 'unsafe-inline'. Once you add nonces, take it out to hear about injected inline code too.");
     console.log('Start in Report-Only. Move to enforcing (Content-Security-Policy) only after a week of reports with nothing unexpected.');
     return 0;
   }
   if (cmd === 'reports') {
     const sub = o._.shift();
-    const store = path.resolve(o.in || 'scriptwatch-reports.ndjson');
-    const { parseReport, reportFindings } = require('../src/csp');
+    const R = require('../src/reports');
+    const storeOpts = {
+      retentionDays: o.retentionDays ? Math.max(1, Number(o.retentionDays)) : undefined,
+      rotateMb: o.rotateMb ? Math.max(1, Number(o.rotateMb)) : undefined,
+      maxMb: o.maxMb ? Math.max(1, Number(o.maxMb)) : undefined,
+    };
+    for (const k of Object.keys(storeOpts)) if (storeOpts[k] === undefined) delete storeOpts[k];
+    const where = path.resolve(o.in || 'scriptwatch-reports');
+    const { parseReport, reportTally } = require('../src/csp');
     if (sub === 'serve') {
       const http = require('http');
       const port = Number(o.port || 8787);
+      const store = new R.Store(where, storeOpts);
+      const secret = R.pathSecret(where, o.secret || process.env.SCRIPTWATCH_PATH_SECRET);
+      const readToken = process.env.SCRIPTWATCH_READ_TOKEN || '';
+      const base = `/r/${secret}`;
       let perMinute = 0;
       setInterval(() => { perMinute = 0; }, 60000).unref();
       const srv = http.createServer((req, res) => {
+        const u = new URL(req.url, 'http://x');
         // Browsers send reports cross-site; answer the preflight some send.
         res.setHeader('Access-Control-Allow-Origin', '*');
         res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
         res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+        if (req.method === 'GET' && u.pathname === '/health') {
+          const h = store.health();
+          res.writeHead(h.used_pct >= 100 || h.full ? 507 : 200, { 'Content-Type': 'application/json' });
+          return res.end(JSON.stringify({ ok: !h.full && h.used_pct < 100, used_mb: h.used_mb, max_mb: h.max_mb, used_pct: h.used_pct, files: h.files, oldest_day: h.oldest_day, dropped_since_start: h.dropped_since_start, rejected_since_start: h.rejected_since_start }));
+        }
+        // The summary a scheduled check reads. Off unless SCRIPTWATCH_READ_TOKEN is set.
+        if (req.method === 'GET' && u.pathname === base + '/summary') {
+          const auth = String(req.headers.authorization || '').replace(/^Bearer\s+/i, '');
+          if (!readToken || !R.safeEqual(auth, readToken)) { res.writeHead(401); return res.end(); }
+          const sinceH = Math.min(24 * 400, Math.max(1, Number(String(u.searchParams.get('since') || '168').replace(/h$/, '')) || 168));
+          const rows = [];
+          R.readRows(where, Date.now() - sinceH * 3600e3, (x) => { rows.push(x); if (rows.length >= 20000) { const s2 = R.summarise(rows); rows.length = 0; rows.push(...s2); } })
+            .then(() => { res.writeHead(200, { 'Content-Type': 'application/json' }); res.end(JSON.stringify({ since_hours: sinceH, health: store.health(), rows: R.summarise(rows) })); })
+            .catch((e) => { res.writeHead(500); res.end(); });
+          return;
+        }
         if (req.method === 'OPTIONS') { res.writeHead(204); return res.end(); }
-        if (req.method === 'GET' && req.url === '/health') { res.writeHead(200); return res.end('ok'); }
+        if (u.pathname !== base) { res.writeHead(404); return res.end(); }
         if (req.method !== 'POST') { res.writeHead(405); return res.end(); }
-        let body = '', size = 0;
-        req.on('data', (c) => { size += c.length; if (size > 65536) req.destroy(); else body += c; });
+        if (!R.REPORT_TYPES.test(String(req.headers['content-type'] || ''))) { store.rejected++; res.writeHead(415); return res.end(); }
+        let body = '', size = 0, cut = false;
+        req.on('data', (c) => { size += c.length; if (size > 65536) { cut = true; req.destroy(); } else body += c; });
         req.on('end', () => {
-          res.writeHead(204); res.end();
-          if (++perMinute > 600) return; // a flood is dropped, never written
+          if (cut) return;
           const rows = parseReport(body, req.headers['content-type']);
-          if (!rows.length) return;
+          if (!rows.length) { store.rejected++; res.writeHead(400); return res.end(); }
+          res.writeHead(204); res.end();
+          if (++perMinute > 600) { store.dropped += rows.length; return; } // a flood is dropped, never written
           const t = new Date().toISOString();
-          fs.appendFileSync(store, rows.map(x => JSON.stringify({ time: t, ...x })).join('\n') + '\n');
+          store.append(rows.map(x => ({ time: t, ...x })));
         });
       });
-      srv.listen(port, o.host || '0.0.0.0', () => console.log(`scriptwatch: receiving CSP reports on port ${port}, writing ${store}. Keeps the page and blocked address without query strings, the directive and the time; no IP address.`));
+      srv.listen(port, o.host || '0.0.0.0', () => {
+        const h = store.health();
+        console.log(`scriptwatch: receiving CSP reports on port ${port} at ${base}`);
+        console.log(`  Report address to put in the policy: https://<this server's public name>${base}   (scriptwatch csp --report-uri <it>)`);
+        console.log(`  Keeps the page and blocked address without query strings, the directive and the time; no IP address, cookie or user agent.`);
+        console.log(`  Storage: ${where}, one file a day, kept ${h.retention_days} days, at most ${h.max_mb} MB (now ${h.used_mb} MB). /health shows it.`);
+        console.log(readToken ? `  Scheduled checks can read ${base}/summary with the read token.` : `  Set SCRIPTWATCH_READ_TOKEN to let a scheduled GitHub check read ${base}/summary.`);
+      });
       await new Promise(() => {});
+    }
+    if (sub === 'status') {
+      const u = R.usage(where, storeOpts);
+      if (o.json) { console.log(JSON.stringify(u, null, 2)); return 0; }
+      console.log(`${where}: ${u.files} file(s), ${u.used_mb} MB of ${u.max_mb} MB (${u.used_pct}%), ${u.oldest_day || '-'} to ${u.newest_day || '-'}, kept ${u.retention_days} days`);
+      if (u.used_pct >= 80) console.log(`Over 80% full. Old days are deleted first; raise --max-mb or lower --retention-days if reports are being dropped.`);
+      return u.used_pct >= 100 ? 1 : 0;
+    }
+    if (sub === 'allow') {
+      const host = o._.shift();
+      if (!host || !/^[a-z0-9.-]+(:\d+)?$/i.test(host)) throw new Error('reports allow needs a host, for example: scriptwatch reports allow widget.example.com "Chat widget, owner: Sam"');
+      const lock = readLock(file);
+      lock.report_allowed = { ...(lock.report_allowed || {}), [host.toLowerCase()]: o._.join(' ') || '(no reason written)' };
+      audit(lock, 'reports_allow', `${host}: ${o._.join(' ') || '(no reason written)'}`);
+      writeLock(file, lock);
+      console.log(`${host} is now a known website for browser reports. It is kept in ${o.lock}; commit it.`);
+      return 0;
     }
     if (sub === 'check') {
       const lock = readLock(file);
-      let lines = [];
-      try { lines = fs.readFileSync(store, 'utf8').split('\n').filter(Boolean).map(l => { try { return JSON.parse(l); } catch (_) { return null; } }).filter(Boolean); } catch (_) { throw new Error(`no reports at ${store}. Run scriptwatch reports serve, or pass --in <file>`); }
-      const sinceH = o.since ? Number(String(o.since).replace(/h$/, '')) : null;
-      if (sinceH) { const cut = Date.now() - sinceH * 3600e3; lines = lines.filter(x => !x.time || Date.parse(x.time) >= cut); }
-      const findings = reportFindings(lock, lines, { min: o.min ? Number(o.min) : 2 });
-      print(findings, o.json);
-      if (!o.json) console.log(`\n${lines.length} report(s) read${sinceH ? ` from the last ${sinceH} hours` : ''}.`);
-      const code = exitCodeFor(findings);
-      if (code && o.webhook && !(await webhook(o.webhook, 'scriptwatch: ' + findings.filter(f => f.level !== 'info').map(f => `[${f.level}] ${f.detail}`).join('\n')))) return 4;
-      return code;
+      const sinceH = Number(String(o.since || '168').replace(/h$/, '')) || 168;
+      const tally = reportTally(lock, { min: o.min ? Number(o.min) : 2 });
+      let n = 0, health = null;
+      if (o.from) {
+        const token = process.env.SCRIPTWATCH_READ_TOKEN;
+        if (!token) throw new Error('reports check --from needs SCRIPTWATCH_READ_TOKEN (the token the receiver was started with)');
+        let r;
+        try { r = await fetch(`${o.from.replace(/\/$/, '')}?since=${sinceH}`, { headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(30000) }); } catch (e) { r = { ok: false, status: e.message }; }
+        if (!r.ok) {
+          const f = [{ level: 'high', code: 'reports_unreadable', source: 'reports', page: '(reports)', detail: `could not read the browser reports from the receiver (${r.status}); nothing from shoppers' browsers was checked` }];
+          print(f, o.json); return 3;
+        }
+        const j = await r.json();
+        health = j.health;
+        for (const x of j.rows || []) { tally.add(x); n += Number(x.count) || 1; }
+      } else {
+        n = await R.readRows(where, Date.now() - sinceH * 3600e3, tally.add);
+        health = { ...R.usage(where, storeOpts) };
+      }
+      const findings = tally.findings();
+      if (health && (health.full || health.used_pct >= 100)) findings.push({ level: 'high', code: 'reports_storage_full', source: 'reports', page: '(reports)', detail: `the report folder is full (${health.used_mb} of ${health.max_mb} MB), so new reports are being dropped. Raise --max-mb or lower --retention-days on reports serve.` });
+      else if (health && health.used_pct >= 80) findings.push({ level: 'info', code: 'reports_storage_high', source: 'reports', page: '(reports)', detail: `the report folder is ${health.used_pct}% full (${health.used_mb} of ${health.max_mb} MB); the oldest days are deleted first` });
+      const stateFile = o.state ? path.resolve(o.state) : file.replace(/\.json$/, '') + '.reports-state.json';
+      return await finish(findings, o, stateFile, `\n${n} report(s) read from the last ${sinceH} hours.`);
     }
-    throw new Error('reports needs serve or check');
+    throw new Error('reports needs serve, check, status or allow');
   }
   if (cmd === 'sri') {
     const lock = readLock(file);
@@ -302,6 +414,7 @@ async function main() {
     const matches = prefix.endsWith('#inline') && lock.pages[prefix.slice(0, -7)] ? (lock.pages[prefix.slice(0, -7)].inline || []) : Object.values(lock.pages).flatMap(p => (p.scripts || []).filter(sc => sc.src.startsWith(prefix)));
     if (!matches.length) throw new Error(`no script in ${o.lock} starts with ${prefix}. Run scriptwatch inventory to see them.`);
     lock.notes = { ...(lock.notes || {}), [prefix]: why.join(' ') };
+    audit(lock, 'note', `${prefix}: ${why.join(' ')}`);
     writeLock(file, lock);
     console.log(`Noted for ${matches.length} script(s) starting with ${prefix}.`);
     return 0;
@@ -336,6 +449,17 @@ async function main() {
     }
     return o.requireReasons && missing ? 1 : 0;
   }
+  if (cmd === 'evidence') {
+    const lock = readLock(file);
+    const text = require('../src/evidence').evidence(lock, {
+      lockPath: o.lock,
+      state: (() => { try { return JSON.parse(fs.readFileSync(file.replace(/\.json$/, '') + '.state.json', 'utf8')); } catch (_) { return null; } })(),
+      reportsState: (() => { try { return JSON.parse(fs.readFileSync(file.replace(/\.json$/, '') + '.reports-state.json', 'utf8')); } catch (_) { return null; } })(),
+      json: o.json,
+    });
+    if (o.out) { fs.writeFileSync(path.resolve(o.out), text); console.log(`Wrote ${o.out}.`); } else console.log(text);
+    return 0;
+  }
   if (cmd === 'show') {
     if (!o._.length) throw new Error('show needs a URL');
     const snap = await snapshot(o._, opts);
@@ -365,42 +489,24 @@ async function main() {
     if (allowPrivate) snap.allow_private = true;
     if (browser) snap.browser = true;
     if (lock.notes) snap.notes = lock.notes;
+    if (lock.report_allowed) snap.report_allowed = lock.report_allowed;
+    if (lock.audit) snap.audit = lock.audit;
     const findings = cmd === 'check' ? await confirmChanges(lock, snap, compare(lock, snap)) : compare(lock, snap);
     if (cmd === 'accept') {
       print(findings, o.json);
       if (refuseIncomplete(snap, o, 'accept')) return 3;
       if (findings.some(f => f.level === 'critical') && !o.yes) throw new Error('there is a CRITICAL change above. Look at it first; if it is yours, run accept --yes.');
+      const counts = {};
+      for (const f of findings.filter(x => x.level !== 'info')) counts[f.level + ':' + f.code] = (counts[f.level + ':' + f.code] || 0) + 1;
+      const what = Object.entries(counts).map(([k, v]) => `${v} ${k}`).join(', ') || 'notes only';
+      audit(snap, 'accept', `${what}; reason: ${o.reason || '(none given)'}`);
       writeLock(file, snap);
       console.log(`\nAccepted. ${o.lock} now records today's scripts.`);
+      if (!o.reason) console.log('Tip: accept --reason "<what changed, who approved it>" keeps a change record in the lock file (scriptwatch evidence prints it).');
       return 0;
     }
-    const code = exitCodeFor(findings);
     const stateFile = o.state ? path.resolve(o.state) : file.replace(/\.json$/, '') + '.state.json';
-    const keepState = !!(o.webhook || o.state);
-    const state = keepState ? readState(stateFile) : { findings: {} };
-    const now = new Date().toISOString();
-    const t = trackFindings(findings, state, now);
-    print(findings, o.json);
-    if (keepState) {
-      const remindMs = (o.remindHours === undefined ? 24 : Number(o.remindHours)) * 3600e3;
-      let kind = null;
-      if (t.fresh.length) kind = 'new';
-      else if (t.bad.length && (!state.last_notified_at || Date.now() - Date.parse(state.last_notified_at) >= remindMs)) kind = 'remind';
-      else if (!t.bad.length && state.alerting) kind = 'clear';
-      let sent = true;
-      if (kind && o.webhook) sent = await webhook(o.webhook, alertText(kind, t.bad, t.fresh, t.cleared));
-      // A failed send is tried again next run: the history is not moved on.
-      if (sent) {
-        // Only what decides the next alert is kept, so the file changes only when
-        // something happens (and can be committed without a commit every run).
-        const next = { findings: t.next, alerting: t.bad.length > 0, last_notified_at: kind ? now : (state.last_notified_at || null) };
-        const text = JSON.stringify(next, null, 2) + '\n';
-        let prev = null; try { prev = fs.readFileSync(stateFile, 'utf8'); } catch (_) {}
-        if (text !== prev) { fs.mkdirSync(path.dirname(stateFile), { recursive: true }); fs.writeFileSync(stateFile, text); }
-      }
-      if (!sent) return 4;
-    }
-    return code;
+    return await finish(findings, o, stateFile);
   }
   throw new Error(`unknown command ${cmd}`);
 }

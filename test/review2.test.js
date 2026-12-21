@@ -135,8 +135,9 @@ test('setup writes browser and strict into the workflow', async () => {
     const wf = fs.readFileSync(path.join(dir, '.github/workflows/scriptwatch.yml'), 'utf8');
     assert.match(wf, /strict: true/);
     assert.doesNotMatch(wf, /browser: true/);
-    const src = fs.readFileSync(bin, 'utf8');
-    assert.match(src, /o\.browser \? '\\n {10}browser: true'/, 'setup no longer carries --browser into the workflow');
+    const { WORKFLOW } = require('../src/workflow');
+    const both = WORKFLOW('l.json', { browser: true, strict: true }, { ref: 'v1.0.0', pinned: false, version: '1.0.0' });
+    assert.strictEqual((both.match(/^ {10}browser: true$/mg) || []).length, 2, 'setup no longer carries --browser into both jobs');
     // The Action also turns browser mode on from the lock file.
     assert.match(fs.readFileSync(path.join(__dirname, '..', 'action.yml'), 'utf8'), /\.browser===true\?0:1/);
   } finally { srv.close(); }
