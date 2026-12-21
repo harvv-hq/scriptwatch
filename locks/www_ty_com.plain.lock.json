@@ -1,0 +1,535 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:14:06.539Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.ty.com": {
+      "final_url": "https://www.ty.com/",
+      "base": null,
+      "csp": {
+        "header": "frame-ancestors 'self' https://*.emarsys.net",
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "x-content-type-options": "nosniff"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.ty.com"
+        },
+        {
+          "kind": "frame",
+          "host": "tytube.ty.com"
+        },
+        {
+          "kind": "object",
+          "host": "cdn.ty.com"
+        },
+        {
+          "kind": "object",
+          "host": "www.ty.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://apis.google.com/js/platform.js?onload=renderBadge",
+          "src": "https://apis.google.com/js/platform.js?onload=renderBadge",
+          "host": "apis.google.com",
+          "kind": "classic",
+          "sha256": "adbb0b9d6636787816f9c42461f8af7b194514d4a2b405d704f5d1b13fe6bcf5",
+          "bytes": 65741,
+          "integrity": null,
+          "names_hosts": [
+            "accounts.google.com",
+            "apis.google.com",
+            "classroom.google.com",
+            "clients3.google.com",
+            "clients6.google.com",
+            "content.googleapis.com",
+            "dataconnector.corp.google.com",
+            "drive.google.com",
+            "families.google.com",
+            "github.com",
+            "pay.google.com",
+            "play.google.com",
+            "plus.google.com",
+            "plus.googleapis.com",
+            "ssl.gstatic.com",
+            "talkgadget.google.com",
+            "workspace.google.com",
+            "www.google.com",
+            "www.gstatic.com",
+            "www.youtube.com"
+          ],
+          "shape": "b977990017b799af42641bcc4688062eb2f5a9558e42a7c94fc2ff39a64d6937",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "src": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "host": "cdn.cquotient.com",
+          "kind": "classic",
+          "sha256": "0a994dc1f72298f4dcaaf0a3e99c181a9d1598c7fd98e911ea6929ba437796b9",
+          "bytes": 75045,
+          "integrity": null,
+          "names_hosts": [
+            "api.cquotient.com",
+            "github.com"
+          ],
+          "shape": "c950df990d888810764714235695d0726abbeb4f76c25d3825639a121db48be2",
+          "builds_address": true
+        },
+        {
+          "key": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "host": "static.cloudflareinsights.com",
+          "kind": "module",
+          "sha256": "637381256384554e1cc3309a62fb238a51b83e7f10b2a56d8ba15dbc73ca762e",
+          "bytes": 31853,
+          "integrity": "sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==",
+          "names_hosts": [
+            "cloudflareinsights.com"
+          ],
+          "shape": "87a08ace8f306feea3ca00279edc29b5b4b00249da79a1c5ade7745e50a21d23",
+          "builds_address": true
+        },
+        {
+          "key": "https://tytube.ty.com/widget.js",
+          "src": "https://tytube.ty.com/widget.js",
+          "host": "tytube.ty.com",
+          "kind": "classic",
+          "sha256": "d091faeaf1c5cba7c3d32b25c1aec3e7b693c3e449a34bcbfcc8fba65b4db82f",
+          "bytes": 5782,
+          "integrity": null,
+          "names_hosts": [
+            "tytube.ty.com",
+            "www.youtube-nocookie.com"
+          ],
+          "shape": "f5d7522043fb8628c9d1ab7e6ef3b0d7acca588050b40611851650e25ad02778"
+        },
+        {
+          "key": "https://unpkg.com/swiper@6.2.0/swiper-bundle.min.js",
+          "src": "https://unpkg.com/swiper@6.2.0/swiper-bundle.min.js",
+          "host": "unpkg.com",
+          "kind": "classic",
+          "sha256": "2cc623253b1c353cd3abf39cd689bbf3ca585cae9684d5f70b1f41ae2bb0d553",
+          "bytes": 139614,
+          "integrity": null,
+          "names_hosts": [
+            "swiperjs.com"
+          ],
+          "shape": "b8bff2d8753e9f723765f5c135d5a191803c34653f0ab4f4434cb2b90086fc0a"
+        },
+        {
+          "key": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/*/internal/jscript/applepay.js",
+          "src": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/v1797822716321/internal/jscript/applepay.js",
+          "host": "www.ty.com",
+          "kind": "classic",
+          "sha256": "3e7938fd5c17bb1b600de328beb4372fd16d07ef78ec200436f4b683d465ffa0",
+          "bytes": 14297,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "f4688c79f145014c2443112146bb7a2dfc27787737bdebe59f2ab676070e8303"
+        },
+        {
+          "key": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/*/internal/jscript/dwac-21.7.1.js",
+          "src": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/v1797822716321/internal/jscript/dwac-21.7.1.js",
+          "host": "www.ty.com",
+          "kind": "classic",
+          "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
+          "bytes": 6652,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0cf2f6f15f6e87a780b5dd83decc77d4860d78dc2655941ffc98496c5c005069"
+        },
+        {
+          "key": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/*/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/v1797822716321/internal/jscript/dwanalytics-22.2.js",
+          "host": "www.ty.com",
+          "kind": "classic",
+          "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
+          "bytes": 10743,
+          "integrity": null,
+          "names_hosts": [
+            "piwik.org",
+            "www.gnu.org"
+          ],
+          "shape": "78fa2d310908fbcb7d3c382e4242a9aec57bc16fc5d6983215f29853c8194236"
+        },
+        {
+          "key": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/*/js/campaignBanner.js",
+          "src": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/v1797822716321/js/campaignBanner.js",
+          "host": "www.ty.com",
+          "kind": "classic",
+          "sha256": "978dbd2b44c49004a0dc12b906ab394766cbf6eb2edeeee5763b710db3826819",
+          "bytes": 1347,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0c981356e9e5b800aecc624f6f026376bf261c144e95c583cf08569e61951141"
+        },
+        {
+          "key": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/*/js/emarsys.js",
+          "src": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/v1797822716321/js/emarsys.js",
+          "host": "www.ty.com",
+          "kind": "classic",
+          "sha256": "e719bf3a40ba59321cc3f75f66e8222fee5f6f1a480e1db87c94d9e8ff322c8e",
+          "bytes": 93253,
+          "integrity": null,
+          "names_hosts": [
+            "jquery.com",
+            "jquery.org",
+            "js.foundation",
+            "sizzlejs.com"
+          ],
+          "shape": "e4d890ffe58674a1bbb879ae2e5be250aa365d18c89586d9c3aa75903e7d9d9a",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/*/js/gtm.js",
+          "src": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/v1797822716321/js/gtm.js",
+          "host": "www.ty.com",
+          "kind": "classic",
+          "sha256": "d5639a7feb9b0451ce113918b5c38d84afe0d0e937c3acd492d4fbcd6a9697f0",
+          "bytes": 315790,
+          "integrity": null,
+          "names_hosts": [
+            "blindsignals.com",
+            "bugs.chromium.org",
+            "bugs.jquery.com",
+            "bugs.webkit.org",
+            "bugzilla.mozilla.org",
+            "connect.microsoft.com",
+            "developer.mozilla.org",
+            "drafts.csswg.org",
+            "example.com",
+            "fluidproject.org",
+            "github.com",
+            "html.spec.whatwg.org",
+            "infra.spec.whatwg.org",
+            "jquery.com",
+            "jquery.org",
+            "js.foundation",
+            "jsperf.com",
+            "msdn.microsoft.com",
+            "promisesaplus.com",
+            "sizzlejs.com",
+            "web.archive.org",
+            "www.w3.org"
+          ],
+          "shape": "537bdcf5b92c5048ea15bbcb1b2ecb820cb0b556428d3c7c177bd575cdcfd715",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/*/js/main.js",
+          "src": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/v1797822716321/js/main.js",
+          "host": "www.ty.com",
+          "kind": "classic",
+          "sha256": "380ce5ed6c46af2ee7a729c0bd1d7fe82c7fe13408fe9b114bcd65598d3358d0",
+          "bytes": 733774,
+          "integrity": null,
+          "names_hosts": [
+            "blindsignals.com",
+            "bugs.chromium.org",
+            "bugs.jquery.com",
+            "bugs.webkit.org",
+            "bugzilla.mozilla.org",
+            "connect.microsoft.com",
+            "css-tricks.com",
+            "developer.mozilla.org",
+            "drafts.csswg.org",
+            "ecma-international.org",
+            "example.com",
+            "feathericons.com",
+            "fluidproject.org",
+            "github.com",
+            "goo.gl",
+            "html.spec.whatwg.org",
+            "infra.spec.whatwg.org",
+            "jedwatson.github.io",
+            "jquery.com",
+            "jquery.org",
+            "js.foundation",
+            "jsperf.com",
+            "kenwheeler.github.io",
+            "msdn.microsoft.com",
+            "promisesaplus.com",
+            "sizzlejs.com",
+            "web.archive.org",
+            "www.ecma-international.org",
+            "www.w3.org"
+          ],
+          "shape": "ead9509a0de91bd58f5483e422c2bcb3916c343f71a7029a8dffcb66a75e6b19",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/*/js/productTile.js",
+          "src": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/v1797822716321/js/productTile.js",
+          "host": "www.ty.com",
+          "kind": "classic",
+          "sha256": "a0fbc642e750eea12da9ea3617cacd3d27b02b72196a7a074e2c133a3b2f2619",
+          "bytes": 21249,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "d70e6f10a55eada316fa7375d15ffa244fc83a3f63465ea007a43ca12a6d13ce"
+        },
+        {
+          "key": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/*/js/quickBuy.js",
+          "src": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/v1797822716321/js/quickBuy.js",
+          "host": "www.ty.com",
+          "kind": "classic",
+          "sha256": "25dc42505cdc953ec733c20d04723922156c49e7a9f1796e2f29b082aa52de40",
+          "bytes": 17513,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "715ca732c0d7b562a90d40424e81a82c38cb94854aeda06f22ac0a54882d7cc3"
+        },
+        {
+          "key": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/*/js/wishlist.js",
+          "src": "https://www.ty.com/on/demandware.static/Sites-Ty-Site/-/en/v1797822716321/js/wishlist.js",
+          "host": "www.ty.com",
+          "kind": "classic",
+          "sha256": "8852c7ebdda20c4a7438941eb38f4ddc6b9bcdf6eaeec54b3c8c4577a4004af0",
+          "bytes": 60845,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "07a4e5154759ad91ff74be76c39585a80488ec02a07b534d8997733c66ea50af"
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "02b6f1760db3d72321f78fb5249e1f77053f46c73e6a41f5be1faa65239be8c4",
+          "shape": "9f25ad1fb89cf4c5e9920913a71858a13389d7476ba557e6ec12bc3da05a7e56",
+          "bytes": 942,
+          "kind": "classic"
+        },
+        {
+          "sha256": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "shape": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "bytes": 11,
+          "kind": "handler"
+        },
+        {
+          "sha256": "0e456a7170afb9df16af306ff80282d36e5714d23bf692fe81549ecf3e27db0d",
+          "shape": "f96d83fac173cddd1bd5f20c73a60a9aa6a5037b0e063cc20d59bab42b56650f",
+          "bytes": 348,
+          "kind": "classic"
+        },
+        {
+          "sha256": "127b930840366d485ae8ef419fef4b5ff76d89f3b9a29de2b8141f15f4128df6",
+          "shape": "127b930840366d485ae8ef419fef4b5ff76d89f3b9a29de2b8141f15f4128df6",
+          "bytes": 1311,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1ccdd40e5e48f58a962afafeebf6607da0985973c6d36e1d797869f31310834a",
+          "shape": "8a901a651598c89e167c8235025fb8daeac09fd635f07db63725de922b31a57b",
+          "bytes": 382,
+          "kind": "classic"
+        },
+        {
+          "sha256": "20523e2c14d48e9b72370a28e72b517109f668280b559f26b24b5416d179f957",
+          "shape": "20523e2c14d48e9b72370a28e72b517109f668280b559f26b24b5416d179f957",
+          "bytes": 1171,
+          "kind": "classic"
+        },
+        {
+          "sha256": "2324ccf9812c9a8a6f5d0e217db020e3e5d90cb0687279125bc2a9f8a5b50ddb",
+          "shape": "6516b47a29cf8538409d0579924834025721476733d689a8c7ae47b04a4aa9f0",
+          "bytes": 1589,
+          "kind": "classic"
+        },
+        {
+          "sha256": "32c2b319501edc1f0885d8bc56092a1a153860e90b29498ec77a12452ce7f49c",
+          "shape": "3c7a27361ea9a14f91edbdb4551939025cfb5056c51a7fd7477d0811ffae5bbe",
+          "bytes": 1593,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4afa6a61a594dcea93a8e503b7087be2c67928d9c0736ca7711ff468ed1e34f3",
+          "shape": "4afa6a61a594dcea93a8e503b7087be2c67928d9c0736ca7711ff468ed1e34f3",
+          "bytes": 21,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4ce5c10a250c560522c0b944da1101e4382784c6f961ca12ea9d2e6f59bfbedf",
+          "shape": "4a049ff83e690028b7dd16d54b10a8b29b280fbdc12ff0c60260526d192b1c6d",
+          "bytes": 1594,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4e4ca3c8e0d23fd17968113a6b2978aa568caaad6045423dc0f720980eadf324",
+          "shape": "ac676bbbd3c3de5b2f6c8eca7348efdd1200cbb36c566f6dce16f37ea935fa8a",
+          "bytes": 1593,
+          "kind": "classic"
+        },
+        {
+          "sha256": "58953d7b6706684f08b98c54bb6a4624c8a4db5ebdbcaa069620adc52239460f",
+          "shape": "58953d7b6706684f08b98c54bb6a4624c8a4db5ebdbcaa069620adc52239460f",
+          "bytes": 1005,
+          "kind": "classic"
+        },
+        {
+          "sha256": "62e7308e595699976c231c2364b6c319e68f5152474aec4b2397b553af5291da",
+          "shape": "5498faa4d5c4d6a979b0c2faa0a10aef702b43fe0ccca123b547fcb37d6a9ce9",
+          "bytes": 1589,
+          "kind": "classic"
+        },
+        {
+          "sha256": "647914bb0dcf38ea320b73f2f61fa44bbbd55ecfe1d0256d666ca14caab5f51e",
+          "shape": "f197387815a6aab30904ea54a14b0534055abd32bb57b3d979e86c7627823678",
+          "bytes": 1599,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6e0ed3041c2dd1f069abd8db12f629b99fcc2c09f5a1f38fd4ea6fee75d0ae74",
+          "shape": "2f6ddb808278d96398c8b50bc439b6c55240c8e7ec4a3a83601689d90580405a",
+          "bytes": 1588,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7aaf9e5c4ef7d95e5fd97cc198d1b42cbfc11213b7b9aca37d9fccd55f7e7b18",
+          "shape": "5a920cf60b599632d0c17643b593a163e1920e8e982da9aac2bad44272beeaf7",
+          "bytes": 274,
+          "kind": "classic"
+        },
+        {
+          "sha256": "816b81f44fff4c8a058f8866c6a6f6a8506a880360e3af37514e57859e48c341",
+          "shape": "b3d7ea314c82e088f153f42948e6e4ab17642e55880947d08d0beb2eb5895eb3",
+          "bytes": 1596,
+          "kind": "classic"
+        },
+        {
+          "sha256": "86349ff8bda3fa56c943a12bf1f70dc2ae29649723a807bd3162c680f54a7343",
+          "shape": "2b90d418aa3062d446d6991b305b904297dc79380625590e8732e380f93744a0",
+          "bytes": 3065,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9782b0aadab0b2b8d29b99d21161ddd4260fb9426bc92c1321b5bf30b6014607",
+          "shape": "2bbc9ef4924c1e2559a4287f645d981f0ee8eeb3c1e9c4893a6178d899a172ea",
+          "bytes": 375,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9782b0aadab0b2b8d29b99d21161ddd4260fb9426bc92c1321b5bf30b6014607",
+          "shape": "2bbc9ef4924c1e2559a4287f645d981f0ee8eeb3c1e9c4893a6178d899a172ea",
+          "bytes": 375,
+          "kind": "classic"
+        },
+        {
+          "sha256": "987e4bac8403a84425a9626bf685d151184e01c30b8a5ff01314a27f6473fb00",
+          "shape": "987e4bac8403a84425a9626bf685d151184e01c30b8a5ff01314a27f6473fb00",
+          "bytes": 423,
+          "kind": "classic"
+        },
+        {
+          "sha256": "afdcea04d3b0fda2e86c2e0b1fc7728681a2b04d2455d5a33671f3bd7d59fc34",
+          "shape": "2325deeef54b6daee48615844968a541a61f679f6a18ba600309c76e6b976b35",
+          "bytes": 489,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b4dc5ecd9d0fbb249c3e6e425c46008b21e4d59cb1e761970048f526347be9ee",
+          "shape": "a1bd37ecddc2c3b7aa587c02ecb5df6e545d4873bc022d7a25754acd24e4305b",
+          "bytes": 1597,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b771f45d1954b2493d06ed3ab69b9dc812691399ff3a72b3e1127bf4dc0e74c0",
+          "shape": "459a45724f39260faef187e2ef0876cdda7b9bcdf42f0cbaa5cd8025901ff203",
+          "bytes": 1596,
+          "kind": "classic"
+        },
+        {
+          "sha256": "cdc10635498e390ae7ad96ee51a2a920deb7be76be372bafede8ee9062ca805f",
+          "shape": "c00ef36ddbb285a0520bc7d685b107f8652b40e8f658dd08659e2e8a7be7e4ed",
+          "bytes": 1589,
+          "kind": "classic"
+        },
+        {
+          "sha256": "da218000e3e0de348c57c2360048ca698d622f718dcd915a59373a67e7959d74",
+          "shape": "48be408665daafaad9be3ed7b85dd59e002a9d22b4fce184e70aa3d8ec3629ad",
+          "bytes": 1590,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e7d07023f3a7536f6aa9f875d8b0c69799145fbc6bae99ae1ee548f5f409f5f8",
+          "shape": "e7d07023f3a7536f6aa9f875d8b0c69799145fbc6bae99ae1ee548f5f409f5f8",
+          "bytes": 117,
+          "kind": "classic"
+        },
+        {
+          "sha256": "eb516b2deab9d159cc5414332b71c7ad033ab17ef6945e37457155ad03554ee9",
+          "shape": "f1bb8086e1919f69640a6d43e94c7db6b4f6df4d5b4e8ce52910e371eed57c0e",
+          "bytes": 1590,
+          "kind": "classic"
+        },
+        {
+          "sha256": "edbab329438c29af60d51091cbaeecc980f27a9a4d37d494ef7e3ddc8689cbf7",
+          "shape": "edbab329438c29af60d51091cbaeecc980f27a9a4d37d494ef7e3ddc8689cbf7",
+          "bytes": 117,
+          "kind": "classic"
+        },
+        {
+          "sha256": "fe52a45de97c42a0afdc2f19b530bd5c858059b685b919b0a46d7d360f2ca2c4",
+          "shape": "e27c80b424f25271713290632801bdee1337509ea7140dc8c3a2bc7545596ea3",
+          "bytes": 1589,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "www.googletagmanager.com",
+        "www.redditstatic.com",
+        "www.ty.com"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          null
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          null
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          "frame-ancestors 'self' https://*.emarsys.net"
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:14:06.540Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 15 script files"
+    }
+  ]
+}

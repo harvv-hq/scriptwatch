@@ -1,0 +1,543 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:13:25.787Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://store.ubi.com": {
+      "final_url": "https://store.ubisoft.com/us/home?lang=en_US",
+      "base": null,
+      "csp": {
+        "header": null,
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=63072000; includesubdomains"
+      },
+      "read_twice": true,
+      "phone_only_inline": [
+        {
+          "sha256": "03aa8ea04cf95d4bd7fa6f28949e906926d00cb469a98078a6f80f37b92707ef",
+          "shape": "6a2f3eb9430fc86564d0fd29d4747ef32a139ce4c607f9a6b3a9703aff0ab2f1",
+          "bytes": 62348
+        }
+      ],
+      "varying_params": [],
+      "targets": [],
+      "scripts": [
+        {
+          "key": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "src": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "host": "cdn.cquotient.com",
+          "kind": "classic",
+          "sha256": "0a994dc1f72298f4dcaaf0a3e99c181a9d1598c7fd98e911ea6929ba437796b9",
+          "bytes": 75045,
+          "integrity": null,
+          "names_hosts": [
+            "api.cquotient.com",
+            "github.com"
+          ],
+          "shape": "c950df990d888810764714235695d0726abbeb4f76c25d3825639a121db48be2",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.jsdelivr.net/algoliasearch/3.32.0/algoliasearchLite.min.js",
+          "src": "https://cdn.jsdelivr.net/algoliasearch/3.32.0/algoliasearchLite.min.js",
+          "host": "cdn.jsdelivr.net",
+          "kind": "classic",
+          "sha256": "0833648987693ee61e41a5f08eea3c778075b99627a8ad3cfa425a540a8ef12b",
+          "bytes": 40941,
+          "integrity": "sha384-S8jhNOGc0AfeLoiD+nFdrcS/JFKUD6PB1hgDgsygZRANQdVm6wM7KpKf0U53Utad",
+          "names_hosts": [
+            "github.com"
+          ],
+          "shape": "71bd70df983bb81aefe82e7f86bc72013769e25b238bb9c4f4d851267149585b",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.jsdelivr.net/npm/instantsearch.js@4.6.0",
+          "src": "https://cdn.jsdelivr.net/npm/instantsearch.js@4.6.0",
+          "host": "cdn.jsdelivr.net",
+          "kind": "classic",
+          "sha256": "6d426b828b1a549ab8769ac707e7093e10605af4e68d06dcc50d7400af9d6766",
+          "bytes": 248397,
+          "integrity": "sha384-DB5uD9rsHHdZSC/v/H8lVFbIMqCcnjZstyv+bphHFchj4XSHR3FqglQRrNENNh1/",
+          "names_hosts": [
+            "alg.li",
+            "fb.me",
+            "github.com",
+            "www.algolia.com",
+            "www.w3.org"
+          ],
+          "shape": "2479e81c670592b315906871a62c355d42c621b22d350b8ac56064c3155b9734",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js",
+          "src": "https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js",
+          "host": "cdn.jsdelivr.net",
+          "kind": "classic",
+          "sha256": "35f4f974f4b2bcd44da73963347f8952e341f83909e4498227d4e26b98f66f0d",
+          "bytes": 131835,
+          "integrity": "sha384-gTGxhz21lVGYNMcdJOyq01Edg0jhn/c22nsx0kyqP0TxaV5WVdsSH1fSDUf5YJj1",
+          "names_hosts": [
+            "reactjs.org",
+            "www.w3.org"
+          ],
+          "shape": "739b0078f68ccee9afbe9ae133351e3947ceb237120524770753d3b67147ca6a",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js",
+          "src": "https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js",
+          "host": "cdn.jsdelivr.net",
+          "kind": "classic",
+          "sha256": "d949f1c3687aedadcedac85261865f29b17cd273997e7f6b2bfc53b2f9d4c4dd",
+          "bytes": 10751,
+          "integrity": "sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z",
+          "names_hosts": [],
+          "shape": "87f94b3284e1b1e7fa1af291b4ec3aa6f6621adda34da7864851cb19b9c71dea"
+        },
+        {
+          "key": "https://cdn.jsdelivr.net/npm/search-insights@1.6.3",
+          "src": "https://cdn.jsdelivr.net/npm/search-insights@1.6.3",
+          "host": "cdn.jsdelivr.net",
+          "kind": "classic",
+          "sha256": "f2bdde53691eb4a8c2f9fe7d78063a7a3c12b203e3358e426b5cadebb9f3d933",
+          "bytes": 10741,
+          "integrity": "sha384-Xf1MHrmuYEftPOT/HZKTipS2fFqtxxqBjyUA1Um/hEiEgUpH97B6MBYm2W8nb2Ey",
+          "names_hosts": [
+            "insights.algolia.io"
+          ],
+          "shape": "84d42adaf9ca79014b96cb5c0376ed01e05ac14dbc63ce2a98a37950050ff18c"
+        },
+        {
+          "key": "https://ecom-cdn.ubi.com/mooncake/mooncake-data/app.js",
+          "src": "https://ecom-cdn.ubi.com/mooncake/mooncake-data/app.js",
+          "host": "ecom-cdn.ubi.com",
+          "kind": "classic",
+          "sha256": "1b09f8531424c70f4fcd87828d0af7a2749c8d31b4c768c2253e111260b8e681",
+          "bytes": 233518,
+          "integrity": "sha384-QDzKUsLa9VchKxy/5VkBF+2CcmGEXQJk97w2b5Kxv3SrrrKigwI/2SmdfgQ8UOz/ sha384-hgJ25MhKGfkxx1SZqp4eS70WFvBOWTncoLC8lA5SpoOhPRp6AmeN1ok6RcW7UbNn",
+          "names_hosts": [
+            "artifactory.ubisoft.org",
+            "bit.ly",
+            "gitlab-ncsa.ubisoft.org",
+            "npms.io",
+            "redux.js.org"
+          ],
+          "shape": "1fb642375795d3792090f7df5afc66ed1c3a75edbf73f75f2c1bc330a736e7b8",
+          "builds_address": true
+        },
+        {
+          "key": "https://ecom-cdn.ubi.com/pdp-rework-hub/apps/pdp-rework-hub-combo/app.js",
+          "src": "https://ecom-cdn.ubi.com/pdp-rework-hub/apps/pdp-rework-hub-combo/app.js",
+          "host": "ecom-cdn.ubi.com",
+          "kind": "classic",
+          "sha256": "024c09ec91d51f909801dc252f6a82066187753c3ffb00b3cfecd3391410fd92",
+          "bytes": 893745,
+          "integrity": null,
+          "names_hosts": [
+            "axios-http.com",
+            "bit.ly",
+            "dev.apollodata.com",
+            "fb.me",
+            "git.io",
+            "github.com",
+            "plus.ubisoft.com",
+            "reactjs.org",
+            "redux.js.org",
+            "store.ubi.com",
+            "www.ubisoft.com",
+            "www.w3.org"
+          ],
+          "shape": "b4b5570e25226f1f0835f7a80c05aec432e6195a3fc8be31cccc8cc0ad79f048",
+          "builds_address": true
+        },
+        {
+          "key": "https://ecom-cdn.ubi.com/product-tiles/product-tiles-combo/app.js",
+          "src": "https://ecom-cdn.ubi.com/product-tiles/product-tiles-combo/app.js?refresh=1761317154588",
+          "host": "ecom-cdn.ubi.com",
+          "kind": "module",
+          "masked": {
+            "refresh": "1761317154588"
+          },
+          "sha256": "27be42ee653ab14518ef6ef6988ac58af7ce4a33c7ebd2190a08d6eca6426616",
+          "bytes": 325581,
+          "integrity": "sha384-3HpABcFSJJITYAYLHlFJ1RaQGCEN13rudg8LDZQT8kbBU3gOQYrDYLizaG0luWsD sha384-svVrbu+U9p5p0m351FMUpD1Iwu1y8gqnRBR3RnVpJlMXSP5Magg1bSVhLg0qmV7X sha384-L02WQzmlSI2aQz+g+9lR/ob1BJugWg7dJKPRuvrz1hbACQ6cbdp2EtoUjWyBWQfv sha384-N5wUIjX3kaGqL3lyhdDazBHHobqQwb6xNBLO1hWopBbnFyEyS0OLAa3UWVMLTGpt",
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "a7abfcc6c0b16ca38e240c5f8c47fbccdeb775845afbf2d4a9e9626f2dcfc02f",
+          "builds_address": true
+        },
+        {
+          "key": "https://ecom-cdn.ubi.com/store-operability/store-operability-combo/app.js",
+          "src": "https://ecom-cdn.ubi.com/store-operability/store-operability-combo/app.js?refresh=1761053822",
+          "host": "ecom-cdn.ubi.com",
+          "kind": "module",
+          "masked": {
+            "refresh": "1761053822"
+          },
+          "sha256": "549863aacca3c7a0a751676f6bb6e63abc6859a06d8c3bec9382fefb2663ab79",
+          "bytes": 295333,
+          "integrity": "sha384-1XzPqKoYseTxZKA0DJd6pgebj3LYlzzbnZLRTle/DykZ4//XEv3FrCq7D5qe1xLl",
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "147bc72247dafa5e69f96188969334f1351570d0abd7ad79a2cb0a3c18c434bd",
+          "builds_address": true
+        },
+        {
+          "key": "https://files.cdn.ubisoft.com/@upn/browser-view-communication-bridge/0.1.2/browser/index.min.js",
+          "src": "https://files.cdn.ubisoft.com/@upn/browser-view-communication-bridge/0.1.2/browser/index.min.js",
+          "host": "files.cdn.ubisoft.com",
+          "kind": "classic",
+          "sha256": "8f7290f34b57f4d624dd0d81860714854607d36799a724e75b25e56c319c4b37",
+          "bytes": 1169,
+          "integrity": "sha384-NVd/Lc5k9ZtMpf08a1Lfv06tEAL+4HuLxZWQXwOFg9coWsr6N5cYcr1PQVpAj61j",
+          "names_hosts": [],
+          "shape": "c85b9c065927dcdb1f952f584558e7776dfdc07910ce02a2953608b289aeab02"
+        },
+        {
+          "key": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "host": "static.cloudflareinsights.com",
+          "kind": "module",
+          "sha256": "637381256384554e1cc3309a62fb238a51b83e7f10b2a56d8ba15dbc73ca762e",
+          "bytes": 31853,
+          "integrity": "sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==",
+          "names_hosts": [
+            "cloudflareinsights.com"
+          ],
+          "shape": "87a08ace8f306feea3ca00279edc29b5b4b00249da79a1c5ade7745e50a21d23",
+          "builds_address": true
+        },
+        {
+          "key": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/*/dist/agegateonclick.js",
+          "src": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/v1797523892122/dist/agegateonclick.js",
+          "host": "store.ubisoft.com",
+          "kind": "classic",
+          "sha256": "8373c401ecbdf611986ad28e7de6b8899049af4b4518a74c47870320c2f1ada5",
+          "bytes": 55463,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0714ca3f8fb452f6847fb45a5a5b2340f6ef0902f8f15ca2d85c59a1277a1a95"
+        },
+        {
+          "key": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/*/dist/app.js",
+          "src": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/v1797523892122/dist/app.js",
+          "host": "store.ubisoft.com",
+          "kind": "classic",
+          "sha256": "43cee5094d1adb87ff933a4b0f24844b0ca7b5bf4a7c55c818e37ab7960f261a",
+          "bytes": 1090475,
+          "integrity": null,
+          "names_hosts": [
+            "ajax.googleapis.com",
+            "free.ubisoft.com",
+            "sandbox-secure.xsolla.com",
+            "schema.org",
+            "secure.xsolla.com",
+            "support.ubisoft.com",
+            "ubistatic2-a.ubisoft.com",
+            "www.howsmyssl.com",
+            "www.ubisoft.com",
+            "www.w3.org",
+            "www.youtube-nocookie.com",
+            "www.youtube.com"
+          ],
+          "shape": "da5aaa1b46bd48e000bc3bc60953b2452463331b394a9e3319ff723531d3bca5",
+          "builds_address": true
+        },
+        {
+          "key": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/*/dist/vendors.js",
+          "src": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/v1797523892122/dist/vendors.js",
+          "host": "store.ubisoft.com",
+          "kind": "classic",
+          "sha256": "99df5c14193951eabb0b8994fc8e8b1de039f26a396ce4e3b46b1e2a17e31eae",
+          "bytes": 961318,
+          "integrity": null,
+          "names_hosts": [
+            "api.jqueryui.com",
+            "github.com",
+            "hildenbiddle.com",
+            "jhildenbiddle.github.io",
+            "jquery.com",
+            "jquery.org",
+            "jqueryui.com",
+            "jqueryvalidation.org",
+            "leafo.net",
+            "lodash.com",
+            "npms.io",
+            "openjsf.org",
+            "raw.githubusercontent.com/stefanpenner",
+            "sizzlejs.com",
+            "sweetalert2.github.io",
+            "underscorejs.org",
+            "www.jacklmoore.com",
+            "www.w3.org",
+            "www.youtube.com"
+          ],
+          "shape": "206a7893fb0c9d95d21313d32e5f50bf12c5114212805be97e0093459f51df52",
+          "builds_address": true
+        },
+        {
+          "key": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/*/internal/jscript/dwac-21.7.1.js",
+          "src": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/v1797523892122/internal/jscript/dwac-21.7.1.js",
+          "host": "store.ubisoft.com",
+          "kind": "classic",
+          "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
+          "bytes": 6652,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0cf2f6f15f6e87a780b5dd83decc77d4860d78dc2655941ffc98496c5c005069"
+        },
+        {
+          "key": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/*/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/v1797523892122/internal/jscript/dwanalytics-22.2.js",
+          "host": "store.ubisoft.com",
+          "kind": "classic",
+          "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
+          "bytes": 10743,
+          "integrity": null,
+          "names_hosts": [
+            "piwik.org",
+            "www.gnu.org"
+          ],
+          "shape": "78fa2d310908fbcb7d3c382e4242a9aec57bc16fc5d6983215f29853c8194236"
+        },
+        {
+          "key": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/*/lib/jquery.selectric.min.js",
+          "src": "https://store.ubisoft.com/on/demandware.static/Sites-us_ubisoft-Site/-/en_US/v1797523892122/lib/jquery.selectric.min.js",
+          "host": "store.ubisoft.com",
+          "kind": "classic",
+          "sha256": "144ca17f6d79d2d7ae8c63f83bc7d6d54c0a96876a22c20f497bf0beed551a61",
+          "bytes": 14548,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "411e37e77136853e05c071eac340278874f1b63fdd63948ed0fedb7f0a0ae3ef"
+        },
+        {
+          "key": "https://try.abtasty.com/b03246b0af4c2088baf3364af05685e2.js",
+          "src": "https://try.abtasty.com/b03246b0af4c2088baf3364af05685e2.js",
+          "host": "try.abtasty.com",
+          "kind": "classic",
+          "sha256": "b40460ddeff98d43ba4e2c4765fdd13afe2e54ef9be96acb67d5f46bb692e21b",
+          "bytes": 16321,
+          "integrity": null,
+          "names_hosts": [
+            "try.abtasty.com"
+          ],
+          "shape": "02993ebbebab40d18ecbd25fe8b1287945d528c6cab0a82446b04965a4e929d2"
+        },
+        {
+          "key": "https://ubi-static-website-hosting-prod.ubisoft.com/sfmc-web-personalization/prod/assets/js/collect.js?mcid=100015380",
+          "src": "https://ubi-static-website-hosting-prod.ubisoft.com/sfmc-web-personalization/prod/assets/js/collect.js?mcid=100015380",
+          "host": "ubi-static-website-hosting-prod.ubisoft.com",
+          "kind": "classic",
+          "sha256": "1c5281b3dcefd52116d78eec997ac4bf909ef753373b8158aabafdd60663401e",
+          "bytes": 8441,
+          "integrity": "sha384-MzMznKmMIHzo9Y0maZrJTV1ZlAIglO/+iVOkVT26hE/ZcusTpwYc+1DdbuiLs0IW",
+          "names_hosts": [],
+          "shape": "5bafdf3590514343aad51a09bb6de1457aefcc74cda059774fbdb4d05292b9ed"
+        },
+        {
+          "key": "https://ubistatic2-a.akamaihd.net/uplay-connect/v3/prod/default/sdk/connectSdkPublic.js",
+          "src": "https://ubistatic2-a.akamaihd.net/uplay-connect/v3/prod/default/sdk/connectSdkPublic.js",
+          "host": "ubistatic2-a.akamaihd.net",
+          "kind": "classic",
+          "sha256": "1e2edafb28b40587e1d672c3af1785704d090bd5dd3a1d030fb45bb2167e42a0",
+          "bytes": 160529,
+          "integrity": null,
+          "names_hosts": [
+            "cert2-connect.ubisoft.com",
+            "cert2-public-ubiservices.ubi.com",
+            "connect.ubisoft.com",
+            "dev-connect.ubisoft.com",
+            "localhost.ubisoft.com",
+            "public-ubiservices.ubi.com",
+            "uat-connect.ubisoft.com",
+            "uat-public-ubiservices.ubi.com",
+            "ubisoft.com",
+            "www.apache.org"
+          ],
+          "shape": "8e71fc3ef1a267f68b6a3ea477d4cd5d8b2e286d1ea5d3ab2d860cb8b784ebf7",
+          "builds_address": true
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "04b3559a3ff9203f1012a1023e85773182436b9bd63dc2102440fdad220f263e",
+          "shape": "99f3c4de31f3c5b9929b0118edf3ceda66d89fd712dedac42fa76d90896b2b86",
+          "bytes": 4514,
+          "kind": "classic"
+        },
+        {
+          "sha256": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "shape": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "bytes": 11,
+          "kind": "handler"
+        },
+        {
+          "sha256": "096dfa3fb385382db728d07629d98a7f0ac58a4eab4e3fedbb0d91930f7c4e59",
+          "shape": "7c85682110084c1c54bffe7b4436181139743a02de747d31d8235f6393d64d46",
+          "bytes": 656,
+          "kind": "classic"
+        },
+        {
+          "sha256": "29e6104ba9199cd4fbb13ae55d1876434146b63bfbf5576e1dd64c3ea8927fe7",
+          "shape": "29e6104ba9199cd4fbb13ae55d1876434146b63bfbf5576e1dd64c3ea8927fe7",
+          "bytes": 82,
+          "kind": "classic"
+        },
+        {
+          "sha256": "39a2c3647f8b763687cccc4d689dc916667fcabaedd3df7b8a97dd679bd90f19",
+          "shape": "39a2c3647f8b763687cccc4d689dc916667fcabaedd3df7b8a97dd679bd90f19",
+          "bytes": 102,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3a9a146da78e23a1ee8861f98bfe45965a4b78fa675c06f20bd1b6cc3a4996cd",
+          "shape": "139e25e56401d443dc53d5acdff7c90db03b10cc5644b27d2504251444419cd4",
+          "bytes": 110,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4284ce490753b11712a0b3aa4ea518702569e5ff96cd23b90ea002bc9124fc76",
+          "shape": "2fb4b67dcf63dac579552ee4e29cc3d36eeb38b4ce197073d410389bfabf2e99",
+          "bytes": 578,
+          "kind": "classic"
+        },
+        {
+          "sha256": "429081e44d7286ebf1da5d36a72e16d668e86b8fff9f6c945b6cbd33ce749047",
+          "shape": "aa3d5773bf2929810b249d76208b388b244660bdfa38b0970ab4bf0e1fc05743",
+          "bytes": 215,
+          "kind": "classic"
+        },
+        {
+          "sha256": "46e7b8eb8b5a0503810443eee215a025fa18e757da7af22a31c74526d99ea755",
+          "shape": "5a69ffc8dd8ed1e4f3b8dc2b370ccb0a49909f6309a3df9dd6f10560ca34feb9",
+          "bytes": 1413,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4f00471eb2e31cec7d004fafebe50a09c07a64675103a0eb91180ba08c7b7673",
+          "shape": "4f00471eb2e31cec7d004fafebe50a09c07a64675103a0eb91180ba08c7b7673",
+          "bytes": 441,
+          "kind": "classic"
+        },
+        {
+          "sha256": "525a65976f2d9332129612658a30d98f3706f8212a29228c58ee6611995ffc27",
+          "shape": "ca95ad3f4e288793a3e2b4ed32ad86f92a7308d0ff952cf42f7b7da74cfefeb8",
+          "bytes": 62352,
+          "kind": "classic"
+        },
+        {
+          "sha256": "70d814940b93cf2a183a2c76f46b186d718e8130931aedc68106ef01cc6f772b",
+          "shape": "65207b799269d96dbb5d70cccf674880b37c786330805d456a438b0f8a81b774",
+          "bytes": 1887,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8fc9065a38ea60433f52715c2c44724fbead69bd93bcee5084c8eb55636bd0fe",
+          "shape": "8fc9065a38ea60433f52715c2c44724fbead69bd93bcee5084c8eb55636bd0fe",
+          "bytes": 1308,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9762412e0d1926a0fdf682d8d4df6761ba96e90459c32b5e668a307e37e1e28b",
+          "shape": "9762412e0d1926a0fdf682d8d4df6761ba96e90459c32b5e668a307e37e1e28b",
+          "bytes": 134,
+          "kind": "classic"
+        },
+        {
+          "sha256": "98740ccaabe95817358b4d6db32b101d59a635252410ad2f59a4ab138917306d",
+          "shape": "f54a9293e40bbe01d3b913e0ae18a9e54192b3e126fc2a5244743d30d9e37a50",
+          "bytes": 443,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c92fcd0fdd3275d021dbc939e7269c3c3ceb07290796b70a03183fc8313b98ef",
+          "shape": "1568ca5d4d91fb3bfeed197e699ac6ca1feedce56a093e21b1377080fabccd8d",
+          "bytes": 486,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f44989f1d693458526ae98fb18b95d182598d4bd870319507bb467f45205da41",
+          "shape": "f44989f1d693458526ae98fb18b95d182598d4bd870319507bb467f45205da41",
+          "bytes": 154,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f488e88ed765d7e5d832b57a96910883a217023313bb577b5152f2d51b3f1cb3",
+          "shape": "f488e88ed765d7e5d832b57a96910883a217023313bb577b5152f2d51b3f1cb3",
+          "bytes": 135,
+          "kind": "classic"
+        },
+        {
+          "sha256": "fb9542863007474e8db89530e02074a45f3c6f87155f424f1a7b5aa858e58509",
+          "shape": "251291f3ae317aba1963a9e750d64c91281c9cb941dfef501069dd6e9904a9a8",
+          "bytes": 3079,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "cdn.jsdelivr.net/npm/search-insights",
+        "centinelapi.cardinalcommerce.com",
+        "developer.mozilla.org",
+        "overlay.cdn.ubisoft.com",
+        "overlay.ubisoft.com",
+        "plus.ubisoft.com",
+        "store.ubisoft.com",
+        "uat-connect.ubisoft.com",
+        "ubistatic-a.ubisoft.com",
+        "www.cdn-net.com",
+        "www.datadoghq-browser-agent.com",
+        "www.paypal.com"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=63072000; includesubdomains"
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          null
+        ],
+        "x-content-type-options": [
+          null
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          null
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:13:25.788Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 21 script files"
+    }
+  ]
+}

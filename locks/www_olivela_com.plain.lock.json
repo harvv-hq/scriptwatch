@@ -1,0 +1,2218 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:13:12.239Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.olivela.com": {
+      "final_url": "https://www.olivela.com/",
+      "base": null,
+      "csp": {
+        "header": "block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;",
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=7889238",
+        "x-frame-options": "deny",
+        "x-content-type-options": "nosniff"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.olivela.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://cdn-static.okendo.io/reviews-widget-plus/js/okendo-reviews.js",
+          "src": "https://cdn-static.okendo.io/reviews-widget-plus/js/okendo-reviews.js",
+          "host": "cdn-static.okendo.io",
+          "kind": "classic",
+          "sha256": "f410d979caef53ded7a22667d636ddc9191eeb85966bdbe04bb41da2e53b5ec3",
+          "bytes": 40179,
+          "integrity": null,
+          "names_hosts": [
+            "api.okendo.io",
+            "cdn-static.okendo.io",
+            "media-dynamic.okendo.io",
+            "okendo.reviews",
+            "reviews.okendo.io"
+          ],
+          "shape": "bdc7b686cf36abc7f56a9c36778fe089557fad38e7c020bdf0f9d710f0f288bc"
+        },
+        {
+          "key": "https://cdn-widgetsrepository.yotpo.com/v1/loader/0K5vzQvg3rM11zHZMv8gsA",
+          "src": "https://cdn-widgetsrepository.yotpo.com/v1/loader/0K5vzQvg3rM11zHZMv8gsA",
+          "host": "cdn-widgetsrepository.yotpo.com",
+          "kind": "classic",
+          "sha256": "726170c2e2398a596e3529dea91061ecc5a7387c7286ba126e8d07424157ac0b",
+          "bytes": 872968,
+          "integrity": null,
+          "names_hosts": [
+            "cdn-swell-paperclip.yotpo.com",
+            "cdn-widget-assets.yotpo.com",
+            "cdn-widgetsrepository.yotpo.com",
+            "checkout.olivela.com",
+            "example.net",
+            "fonts.googleapis.com",
+            "rwrd.io",
+            "www.olivela.com"
+          ],
+          "shape": "fe163c5915caf76faeacafcb98c8265004c4a12aab7f17fce4317624b1241a6a"
+        },
+        {
+          "key": "https://cdn.builder.io/js/shopify/track?apiKey=655d43c54a664f2f9ac79059dcaa4426",
+          "src": "https://cdn.builder.io/js/shopify/track?apiKey=655d43c54a664f2f9ac79059dcaa4426",
+          "host": "cdn.builder.io",
+          "kind": "classic",
+          "sha256": "ce637969c373b60405eefebbf0175f4aa0cd557abdc8ada62b59f1750b404a80",
+          "bytes": 42517,
+          "integrity": null,
+          "names_hosts": [
+            "builder-io-test.web.app",
+            "cdn-qa.builder.io",
+            "cdn.builder.io",
+            "cdn2.builder.io",
+            "cloud.builder.io",
+            "fast.builder.io",
+            "github.com",
+            "qa.builder.io",
+            "spectrum.chat",
+            "www.apache.org"
+          ],
+          "shape": "802d99ea761c3665f2fe98ecae0cbd319428ca0645b5e9dc41eadb26a41eff7b",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.builder.io/js/webcomponents",
+          "src": "https://cdn.builder.io/js/webcomponents",
+          "host": "cdn.builder.io",
+          "kind": "classic",
+          "sha256": "7f85c8357f705508e472ccb4e0d87e30c96e48a455a33ba63e341311fa77ef11",
+          "bytes": 7372,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.builder.io",
+            "git.io"
+          ],
+          "shape": "ffc44d181255e3ff8df95383b717f2c668e8a302ab6eb1edaa447979bd55f123"
+        },
+        {
+          "key": "https://cdn.intelligems.io/esm/10bcf7d8ec7b/bundle.js",
+          "src": "https://cdn.intelligems.io/esm/10bcf7d8ec7b/bundle.js",
+          "host": "cdn.intelligems.io",
+          "kind": "module",
+          "sha256": "c1dce5f1a5d6ac1abd6a072c7a39f8ca0b0f683bc5e5c5fe2355ba0f70a3303f",
+          "bytes": 269866,
+          "integrity": null,
+          "names_hosts": [
+            "ai.intelligems.io",
+            "api.intelligems.io",
+            "app.intelligems.io",
+            "cdn.intelligems.io",
+            "github.com",
+            "inference.intelligems.io",
+            "intelligems.invalid",
+            "ws.intelligems.io"
+          ],
+          "shape": "4db5a6c7513bfad6f2ff9f4522c60f5ed017b440e331973cded67b89c2f92b66",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.jsdelivr.net/npm/fuse.js@6.6.2/dist/fuse.min.js",
+          "src": "https://cdn.jsdelivr.net/npm/fuse.js@6.6.2/dist/fuse.min.js",
+          "host": "cdn.jsdelivr.net",
+          "kind": "classic",
+          "sha256": "c57339c3fa16b1d69d9a6b46749a8139ef8d4fc9bbfe48144ff897aa7d4222ec",
+          "bytes": 23539,
+          "integrity": null,
+          "names_hosts": [
+            "fusejs.io",
+            "kiro.me",
+            "www.apache.org"
+          ],
+          "shape": "ec1b53e16087addca2d6136906ae2a72abac29880e0c9c21e3e51f30c838915f",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a254b8-a3b8-7d99-9e3c-e55f682818be/wishlist-hero-114/assets/bundle2.js",
+          "src": "https://cdn.shopify.com/extensions/01a254b8-a3b8-7d99-9e3c-e55f682818be/wishlist-hero-114/assets/bundle2.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "f01482ca1c3a61992ead36efede3b7db9ef4a4021539f48f9a3833e6b9d6499c",
+          "bytes": 501131,
+          "integrity": null,
+          "names_hosts": [
+            "animista.net",
+            "apps.shopify.com",
+            "fb.me",
+            "fontawesome.com",
+            "github.com",
+            "mui.com",
+            "placeholder.example",
+            "react.dev",
+            "twitter.com",
+            "wishlist-hero.revampco.com",
+            "wishlisthero-assets.revampco.com",
+            "www.w3.org"
+          ],
+          "shape": "f9f49ca080e7d7fcc7dbefeb81f618d4767b25e746bca5fa43f64f842b456b54",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a254b8-a3b8-7d99-9e3c-e55f682818be/wishlist-hero-114/assets/default.js",
+          "src": "https://cdn.shopify.com/extensions/01a254b8-a3b8-7d99-9e3c-e55f682818be/wishlist-hero-114/assets/default.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "dbcc23fc01cb0a427f0e53dcc30113345ba699542bdb96e76be7e85c2adb8f47",
+          "bytes": 408,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "dbcc23fc01cb0a427f0e53dcc30113345ba699542bdb96e76be7e85c2adb8f47"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a257c3-f16e-7791-bc3a-19fbbd1832bf/the-floorr-29/assets/attribution.js",
+          "src": "https://cdn.shopify.com/extensions/01a257c3-f16e-7791-bc3a-19fbbd1832bf/the-floorr-29/assets/attribution.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "missing": 404,
+          "sha256": null,
+          "bytes": 0,
+          "names_hosts": []
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a281e6-f30e-7646-bb09-048f194b6e25/freegifts-255/assets/glider.min.js",
+          "src": "https://cdn.shopify.com/extensions/01a281e6-f30e-7646-bb09-048f194b6e25/freegifts-255/assets/glider.min.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "d6113ef0396fcbea475eb343a2b23fe7c5f81445a8b90ece8737cef7ac714e41",
+          "bytes": 8121,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e0c42a70623afed81d7f5950a15b966ac23faee0609d2d1b2d82578854471690"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a28437-3ff8-7636-ae99-5ed2ef4a725d/timesact-pre-order-54/assets/timesactV2.js",
+          "src": "https://cdn.shopify.com/extensions/01a28437-3ff8-7636-ae99-5ed2ef4a725d/timesact-pre-order-54/assets/timesactV2.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "3556a2c941fbf05791731ece81246bd5d581ebb0386efa3465d23c851e4a6540",
+          "bytes": 367434,
+          "integrity": null,
+          "names_hosts": [
+            "ajax.googleapis.com",
+            "timesact.com",
+            "www.w3.org"
+          ],
+          "shape": "8998d49197143988f079f8399e79d7f14efb742d03774c6d584efa1474be3826",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a28816-9f5c-7f8b-ab07-67c2b8879ac3/giftnote-app-187/assets/giftnote.js",
+          "src": "https://cdn.shopify.com/extensions/01a28816-9f5c-7f8b-ab07-67c2b8879ac3/giftnote-app-187/assets/giftnote.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "b0fb035749ee6dea087f9e1377eb6d476b31d84dacbae5cf553851fb7019f6c6",
+          "bytes": 434213,
+          "integrity": null,
+          "names_hosts": [
+            "api-giftnote.ngrok.dev",
+            "dev.shopify.giftnote.com",
+            "intl-tel-input.com",
+            "shopify-giftnote.ngrok.dev",
+            "shopify.giftnote.com",
+            "us-central1-giftnote-app.cloudfunctions.net",
+            "us-central1-giftnote-dev.cloudfunctions.net",
+            "www.w3.org"
+          ],
+          "shape": "4843570a5235a01b7f4e5aeff87487dd7b2bfe112583629ba496293d54a191f7",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2893c-04e5-708b-a3ad-696a8862de9e/littledata-179-b9b8aae16cd4b760f9db78d28e5ffdbb594711278b4e157d182efd2e42be410e/assets/colibrius-aw.js",
+          "src": "https://cdn.shopify.com/extensions/01a2893c-04e5-708b-a3ad-696a8862de9e/littledata-179-b9b8aae16cd4b760f9db78d28e5ffdbb594711278b4e157d182efd2e42be410e/assets/colibrius-aw.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "5bc695cf9292a1e3dfb99db8d4b1d9ec2352a1f7f434f935215a08b0d4eb9bb5",
+          "bytes": 109333,
+          "integrity": null,
+          "names_hosts": [
+            "0modwlijx0.execute-api.us-east-1.amazonaws.com",
+            "1l8pnweuzg.execute-api.us-east-1.amazonaws.com",
+            "1zpvq8pcaj.execute-api.us-east-1.amazonaws.com",
+            "2w7ulaoe7b.execute-api.us-east-1.amazonaws.com",
+            "36hyqm6sae.execute-api.us-east-1.amazonaws.com",
+            "3nzlc7bhj7.execute-api.us-east-1.amazonaws.com",
+            "51n6r1icbg.execute-api.us-east-1.amazonaws.com",
+            "5b7q3sbmak.execute-api.us-east-1.amazonaws.com",
+            "5evlxl8jul.execute-api.us-east-1.amazonaws.com",
+            "andxewzbda.execute-api.us-east-1.amazonaws.com",
+            "api.ipify.org",
+            "api64.ipify.org",
+            "bt0lukvxpi.execute-api.us-east-1.amazonaws.com",
+            "cdn.shopify.com",
+            "cm5suhcuk9.execute-api.us-east-1.amazonaws.com",
+            "d18ywrnxpcfh7s.cloudfront.net",
+            "d1di1g6q0cghj4.cloudfront.net",
+            "d1vmtdp9be56zx.cloudfront.net",
+            "d1xxe87j74v07g.cloudfront.net",
+            "d1za019bl71405.cloudfront.net",
+            "d24n1ll22qx5ac.cloudfront.net",
+            "d2l5r9j98cydf8.cloudfront.net",
+            "d2u7dclrssc3ut.cloudfront.net",
+            "d3a06ci3ul5w8w.cloudfront.net",
+            "d3anfxkhzdpsj3.cloudfront.net",
+            "d3hhk8xlj9h6aa.cloudfront.net",
+            "d6xs9ac0vih74.cloudfront.net",
+            "dlmq8as4tcgrr.cloudfront.net",
+            "dpqt6ssr1mcbh.cloudfront.net",
+            "e8vieud82l.execute-api.us-east-1.amazonaws.com",
+            "jw35qbamc3.execute-api.us-east-1.amazonaws.com",
+            "m4rozagstl.execute-api.us-east-1.amazonaws.com",
+            "n6ifxb6gb2.execute-api.us-east-1.amazonaws.com",
+            "n9hbr8yt6g.execute-api.us-east-1.amazonaws.com",
+            "rx8u28xljg.execute-api.us-east-1.amazonaws.com",
+            "tigj5fc3ee.execute-api.us-east-1.amazonaws.com",
+            "transaction-watcher-2-staging.littledata.io",
+            "transaction-watcher-2.littledata.io",
+            "transactions-staging.littledata.io",
+            "transactions.littledata.io",
+            "twjmbs1wg3.execute-api.us-east-1.amazonaws.com",
+            "www.googletagmanager.com"
+          ],
+          "shape": "f1f41d703021a2d21f6f96fae4c3fa1021b2591f0f0e856d5a569567d2a09d53",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2893c-04e5-708b-a3ad-696a8862de9e/littledata-179-b9b8aae16cd4b760f9db78d28e5ffdbb594711278b4e157d182efd2e42be410e/assets/colibrius-g.js",
+          "src": "https://cdn.shopify.com/extensions/01a2893c-04e5-708b-a3ad-696a8862de9e/littledata-179-b9b8aae16cd4b760f9db78d28e5ffdbb594711278b4e157d182efd2e42be410e/assets/colibrius-g.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "3c0813fa615c72ae2bac368627b0762c80cf52b4077b232b107c4a887cc91983",
+          "bytes": 130352,
+          "integrity": null,
+          "names_hosts": [
+            "0modwlijx0.execute-api.us-east-1.amazonaws.com",
+            "1l8pnweuzg.execute-api.us-east-1.amazonaws.com",
+            "1zpvq8pcaj.execute-api.us-east-1.amazonaws.com",
+            "2w7ulaoe7b.execute-api.us-east-1.amazonaws.com",
+            "36hyqm6sae.execute-api.us-east-1.amazonaws.com",
+            "3nzlc7bhj7.execute-api.us-east-1.amazonaws.com",
+            "51n6r1icbg.execute-api.us-east-1.amazonaws.com",
+            "5b7q3sbmak.execute-api.us-east-1.amazonaws.com",
+            "5evlxl8jul.execute-api.us-east-1.amazonaws.com",
+            "andxewzbda.execute-api.us-east-1.amazonaws.com",
+            "api.ipify.org",
+            "api64.ipify.org",
+            "bt0lukvxpi.execute-api.us-east-1.amazonaws.com",
+            "cdn.shopify.com",
+            "cm5suhcuk9.execute-api.us-east-1.amazonaws.com",
+            "d18ywrnxpcfh7s.cloudfront.net",
+            "d1di1g6q0cghj4.cloudfront.net",
+            "d1vmtdp9be56zx.cloudfront.net",
+            "d1xxe87j74v07g.cloudfront.net",
+            "d1za019bl71405.cloudfront.net",
+            "d24n1ll22qx5ac.cloudfront.net",
+            "d2l5r9j98cydf8.cloudfront.net",
+            "d2u7dclrssc3ut.cloudfront.net",
+            "d3a06ci3ul5w8w.cloudfront.net",
+            "d3anfxkhzdpsj3.cloudfront.net",
+            "d3hhk8xlj9h6aa.cloudfront.net",
+            "d6xs9ac0vih74.cloudfront.net",
+            "dlmq8as4tcgrr.cloudfront.net",
+            "dpqt6ssr1mcbh.cloudfront.net",
+            "e8vieud82l.execute-api.us-east-1.amazonaws.com",
+            "google-analytics.com",
+            "jw35qbamc3.execute-api.us-east-1.amazonaws.com",
+            "m4rozagstl.execute-api.us-east-1.amazonaws.com",
+            "n6ifxb6gb2.execute-api.us-east-1.amazonaws.com",
+            "n9hbr8yt6g.execute-api.us-east-1.amazonaws.com",
+            "rx8u28xljg.execute-api.us-east-1.amazonaws.com",
+            "tigj5fc3ee.execute-api.us-east-1.amazonaws.com",
+            "transaction-watcher-2-staging.littledata.io",
+            "transaction-watcher-2.littledata.io",
+            "transactions-staging.littledata.io",
+            "transactions.littledata.io",
+            "twjmbs1wg3.execute-api.us-east-1.amazonaws.com",
+            "www.googletagmanager.com"
+          ],
+          "shape": "24919a0fdd9c7bc28df0b4e3b988f8d306b89d041c3205c3b5f1748563701b37",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.common.min.js",
+          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.common.min.js",
+          "host": "cdn.shopify.com",
+          "kind": "preload",
+          "sha256": "500d843d0566e2c17c5a007aa0435dc237177a2ea6c79ff8b4b8c9a5a6c606c8",
+          "bytes": 16737,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6c676da69a190347355d1e5483d3c2f77aa164070b1d70822efb17fe1e22c6b0"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.index.js",
+          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.index.js",
+          "host": "cdn.shopify.com",
+          "kind": "preload",
+          "sha256": "283f1b8c0189e589f7b5d53f60df04d59d11283ba0bc56c8fc68d6d2c67f067d",
+          "bytes": 13750,
+          "integrity": null,
+          "names_hosts": [
+            "apps.shopify.com"
+          ],
+          "shape": "13437bc1e365d40c5fd9f0a1b90e961cb94ff1e68447420f4cc7933568ebc772"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.main.min.js",
+          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.main.min.js",
+          "host": "cdn.shopify.com",
+          "kind": "preload",
+          "sha256": "36c584c3324cf7ab5d014381b9b9ccc35cb54905cc2591f9805209734a265273",
+          "bytes": 80117,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "bd397eb74b1289f8f464bbd4c5c676afed7ec02ac10cc015a45b39b25c65e2ec",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.replace.js",
+          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.replace.js",
+          "host": "cdn.shopify.com",
+          "kind": "preload",
+          "sha256": "4d737a3a111eb84f4d18aa3765d920e1b432bba656958605a87688607b4d659b",
+          "bytes": 15090,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b5075594ca22accb254138ff80009d85448e5d0a078fd503dfabf8859802e7c4"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.vendor.min.js",
+          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.vendor.min.js",
+          "host": "cdn.shopify.com",
+          "kind": "preload",
+          "sha256": "87f4f02e328a0b7ba2f3a9f20a2dcc0be30deac41e176524d6695de4779e08f4",
+          "bytes": 84130,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3125e18273c21636b101b99f386313b4cbb39b8b9dc5b8204a2538a7f89120ce",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a28da9-6fc8-79e6-a3d8-ad43ddf39813/powerful-form-builder-382-d55ab078b32c4941a5eca6dc5b348bc2ab46e8006ee731809185946b66ead213/assets/globo.formbuilder.index.js",
+          "src": "https://cdn.shopify.com/extensions/01a28da9-6fc8-79e6-a3d8-ad43ddf39813/powerful-form-builder-382-d55ab078b32c4941a5eca6dc5b348bc2ab46e8006ee731809185946b66ead213/assets/globo.formbuilder.index.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "dbdb8f40c324a53e0b2bf14b0fc8ae821fd24e2d6aa51d8a7f662760d52ae39c",
+          "bytes": 30993,
+          "integrity": null,
+          "names_hosts": [
+            "apps.shopify.com",
+            "form.globo.io",
+            "form.globosoftware.net"
+          ],
+          "shape": "a6bd3ae4373fccfbf2ecec7c7287d34b3249323bb14722698bbbbc042f1f52c1",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "module",
+          "sha256": "6b3bc6ce762bce6291925240aec618e1dd482d04e5c2dcaa66c15b8bdb13c2f7",
+          "bytes": 751,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4438bf6c5accc34011f815d130a7438fbcbd0079bb06633ee146d48a973c0785"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
+          "src": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "9afd55527428b29940a8f1aa716d96788e44d5c242c53382b41ce85a3a0c9e18",
+          "bytes": 1406,
+          "integrity": "sha256-mv1VUnQosplAqPGqcW2WeI5E1cJCxTOCtBzoWjoMnhg=",
+          "names_hosts": [],
+          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43"
+        },
+        {
+          "key": "https://cdn.shopify.com/storefront/standard-actions.js",
+          "src": "https://cdn.shopify.com/storefront/standard-actions.js",
+          "host": "cdn.shopify.com",
+          "kind": "module",
+          "sha256": "f3477cc15f0e2a60c9965aa59deb5e3b389d5bbcce1df0d1459ff0fa52b453b9",
+          "bytes": 11389,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29"
+        },
+        {
+          "key": "https://damcd.olivela.com/olivela/load",
+          "src": "https://damcd.olivela.com/olivela/load",
+          "host": "damcd.olivela.com",
+          "kind": "classic",
+          "sha256": "191f7970da526ebe3d8604d750669c3d857a4ce8b035607706e6e1acfa76be8d",
+          "bytes": 10494,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.attn.tv",
+            "events.attentivemobile.com"
+          ],
+          "shape": "d0bc1f302f26bb505c3f8c180684e17a9ab3ef06b172d306b2de5b83def9e667",
+          "builds_address": true
+        },
+        {
+          "key": "https://shop.app/checkouts/internal/preloads.js?locale=en-US",
+          "src": "https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2449342600&shop_id=59310178440",
+          "host": "shop.app",
+          "kind": "classic",
+          "masked": {
+            "default_configuration_id": "2449342600",
+            "shop_id": "59310178440"
+          },
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "key": "https://static.bogos.io/b2xpdmVsYS1wcm9kdWN0aW9uLm15c2hvcGlmeS5jb20=/freegifts_data_1797577406.min.js",
+          "src": "https://static.bogos.io/b2xpdmVsYS1wcm9kdWN0aW9uLm15c2hvcGlmeS5jb20=/freegifts_data_1797577406.min.js",
+          "host": "static.bogos.io",
+          "kind": "classic",
+          "sha256": "f98e836a2ae8eb57c841293e5bcaeab17ab7faf9ae595b6ff74bb515395af98f",
+          "bytes": 168368,
+          "integrity": null,
+          "names_hosts": [
+            "collect.bogos.io",
+            "www.w3.org"
+          ],
+          "shape": "0d71dca9466432d65824915b6369da7af11b923afa6e8d8f356eea4c74d397f2",
+          "builds_address": true
+        },
+        {
+          "key": "https://static.klaviyo.com/onsite/js/RfL9z2/klaviyo.js?company_id=RfL9z2",
+          "src": "https://static.klaviyo.com/onsite/js/RfL9z2/klaviyo.js?company_id=RfL9z2",
+          "host": "static.klaviyo.com",
+          "kind": "classic",
+          "sha256": "1a5d568462d60195b09a776eaf7e95c2c445a4fa8da210711920ff9bd19d98ef",
+          "bytes": 14795,
+          "integrity": null,
+          "names_hosts": [
+            "a.klaviyo.com",
+            "static.klaviyo.com"
+          ],
+          "shape": "d591da886793af0b8e162d828fc133cc2263c73b358eed6567f6fdd6fcd8c552"
+        },
+        {
+          "key": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=RfL9z2",
+          "src": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=RfL9z2",
+          "host": "static.klaviyo.com",
+          "kind": "classic",
+          "sha256": "cee1f5f26641ec77e67acff86ae63f5e3742dba03f48e5c92aff683b42bbb6a0",
+          "bytes": 14796,
+          "integrity": null,
+          "names_hosts": [
+            "a.klaviyo.com",
+            "static.klaviyo.com"
+          ],
+          "shape": "ea62684346984ba92603257cec336e64b164a166efad60b4df0e3451c23cb526"
+        },
+        {
+          "key": "https://static.shopmy.us/Affiliates/sms_aff_clicktrack.js?domain=olivela.com&expires=30",
+          "src": "https://static.shopmy.us/Affiliates/sms_aff_clicktrack.js?domain=olivela.com&expires=30",
+          "host": "static.shopmy.us",
+          "kind": "classic",
+          "sha256": "959213b49267f02d514e68b7fda837d94e6d4970dd0148061c9379dfd225d20c",
+          "bytes": 8622,
+          "integrity": null,
+          "names_hosts": [
+            "api.shopmy.us"
+          ],
+          "shape": "7e4df30349e301a469a6a3dd7319b29ec1ac4a99e9002f8603436c476bfa7842"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/accordion-custom.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/accordion-custom.js?v=155365419856390445691796806794",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "46317459add791be6cf522179af31032dd15d6a058fbff69280ca326439c9a18",
+          "bytes": 3479,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0da5f26de1117838c0348d0ace9ab4a5f3ab2798a1380e8d1df6260a45b53168"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/anchored-popover.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/anchored-popover.js?v=95953304814728754461783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "e6e66e7e603b7048f773b2919232f70b08df0a20aa0bd8c6f5294056cbd5d1af",
+          "bytes": 2700,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "7efad6d258353ada364c5fdc842871bf41066f99f8e0fccf7f1b61d3f00fde82"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/auto-close-details.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/auto-close-details.js?v=58350291535404441581783057481",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "fd5411d58938afff2c064d2b147647e53d864e61b21153dbf868a30c7dbf9beb",
+          "bytes": 564,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "d6538d6422c4b99b934ee6de9d6aeca0857b615acd96f83f33e474724fa243cc"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/builder-quick-add.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/builder-quick-add.js?v=7021526593350211671796806794",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "b7228e1929bda5ad6c51ef33bbcd3e59ae9df574d449f9befda3c290cf0d3423",
+          "bytes": 4774,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a12d5d9ef774f44ac1831626bec523bc9db532c15ad00568e79971b35fe9f331"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/builder-vendor-badge.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/builder-vendor-badge.js?v=126538252783354929761794480181",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "4d8e6680c3db866c9ce720fec51b9c8ad42f566818ee662c0158d13865a3b6e0",
+          "bytes": 3637,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c7e8c883685323be7ec3b78ecda66a8171da5d8cd957d021c50acd08467d1f88"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/card-star-rating.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/card-star-rating.js?v=9132801440683917651794480181",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "988c957b3c7a1efa075e244cd2f2e7bd99f91fcad94d423d062106a656741c86",
+          "bytes": 4595,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "fb4b143896181c11c2aa8d374f740fc2d61eae4ece797fed3cbd6a76f720e80f"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/cart-drawer.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/cart-drawer.js?v=164895774141496961191795597670",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "9eb796bc8dda8d1896c63324c14482293b1f9221f87c18ce19eed326a5b3a9a6",
+          "bytes": 6145,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "cad2f518590b76cc381357417c76bd61d0ed927fd4de3106faa0d30da7f408d1"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/cart-icon.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/cart-icon.js?v=157241182139685326961783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "d8946e1e362d05a4a7514501ed39c354e81e0b00c307d88d49cd9fc215e70c76",
+          "bytes": 2394,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1f44af93548d061f0307db0f79b0bf13909b5508b25c1ce263ab8105f2d0929f"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/cause.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/cause.js?v=134626133375340874751796112945",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "1f0adbc498d03e108a18b65e726dbdb2033b7f4bbcc73418a123f63021f6e1ff",
+          "bytes": 20948,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "26847fc69ec95ce50a624b3e4bfe9933a5d1a108d1b52fa44ec5d3ac53aa0b19"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/component-cart-items.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/component-cart-items.js?v=77771302637064555201796112945",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "45d2c6b8a398b18f7f1f2334953bdfc944b30f04b4d8a641142b014183dc8d48",
+          "bytes": 10500,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "dc08e44f84a95f2a8a0754850b462036bdf14dee5c995ad40600a00f6e27a3ec"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/component-cart-quantity-selector.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/component-cart-quantity-selector.js?v=5633439143090035171790767947",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "b9baab5916e328df513bb28fe1647364ffcf02dd4eb5d1ea661b788422a5f413",
+          "bytes": 1091,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8c57aba050cfc90d6c016210b06c314955633864f3a0a4dd2f9f279d0656c024"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/component-quantity-selector.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/component-quantity-selector.js?v=2826817100659484081790767947",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "e222a2be2e3cb7b45fed89b431d9e8c7c64cf0022d627a435e767af9e1bd12c0",
+          "bytes": 4569,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "25d74feb6ff0c4452ec2461277a34a20ac8244325dbf34d8ad21e40fa15fb619"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/component.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/component.js?v=184240237101443119871783057574",
+          "host": "www.olivela.com",
+          "kind": "preload",
+          "sha256": "b54ff2cfa3c525588e59a0dc268be50ef97f477c64bd4073065b5788d5726c93",
+          "bytes": 4387,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e4afb42e85648b1e87fa164e2a6678de5ed7c11f6e99214fff98b9273a77ca91"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/dialog.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/dialog.js?v=162096884360628901841795597670",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "ab1c88577a0f265479ac766f83bd315c7f25bb71142328421d7fcdbafbf7933c",
+          "bytes": 3914,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "14fbd4ff0c51d39d6a7eb571c1e3943ad6caac16ea20bd083bb944d4b9ec28c0"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/estimated-dates.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/estimated-dates.js?v=123548844704255074681796112945",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "d99f39cc316e4e12b3509a47f25707bfc8b576251971283dac6e3ed21d23059f",
+          "bytes": 12595,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "25622a88d9482a5a22dfe894846b633900527880c5d9b6a6925ff5fb4658fa1a"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/events.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/events.js?v=72845095063256127501785925941",
+          "host": "www.olivela.com",
+          "kind": "preload",
+          "sha256": "9d25eedb7fa766397fa0d8e03e34a7cb4b56c60aa6aad91f97a2cc39994bd466",
+          "bytes": 2824,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "fabbd11639185933e9e8a4aa83e3478a2d5236137f477e527cfcdea6c424f377"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/floating-panel.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/floating-panel.js?v=151277338116891310371783057481",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "d1346b230d39689dd7da61e6774ab731fc2e46c028116e37ff5a803fe38765d5",
+          "bytes": 1503,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "9fac82a92ee20ca2fce98e8e8c8f34c3f7a8222a2cbf72a0cfe655d33acfde6f"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/fly-to-cart.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/fly-to-cart.js?v=48483246440248933081783057481",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "ed6981b7f0a34d29b86bca6dea1e2d9a0ddd519af1b5f94ebd50208e9bff7b86",
+          "bytes": 1584,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "24bc7889e5e3f3005fa3cadd23b5c58a26e463bb5cde02cfd80b1fde3fe51a22"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/focus.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/focus.js?v=60436577539430446401783057481",
+          "host": "www.olivela.com",
+          "kind": "preload",
+          "sha256": "b02e833bd0f2242be53c1006c6f47669f63d2ac4cb4f5095ecb0876af1458cde",
+          "bytes": 1622,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e03271c8e3456b463a0e09f6931bfa2dcd9610b7261fe21c56d78eb20216e3f6"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/forter.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/forter.js?v=5198298334190494341783057574",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "33cce7942ad5df90ba08d5c4d6227a0546d1ffb9fc780fbd9aa46ff1ff0d6ce7",
+          "bytes": 14215,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b48d67f59c439db86d50791cfcdd35431eba00e55059d655e698b3a456a153e0",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/free-gift-line-properties.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/free-gift-line-properties.js?v=85365340650711565871796112945",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "27b5f3642ecdaeef4b85b083577fee535d90cfa166303e771daa6220fc3185ec",
+          "bytes": 8116,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "bb0323709c5cc394a845b2b0bd049b0ed7e147e1842b17e2ccdb382238ed2d55"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/gift-card-recipient-form.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/gift-card-recipient-form.js?v=4927825412192522571796806794",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "48688006eb6a4555c02f8af7283f251ee210209005dec43fd0c0ce312c8bdf3c",
+          "bytes": 6755,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "418c34d74ab682ed50615c07dbb6f9aade03e0b3520b5fbada0abdd0596fa6a9"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/header-actions.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/header-actions.js?v=121308165565653895611783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "74457d750a02d0fe5489d69c9c428e6560f44132867cf737eb33b3e70ba3e17f",
+          "bytes": 753,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "dc8dd49c786ec1e4f248916635373bd84095682ea4a215b2a39d2fd0658da612"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/header-drawer.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/header-drawer.js?v=25299020510058985271783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "c51f47ae869935ef28aaa98c3227e6d23ad11a2689bce9449f94c962cb2721d5",
+          "bytes": 3611,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "bcac2f47958e9a1034bb5449a760f46db756b4db1963e5a86ccf7db53ab92a77"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/header-menu.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/header-menu.js?v=86111954603123358041783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "ea2490e49dbe361b19dfe15abad7d7755228b0a38d72f492080dd3b5e4150046",
+          "bytes": 7302,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "463deff2c6dcdcf1e1000ce1e3cc27c186966b32dff00ff5029c2d878436df01"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/header.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/header.js?v=118550742829554545891783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "d5ccedf085e23995fae7501d537b76c9e82124d7f7988714d80989a2905974c8",
+          "bytes": 4923,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6e75eb4917c03c3ed0162d4abd3afb4ac391e682c2d844a97d8220b8012c96a1"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/homepage-scroll-effect.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/homepage-scroll-effect.js?v=118270054151013063681783057574",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "5db093a4d398c7cfcf83975516fdd7f4bb85ec2e81d2ea0cf0974f8092d1f9f8",
+          "bytes": 2267,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2fe8f2db83a6436b49ab757c2e3e1a5e87962b0eaa7fb5143bbf3e6bd47cfa98"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/impact-banner-ticker.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/impact-banner-ticker.js?v=139169050078768488061791970975",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "3611710150a686ae2b3664fa75c5b174babde7eb05e4f075865775b47c4dfe19",
+          "bytes": 2841,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "cc15d49918ccb4ad8580b47d6cc35ee5bdda9045d14233f664c7250f1d8191c2"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/impact-drawer.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/impact-drawer.js?v=85812322782682473391784196352",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "b2610281be52921fbfb8d4a1f5b99a9495a794bc64649fd1d2b3ce607a02db3a",
+          "bytes": 9423,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "50888ab4abb988f6373845e3099986bf796d00cc341d4d889502bf58588286b0"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/impact-message.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/impact-message.js?v=79808772116765185861795085954",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "dcb2318adfaec64370a7d6c60e27ed65873928fda047d1fa6848e35a25c6309d",
+          "bytes": 5875,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "266a8afc057572e92374094751fba6c322c794d4996c76f014f8d54837c96d3b"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/impact-stats.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/impact-stats.js?v=62717738400300673121793173641",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "7f2f69c91269dd3bb82477b5d57611909555e3f0fd971618a4a099f096b069cc",
+          "bytes": 1943,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "565a7179a0af31b6426272b8a17d4b657e61fc69b057b5eaa4a80779df7b823c"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/layered-slideshow.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/layered-slideshow.js?v=30135417790894624731783057481",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "e1fb54d935315e780892a3a0749ecf39303f84e8242ea4453db6995df8a72f9c",
+          "bytes": 11401,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "54410767243732d1d37c83a663768919af375036bb05129478c7fceeaf8a1da7"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/localization.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/localization.js?v=15585934801240115691783057481",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "e2018b61e05418b24528bb58e8b8a44bb5e86c5f3cfc42b48db6d59b426d58de",
+          "bytes": 9461,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a4f4077076b86bf09720c2af40fb7988383d1adfcf77f0e4430189f9884cd4ed"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/media-gallery.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/media-gallery.js?v=14624021005636302161783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "f2326efc82a23c3f3753d477f46f92a00fc72fef7cd8c8c45e9e950dd9819be3",
+          "bytes": 1411,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "dba2134c95235d0c99f516c43c520953c9cd09b1c7319e259d0aedd8a5ff042b"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/media.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/media.js?v=74448391037222173341796726484",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "424e6e97c1ed22877f84b2c7b25282a86962aec17dcc8e86b5631d2da5967273",
+          "bytes": 6333,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6a8fa7912146d0daf40b86b807603d360f32a5d4075a53e42b647183e18f9705"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/morph.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/morph.js?v=104045809772310330131783057574",
+          "host": "www.olivela.com",
+          "kind": "preload",
+          "sha256": "7fda3e8c9ae86f72c4386e3754ca091017b56a6668d37b81ef34b10e3f9c8574",
+          "bytes": 9658,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4627aa019d77afd063d42b6c4103573e62360c3ae2c7d85bc4399f450bf7353d"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/nosto-link-fix.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/nosto-link-fix.js?v=76627356686543724801795597670",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "bb1ba167bfe7798b79553919367d4c9a8699d75a28b37805d5275fcd69cea728",
+          "bytes": 3821,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a64588f0de957420a520728951e331e32418e6dec8ea6046384542f499e4fc5f"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/oli.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/oli.js?v=160926980625297751691794480181&version=1.0.0",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "e1012fbe80d8c0b2ee7f934a352288fbbeb9cb472d646edc30812cdec3f8e9e3",
+          "bytes": 29699,
+          "integrity": null,
+          "names_hosts": [
+            "help.olivela.com",
+            "www.w3.org"
+          ],
+          "shape": "7fcf15f626bf0d07dd651635cde3db0fe489293a7811e11cac1d52327dd21cb6"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/olivela-quick-add.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/olivela-quick-add.js?v=38851417759466222551796806794",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "9efc66b7abf972c2b18bd01142ec8b935f997ae1b4f68fe8bae7d7931bd32bbf",
+          "bytes": 16290,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e032732437f1b31b9c14cf4d9ce8d1ca242b108dadc2f95b15cd64e74088eead"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/overflow-list.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/overflow-list.js?v=85175872044471992571783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "49fa92f24211fe29697ef13ea733e14cb9b370c1de576b5e1f6dc8c7e8e3f4b6",
+          "bytes": 6095,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "21e342a505a660c7dac74a0666e381543bdfa72814719bd0f5454f2e6f948d48"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/plp-sticky-filter.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/plp-sticky-filter.js?v=92669328196955393181783057574",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "889a65ec8a64f874e4aedc972987965dee9aca2846247534b69ac5273f39a513",
+          "bytes": 3613,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "ffc282184bacb5b1a41e669893bb143c894637f0af6bc7c7fb4698af41a62cfa"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/popover-polyfill.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/popover-polyfill.js?v=119029313658895111201783057481",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "a427f01ba7bb14427cc3faeae92dd749cc228d0e7eb2a8ca036a815640397f8b",
+          "bytes": 19322,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "d5a3a1073e0cdaf3f79a367126e45d160c257c6eae056602f57cbbb6788cf2cc"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/predictive-search.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/predictive-search.js?v=149240552485540508541783057573",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "790579508c38aacff57fba7604c0fbb74ee80963e98659467ba34385b4717277",
+          "bytes": 8350,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "abac7be9cdb04b0875fb733ea194db36e52cd5890ae86322b98bb0c1436e9fe1"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/price-per-item.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/price-per-item.js?v=144512917617120124431783057573",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "9967306a53b07e3adf7e6313ea160c5139f2b9137580fc6d804a6d51543a1af4",
+          "bytes": 2203,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "9d7e9508fdac6690326c48d4e9b88d9e823dfc52a3fa19d48a600fbbe0893153"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-card.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/product-card.js?v=28695665944407642501783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "f604c5d8e218ba075b077c2ab72f63bff886f8062ca2f3881591a63b844d622e",
+          "bytes": 10502,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "f71e016032546bffaa7e1edda58f9e7453d2b82b3e3ee101f899d68c0e09a8ea"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-form.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/product-form.js?v=134214927719382740121796806794",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "39d20a45fbe5dbd60de9f32f1219f74b1695b7b584793e5bf427a95111b716ff",
+          "bytes": 21820,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "fed15e15b0b29c86f798d0ac2fd52999d4cad0ca2e0db102fc844297d7594d95"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-inventory.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/product-inventory.js?v=81520546963552472391783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "7167624a3da23275116a851e98682985baf4127d8def18dfaa1e47f480499173",
+          "bytes": 1024,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6c572f733fa93494a2e94e06bda77ce1ca217312e9d8b172b22acf080b3dd2b6"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-price.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/product-price.js?v=83480980452100801711783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "f20558551772b1f151402f3373f01331c1922a62cfcdf3ae8b30f8f7ff559b0b",
+          "bytes": 1766,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6ee5ac93b4950a6741b5bd1127d56a032aab6f23d04f94ab7f0030499ace5c94"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-sku.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/product-sku.js?v=121804655373531320511783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "e7dbe1f3f6574aaa18c20ea76b780dd987afd3b2a75969744f29b4d5c1f33af9",
+          "bytes": 1208,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1081b3d027048d3bbe5966c403c69c3d7c72ee73002355e15f48e0d372395795"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-title-truncation.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/product-title-truncation.js?v=81744426891537421781783057574",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "89f7154403d07048c89ff946350d1467ea905ca0b99a6f3ae073810c12910721",
+          "bytes": 1586,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "ab57f0be1b5fe63269dc5a8bb5eb93b7865c0db66eb39408b01a5b54b49ec870"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/psykhe-tracking.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/psykhe-tracking.js?v=33204747047012217381783057574&version=1.0.0",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "4f7d676aea1d95fed03e141453da7d2c3f5eca357541ba3a5673fe8acce56853",
+          "bytes": 15044,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e8fd24352555f7f2a9c645af3f86d44476f1dbc983cbae3ef607b581dc3c4cdd"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/psykhe.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/psykhe.js?v=122068100326299097641796806794&version=1.0.0",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "11e6c1bb66e8579126c9e7824431444cb7afe4c82f814b1cfff70065f934b932",
+          "bytes": 87039,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "98ed6b6154cdb96d2d7d8c3288868301e26f3df494e90ffdeed26aeac5722afb"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/quick-add.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/quick-add.js?v=126543017014086824811796806794",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "f736ef205db8054cad27ab1e24fe507fbdbf6b921b82ee11b083d01b380f8500",
+          "bytes": 11182,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "865aa4ea25f7ffb3d37605b13a5cbf847e5a25aaa75fb583c27e35e365c903c9"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/recently-viewed-products.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/recently-viewed-products.js?v=94729125001750262651783057481",
+          "host": "www.olivela.com",
+          "kind": "preload",
+          "sha256": "97558da2547fa742609faa51998289c0c82aa3c4d352c274975052cf56474d98",
+          "bytes": 635,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0a13d22a5278c358a881a12b82afcf3f22bbe0daa53061cfc0d6a58a5e5d0699"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/rte-formatter.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/rte-formatter.js?v=40306132146590816021783057481",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "2ef394018168218d895ba3e8a700ae1cb60373b2b788192449fe9f6996751e2f",
+          "bytes": 578,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "5a678c06fda542ffbe0edde87feddfbb17152f7d218cdcd431b4a4aec287e2e8"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/scrolling.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/scrolling.js?v=162288454571026455011783057481",
+          "host": "www.olivela.com",
+          "kind": "preload",
+          "sha256": "40885d9ea0edf35e7ad26e563c86188bab85286fa436dd67903e8e97533d86f5",
+          "bytes": 5200,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a8d09b0eff247e0f7eb90fb4ccb3c2c11812de186deee79b4dff5190744e89ac"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/section-hydration.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/section-hydration.js?v=108434990705342316311783057481",
+          "host": "www.olivela.com",
+          "kind": "preload",
+          "sha256": "0a1a1e6dba7f109d71dc44ffdfd2a1cdd98c103eca301e3634c842026769a87b",
+          "bytes": 708,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a178bfa179c4e7284fdde41366fbb288ebe3827acf1fbf9067bd4fb13d5aa2c9"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/section-renderer.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/section-renderer.js?v=123311117485513785771783057574",
+          "host": "www.olivela.com",
+          "kind": "preload",
+          "sha256": "de5b636531b9129870c6fac1d22e2eef8ec81d9576c2ad4c50fc1df69bc6d487",
+          "bytes": 3374,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "68f7fbc08007317e299050c07061927502522ea26d675b2c9fee0e3c6f3fe242"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/show-more.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/show-more.js?v=94563802205717136101783057481",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "a05569fcb3d0fcd547446458978dc09e4b9e5dbfcb76bcbd6a3c97868c6388f6",
+          "bytes": 2237,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c47baaadecd867ba044a31801c08bbefe7867eb1ff14b00056082aed4cdb1403"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/slideshow.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/slideshow.js?v=103296725032426914621796726484",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "bd7ed03a546fced748d761a6ee0fe808e8c6ffce98241e043adfdce5cf471dfa",
+          "bytes": 14736,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "14b9d3d37a859924f93a7bc852c4e7e0f244f534f21800cf6299a798bfa0eb0a"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/utilities.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/utilities.js?v=106679452613076855721785925941",
+          "host": "www.olivela.com",
+          "kind": "preload",
+          "sha256": "9bd9922fc2da646621ad7e10634372d1b27c9ab17f0d2f9c126688fb822121f1",
+          "bytes": 18688,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "00573028136e6e6a70b44e984f278fc7015239d17adaa30cad0e58bb9ac21af9"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/variant-label-keyboard.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/variant-label-keyboard.js?v=183889683464029619321783057573",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "86efa6d27c4c42f6ed95ab6d4799f5dc9cb04fc50767e74dbff74df1fa227896",
+          "bytes": 900,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "ea2520ccc8183c09f0b49d252195ada2852133e36d96475fcaf89fcb7839235b"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/variant-picker.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/variant-picker.js?v=131657858483143072781785925941",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "0f5cad75822b9bbdf8e611eae78740aa66f9bcd1123a98fbad44451343dc80b6",
+          "bytes": 9895,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b7c541c185ab7c4bed7799e35ae3ed0abacf29e02c595db9641006cf6772469e"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/video-background.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/video-background.js?v=25237992823806706551783057481",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "6f06d3527d1f96512848d744231c2060bbf2c6cfeea0509946aba89cc851882e",
+          "bytes": 599,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3d79ea6dc9050b8656f1be5ca67ee6a0a8285b6871ea464f6c0e6cfd5cbca533"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/view-transitions.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/view-transitions.js?v=7106414069516106341783057573",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "9f1abdbae10abbf6381b27f47476966d4846347df03719c18cade7fee74e0b6d",
+          "bytes": 2393,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b8b0b3c93629c001ee10175f3a28b6e68741ef0490da2c65322c671e1180adb7"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/volume-pricing-info.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/volume-pricing-info.js?v=94479640769665442661783057481",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "344748a1f2a8495b231e9d62dcec27a6a5e76362f093dc27d8d6785fce7e0d68",
+          "bytes": 1324,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "232e4b499091e4ec0a5cd14ad09fd9ed264a551f81aa52d030ad6b6f9ec3aa4f"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/volume-pricing.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/volume-pricing.js?v=15442793518842484731783057481",
+          "host": "www.olivela.com",
+          "kind": "module",
+          "sha256": "a57b0a83dcb046ff340d88d01621715a240f2ebb56ee32600e93752fc4024a4b",
+          "bytes": 355,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "7f006b313b449a6c79810351a2cab7a3b3d418a6cdea6f74913729298e3154d6"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/wishlist-hero-custom.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/wishlist-hero-custom.js?v=113658021390354626071794905760",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "d8588b1e29231f7778ef8c3062c004ee050ac987abc86763383a26170c61d2e8",
+          "bytes": 22377,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c2d17412db353b942788e44e2b3c4b8a8395dcb09059c4c1348717e586f29833",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shop/t/144/assets/yotpo-referral-redirects.js",
+          "src": "https://www.olivela.com/cdn/shop/t/144/assets/yotpo-referral-redirects.js?v=74579606651181357061791970975",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "435337c6589b46b1c1c3e19a6ca6c2734d37f4e10ca5ed5672e9b2a65f94f81e",
+          "bytes": 1553,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "fce63fe23c1a2b92de829dc908903ae4cc06e65126d8513fed98b052723d817c"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
+          "src": "https://www.olivela.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "2ae2623fc7f63403fd5ba6a7654e99857716419b19d01abeb8ac653bc0d4626b",
+          "bytes": 113292,
+          "integrity": null,
+          "names_hosts": [
+            "frontend-event-collector-staging.shopifysvc.com",
+            "frontend-event-collector.shopifysvc.com",
+            "monorail-edge-ca.shopifycloud.com",
+            "monorail-edge-staging.shopifycloud.com",
+            "monorail-edge.shopifysvc.com",
+            "otlp-http-production.shopifysvc.com"
+          ],
+          "shape": "f1da8258f19845311ddc4cff91ee5c71924f2d98c620fb686ec19d2fae1b9410",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js",
+          "src": "https://www.olivela.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js?v=20250812",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "5a9a02d73211f2a00e28389890e60bc9febd8e71a95058446f69ddcc318c15ef",
+          "bytes": 44312,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+          "src": "https://www.olivela.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "1581f38daff95d29b3923cfacc78fbb38ac0089185b95a1865dba68283b611cb",
+          "bytes": 14007,
+          "integrity": "sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=",
+          "names_hosts": [],
+          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe"
+        },
+        {
+          "key": "https://www.olivela.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
+          "src": "https://www.olivela.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "sha256": "ab4e91daaab3708f395368c86324eb333851683d399018fae97dd0935158b85d",
+          "bytes": 42715,
+          "integrity": "sha256-q06R2qqzcI85U2jIYyTrMzhRaD05kBj66X3Qk1FYuF0=",
+          "names_hosts": [],
+          "shape": "5126154c39f097acbd1e9ee8af56debe85b7f14b3e9758d399694267effdba8f",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.olivela.com/checkouts/internal/preloads.js?locale=en-US",
+          "src": "https://www.olivela.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2449342600",
+          "host": "www.olivela.com",
+          "kind": "classic",
+          "masked": {
+            "default_configuration_id": "2449342600"
+          },
+          "sha256": "7e7e028e28a2604abafa72fe831b22b59af6420b72c2d4d99843228ad2402300",
+          "bytes": 16925,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.shopify.com",
+            "extensions.shopifycdn.com"
+          ],
+          "shape": "01a1c028c73bc8859fbebe8384818c0b108f86b73be83f93a4c9039825cfc39e"
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "01ccd98fc6ed0b9c5220ec9c5c7f669692b829e8a973bdb2d76704761769a207",
+          "shape": "01ccd98fc6ed0b9c5220ec9c5c7f669692b829e8a973bdb2d76704761769a207",
+          "bytes": 677,
+          "kind": "classic"
+        },
+        {
+          "sha256": "025345cb3a5b0ca5644d7279018a5db32dcc61faf0e25761e97644db7c48f7f0",
+          "shape": "025345cb3a5b0ca5644d7279018a5db32dcc61faf0e25761e97644db7c48f7f0",
+          "bytes": 110,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0305924abd4325ab5633affecd08f5cd98f53e18553d061e14c782e1e7717e62",
+          "shape": "0305924abd4325ab5633affecd08f5cd98f53e18553d061e14c782e1e7717e62",
+          "bytes": 50,
+          "kind": "handler"
+        },
+        {
+          "sha256": "0397e0d7b9723f2777fe2f8ceeef0e15a760bb798cb9ffe01fb148997ca96c67",
+          "shape": "7a9716f298e02757165fdc3faae60d3737a5a3e400cc1664a857c7cac4f40177",
+          "bytes": 34187,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0b6efa5ec40646a973fc59a3ca65b2c6ed245462644b36159bc85132a97d2669",
+          "shape": "fdad3e6c9befb69bea4319292f3061aeb44ed4ec51ec1d5fb2635a4b42bb91f6",
+          "bytes": 2545,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0c4de9de68bb48c78c084b2b04dc1d3d35eaf9702339618675e5944bb17aa7b5",
+          "shape": "f1902f55328f10fcd24e4dbf16730dace8f94536b935ea4a08b01a0fce72c551",
+          "bytes": 205,
+          "kind": "module"
+        },
+        {
+          "sha256": "104264e0887dc96d33b9d2d3dae3842a269d5b1dc678305b8a5c9c88f2b1ca0a",
+          "shape": "104264e0887dc96d33b9d2d3dae3842a269d5b1dc678305b8a5c9c88f2b1ca0a",
+          "bytes": 59,
+          "kind": "module"
+        },
+        {
+          "sha256": "14495bb062e9cf127d5643c95578f9b51e9076ef0a6b32bd8bdc748f2bed0191",
+          "shape": "598062e186b45f33eba4ee016a1e3b5266f05fc33a50a6e0aaf8707d1fb6bcb8",
+          "bytes": 2302,
+          "kind": "classic"
+        },
+        {
+          "sha256": "149ac7007dbab88564102c0f6a1af59fb42fcdf07f39238250322ab974747d99",
+          "shape": "74e3a0566dd9fe99be87e6edee8a8c964e4e77fd965f5086bc6363e64e64c10b",
+          "bytes": 5879,
+          "kind": "classic"
+        },
+        {
+          "sha256": "15052a94a912ce722866c44ff093237c10192080f51cdeddaa291bffefdc54c2",
+          "shape": "9aedb476f7bc514a5c8432cce0846976183fa86ea5f514a44e70ef542e2b5121",
+          "bytes": 48,
+          "kind": "classic"
+        },
+        {
+          "sha256": "171cb86218b84567ce4bb5d59dab77835974cb61162893d2a33ac9d3a61088e8",
+          "shape": "7bfe106ed8ff697b05ce7b2bea9e8b2d799d4755b318c4d7e60c18592ce44a5c",
+          "bytes": 3281,
+          "kind": "importmap"
+        },
+        {
+          "sha256": "18290217c204a9505d48b6568650182fd12b7ca2d8bd8670f70efef8a9de176c",
+          "shape": "18290217c204a9505d48b6568650182fd12b7ca2d8bd8670f70efef8a9de176c",
+          "bytes": 28,
+          "kind": "handler"
+        },
+        {
+          "sha256": "1c9a29cd2c546e7097438b4fda72f415ece28ba196655d377e8ebdb05e673bc8",
+          "shape": "1c9a29cd2c546e7097438b4fda72f415ece28ba196655d377e8ebdb05e673bc8",
+          "bytes": 86,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
+          "shape": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
+          "bytes": 352,
+          "kind": "classic"
+        },
+        {
+          "sha256": "20119d5187972154cab589b71ecd29609102880dbd1a67690ed2a8cd8d3db0d8",
+          "shape": "11b46d7863a1cfee7d1f6add422dec28b3691fb3a3aafaa8fe6b8ba96ecb7b9b",
+          "bytes": 2510,
+          "kind": "classic"
+        },
+        {
+          "sha256": "21d86604f042bfeee5de2da83c992a3c0fba6458c352aacdb429a06678d6dc71",
+          "shape": "51b4dcad483b313e7f5afbced78c79d57f369c2862d987908c941889f6693197",
+          "bytes": 447,
+          "kind": "classic"
+        },
+        {
+          "sha256": "229474edf6d6893075e29eee370ee52b28fcf478ada295fb0657a1e62af1ed07",
+          "shape": "588208c48bfc954274f5cede2f999cf4d14123d767a903531ea238bd5832ea19",
+          "bytes": 1554,
+          "kind": "classic"
+        },
+        {
+          "sha256": "23586941d4edb27106e8c0139a77e7045b2e7cc925d3f878c1786555cb393a41",
+          "shape": "23586941d4edb27106e8c0139a77e7045b2e7cc925d3f878c1786555cb393a41",
+          "bytes": 24,
+          "kind": "handler"
+        },
+        {
+          "sha256": "23586941d4edb27106e8c0139a77e7045b2e7cc925d3f878c1786555cb393a41",
+          "shape": "23586941d4edb27106e8c0139a77e7045b2e7cc925d3f878c1786555cb393a41",
+          "bytes": 24,
+          "kind": "handler"
+        },
+        {
+          "sha256": "23586941d4edb27106e8c0139a77e7045b2e7cc925d3f878c1786555cb393a41",
+          "shape": "23586941d4edb27106e8c0139a77e7045b2e7cc925d3f878c1786555cb393a41",
+          "bytes": 24,
+          "kind": "handler"
+        },
+        {
+          "sha256": "25249c1ed1191787d0053f30a2ecc2a6e2f67fed7474db54e32d5c3604aff289",
+          "shape": "c0266daae8e2f3642ea9da8a81ebf10362c09d9687e95b3bdf05f41cc7bf0205",
+          "bytes": 22480,
+          "kind": "classic"
+        },
+        {
+          "sha256": "25b18de7daac96090496df122b8341fb00b384b791d8793524ca574bacce704b",
+          "shape": "25b18de7daac96090496df122b8341fb00b384b791d8793524ca574bacce704b",
+          "bytes": 7,
+          "kind": "handler"
+        },
+        {
+          "sha256": "270904fd7fbb2d4f7737bea70aa74950bb4746a24e45983a63303d8a495d01f6",
+          "shape": "df5b9b33eb0a6196dcdbfd09cbca6d719294bccce2722248694d71bd86f06f68",
+          "bytes": 2334,
+          "kind": "classic"
+        },
+        {
+          "sha256": "27732e323a8186a90a893673da099cb03b815f98c5c147b5f88ba68923104fbb",
+          "shape": "27732e323a8186a90a893673da099cb03b815f98c5c147b5f88ba68923104fbb",
+          "bytes": 40,
+          "kind": "handler"
+        },
+        {
+          "sha256": "27e76b436d1fd32afc980fa55d4ffaa5cab367327bec75b20d92638a73b016a9",
+          "shape": "37a3ab47ef3d5ef6607c8a49ad3adece781525f00f68c2275bdcff4c18ae2d88",
+          "bytes": 161,
+          "kind": "classic"
+        },
+        {
+          "sha256": "294289d030adbdf6b1a47ba6c9638a2b4658b5c0cb0d2291117c8f3a8ec5c168",
+          "shape": "f40274c4c27201eba64fc27a3a0dee606bd994f6e542521ab230de3301873431",
+          "bytes": 854,
+          "kind": "classic"
+        },
+        {
+          "sha256": "2e8ca154543873629c695470959bdab44d5ab074c698a64efc75b41eb45bb95c",
+          "shape": "2e8ca154543873629c695470959bdab44d5ab074c698a64efc75b41eb45bb95c",
+          "bytes": 361,
+          "kind": "classic"
+        },
+        {
+          "sha256": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
+          "shape": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
+          "bytes": 16,
+          "kind": "handler"
+        },
+        {
+          "sha256": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
+          "shape": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
+          "bytes": 16,
+          "kind": "handler"
+        },
+        {
+          "sha256": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
+          "shape": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
+          "bytes": 16,
+          "kind": "handler"
+        },
+        {
+          "sha256": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
+          "shape": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
+          "bytes": 16,
+          "kind": "handler"
+        },
+        {
+          "sha256": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
+          "shape": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
+          "bytes": 16,
+          "kind": "handler"
+        },
+        {
+          "sha256": "325859220edf11856243f6bd7f88ed1999e42f7c8d030dfff03abd450c31cacd",
+          "shape": "325859220edf11856243f6bd7f88ed1999e42f7c8d030dfff03abd450c31cacd",
+          "bytes": 347,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3371f9d9061e1196c4857efc2191a1e3de3579034565d197765e426bdefee741",
+          "shape": "a56a8ccea0122e9b5984adfb3dee6b82bec4b87d081d6a589764041bc1526465",
+          "bytes": 1639,
+          "kind": "classic"
+        },
+        {
+          "sha256": "38fce4ea7fc924180608fef1166ffaf1a292c12e0a440a49edd31adec7252e39",
+          "shape": "5d85b7d642f1278dc1a50424b9c89bfd01c1971bf6deaf0e3fff5a973171a29f",
+          "bytes": 273,
+          "kind": "module"
+        },
+        {
+          "sha256": "3abd9744e080e02a7af14d1f341f2ec5fee4985ea4ec12e85f8a24d4015fc12f",
+          "shape": "c1a6c9479b24590948326c69433fabcb2967240a15c65434d182ce11b2e2bb1d",
+          "bytes": 2698,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3caa5de4ce5f40b0ed8b2ac585a797f44035c85327e7c2bfb6835bbd2593d1f5",
+          "shape": "d35c583feb35335ca57a41c6cd2dcf744111e4dd2b2bd1654314b8e75949127d",
+          "bytes": 27074,
+          "kind": "classic"
+        },
+        {
+          "sha256": "427dfe7b852c397319032ac463734e8b4ae56ea8d733389fef43e63eb642e9a1",
+          "shape": "427dfe7b852c397319032ac463734e8b4ae56ea8d733389fef43e63eb642e9a1",
+          "bytes": 219,
+          "kind": "classic"
+        },
+        {
+          "sha256": "445ac8af7cd646d08cc7b75acbb4f560af0279121b0936a8c677406483669ee4",
+          "shape": "445ac8af7cd646d08cc7b75acbb4f560af0279121b0936a8c677406483669ee4",
+          "bytes": 66,
+          "kind": "classic"
+        },
+        {
+          "sha256": "473dc2eef9a593ba9553bd4cd0522506ec0370343fcb132ecdb38cec9cd60cd3",
+          "shape": "64b57754de2f4ff160ab9f576461fd02d1c1f0351e74676ee463003d962518e5",
+          "bytes": 42,
+          "kind": "classic"
+        },
+        {
+          "sha256": "58d5576cdc010173cc2d4c41d3d541fe5a64ec2034a5c55e9d9676a2c03f78e7",
+          "shape": "d5c5e6ec39d98835bf0ca20ddf9d2968bd447188d5864e0a20a9d7dee5b800f0",
+          "bytes": 1310,
+          "kind": "classic"
+        },
+        {
+          "sha256": "5a2d8d9d98bd8ab8ffa3723c33abc06f0887c190c6f7af4b823c7d53eabf168f",
+          "shape": "47197884ec463b9bf536246a87f0844eaff10bcf1496761d67c194e4aacce9f6",
+          "bytes": 65471,
+          "kind": "classic"
+        },
+        {
+          "sha256": "5d4de193337689d80ed9f240995b8db4f878955410d01f68a76e5728e845d4c5",
+          "shape": "c4ef2a6612661476f54d6169f09abfb44cb79932fb7c4f073048d0fd2a40ea36",
+          "bytes": 4666,
+          "kind": "classic"
+        },
+        {
+          "sha256": "5d91be19647e19dc27771213c3b2dc965fb45f3510c412f6db3fc063e12020ea",
+          "shape": "2179d0d96a02f540a0706bae243157e2f49d376a6851a3f007c06caf116f638f",
+          "bytes": 2734,
+          "kind": "classic"
+        },
+        {
+          "sha256": "601353eff51be56dd20144ff041c9e07d8cd75daee681661b1efa1de37e42e3c",
+          "shape": "601353eff51be56dd20144ff041c9e07d8cd75daee681661b1efa1de37e42e3c",
+          "bytes": 19,
+          "kind": "handler"
+        },
+        {
+          "sha256": "6021c554d56804b012a49c4bffb39fac4cb37ce8e1d2a8d0ce67eae4d8b0506f",
+          "shape": "403eae922f05827d51b276e18e4c5dd2e1dec8435cecde56e878b05206ed7944",
+          "bytes": 3028,
+          "kind": "classic"
+        },
+        {
+          "sha256": "629a77f7fa8663fb0fab8f2d5bf232bbbb4c75423e12f26da755a0a6e2671847",
+          "shape": "b19f7e6b14d7c125312360542809ff8bd1ea16733cadff204578537f5b7e4efb",
+          "bytes": 281,
+          "kind": "classic"
+        },
+        {
+          "sha256": "657c58dacaef353ae7a2692981e85998fdd8c898c99653650ae7202f3b249a21",
+          "shape": "b190133f0c59087e014fc078a5abceb9ce46438f85fbb3979d696265ede37b85",
+          "bytes": 577,
+          "kind": "classic"
+        },
+        {
+          "sha256": "682271cb926e4b1b7e7c432e32b4e877e05a9925bd8ca3159d9eb70026aeecf4",
+          "shape": "682271cb926e4b1b7e7c432e32b4e877e05a9925bd8ca3159d9eb70026aeecf4",
+          "bytes": 250,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6a9fec20d699bbc81e6fc604763e723f5e7590447d6fa92100865c29e0fa77e9",
+          "shape": "f6c8da6b5988acdc047ae944376a5ba23385fdaca1b9f5f15651b081804e49bc",
+          "bytes": 578,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6fb5b7787ecacd9111098c7c0555980b0168c321be3d303790e5a69af68a8a62",
+          "shape": "6fb5b7787ecacd9111098c7c0555980b0168c321be3d303790e5a69af68a8a62",
+          "bytes": 7,
+          "kind": "handler"
+        },
+        {
+          "sha256": "714ff3cd0f6c8ca10b8ea571db84e61f68ec8e6f57ab134b8304bc2989e8cce8",
+          "shape": "8643af67c17743c293e647032764e91df0ee780e5b77af71b0713a22609a378e",
+          "bytes": 599,
+          "kind": "classic"
+        },
+        {
+          "sha256": "78b7a4b67b91128e0c6d51ebc41feacdd791f9619a62b6aac7439c1c5c6e29fe",
+          "shape": "3912c25fde3b6ca1af59f0609082e98104fd198ebe0d82956c4d04a92561a211",
+          "bytes": 1808,
+          "kind": "classic"
+        },
+        {
+          "sha256": "78ebf608fbd331f3aaa604a6d1f5eab123445db468e8605b94dfa08137754e83",
+          "shape": "d5e9b3b2f9d27dd0956b3df0a18a9bb2638c7d0b211ad23338cb032fc38d360b",
+          "bytes": 609,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7a27243d81f84a55f976096c772a64569d1de616177da513ca6f83e171d88654",
+          "shape": "d9deb28e0092f4e219be8b712f5fbb9951b129fc32fd1e05ffc34dcc41fc2060",
+          "bytes": 231,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7add7ce9f3e228eb13f016b4dd15000a3f1706cc5084943337d1ff6ce0cab1fc",
+          "shape": "be53e697fbb39ca3265dc0af25b6256422cf6eabaa940f73c02946a9c88a33ca",
+          "bytes": 241711,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "shape": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "bytes": 39,
+          "kind": "handler"
+        },
+        {
+          "sha256": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "shape": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "bytes": 39,
+          "kind": "handler"
+        },
+        {
+          "sha256": "8145b88bad1c1aaf055a2559a0d4004a41a40c9341f71bd45750e288570ccf45",
+          "shape": "8145b88bad1c1aaf055a2559a0d4004a41a40c9341f71bd45750e288570ccf45",
+          "bytes": 16,
+          "kind": "handler"
+        },
+        {
+          "sha256": "8145b88bad1c1aaf055a2559a0d4004a41a40c9341f71bd45750e288570ccf45",
+          "shape": "8145b88bad1c1aaf055a2559a0d4004a41a40c9341f71bd45750e288570ccf45",
+          "bytes": 16,
+          "kind": "handler"
+        },
+        {
+          "sha256": "819106ff37345a31dd046a3595581fdbd73b085623c514565afa0c1992991540",
+          "shape": "c3aabd719e7f8786b85a01a458c93201fb138d51f481daeb7c020eb857425d9b",
+          "bytes": 4322,
+          "kind": "classic"
+        },
+        {
+          "sha256": "82091488863909741b29bbc8d68ca3a686b6cf958ae3f91e094870a0346cfea0",
+          "shape": "b314d427821d5f1d7268be2dc6a8ad04df0bc3d907480bbfe71257c15c7a8428",
+          "bytes": 1577,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8220213c014a89a6178d267297e7e8b1f31addd409fdcc1d1fba05fbf9e2b487",
+          "shape": "08b0cc0ba0a11d6412ddb7299f50f138e81891518200557f2c2e669f984ebaa8",
+          "bytes": 1964,
+          "kind": "classic"
+        },
+        {
+          "sha256": "87fbe70d30926a9e53e0d88c28e4dbe52930fc64f79e242d6fe121567a067a0a",
+          "shape": "025dc0cbb2a48732f7258c4048a8ae580ac241973a2fd76ab50c883536bb8ea2",
+          "bytes": 2737,
+          "kind": "classic"
+        },
+        {
+          "sha256": "887b35e6c8cdc419d1341d9770883e99ae366ca69a686a88c1db449f3733aeb2",
+          "shape": "f773b9e49eb28b5cc52463aeae6ed21c80ad7de7249105227ef0359517ce3294",
+          "bytes": 15366,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8f948cb103f5b9eb25305922c414ef7b9946a5be52f8bd96033cc8c464e99c72",
+          "shape": "d226f090626206742b69dda826bec7ba701182ee04d64ac2b56b97f09c21defa",
+          "bytes": 1718,
+          "kind": "classic"
+        },
+        {
+          "sha256": "95dac4dfd2d316738855641ac5cc0f757c9ba52f369cae09edf0d186109c21bf",
+          "shape": "98a642995c810810c0cea02fbe878c83ef1917b6dc57499c7af25d8ad406d460",
+          "bytes": 1680,
+          "kind": "classic"
+        },
+        {
+          "sha256": "98c3d1eab6a10eddcdb903a71311ab0ea50c6e33d12ce989b6eb2ca9c6d33a48",
+          "shape": "98c3d1eab6a10eddcdb903a71311ab0ea50c6e33d12ce989b6eb2ca9c6d33a48",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "9a6f7cc7fafd72e26a884f6ebc148708959db3684b4c2bfa9e7ffacfd0d0f126",
+          "shape": "9a6f7cc7fafd72e26a884f6ebc148708959db3684b4c2bfa9e7ffacfd0d0f126",
+          "bytes": 54,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
+          "shape": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
+          "bytes": 68,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9d883b5604fbb15b495c64149f7ee8e39a6b824a1f650048c93ccad1514eec96",
+          "shape": "9d883b5604fbb15b495c64149f7ee8e39a6b824a1f650048c93ccad1514eec96",
+          "bytes": 27,
+          "kind": "handler"
+        },
+        {
+          "sha256": "9e6a509558755a51303dad4c68351f0e9cd765488428c0b4e0d90e6ab5dadf70",
+          "shape": "9e6a509558755a51303dad4c68351f0e9cd765488428c0b4e0d90e6ab5dadf70",
+          "bytes": 28,
+          "kind": "handler"
+        },
+        {
+          "sha256": "a323bbe1b0925178dae9bce93c68a7d8b88a070d27a78e8268725d8bec975a5b",
+          "shape": "a323bbe1b0925178dae9bce93c68a7d8b88a070d27a78e8268725d8bec975a5b",
+          "bytes": 32,
+          "kind": "handler"
+        },
+        {
+          "sha256": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
+          "shape": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
+          "bytes": 109,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ace60d57e53d981de146ddb68c69eeb101241f81795afa2c7e4ce6b505f1b430",
+          "shape": "ace60d57e53d981de146ddb68c69eeb101241f81795afa2c7e4ce6b505f1b430",
+          "bytes": 158,
+          "kind": "handler"
+        },
+        {
+          "sha256": "ad7e3301b204e459f1d1ec1a0cabbab466b7065be740df6b8b0a9095d213164e",
+          "shape": "ad7e3301b204e459f1d1ec1a0cabbab466b7065be740df6b8b0a9095d213164e",
+          "bytes": 6,
+          "kind": "handler"
+        },
+        {
+          "sha256": "b0e2301cfd4eac681ff1b26d77c7385106f0bec50951adfb3284e66c12d48574",
+          "shape": "b0e2301cfd4eac681ff1b26d77c7385106f0bec50951adfb3284e66c12d48574",
+          "bytes": 250,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b5827f2d3f368b8422c57b71a88d32f22f9ff4a49d67dadd15614ac65201f81a",
+          "shape": "cbd32b1cda2927e9b6486990f3f5c6e6888a9736dc1a5d7d568b0d08bb8e4a49",
+          "bytes": 1247,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b5af7d37945cba131bd55862897b9a2b644d8f50b5a5e9aa88b6d5391f4388cf",
+          "shape": "76b1a1ca360ab5baba70232468b00a489971978153d3500686713c0a3506ee4a",
+          "bytes": 1139,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
+          "shape": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
+          "bytes": 75,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bb64e3c253601c73421e97de8871d3b80fe7fe98e3c1663614304cdb85a3f880",
+          "shape": "bb64e3c253601c73421e97de8871d3b80fe7fe98e3c1663614304cdb85a3f880",
+          "bytes": 12,
+          "kind": "handler"
+        },
+        {
+          "sha256": "bd2d219e2ac4290121dc9a900e62db77920e2f756c3b68ee4b35d898b77b833b",
+          "shape": "bd2d219e2ac4290121dc9a900e62db77920e2f756c3b68ee4b35d898b77b833b",
+          "bytes": 191,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd54ad3de6b743f97fe9df3a61d075b7eaf117d5827e8c55bd0795f7b8be5aeb",
+          "shape": "9bbbd4db11c9a6c8cc3f09e4fb4a17c277e586071a248f29aae934014e36732d",
+          "bytes": 1601,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd8517262ff90aa2d0ce2a8b8e21406beabe34e1aa78cdcab8a6ae4e58f71374",
+          "shape": "04717d17320281fea675f57a553c256db756107644eb5f5e70d69da25dff312d",
+          "bytes": 2120,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bdce6acd41b37149af464973a7e84f6547b6aa5426b3da0fa3ec0c4797872206",
+          "shape": "752cc1e479a23d303e0a47ad548c24cd443d870211296ce80d59742c4830c328",
+          "bytes": 24316,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bec529278cb8b4c3af1cf899e4c8c68fe1d9cfca5fe4f2f233d0a7df2ba9eb4a",
+          "shape": "bec529278cb8b4c3af1cf899e4c8c68fe1d9cfca5fe4f2f233d0a7df2ba9eb4a",
+          "bytes": 5314,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bec529278cb8b4c3af1cf899e4c8c68fe1d9cfca5fe4f2f233d0a7df2ba9eb4a",
+          "shape": "bec529278cb8b4c3af1cf899e4c8c68fe1d9cfca5fe4f2f233d0a7df2ba9eb4a",
+          "bytes": 5314,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bf6c7087821b4cd954ef269ae0c3441a054f09c1a24a0167900f71295da5b6e3",
+          "shape": "bf6c7087821b4cd954ef269ae0c3441a054f09c1a24a0167900f71295da5b6e3",
+          "bytes": 130,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c00df58692c1452987db09ea2e814134d973919e7ed39318c1f9917cfbdb83f0",
+          "shape": "d976dc01e2915e0ab970f7045bf74f478e68af90da77ee3266ef565eb8dcd6ad",
+          "bytes": 8238,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c03257889846e8b55bda4efde4562ba4eb3b69e1908bac8e870fd4be3db672b6",
+          "shape": "9bc31d8fb2e8bef1db84af394fa8ee4ab5f3a931ccd865fb8933b7c58f636225",
+          "bytes": 2059,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c1a47b35adf85159917f9dba18a357af376dc0c126f45ead533180d946efd7c7",
+          "shape": "c1a47b35adf85159917f9dba18a357af376dc0c126f45ead533180d946efd7c7",
+          "bytes": 762,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c26915b0aa473e8479d98fda64a0558649264c70c87196a5cb6a483842b2fab1",
+          "shape": "c26915b0aa473e8479d98fda64a0558649264c70c87196a5cb6a483842b2fab1",
+          "bytes": 34,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c2bda41b67f5631a6ffb6a9a4abe8cd43c4afdc7c7e18c6e8182d5e8df097ff9",
+          "shape": "c2bda41b67f5631a6ffb6a9a4abe8cd43c4afdc7c7e18c6e8182d5e8df097ff9",
+          "bytes": 11,
+          "kind": "handler"
+        },
+        {
+          "sha256": "c2bda41b67f5631a6ffb6a9a4abe8cd43c4afdc7c7e18c6e8182d5e8df097ff9",
+          "shape": "c2bda41b67f5631a6ffb6a9a4abe8cd43c4afdc7c7e18c6e8182d5e8df097ff9",
+          "bytes": 11,
+          "kind": "handler"
+        },
+        {
+          "sha256": "c3be064b9e7c8b46513ec30954ccd36b35e3d52efeb09a1172075f71b004bddd",
+          "shape": "45cf5a3219cfeb765fcaf4571f76e8abef79f4a2af4c298329319430845b8562",
+          "bytes": 992,
+          "kind": "module"
+        },
+        {
+          "sha256": "c3cbe1ef57691fed4ea9f36a9a558eaaced8ba0c3537d88b1e27b5b0848967ca",
+          "shape": "8f5882803d17c78f641d85802b5f3526f3a8e01ca7f29007c3824c2c2f2a21d1",
+          "bytes": 4658,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c420dd42c68731e178c1f045fb41d1dc545aa9649982a35feea70e6afa1bbabf",
+          "shape": "c420dd42c68731e178c1f045fb41d1dc545aa9649982a35feea70e6afa1bbabf",
+          "bytes": 107,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c8212bd0f4c25320c068f043b49ae28413ad951892cf596f4f950f25119e95a4",
+          "shape": "c8212bd0f4c25320c068f043b49ae28413ad951892cf596f4f950f25119e95a4",
+          "bytes": 137,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c8df99d2de6b69de851cc3b97e348c2870d010b5ef129414133a9230bc5ce7c5",
+          "shape": "c8df99d2de6b69de851cc3b97e348c2870d010b5ef129414133a9230bc5ce7c5",
+          "bytes": 305,
+          "kind": "classic"
+        },
+        {
+          "sha256": "cb17ac55e124ae3bf21990ac74d1a3567a68a7f3a0a41dba3bde610a250f789d",
+          "shape": "70fd6dbb0551b486c62d9b98afb1cb6c780bf67ad4eae6d97c2cc2693fbb336e",
+          "bytes": 293,
+          "kind": "module"
+        },
+        {
+          "sha256": "cd7fced2ce0ab1856b5e4fdbd60617b7dd96275c07ad59779b8c50f236f0b1be",
+          "shape": "cd7fced2ce0ab1856b5e4fdbd60617b7dd96275c07ad59779b8c50f236f0b1be",
+          "bytes": 17,
+          "kind": "handler"
+        },
+        {
+          "sha256": "cfbc21abc6e5ffac28f8389a8a2344cd6e1149a59ea0b0ca5a0f3a81b2dce70e",
+          "shape": "1ec0b958dd55d628af486303d33dca6ac90954c0c4807995fdfd91edc464238c",
+          "bytes": 1083,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d17a00011336ae786b1566c37fcdd5ad88a28fe3e9a9d21ff018845d8225f6ef",
+          "shape": "d17a00011336ae786b1566c37fcdd5ad88a28fe3e9a9d21ff018845d8225f6ef",
+          "bytes": 9,
+          "kind": "handler"
+        },
+        {
+          "sha256": "d17a00011336ae786b1566c37fcdd5ad88a28fe3e9a9d21ff018845d8225f6ef",
+          "shape": "d17a00011336ae786b1566c37fcdd5ad88a28fe3e9a9d21ff018845d8225f6ef",
+          "bytes": 9,
+          "kind": "handler"
+        },
+        {
+          "sha256": "d419dac16228b25734a802ab71965dce1835bcf6244d1aa11af0ea0b750dcf48",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d5f7084dcfaac55e51ec999ee67500d2dbf0d48a7a88d630cd753f386aae8710",
+          "shape": "e0754d1410714e900d4b82abc2663ff7794b8a5e2ed63d4f7ab17273c122b7ff",
+          "bytes": 23598,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d63026c985dc46aeb316574b7bf1828080c906238e35d5e34cb80414c0e70d23",
+          "shape": "d63026c985dc46aeb316574b7bf1828080c906238e35d5e34cb80414c0e70d23",
+          "bytes": 38,
+          "kind": "handler"
+        },
+        {
+          "sha256": "d8ac71ac915c45d33abd3d9087255e9e868d94eeacebbf05b85c7b9379160b3c",
+          "shape": "1e7b3a4e0929b446e579f1d7e123ee3ef202d08335c581a8aab900cd553d4f26",
+          "bytes": 7726,
+          "kind": "classic"
+        },
+        {
+          "sha256": "dcb1774931c0d599dd3944cae645d1ed1d4b5fedc2b3b94dd4fc544e37402163",
+          "shape": "ee591725f658a112e2bc6d817f61a065bbbd242ba7e213e9add060acf125c024",
+          "bytes": 4801,
+          "kind": "classic"
+        },
+        {
+          "sha256": "dcb5d4001c0dad21eb21b756d7ff34fb90c94b03f89a7965e900b9b598d8dfc5",
+          "shape": "dcb5d4001c0dad21eb21b756d7ff34fb90c94b03f89a7965e900b9b598d8dfc5",
+          "bytes": 92,
+          "kind": "classic"
+        },
+        {
+          "sha256": "dd23da3c2222eb70808f4a24536d6313655c024b1333aaa28119d4ec7c112376",
+          "shape": "9e2ebcf78ebb6ce18854d7525594809b14d32f92ca7123aded53140bd966f31b",
+          "bytes": 420,
+          "kind": "classic"
+        },
+        {
+          "sha256": "dd664c5071f0aac9a6c4915b7691ea2ace9efd51f535f3c2145ed2129fbf5aa5",
+          "shape": "89c7014b9b182d3829d2e920c69a3e3f2ea1f13c804e7602dedc8cf558d37f89",
+          "bytes": 16816,
+          "kind": "classic"
+        },
+        {
+          "sha256": "df739c0dd454382fd2e9cec5f15dd27ab4afef03fffbf919551a6c159ba0aa19",
+          "shape": "575df2abde08edea12b5b8fea55e9d4c4fc7043c84a8c306e6f70bfddcce8f44",
+          "bytes": 1658,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e243368ae4cb8c0af818e847321fac94185d3fe53aa705cafef28419af9d8dca",
+          "shape": "e243368ae4cb8c0af818e847321fac94185d3fe53aa705cafef28419af9d8dca",
+          "bytes": 25,
+          "kind": "handler"
+        },
+        {
+          "sha256": "e325eb2e64d9b3a3b60360214f297db4abb859a8a57572aa37e772a957725034",
+          "shape": "e325eb2e64d9b3a3b60360214f297db4abb859a8a57572aa37e772a957725034",
+          "bytes": 84,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e4215f835d09c82d398ffb767affa4c8b8274e15ea1a630f06da02b5007215b9",
+          "shape": "e4215f835d09c82d398ffb767affa4c8b8274e15ea1a630f06da02b5007215b9",
+          "bytes": 12,
+          "kind": "handler"
+        },
+        {
+          "sha256": "e522caf1edcc4d5eb65f9b7dbebe0d88a03dd06b4cdf2ce194a578965fb9707f",
+          "shape": "e522caf1edcc4d5eb65f9b7dbebe0d88a03dd06b4cdf2ce194a578965fb9707f",
+          "bytes": 1545,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e7111dee204293c6338c55c23f0fe3e9d7a848c98032d2cebd62453436198080",
+          "shape": "1d4ea10f375c2dee7df1dd3f9ce08930062d9a04d268a6e4f255510b94fb2020",
+          "bytes": 2589,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e7a748450f816c3efffe57b1fd516439f02e93b807f53d9166cdc3f3ab822021",
+          "shape": "e7a748450f816c3efffe57b1fd516439f02e93b807f53d9166cdc3f3ab822021",
+          "bytes": 42,
+          "kind": "handler"
+        },
+        {
+          "sha256": "e8ace232d652f138d3738589a0377e60c3415fb41f066dc322b11b3f3bc91c2a",
+          "shape": "8a098dbef1fe1e607766b82c8ce8c8fedce4e4e74c45159aed4b990450ec5818",
+          "bytes": 3238,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ea97cb27fb1696e67cdda9426e42200dfa5afdb73e13464bdd033ddea9d9185f",
+          "shape": "ea97cb27fb1696e67cdda9426e42200dfa5afdb73e13464bdd033ddea9d9185f",
+          "bytes": 323,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f02c61997748409751107b0c1d6289c31666ebe9884c1eeb067b1fe71c664818",
+          "shape": "41416fbe51ceb6313caaa6e514db4b9f2f563a210599b470d104e894a084f347",
+          "bytes": 1680,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f302686194fe393849290eade4b4511a5d6d1dc4bad5580cb531aefb846b836f",
+          "shape": "113f7d5e166ab10f0439d63b6924b22e4ec413dcc74a03ed290456cb435a29d7",
+          "bytes": 29951,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f81e242149ad66f442220780f64358a4ae9b69177824ed15b1e30b8e8a7b23cf",
+          "shape": "cf4717481e1e32fe787593b45e6ab701ddf1186269c785f6fc8d84133f9772a2",
+          "bytes": 357,
+          "kind": "classic"
+        },
+        {
+          "sha256": "fbcc6d7450bd44eaf109ebd003a977321edcc7ead5def5f856a63cb49981458f",
+          "shape": "e6fb0606bd757e3acaa8d6a6d1de6f251836afaa69b3cab65fcc1b679770f821",
+          "bytes": 4051,
+          "kind": "classic"
+        },
+        {
+          "sha256": "fdb9d34b62b522fa88da396f59c5ced6e33e382b3cf4d9051ce18d9127ecb0e3",
+          "shape": "b0e809be646012178a7fe44066237cdd6e226bfde1f95a6645d126397c069df0",
+          "bytes": 8800,
+          "kind": "classic"
+        },
+        {
+          "sha256": "fe3f1156ab8fc0e312b47862655ad7e81bada726f2d00e8e9997583ce544336f",
+          "shape": "709d79dc8a9de239c0e42738e2fada478c53b89eccb0e7f6b7e437e260b60b08",
+          "bytes": 3237,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "account.olivela.com",
+        "api.bogos.io",
+        "api.olivela.com",
+        "api.psykhe.dev",
+        "app.powerfulform.com",
+        "apps.shopify.com",
+        "bat.bing.com",
+        "cdn-loyalty.yotpo.com",
+        "cdn.attn.tv",
+        "cdn.builder.io",
+        "cdn.shopify.com",
+        "collect.bogos.io",
+        "connect.nosto.com",
+        "dnhcnb9q6pxc3.cloudfront.net",
+        "ecom-app.rakutenadvertising.io",
+        "ecom-sh-app.thefloorr.com",
+        "ecommplugins-scripts.trustpilot.com",
+        "ecommplugins-trustboxsettings.trustpilot.com",
+        "extensions.shopifycdn.com",
+        "fonts.googleapis.com",
+        "help.olivela.com",
+        "olivela.loopreturns.com",
+        "powerfulform.com",
+        "static.bogos.io",
+        "tag.rmp.rakuten.com",
+        "www.clarity.ms",
+        "www.googletagmanager.com",
+        "www.olivela.com",
+        "www.w3.org"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=7889238"
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          "deny"
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          "block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;"
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:13:12.240Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 103 script files"
+    }
+  ]
+}

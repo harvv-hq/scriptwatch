@@ -1,0 +1,177 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:14:03.366Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.paulaschoice.com": {
+      "final_url": "https://www.paulaschoice.com/",
+      "base": null,
+      "csp": {
+        "header": null,
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=31536000; includesubdomains",
+        "x-frame-options": "sameorigin",
+        "x-content-type-options": "nosniff"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [],
+      "scripts": [
+        {
+          "key": "https://cdn.cookie.pii.ai/1/release/1.6/main.js",
+          "src": "https://cdn.cookie.pii.ai/1/release/1.6/main.js",
+          "host": "cdn.cookie.pii.ai",
+          "kind": "classic",
+          "sha256": "7aaec7ee4a403e6d2a55252f4767f352bce94286b5bdd9d4e9273cf89c6f5ff8",
+          "bytes": 648732,
+          "integrity": null,
+          "names_hosts": [
+            "app.dev.pii.ai",
+            "app.pii.ai",
+            "cdn.cookie.pii.ai",
+            "consent-platform.pii.ai",
+            "dsrp-platform.dev.pii.ai",
+            "dsrp-platform.pii.ai",
+            "fb.me",
+            "geo.pii.ai",
+            "github.com",
+            "react.dev",
+            "www.pii.ai",
+            "www.w3.org"
+          ],
+          "shape": "e0a58dcae519673f9c5bdcb60d3124990081afb3fe09176c2a6db18854db28c2",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.cookie.pii.ai/scripts/1/ws/ce2c7fbe-f866-4791-b799-c50c8a26fe67/domain/ab80b2b5-b7d8-4dc5-8708-2e0cc0deee05/pieeyeBlocking-paulaschoice.js",
+          "src": "https://cdn.cookie.pii.ai/scripts/1/ws/ce2c7fbe-f866-4791-b799-c50c8a26fe67/domain/ab80b2b5-b7d8-4dc5-8708-2e0cc0deee05/pieeyeBlocking-paulaschoice.js",
+          "host": "cdn.cookie.pii.ai",
+          "kind": "classic",
+          "sha256": "0a4a385b66a09b0a37dd3ef61ca6dc0e0c7cb3f80de89f7e9fbdf9563ac24735",
+          "bytes": 4253,
+          "integrity": null,
+          "names_hosts": [
+            "app.poweredbyhue.app",
+            "geo.pii.ai"
+          ],
+          "shape": "dcb805d1af1156ceebcf96a4b14d8a85087ba5dc786c3a8ece6c0fa17affc85e"
+        },
+        {
+          "key": "https://www.paulaschoice.com/on/demandware.static/Sites-paulaschoice_us-Site/-/en_US/*/static/js/main.js",
+          "src": "https://www.paulaschoice.com/on/demandware.static/Sites-paulaschoice_us-Site/-/en_US/v1797804172085/static/js/main.js?v=344",
+          "host": "www.paulaschoice.com",
+          "kind": "classic",
+          "sha256": "c916ae4cf6f64797454c4f5d9534105a8e6f6ca3cd446e1388229a28fd30b16b",
+          "bytes": 1915033,
+          "integrity": null,
+          "names_hosts": [
+            "account.demandware.com",
+            "accounts.google.com",
+            "api.cquotient.com",
+            "appleid.cdn-apple.com",
+            "cdn.siftscience.com",
+            "git.io",
+            "github.com",
+            "groups.id.me",
+            "img.youtube.com",
+            "pay.google.com",
+            "reactjs.org",
+            "static.hotjar.com",
+            "www.facebook.com",
+            "www.w3.org",
+            "www.youtube.com",
+            "x.klarnacdn.net"
+          ],
+          "shape": "2194cce4c91323c4d9db1fd107910c55492f85f95b178b06ee2fc407e0867762",
+          "builds_address": true
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "303b463555f25dcd0a94d5431ae657a095a2327467bd33f4136f3ea897794f40",
+          "shape": "3acf3bdb64d666452ad13adf54aa35a4a7b63e0115e2ad4a04e2fc6f2ac486a2",
+          "bytes": 5119,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3e5aae9de3192e29d27d961daf98570204badba5dcd3fe676ac17248375d1c8c",
+          "shape": "cbd16a5c7980ae89b31297bc9683fb30bdc7c8dea4990377c6db11f159a06761",
+          "bytes": 27374,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
+          "sha256": "84b636c40810465421a5752415a6644e1174f867c5b9e08340685f003b5bd094",
+          "shape": "659469115b18de0a4f01e2e558209d5a278187dce6312a3f5ce55516bddfbb2a",
+          "bytes": 740,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
+          "sha256": "ab64af5bb834cdac177daacdcebd212abc42c2025b13daf9765f2f97b82ca3bd",
+          "shape": "e0450329d59085a02d0b30e2f75b0ee6fb5b52231bae17ae0c96ebf214d83859",
+          "bytes": 1227,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e6b9a3f9c3a8c6ec4209403fa388632d6b7a6b0a6612e2fd48c2b26a6b4b87cd",
+          "shape": "093180088a604e16256c58f751e5c54ec555df75c780c43ffe1e527e0931ecd9",
+          "bytes": 6451,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "dev.visualwebsiteoptimizer.com",
+        "geo.pii.ai",
+        "static.klaviyo.com"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=31536000; includesubdomains"
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          "sameorigin"
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          null
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:14:03.367Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 3 script files"
+    }
+  ]
+}

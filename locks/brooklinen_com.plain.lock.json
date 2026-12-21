@@ -1,0 +1,597 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:12:40.405Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://brooklinen.com": {
+      "final_url": "https://www.brooklinen.com/",
+      "base": null,
+      "csp": {
+        "header": "block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;",
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=7889238",
+        "x-frame-options": "deny",
+        "x-content-type-options": "nosniff"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.brooklinen.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "host": "cdn.cookielaw.org",
+          "kind": "classic",
+          "sha256": "85790f64a34a11b341bcda3da51a8093d470f07ccfa16b01a230ff854fbac175",
+          "bytes": 26819,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a25144-2cb8-7fa1-951d-e03850f23382/synthia-for-brooklinen-17/assets/synthia-srp.js",
+          "src": "https://cdn.shopify.com/extensions/01a25144-2cb8-7fa1-951d-e03850f23382/synthia-for-brooklinen-17/assets/synthia-srp.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "0f10d8c269dfa72d81306c97a17323f67352b7847bd7f80089b687f9289d0f23",
+          "bytes": 47017,
+          "integrity": null,
+          "names_hosts": [
+            "api.syntheum.ai"
+          ],
+          "shape": "10f1aed31638a8ecf1c07886b76d9ba6c91e7d364a270aa7283d7a570ef6b757"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a27d89-049c-734a-8d87-3dca585b176b/onetrust-consent-management-68/assets/storefront-consent.js",
+          "src": "https://cdn.shopify.com/extensions/01a27d89-049c-734a-8d87-3dca585b176b/onetrust-consent-management-68/assets/storefront-consent.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "35103b93e1470ecd4cb5546453acb8f84d033f99d81f5321f5c9b36a6af761a5",
+          "bytes": 19504,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0e3130f545ffc5f7db0731e191b0e3402e6cf164044e547e015790ad946a4000"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "module",
+          "sha256": "6b3bc6ce762bce6291925240aec618e1dd482d04e5c2dcaa66c15b8bdb13c2f7",
+          "bytes": 751,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4438bf6c5accc34011f815d130a7438fbcbd0079bb06633ee146d48a973c0785"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
+          "src": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "9afd55527428b29940a8f1aa716d96788e44d5c242c53382b41ce85a3a0c9e18",
+          "bytes": 1406,
+          "integrity": "sha256-mv1VUnQosplAqPGqcW2WeI5E1cJCxTOCtBzoWjoMnhg=",
+          "names_hosts": [],
+          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43"
+        },
+        {
+          "key": "https://cdn.shopify.com/storefront/standard-actions.js",
+          "src": "https://cdn.shopify.com/storefront/standard-actions.js",
+          "host": "cdn.shopify.com",
+          "kind": "module",
+          "sha256": "f3477cc15f0e2a60c9965aa59deb5e3b389d5bbcce1df0d1459ff0fa52b453b9",
+          "bytes": 11389,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29"
+        },
+        {
+          "key": "https://chat.siena.cx/dist/webchat.js",
+          "src": "https://chat.siena.cx/dist/webchat.js?appKey=6afa5786-49a6-4754-8db6-4fff55ece886",
+          "host": "chat.siena.cx",
+          "kind": "classic",
+          "masked": {
+            "appKey": "6afa5786-49a6-4754-8db6-4fff55ece886"
+          },
+          "sha256": "323eeb4c5d3bdcf6b1bbb462f99e0e2b98b901f7bce728dee49ea915ed6710ef",
+          "bytes": 133116,
+          "integrity": null,
+          "names_hosts": [
+            "api-prod.siena.cx",
+            "api.honeycomb.io",
+            "chat.siena.cx",
+            "docs.siena.cx",
+            "fonts.googleapis.com",
+            "www.w3.org"
+          ],
+          "shape": "f42b3ab4ddaa4260fde1aefdcd18d68815ea4cd889338aaa11ec62f44d0a6540"
+        },
+        {
+          "key": "https://js.sentry-cdn.com/b7f0ca414d004369f48d2ab061977dbc.min.js",
+          "src": "https://js.sentry-cdn.com/b7f0ca414d004369f48d2ab061977dbc.min.js",
+          "host": "js.sentry-cdn.com",
+          "kind": "classic",
+          "sha256": "5873148cc658b40232aff74546fcefab57248e8e46366f813bdc82e358d86679",
+          "bytes": 3181,
+          "integrity": null,
+          "names_hosts": [
+            "browser.sentry-cdn.com"
+          ],
+          "shape": "6c363c86d20ad8eed544d2c180ca8c03682da4095f23e0ec2c25d4150f5bcea8"
+        },
+        {
+          "key": "https://shop.app/checkouts/internal/preloads.js?locale=en-US&shop_id=9517126",
+          "src": "https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=9122578522&shop_id=9517126",
+          "host": "shop.app",
+          "kind": "classic",
+          "masked": {
+            "default_configuration_id": "9122578522"
+          },
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "key": "https://www.brooklinen.com/apps/cm/v1/load?source=embed",
+          "src": "https://www.brooklinen.com/apps/cm/v1/load?source=embed",
+          "host": "www.brooklinen.com",
+          "kind": "classic",
+          "sha256": "46312cd8b2c4823056521280c8c864ec8f19dd61b6a38309777fa7d279650658",
+          "bytes": 826,
+          "integrity": null,
+          "names_hosts": [
+            "brooklinen2.myshopify.com"
+          ],
+          "shape": "fb15584e1d5524f9596aaa913e9b38c6b59b6990b8867b0e6b52e8d8e505fb90"
+        },
+        {
+          "key": "https://www.brooklinen.com/cdn/shop/t/4976/assets/brooklinen-index.js",
+          "src": "https://www.brooklinen.com/cdn/shop/t/4976/assets/brooklinen-index.js?v=171276896666626862861797535897",
+          "host": "www.brooklinen.com",
+          "kind": "module",
+          "sha256": "e0a3609e47eb515ec0898d73779d304117d413a6f38a65b456c260b757c448fb",
+          "bytes": 479,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "f22475daf87ce40c3069ce9bd066cab281dc95982fec1f152258de3a3b553685"
+        },
+        {
+          "key": "https://www.brooklinen.com/cdn/shop/t/4976/assets/brooklinen-theme.js",
+          "src": "https://www.brooklinen.com/cdn/shop/t/4976/assets/brooklinen-theme.js?v=46274257893110089691797535897",
+          "host": "www.brooklinen.com",
+          "kind": "module",
+          "sha256": "bd734a1483d397bc761fae70a46b9891caf135e9e043ce49d8c427511ac243dc",
+          "bytes": 153711,
+          "integrity": null,
+          "names_hosts": [
+            "5w2edfby7e.execute-api.us-west-2.amazonaws.com",
+            "direct.dy-api.com"
+          ],
+          "shape": "86b2a125094742ab28d43c1ab34b71639528fc4e8349c251e02155445c6d9ebf"
+        },
+        {
+          "key": "https://www.brooklinen.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
+          "src": "https://www.brooklinen.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
+          "host": "www.brooklinen.com",
+          "kind": "classic",
+          "sha256": "2ae2623fc7f63403fd5ba6a7654e99857716419b19d01abeb8ac653bc0d4626b",
+          "bytes": 113292,
+          "integrity": null,
+          "names_hosts": [
+            "frontend-event-collector-staging.shopifysvc.com",
+            "frontend-event-collector.shopifysvc.com",
+            "monorail-edge-ca.shopifycloud.com",
+            "monorail-edge-staging.shopifycloud.com",
+            "monorail-edge.shopifysvc.com",
+            "otlp-http-production.shopifysvc.com"
+          ],
+          "shape": "f1da8258f19845311ddc4cff91ee5c71924f2d98c620fb686ec19d2fae1b9410",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.brooklinen.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js",
+          "src": "https://www.brooklinen.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js?v=20250812",
+          "host": "www.brooklinen.com",
+          "kind": "classic",
+          "sha256": "5a9a02d73211f2a00e28389890e60bc9febd8e71a95058446f69ddcc318c15ef",
+          "bytes": 44312,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d"
+        },
+        {
+          "key": "https://www.brooklinen.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+          "src": "https://www.brooklinen.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+          "host": "www.brooklinen.com",
+          "kind": "classic",
+          "sha256": "1581f38daff95d29b3923cfacc78fbb38ac0089185b95a1865dba68283b611cb",
+          "bytes": 14007,
+          "integrity": "sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=",
+          "names_hosts": [],
+          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe"
+        },
+        {
+          "key": "https://www.brooklinen.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
+          "src": "https://www.brooklinen.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
+          "host": "www.brooklinen.com",
+          "kind": "classic",
+          "sha256": "ab4e91daaab3708f395368c86324eb333851683d399018fae97dd0935158b85d",
+          "bytes": 42715,
+          "integrity": "sha256-q06R2qqzcI85U2jIYyTrMzhRaD05kBj66X3Qk1FYuF0=",
+          "names_hosts": [],
+          "shape": "5126154c39f097acbd1e9ee8af56debe85b7f14b3e9758d399694267effdba8f",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.brooklinen.com/checkouts/internal/preloads.js?locale=en-US",
+          "src": "https://www.brooklinen.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=9122578522",
+          "host": "www.brooklinen.com",
+          "kind": "classic",
+          "masked": {
+            "default_configuration_id": "9122578522"
+          },
+          "sha256": "d0aa1e0ecd5909b7008225ae104d9a3528aa6f992ace259236e027c74a2fad0f",
+          "bytes": 16760,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.shopify.com",
+            "extensions.shopifycdn.com"
+          ],
+          "shape": "37090534a3eb875d4d50508b68e4691c0e2d2b47cad665f0fada3452452634e5"
+        },
+        {
+          "key": "https://www.googletagmanager.com/gtag/js?id=AW-930458877",
+          "src": "https://www.googletagmanager.com/gtag/js?id=AW-930458877",
+          "host": "www.googletagmanager.com",
+          "kind": "classic",
+          "sha256": "286ad427a46eb09c1354f9f835c7b484a7298c2efbb2abf2bb6d823603b708a3",
+          "bytes": 498584,
+          "integrity": null,
+          "names_hosts": [
+            "ad.doubleclick.net",
+            "ade.googlesyndication.com",
+            "adservice.google.com",
+            "cct.google",
+            "m.youtube.com",
+            "pagead2.googlesyndication.com",
+            "www.facebook.com",
+            "www.google.com",
+            "www.googleadservices.com",
+            "www.googletagmanager.com",
+            "www.youtube.com"
+          ],
+          "shape": "2463abbbe794c8f4da4ef11159f1887de5020e688e46e584bfc9a7aac057c656",
+          "builds_address": true
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "104264e0887dc96d33b9d2d3dae3842a269d5b1dc678305b8a5c9c88f2b1ca0a",
+          "shape": "104264e0887dc96d33b9d2d3dae3842a269d5b1dc678305b8a5c9c88f2b1ca0a",
+          "bytes": 59,
+          "kind": "module"
+        },
+        {
+          "sha256": "15052a94a912ce722866c44ff093237c10192080f51cdeddaa291bffefdc54c2",
+          "shape": "9aedb476f7bc514a5c8432cce0846976183fa86ea5f514a44e70ef542e2b5121",
+          "bytes": 48,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1d25d86de6b4537b9c47a6376376bf2b4931e0008b0fb06eed682ff6559a6622",
+          "shape": "6db5c9b353640a9ad43a19f8d23c503178828b4e15f9fba3e26809621d45a14b",
+          "bytes": 1033,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
+          "shape": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
+          "bytes": 352,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1eef0d27046cd74b44964cc255b50a89704faa21594ba04790ebca180a2c13c4",
+          "shape": "b94d336b6f42eed5bb199a2f69ef6de2d87d85e09c19c0753a0236dbbda81665",
+          "bytes": 249,
+          "kind": "classic"
+        },
+        {
+          "sha256": "296be3d1f283cd229e2ea726f31cfdd65995ecbabeda3aab34cb1beea998c753",
+          "shape": "bcc9fe3f5aa28691b0714ae277e06d56b5dacbb5dcd8d3bf3df7e52c753723e4",
+          "bytes": 998,
+          "kind": "classic"
+        },
+        {
+          "sha256": "308c3172f0722f7efb41f7f9c026f8432b18ed0546b718385adf4916c289e0cd",
+          "shape": "ea975f8aa483aba6f4b1fe7bcfdb887c9d3c71d47c7325481f653be6a4f7940d",
+          "bytes": 1284055,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3af40a4d0e99cb1bd71eceba9547d3288094525b36050c35d59b8865b3c874ba",
+          "shape": "f78f34a6b29fd47c0a6d2fab1f5b5d3d19d8f99cc66ab8ea665ef085d1810091",
+          "bytes": 784,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3ca98b42beb59da0c6c2ac8973c851d977b59e17775ad821ed5a504fd05e6028",
+          "shape": "da07b801c3e45bc7d0b0e02a899b68a29ce78656c264b444f48ce7d635e5d93a",
+          "bytes": 1142,
+          "kind": "classic"
+        },
+        {
+          "sha256": "465dd35bcec354bc388dbaa9ddafe83433b4f7ada926b62d045b41c903001e0a",
+          "shape": "1d4ea10f375c2dee7df1dd3f9ce08930062d9a04d268a6e4f255510b94fb2020",
+          "bytes": 2592,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4cde5ac86afc44a971c1503955ddfccf63d243335db0fc07f11108f5b645a873",
+          "shape": "237eb629ad2f7e369836c271dc2574446ea2a2d64798af0da2a737b486d5273e",
+          "bytes": 1214,
+          "kind": "module"
+        },
+        {
+          "sha256": "5a8e20a7e782698101b1c884996693875f0a2b5d9d9e1a993c5d6bb10bb3f930",
+          "shape": "3ba76f6160f05433db648be012764906fefc55d3ffa5f6aae1522a136d440aac",
+          "bytes": 930,
+          "kind": "classic"
+        },
+        {
+          "sha256": "77b5fde7cf21d4a9d2072aa632effca80611a9f62c5e0968cac8ba5ba8369577",
+          "shape": "e03bb794afb975a6541dbc5cb3a8e630b06fb94f006d4eaf5290aea3fac809e2",
+          "bytes": 26655,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
+          "sha256": "795def0b8d1514ece4f1577d4330716f43ee69200234680e2ef3c50bac083ee6",
+          "shape": "795def0b8d1514ece4f1577d4330716f43ee69200234680e2ef3c50bac083ee6",
+          "bytes": 1273,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7a27243d81f84a55f976096c772a64569d1de616177da513ca6f83e171d88654",
+          "shape": "d9deb28e0092f4e219be8b712f5fbb9951b129fc32fd1e05ffc34dcc41fc2060",
+          "bytes": 231,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "shape": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "bytes": 39,
+          "kind": "handler"
+        },
+        {
+          "sha256": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "shape": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "bytes": 39,
+          "kind": "handler"
+        },
+        {
+          "sha256": "7f02b3d718dc8f29298782258fa0d61b24b4765e85a9d64b404c1b06c751ce1c",
+          "shape": "c0266daae8e2f3642ea9da8a81ebf10362c09d9687e95b3bdf05f41cc7bf0205",
+          "bytes": 22483,
+          "kind": "classic"
+        },
+        {
+          "sha256": "81b5698b199c40816bd37e33136d361371557bdba5f8de7a8abf31fe1261f2c8",
+          "shape": "d63c27e0f82ae2897529a1655dbff1147b7c6930a0cc3488f02cfea3ef5f2574",
+          "bytes": 6602,
+          "kind": "classic"
+        },
+        {
+          "sha256": "82091488863909741b29bbc8d68ca3a686b6cf958ae3f91e094870a0346cfea0",
+          "shape": "b314d427821d5f1d7268be2dc6a8ad04df0bc3d907480bbfe71257c15c7a8428",
+          "bytes": 1577,
+          "kind": "classic"
+        },
+        {
+          "sha256": "86e6803038e3dd524b25bb0ad58d7d99aa226b1e3fcdd54a9459f7fd55d3ddfa",
+          "shape": "86e6803038e3dd524b25bb0ad58d7d99aa226b1e3fcdd54a9459f7fd55d3ddfa",
+          "bytes": 350,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8ca21aed2922634e4aacff2d35cc3dae754da6724138aa732e3b9b8dd644434a",
+          "shape": "ae69fe581ba5018bd7fdb9f0b42a25c6105cbc5bc7c035f753f2369fb944640a",
+          "bytes": 3377,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
+          "shape": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
+          "bytes": 68,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a302a6534796a9b3293da3ccf4f6d96aab5cc0f05da445a75e9e15e3f82922cc",
+          "shape": "85186bb48c69690353225c08b14c72e66ebb2e75cd45810767eebb498cf5d3aa",
+          "bytes": 27833,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
+          "shape": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
+          "bytes": 109,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a7ba2a8c5948a067888a15a296dfe3170ecf10931a077104e7b94ec5d97c7648",
+          "shape": "4a12ae410f113507c3ba86e97003fb002936b304cc6438876c165afb4e4ef6a0",
+          "bytes": 1247,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a98640017c058ecb14ee8f8751a01a23a13e54b31f04a08b82c1f5f427a8cbaa",
+          "shape": "a98640017c058ecb14ee8f8751a01a23a13e54b31f04a08b82c1f5f427a8cbaa",
+          "bytes": 98,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b1dd49f668531a564ffc3520ce741654b10c3b6974ee5072782d8823cc855df4",
+          "shape": "998971c309336f781cf8d69b55bda3029c4adbac8a5d4a78125c428fd1927f0f",
+          "bytes": 41,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b30545087dc54e53b43cdd61c6c4a9bfe3bd8cbd3af213d347473417414f9f28",
+          "shape": "735dfd5233eb6ee30d92c844c8696c0d8f7855e03a8f17edda38a384f70c0d80",
+          "bytes": 4051,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
+          "shape": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
+          "bytes": 75,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd2d219e2ac4290121dc9a900e62db77920e2f756c3b68ee4b35d898b77b833b",
+          "shape": "bd2d219e2ac4290121dc9a900e62db77920e2f756c3b68ee4b35d898b77b833b",
+          "bytes": 191,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd54ad3de6b743f97fe9df3a61d075b7eaf117d5827e8c55bd0795f7b8be5aeb",
+          "shape": "9bbbd4db11c9a6c8cc3f09e4fb4a17c277e586071a248f29aae934014e36732d",
+          "bytes": 1601,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c2efc5d4216cb69c2e5dba4664462855497529dea4c5fb85ced4c8425480a4fd",
+          "shape": "9c5a2a8507a0fa30660d4cc31118e9b52a772a68a8ef96e6a3fe8ba1910cf6f7",
+          "bytes": 6543,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c420dd42c68731e178c1f045fb41d1dc545aa9649982a35feea70e6afa1bbabf",
+          "shape": "c420dd42c68731e178c1f045fb41d1dc545aa9649982a35feea70e6afa1bbabf",
+          "bytes": 107,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c8212bd0f4c25320c068f043b49ae28413ad951892cf596f4f950f25119e95a4",
+          "shape": "c8212bd0f4c25320c068f043b49ae28413ad951892cf596f4f950f25119e95a4",
+          "bytes": 137,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c8ec197078b2ace7484f9dd1fa881d343d09cde9afa2097bdccc4403d42d108f",
+          "shape": "44ac9bbc1c6c8ebfcec75abc0be16b6c1d4826748ccc60c369a84eacf8b42fd1",
+          "bytes": 8119,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d697cc11a0d5ab76ac81ab1dfc235d7ecf656c7ee6e8fb53cce8639007f8ab84",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
+          "kind": "classic"
+        },
+        {
+          "sha256": "dc3c50f56eccbd4b227758946736c23b2ef82822a1b40e164eee97ab12913d4e",
+          "shape": "5d85b7d642f1278dc1a50424b9c89bfd01c1971bf6deaf0e3fff5a973171a29f",
+          "bytes": 277,
+          "kind": "module"
+        },
+        {
+          "sha256": "eaae12c4ebf07edccac30618d5d3924136830fc336fb29939e9f5b5f779170c5",
+          "shape": "300b264de97f22855e3ab4e75337467f4e7dd6cd8fe0136634ed4d0b955f7801",
+          "bytes": 9309,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ed814ad3cea3565eb545667585f06784957409a738fda6bf7bb6c110fdee020a",
+          "shape": "56134468995de69639a3daf2540792813f543f670708ac80b5ff7e411e5a3177",
+          "bytes": 857,
+          "kind": "classic"
+        },
+        {
+          "sha256": "efdf6dac659c6fd36734b848c2403346462895cecb14d937469d9594a9702cf3",
+          "shape": "efdf6dac659c6fd36734b848c2403346462895cecb14d937469d9594a9702cf3",
+          "bytes": 89,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f335977cbbb19d4d5f78b2f126a8fb6feccf777078b943af37837999867330e5",
+          "shape": "84186abf67a767fba1a87a9f1304d2123c23929553b2bde4eac2a3c19bb4b9de",
+          "bytes": 160,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f3f6daaac5ad38c51b4683e29a3fa1f551c12689c67f0a54d8ba82ab923c124e",
+          "shape": "ed6980dd7eb8dfc04f1bd03282d9ee7d975bebc72c74ac9d6e3f63d7dee5360c",
+          "bytes": 135,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "api.syntheum.ai",
+        "cdn.attn.tv",
+        "cdn.gladly.com",
+        "cdn.shopify.com",
+        "engine.saasler.com",
+        "extensions.shopifycdn.com",
+        "load.usefomo.com",
+        "shopify-gtm-suite.getelevar.com",
+        "static-resources.botnot.io",
+        "www.brooklinen.com",
+        "www.w3.org"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=7889238"
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          "deny"
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          "block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;"
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:12:40.405Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 18 script files"
+    }
+  ]
+}

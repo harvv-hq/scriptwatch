@@ -1,0 +1,505 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:15:39.649Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.lacoste.com/us/": {
+      "final_url": "https://www.lacoste.com/us/",
+      "base": null,
+      "csp": {
+        "header": "frame-ancestors 'self' https://static1.lacoste.com https://*.omni.manh.com https://*.sharinpix.com https://lacoste.eu.pagescdn.com",
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=63072000 ; includesubdomains ; preload",
+        "x-frame-options": "deny",
+        "x-content-type-options": "nosniff"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.lacoste.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://cdn-scripts.signifyd.com/api/script-tag.js",
+          "src": "https://cdn-scripts.signifyd.com/api/script-tag.js",
+          "host": "cdn-scripts.signifyd.com",
+          "kind": "classic",
+          "sha256": "84870196533478cfd1e72bd52b9cdede3c55030c3822653bb45807e34aa6ef2a",
+          "bytes": 61913,
+          "integrity": null,
+          "names_hosts": [
+            "cdn-scripts.signifyd.com",
+            "developer.signifyd.com"
+          ],
+          "shape": "ed68187156eeb855c29e4d23fec0fd7563552e22d639f3fec3c7e71cbf5d0fc8"
+        },
+        {
+          "key": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "src": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "host": "cdn.cquotient.com",
+          "kind": "classic",
+          "sha256": "0a994dc1f72298f4dcaaf0a3e99c181a9d1598c7fd98e911ea6929ba437796b9",
+          "bytes": 75045,
+          "integrity": null,
+          "names_hosts": [
+            "api.cquotient.com",
+            "github.com"
+          ],
+          "shape": "c950df990d888810764714235695d0726abbeb4f76c25d3825639a121db48be2",
+          "builds_address": true
+        },
+        {
+          "key": "https://dok.js-cdn.dynatrace.com/jstag/17dc3dca4c8/bf18551hqb/6bc12dd1e01a9fe4_complete.js",
+          "src": "https://dok.js-cdn.dynatrace.com/jstag/17dc3dca4c8/bf18551hqb/6bc12dd1e01a9fe4_complete.js",
+          "host": "dok.js-cdn.dynatrace.com",
+          "kind": "classic",
+          "sha256": "4956d95ac5d33db1733e7dcb4ecd7c594a3cbd3d02c42b02ffd1dd5dcaf91ba5",
+          "bytes": 411584,
+          "integrity": null,
+          "names_hosts": [
+            "bf18551hqb.bf.dynatrace.com",
+            "dok.js-cdn.dynatrace.com",
+            "www.dynatrace.com"
+          ],
+          "shape": "6084113cc405d18d18c67f11056152da46415753462995d2cec09fc56f6c07ea",
+          "builds_address": true
+        },
+        {
+          "key": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "host": "static.cloudflareinsights.com",
+          "kind": "module",
+          "sha256": "637381256384554e1cc3309a62fb238a51b83e7f10b2a56d8ba15dbc73ca762e",
+          "bytes": 31853,
+          "integrity": "sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==",
+          "names_hosts": [
+            "cloudflareinsights.com"
+          ],
+          "shape": "87a08ace8f306feea3ca00279edc29b5b4b00249da79a1c5ade7745e50a21d23",
+          "builds_address": true
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/internal/jscript/dwac-21.7.1.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/internal/jscript/dwac-21.7.1.js",
+          "host": "static1.lacoste.com",
+          "kind": "classic",
+          "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
+          "bytes": 6652,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0cf2f6f15f6e87a780b5dd83decc77d4860d78dc2655941ffc98496c5c005069"
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/internal/jscript/dwanalytics-22.2.js",
+          "host": "static1.lacoste.com",
+          "kind": "classic",
+          "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
+          "bytes": 10743,
+          "integrity": null,
+          "names_hosts": [
+            "piwik.org",
+            "www.gnu.org"
+          ],
+          "shape": "78fa2d310908fbcb7d3c382e4242a9aec57bc16fc5d6983215f29853c8194236"
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/js/critical/critical.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/js/critical/critical.js",
+          "host": "static1.lacoste.com",
+          "kind": "module",
+          "sha256": "0c2a44b741a9ef30d4be16060f2e8815a5b2116caa83cd222ea456c47f1550a0",
+          "bytes": 2181,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "eb0274333123dbb2e3a451ed16ea81d12356d8bf072426016131048233702367"
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/js/framework/base/config.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/js/framework/base/config.js",
+          "host": "static1.lacoste.com",
+          "kind": "preload",
+          "sha256": "932ee1ad1c20449209ae5e9a84ba29c8579b08607f9141b850169dbe93ebc6d0",
+          "bytes": 5968,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "92d86add54d10b6dc38dea11fa599b4b8a9cad244ec9c9ed1c07757e61a338f9"
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/js/framework/base/croco.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/js/framework/base/croco.js",
+          "host": "static1.lacoste.com",
+          "kind": "preload",
+          "sha256": "07308a3798f9c2c20c8f2c5775c0f7a934efa2309a9def9bc763286626404445",
+          "bytes": 4732,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "304a3685493ae207b362392a8c9c1de34cfab03cbfff53dde149ef002b06461f"
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/js/framework/base/loader.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/js/framework/base/loader.js",
+          "host": "static1.lacoste.com",
+          "kind": "preload",
+          "sha256": "933fb86bbfb94fe50e1cc36b527425e4adea0263ec5647848995b150950ab14d",
+          "bytes": 1412,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2aa9849eec743b5cb187cc1dca5a29665e9a21f7d59a0866e1f5688e3848d1d6"
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/js/framework/base/mediator.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/js/framework/base/mediator.js",
+          "host": "static1.lacoste.com",
+          "kind": "preload",
+          "sha256": "ee21d399223daa21aee485f046059b1fa4286c5925c0304fea7f7b7ab5b7bd1d",
+          "bytes": 2038,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b8f6befef7688252e101b2d20af6e39e094ca19ea1bf49577f6eeefa536c961f"
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/js/framework/base/popin.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/js/framework/base/popin.js",
+          "host": "static1.lacoste.com",
+          "kind": "preload",
+          "sha256": "fa0c9cfa59441dd12651eb81da08d783589ae2c6b3620a9ea686c4113dda10ff",
+          "bytes": 11102,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "7c9fa229ec7674fe59494211179e7f55bedb02f38e9495b10569ea456bd6990b"
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/js/non-critical/home-non-critical.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/js/non-critical/home-non-critical.js",
+          "host": "static1.lacoste.com",
+          "kind": "module",
+          "sha256": "ff57105fe045a7a07c1676146a0c493766c6748c82dcd6be9631897d43b90bc0",
+          "bytes": 109,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "ff57105fe045a7a07c1676146a0c493766c6748c82dcd6be9631897d43b90bc0"
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/js/non-critical/modular-non-critical.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/js/non-critical/modular-non-critical.js",
+          "host": "static1.lacoste.com",
+          "kind": "module",
+          "sha256": "5f544c54910177c470ae14dfc9822005fb198ffacb956793c4613579f3ac11e4",
+          "bytes": 12962,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1ecfcc6ac86031ecbcaea94a6ec8e50c594bd1040704178b0e827953a6e7086c",
+          "builds_address": true
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/js/non-critical/non-critical.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/js/non-critical/non-critical.js",
+          "host": "static1.lacoste.com",
+          "kind": "module",
+          "sha256": "d2153b0f3300e8d517925709e33a301da844d863831abda6e2d7e458e517164a",
+          "bytes": 4214,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "76583c7ad40af1c1a1556ac862d44ce3170441fefd8978e050e2b1d762f44a9f"
+        },
+        {
+          "key": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/*/js/polyfills/vh.fix.min.js",
+          "src": "https://static1.lacoste.com/static/on/demandware.static/Sites-FlagShip-Site/-/en_US/v1797755239893/js/polyfills/vh.fix.min.js",
+          "host": "static1.lacoste.com",
+          "kind": "classic",
+          "sha256": "88268b4eece442e6f31c717bf08fd2c1d6d37822f2b607b635fe8ed1fb1fa807",
+          "bytes": 1431,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0395a6eddca2fcce3a68e5add65dd540e403996cc2005a8d6ac72d41c0510f05"
+        },
+        {
+          "key": "https://www.lacoste.com/1tQSUG/ZW1/CAE/PqPygg/3kOObLw1ifkit2/EGtHdV0efQs/HzB7eHo/vABA",
+          "src": "https://www.lacoste.com/1tQSUG/ZW1/CAE/PqPygg/3kOObLw1ifkit2/EGtHdV0efQs/HzB7eHo/vABA",
+          "host": "www.lacoste.com",
+          "kind": "classic",
+          "sha256": "9d988915fbeca5dd0085c4d01b833b612f5e6fa63390e15af4c10260a8722860",
+          "bytes": 696998,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8f49ec0cfc6fb0c445aa2fd10227a270c78f66732a8f26aa4e18084c70c17daa",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.lacoste.com/akam/13/46065e12",
+          "src": "https://www.lacoste.com/akam/13/46065e12",
+          "host": "www.lacoste.com",
+          "kind": "classic",
+          "sha256": "066f4cf31f3ce696ce6e44c6d9339c3f9cf1b576107ca79888b11d3319febd48",
+          "bytes": 26720,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4998c936119d92b81763894742cc735b426b12fb80ccc8277c108f26ee06bb4f",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.lacoste.com/on/demandware.store/Sites-FlagShip-Site/en_US/ResourceController-All?callback=provideResourceData&format=jsonp",
+          "src": "https://www.lacoste.com/on/demandware.store/Sites-FlagShip-Site/en_US/ResourceController-All?format=jsonp&version=light&callback=provideResourceData",
+          "host": "www.lacoste.com",
+          "kind": "classic",
+          "sha256": "906e4e787ebc04b112c481cd8b9abe0e8907045104986332fde37b4ddc573495",
+          "bytes": 13046,
+          "integrity": null,
+          "names_hosts": [
+            "api.woosmap.com",
+            "maps.googleapis.com",
+            "sdk.woosmap.com",
+            "www.lacoste.com"
+          ],
+          "shape": "c561cbbbeffe8b664d082af2e54772cf3a06e1421186d685619db236d0f5dcfc"
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "04214f349dd4903bd05b4431b08da88914083138089799017d9661380b33cc5d",
+          "shape": "fa74a941ee10eb57ef1315c6390af8913211839e586f04ecff87537a91f9e5a7",
+          "bytes": 567,
+          "kind": "classic"
+        },
+        {
+          "sha256": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "shape": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "bytes": 11,
+          "kind": "handler"
+        },
+        {
+          "sha256": "0814251606a5cbffbf6b5195849cb01a41caec03ca8622cbad78be96e52adada",
+          "shape": "0814251606a5cbffbf6b5195849cb01a41caec03ca8622cbad78be96e52adada",
+          "bytes": 533,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0964cdb3178ced275c7ef5be6ac656fcb9c3cb312cd3b05118a932add97df20b",
+          "shape": "0964cdb3178ced275c7ef5be6ac656fcb9c3cb312cd3b05118a932add97df20b",
+          "bytes": 174,
+          "kind": "classic"
+        },
+        {
+          "sha256": "27587cbd02c1bf921807adc848f3219f3bee0a913b7ab297c0d9c676d4289d45",
+          "shape": "27587cbd02c1bf921807adc848f3219f3bee0a913b7ab297c0d9c676d4289d45",
+          "bytes": 154,
+          "kind": "classic"
+        },
+        {
+          "sha256": "32fa53d16324ed4aa968f84163ee9eba6e22f1efffc52cb87f4de5a271581a4f",
+          "shape": "32fa53d16324ed4aa968f84163ee9eba6e22f1efffc52cb87f4de5a271581a4f",
+          "bytes": 186,
+          "kind": "classic"
+        },
+        {
+          "sha256": "393e086b15eaeab13e120a16f0921ed188be6d5277580a8d2ea269a93bba0ca7",
+          "shape": "448b6f7ad541e5df649c92351861d0d309ddeea761b929a66b6777544cf26eb8",
+          "bytes": 391,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4663057a447fe52b9dbbf526e8e485ff52d0d5f7e881e5cd499b372a2f75c858",
+          "shape": "dc2b2b08d49d250844b52e71c6853a9467a8bc2339c02b5077c315cc186d87bd",
+          "bytes": 2142,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4673269522ecfc6e2fad4242711fa9bb21560ba4c14a8b12fc4d75110efbcda2",
+          "shape": "4049b37e5fffbce8c845286bc6bd747b1172b15564cbe50f598d0efa6a95f782",
+          "bytes": 386,
+          "kind": "classic"
+        },
+        {
+          "sha256": "61932530d8916e847f72ff484c5b2303c3ed2f55d2019daa453f0ff5781cb1db",
+          "shape": "45f6f2f9fd1853ea749bac24f37f0d38e0bf2bbdcca7a725a325070fea3e5197",
+          "bytes": 33,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6672c2279a5445b5d5c0d9f665626abdb485a3ca1dc7fc9c3adbacb5e33c6128",
+          "shape": "3707f486617ad32b95d42947e3344b46da0afb154b815fcfb39ef9410f3bd8b6",
+          "bytes": 567,
+          "kind": "classic"
+        },
+        {
+          "sha256": "72f1ada103dece521091c9f75c28a1fb28d66f1e11b960d8883bfbc57a91af3a",
+          "shape": "83e04c51f3811684e46c4626d7956840a7d17e2181d84f5333c8cb55618e060c",
+          "bytes": 495,
+          "kind": "classic"
+        },
+        {
+          "sha256": "78e72866a87ca4fd2a51de352eedb0fcfabf6a8d707c67f944a12b28f115bb03",
+          "shape": "78e72866a87ca4fd2a51de352eedb0fcfabf6a8d707c67f944a12b28f115bb03",
+          "bytes": 35,
+          "kind": "handler"
+        },
+        {
+          "sha256": "7b6d15805ac834bc5c86857512eb2ced037dbb1e90b8f0d0f94e05b5420415f9",
+          "shape": "7b6d15805ac834bc5c86857512eb2ced037dbb1e90b8f0d0f94e05b5420415f9",
+          "bytes": 35,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8802de598f5adea13afa82a267e86ec0fc7ad5cbb4203f2dbf1167134303c656",
+          "shape": "8802de598f5adea13afa82a267e86ec0fc7ad5cbb4203f2dbf1167134303c656",
+          "bytes": 1311,
+          "kind": "classic"
+        },
+        {
+          "sha256": "88c4cecf0064739a683fd8689f5d9e1985c50d71ee801ca73e68af039666479d",
+          "shape": "0fe70dd4a5e94dac8aa7fa4d74e7e6bc2ccb9d570a722cefbb85cbe4087b409f",
+          "bytes": 74,
+          "kind": "classic"
+        },
+        {
+          "sha256": "89b6c7db73fc7b5ad5abf654e6c851e88ef781a3019eb7e68cf786cba8fbd0ce",
+          "shape": "89b6c7db73fc7b5ad5abf654e6c851e88ef781a3019eb7e68cf786cba8fbd0ce",
+          "bytes": 437,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a1081f956d92287d568bf8e37061660cd1289ccb11cb30b19de01c36e3f3db87",
+          "shape": "a1081f956d92287d568bf8e37061660cd1289ccb11cb30b19de01c36e3f3db87",
+          "bytes": 315,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a63ebb7a4ec03b1a7c7f63bc85c3503047c7fd36502ce6d7a01aad286a5189b9",
+          "shape": "7814e254d72c6334e16efe5b7dc9b820324d4a0aa28d0b97f103fd423a0d308a",
+          "bytes": 3075,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c1638633394c0dbcaebee681086592a04a7f373c6f4e9806e33ce1848d3d2b99",
+          "shape": "24d8896c456702cb71762d96989e52b4f02107c64d5564753a5967876bae0c46",
+          "bytes": 248,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c67cef85c8a3a2a28d9d319fcb199ea688698a9d91c4d49fd9d0437ded7257ff",
+          "shape": "c67cef85c8a3a2a28d9d319fcb199ea688698a9d91c4d49fd9d0437ded7257ff",
+          "bytes": 31,
+          "kind": "classic"
+        },
+        {
+          "sha256": "cbeb59fc3ae5eeb765506491df3285b6ff28feb515c5a846cd86785a0ea96a1b",
+          "shape": "cbeb59fc3ae5eeb765506491df3285b6ff28feb515c5a846cd86785a0ea96a1b",
+          "bytes": 738,
+          "kind": "classic"
+        },
+        {
+          "sha256": "cddb43a3bd4da587e2abfdf3479bb0ba8e3097afc06820704220ae7022856dac",
+          "shape": "f50eb3a8daeef3ebeb00a49f7fda9af2bbb7e17abd33850a4ca0dd730915d386",
+          "bytes": 330,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ce635964695ca741e00dbce0c26e1603e58765ea6c6005e02befb69c954e8d58",
+          "shape": "ce635964695ca741e00dbce0c26e1603e58765ea6c6005e02befb69c954e8d58",
+          "bytes": 29,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d4c4f9d23a6b9b27965031ad0736a4dab05349dd62d0d6be14970a3751d9b79f",
+          "shape": "d4c4f9d23a6b9b27965031ad0736a4dab05349dd62d0d6be14970a3751d9b79f",
+          "bytes": 106,
+          "kind": "classic"
+        },
+        {
+          "sha256": "dc33eab6079ec5e69d720f3c01d5f94543f2f47cce07088b5dac46874e438a64",
+          "shape": "5596518a0c044aa97c73f489a09619165e266e0d5aac0cda734e186969e3fe4d",
+          "bytes": 1155,
+          "kind": "classic"
+        },
+        {
+          "sha256": "df12ae1a702f964c9adde49e5efe21ea07515ab017042dc0d34720e8529d9fce",
+          "shape": "df12ae1a702f964c9adde49e5efe21ea07515ab017042dc0d34720e8529d9fce",
+          "bytes": 112,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e3b6a27670b25fb5c2705b05fa54f8551ceec6ea6c7234cf0df08d0be3da2144",
+          "shape": "e3b6a27670b25fb5c2705b05fa54f8551ceec6ea6c7234cf0df08d0be3da2144",
+          "bytes": 16,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ef790c8d7c346378fc8fc96efc2f1a8e1249ada73ba952ca64e4f4b1b6dcc2fc",
+          "shape": "ef790c8d7c346378fc8fc96efc2f1a8e1249ada73ba952ca64e4f4b1b6dcc2fc",
+          "bytes": 106,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ef790c8d7c346378fc8fc96efc2f1a8e1249ada73ba952ca64e4f4b1b6dcc2fc",
+          "shape": "ef790c8d7c346378fc8fc96efc2f1a8e1249ada73ba952ca64e4f4b1b6dcc2fc",
+          "bytes": 106,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ef790c8d7c346378fc8fc96efc2f1a8e1249ada73ba952ca64e4f4b1b6dcc2fc",
+          "shape": "ef790c8d7c346378fc8fc96efc2f1a8e1249ada73ba952ca64e4f4b1b6dcc2fc",
+          "bytes": 106,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "sdk.privacy-center.org",
+        "www.lacoste.com"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=63072000 ; includesubdomains ; preload"
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          "deny"
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          "frame-ancestors 'self' https://static1.lacoste.com https://*.omni.manh.com https://*.sharinpix.com https://lacoste.eu.pagescdn.com"
+        ],
+        "csp:report_only": [
+          null,
+          "script-src 'unsafe-inline' 'unsafe-eval'; connect-src https://www.lacoste.com/akam/13/ https://www.lacoste.com/1tQSUG/ZW1/CAE/PqPygg/3kOObLw1ifkit2/EGtHdV0efQs/HzB7eHo/vABA 'none'; report-uri https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=dQyXDZ4KREUBdWgoADLgVnglfcB3aoMJX5oDW4a61Vk-1797822937.4254668-1.0.1.1-JRJBjf7GpJDCR6RoHgIA2FlLiASTVtmJQfQSItw2IdcEvg57i0nvPJdrZ._PFZfOFCB1LCVDiCVOBIfjD11Y6lwcmDGrYqyUGjNWkJHlS3Puc.6cCPSi29j_b.gn4JuUZb.YYUtR5uLVruaQe86fup7.xrcn2CGHShjIhW4iAIU; report-to cf-csp-endpoint"
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:15:39.649Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 19 script files"
+    }
+  ]
+}

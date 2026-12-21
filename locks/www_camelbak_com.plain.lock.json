@@ -1,0 +1,362 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:13:28.583Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.camelbak.com": {
+      "final_url": "https://www.camelbak.com/",
+      "base": null,
+      "csp": {
+        "header": "frame-ancestors 'self'",
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "x-content-type-options": "nosniff"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.camelbak.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://cdn-scripts.signifyd.com/api/script-tag.js",
+          "src": "https://cdn-scripts.signifyd.com/api/script-tag.js",
+          "host": "cdn-scripts.signifyd.com",
+          "kind": "classic",
+          "sha256": "84870196533478cfd1e72bd52b9cdede3c55030c3822653bb45807e34aa6ef2a",
+          "bytes": 61913,
+          "integrity": null,
+          "names_hosts": [
+            "cdn-scripts.signifyd.com",
+            "developer.signifyd.com"
+          ],
+          "shape": "ed68187156eeb855c29e4d23fec0fd7563552e22d639f3fec3c7e71cbf5d0fc8"
+        },
+        {
+          "key": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "host": "cdn.cookielaw.org",
+          "kind": "classic",
+          "sha256": "85790f64a34a11b341bcda3da51a8093d470f07ccfa16b01a230ff854fbac175",
+          "bytes": 26819,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78"
+        },
+        {
+          "key": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "src": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "host": "cdn.cquotient.com",
+          "kind": "classic",
+          "sha256": "0a994dc1f72298f4dcaaf0a3e99c181a9d1598c7fd98e911ea6929ba437796b9",
+          "bytes": 75045,
+          "integrity": null,
+          "names_hosts": [
+            "api.cquotient.com",
+            "github.com"
+          ],
+          "shape": "c950df990d888810764714235695d0726abbeb4f76c25d3825639a121db48be2",
+          "builds_address": true
+        },
+        {
+          "key": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "host": "static.cloudflareinsights.com",
+          "kind": "module",
+          "sha256": "637381256384554e1cc3309a62fb238a51b83e7f10b2a56d8ba15dbc73ca762e",
+          "bytes": 31853,
+          "integrity": "sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==",
+          "names_hosts": [
+            "cloudflareinsights.com"
+          ],
+          "shape": "87a08ace8f306feea3ca00279edc29b5b4b00249da79a1c5ade7745e50a21d23",
+          "builds_address": true
+        },
+        {
+          "key": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VeWB6c",
+          "src": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VeWB6c",
+          "host": "static.klaviyo.com",
+          "kind": "classic",
+          "sha256": "e864174da3c393fb0a6b3779b85402331bb417305c09d7c98ae542b516a38cf0",
+          "bytes": 13338,
+          "integrity": null,
+          "names_hosts": [
+            "a.klaviyo.com",
+            "static.klaviyo.com"
+          ],
+          "shape": "9ae88e28f730bb7f429d194840470b072cf50cee1575f4eeb010c25fc27602f9"
+        },
+        {
+          "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/internal/jscript/dwac-21.7.1.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797755181713/internal/jscript/dwac-21.7.1.js",
+          "host": "www.camelbak.com",
+          "kind": "classic",
+          "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
+          "bytes": 6652,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0cf2f6f15f6e87a780b5dd83decc77d4860d78dc2655941ffc98496c5c005069"
+        },
+        {
+          "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797755181713/internal/jscript/dwanalytics-22.2.js",
+          "host": "www.camelbak.com",
+          "kind": "classic",
+          "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
+          "bytes": 10743,
+          "integrity": null,
+          "names_hosts": [
+            "piwik.org",
+            "www.gnu.org"
+          ],
+          "shape": "78fa2d310908fbcb7d3c382e4242a9aec57bc16fc5d6983215f29853c8194236"
+        },
+        {
+          "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/js/adaptors/sfcc/events.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797755181713/js/adaptors/sfcc/events.js",
+          "host": "www.camelbak.com",
+          "kind": "classic",
+          "sha256": "82761227f7fca3ecad4d0c22a07636525406b43a1193022a48cd4c0bb0c017ba",
+          "bytes": 10660,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a814c996feebbde1c205bc84d46d051672828774dfb43febedcead0ffe5d3df9"
+        },
+        {
+          "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/js/dataLayer/push.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797755181713/js/dataLayer/push.js",
+          "host": "www.camelbak.com",
+          "kind": "classic",
+          "sha256": "f0918ab70eae4e729f3fb4d7bed563e644f2aeaa80a544a8e57a7483cf66481e",
+          "bytes": 2093,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "014f857fb5a558609d6f214d1ecd190b1cb393cf83939efafc3955df065d7e62"
+        },
+        {
+          "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/js/main.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797755181713/js/main.js",
+          "host": "www.camelbak.com",
+          "kind": "classic",
+          "sha256": "4601b4bb7bb6f69cde69c213e25df95a9689abe48b688cbdd84502321240bf42",
+          "bytes": 962515,
+          "integrity": null,
+          "names_hosts": [
+            "datatracker.ietf.org",
+            "example.com",
+            "git.io",
+            "github.com",
+            "player.vimeo.com",
+            "popper.js.org",
+            "tools.ietf.org",
+            "vjs.zencdn.net",
+            "www.w3.org",
+            "www.youtube.com"
+          ],
+          "shape": "ee673592c277e8629ba07a9b231f6921a23cd39d45a075d52806508050350df9",
+          "builds_address": true
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "02129a1fe5b6f5a4ecbeef1a0051ead1f4e2a6360cc2300f4f3e59f4433ef376",
+          "shape": "45e589a885c1539ca3764adc5e5422d24c9654da789b80ce40bbaf40e701dfe4",
+          "bytes": 297,
+          "kind": "classic"
+        },
+        {
+          "sha256": "06102e9eac36e332b8b201b763b1ee7da44a96f2ea6c7e15d14f3eeda6ce73be",
+          "shape": "06102e9eac36e332b8b201b763b1ee7da44a96f2ea6c7e15d14f3eeda6ce73be",
+          "bytes": 1311,
+          "kind": "classic"
+        },
+        {
+          "sha256": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "shape": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "bytes": 11,
+          "kind": "handler"
+        },
+        {
+          "sha256": "0e67c21d4123621c23c4c9d31d69a0f3cf1bc0d0c63059afe01f1e0126808a53",
+          "shape": "f530ec10017f705719b59fd055ab3c6740132ccd6d4097bc12722bc57e2eeb49",
+          "bytes": 1979,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1d414cd69d31ec1a3e417a74eabaca753e12abc54071d981c685dfece2280f21",
+          "shape": "1d414cd69d31ec1a3e417a74eabaca753e12abc54071d981c685dfece2280f21",
+          "bytes": 440,
+          "kind": "classic"
+        },
+        {
+          "sha256": "24caae1b7b2a802625e09ed02428b564c4e95002666d82efced4b8044b19f70a",
+          "shape": "4cc1cf78c9beafff0361616fc84953368ad585ca52155ccd3c918ec2a6ec1603",
+          "bytes": 616,
+          "kind": "classic"
+        },
+        {
+          "sha256": "251e07fe5f19576d1ee47ea13ef37c2340ab95bc7778a440e09d08f2387ffc5a",
+          "shape": "f92a78c2c04da8607e56a890f8328cba1d5c8a3c65f39628ced2c70f923b3273",
+          "bytes": 168,
+          "kind": "classic"
+        },
+        {
+          "sha256": "2f19bb838af732c7a5a45395b5aa3fbc74c19d3b062914abded0a08597b73a33",
+          "shape": "5a1f88240af277adcdd79cb58ec631f4982410c206c2c385bf6ad6203f7587f7",
+          "bytes": 1786,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4afa6a61a594dcea93a8e503b7087be2c67928d9c0736ca7711ff468ed1e34f3",
+          "shape": "4afa6a61a594dcea93a8e503b7087be2c67928d9c0736ca7711ff468ed1e34f3",
+          "bytes": 21,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4b49935725ce08c4c3f747a505b8f0b5f0599254cfb35e92d306c55523a7b466",
+          "shape": "3cdece8f78fce63ed80ce6080ccc1fc334a17f6cda8568b707ebc853c7dafe14",
+          "bytes": 3079,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4fe714595f42a3ecc272ef6f930a99951eed017fd75fed63b79e4f21f104eb0c",
+          "shape": "356e3943cce184e34e7461329e0c51da4d0eaa65025b9908c05b94642f2a69db",
+          "bytes": 5451,
+          "kind": "classic"
+        },
+        {
+          "sha256": "549cd33338cbecd2d4aad98944b7f655a1cf08b3e320d7e93716af330271ee1f",
+          "shape": "06c18cebce7d95f8e57220b3f4d5bb93b7379c51097895f4aa90c0a072cf8fac",
+          "bytes": 646,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6ad7ebd62e569ffc64bb946db0aead0491f61c1f9e9db867de50e14fa06fbd99",
+          "shape": "6ad7ebd62e569ffc64bb946db0aead0491f61c1f9e9db867de50e14fa06fbd99",
+          "bytes": 450,
+          "kind": "classic"
+        },
+        {
+          "sha256": "88809de061089589d9974ebb6d85e5c1fa7f7c072b7098675e2d7b9005e56108",
+          "shape": "60b3875544d6a4e099377468cf2e0ca34cdc10c3d95a1ffd8e9921ef8ed46252",
+          "bytes": 867,
+          "kind": "classic"
+        },
+        {
+          "sha256": "91b1ed43260340acf8496310f0e1d5a25dc40b4b77b4710914f092c0d1bd3714",
+          "shape": "91b1ed43260340acf8496310f0e1d5a25dc40b4b77b4710914f092c0d1bd3714",
+          "bytes": 19,
+          "kind": "javascript-url"
+        },
+        {
+          "sha256": "91b1ed43260340acf8496310f0e1d5a25dc40b4b77b4710914f092c0d1bd3714",
+          "shape": "91b1ed43260340acf8496310f0e1d5a25dc40b4b77b4710914f092c0d1bd3714",
+          "bytes": 19,
+          "kind": "javascript-url"
+        },
+        {
+          "sha256": "91b1ed43260340acf8496310f0e1d5a25dc40b4b77b4710914f092c0d1bd3714",
+          "shape": "91b1ed43260340acf8496310f0e1d5a25dc40b4b77b4710914f092c0d1bd3714",
+          "bytes": 19,
+          "kind": "javascript-url"
+        },
+        {
+          "sha256": "93901664da846554d6b28280521bdaab99e94c978626f80c4c223910540df72d",
+          "shape": "0dd0585c6c5a5e044678d473c50f20d3ba437bd37be880ca69954e034226d9d2",
+          "bytes": 855,
+          "kind": "classic"
+        },
+        {
+          "sha256": "993b04ef1d03522c64a91cd4bc293c6b060ef4180c0c472a0e9bb81331679b30",
+          "shape": "993b04ef1d03522c64a91cd4bc293c6b060ef4180c0c472a0e9bb81331679b30",
+          "bytes": 1381,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9f225dfe58335a79f37cdd472cb4f5302ff33ab279926c9357edc29afd54335e",
+          "shape": "e2e027eef6ed5405007aa060b0caa84bfda1c0c1ec4142774d09e83e260ea52e",
+          "bytes": 9340,
+          "kind": "classic"
+        },
+        {
+          "sha256": "dff98d529a85f57fe031813e6ce1ba83c77a237db0758756c16b8093dd263c23",
+          "shape": "dff98d529a85f57fe031813e6ce1ba83c77a237db0758756c16b8093dd263c23",
+          "bytes": 29,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e567f213c6de0367d3c2d91d37c2bc1c0b2d6b577774d55462b8f7133c37cbff",
+          "shape": "8e5330bde1db85c91fa63f511f97461be1a720c9ab675ec6dc3353f941b45b34",
+          "bytes": 344,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e9578d91d36c9a46277770433eaac9ecf02df6fcbf93a7ac73b95d14584dcb8c",
+          "shape": "f2a358f9152045f8773a0dcec967f1aceb09b03d91a2e0db3f634d28bd385aeb",
+          "bytes": 533,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f977a5b547a7138cfcb7066357fa085a4677ebf9c41bc2d2ae45fccae13997c7",
+          "shape": "fde6a52bff9a0b3dc7c586a0d98e870eecd575dcb7483a6ab8e9d34db4b12ddf",
+          "bytes": 547,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "cdn-widgetsrepository.yotpo.com",
+        "www.camelbak.com",
+        "www.googletagmanager.com"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          null
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          null
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          "frame-ancestors 'self'"
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:13:28.584Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 10 script files"
+    }
+  ]
+}

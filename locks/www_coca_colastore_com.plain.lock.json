@@ -1,0 +1,405 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:15:03.304Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.coca-colastore.com": {
+      "final_url": "https://www.coca-colastore.com/",
+      "base": null,
+      "csp": {
+        "header": null,
+        "report_only": "font-src fonts.gstatic.com use.typekit.net www.paypalobjects.com *.gstatic.com https://s3-eu-west-1.amazonaws.com/globale-prod/Images/Help-Center/fonts/TitilliumWeb-Regular.ttf https://s3.global-e.com *.my.site.com d1dwsi2ysdg1so.cloudfront.net d15ll0qrusyhmh.cloudfront.net fonts.googleapis.com *.fontawesome.com https://fonts.bunny.net data: 'self' 'unsafe-inline'; form-action pilot-payflowlink.paypal.com www.paypal.com www.sandbox.paypal.com *.paypal.com *.cardinalcommerce.com 3ds-secure.cardcomplete.com www.clicksafe.lloydstsb.com pay.activa-card.com *.wirecard.com acs.sia.eu *.touchtechpayments.com www.securesuite.co.uk rsa3dsauth.com *.monzo.com *.arcot.com *.wlp-acs.com * *.snapchat.com https://plumrocket.com 'self' 'unsafe-inline'; frame-ancestors 'self'; frame-src fast.amc.demdex.net *.adobe.com bid.g.doubleclick.net *.demdex.net *.youtube.com *.youtube-nocookie.com www.paypal.com www.sandbox.paypal.com pilot-payflowlink.paypal.com www.paypalobjects.com player.vimeo.com https://www.google.com/recaptcha/ *.braintreegateway.com *.paypal.com google.com *.google.com www.googletagmanager.com c.paypal.com checkout.paypal.com assets.braintreegateway.com pay.google.com *.cardinalcommerce.com * *.my.site.com *.my.salesforce-scrt.com *.salesforce.com *.force.com *.gomoxie.solutions *.snapchat.com *.doubleclick.net *.paypalobjects.com *.kaptcha.com *.adsrvr.org https://plumrocket.com 'self' 'unsafe-inline'; img-src data: assets.adobedtm.com amcglobal.sc.omtrdc.net dpm.demdex.net *.everesttech.net *.adobe.com widgets.magentocommerce.com www.googleadservices.com *.google-analytics.com googleads.g.doubleclick.net www.google.com bid.g.doubleclick.net *.analytics.google.com www.googletagmanager.com *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com p.typekit.net *.telemetry-dev.adobe.io *.demdex.net plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com *.ftcdn.net *.behance.net t.paypal.com www.paypal.com www.paypalobjects.com fpdbs.paypal.com fpdbs.sandbox.paypal.com *.vimeocdn.com i.ytimg.com *.youtube.com *.paypal.com *.typekit.net *.gstatic.com validator.swagger.io www.sandbox.paypal.com b.stats.paypal.com dub.stats.paypal.com assets.braintreegateway.com c.paypal.com checkout.paypal.com maps.gstatic.com *.sprinklr.com *.global-e.com *.bglobale.com *.ietf.org *.cookielaw.org *.google.ca *.my.site.com *.my.salesforce-scrt.com *.doubleclick.net d1dwsi2ysdg1so.cloudfront.net us.coca-cola.com cocacola.scene7.com ct.pinterest.com *.facebook.com *.userway.org *.agkn.com *.google.com *.snapchat.com https://firebasestorage.googleapis.com data: 'self' 'unsafe-inline'; script-src *.adobedtm.com *.adobe.com unpkg.com/@adobe/ cdn.jsdelivr.net/npm/@adobe/ commerce.adobedtm.com js.magento-datasolutions.com beacon-qa.magento-datasolutions.com beacon-stage.magento-ds.com beacon.magento-ds.com www.googleadservices.com www.google-analytics.com googleads.g.doubleclick.net analytics.google.com www.googletagmanager.com *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com use.typekit.net *.telemetry-dev.adobe.io amcglobal.sc.omtrdc.net *.sentry.io *.sentry-cdn.com plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com livesearch-metrics-qa.magento-datasolutions.com livesearch-metrics.magento-ds.com *.newrelic.com *.nr-data.net assets.adobedtm.com *.adobe.io *.commerce-payment-services.com commerce-payments-sdk.adobe.io *.magento-ds.com www.paypal.com www.sandbox.paypal.com www.paypalobjects.com t.paypal.com magento-recs-sdk.adobe.net s.ytimg.com *.googleapis.com vimeo.com www.vimeo.com *.vimeocdn.com *.youtube.com https://www.gstatic.com/recaptcha/ https://www.google.com/recaptcha/ *.typekit.net google.com *.google.com *.cdn-apple.com *.braintreegateway.com *.magento-datasolutions.com https://rum.hlx.page js.braintreegateway.com assets.braintreegateway.com c.paypal.com pay.google.com api.braintreegateway.com api.sandbox.braintreegateway.com client-analytics.braintreegateway.com client-analytics.sandbox.braintreegateway.com *.paypal.com songbirdstag.cardinalcommerce.com songbird.cardinalcommerce.com maps.googleapis.com https://static.queue-it.net https://assets.queue-it.net https://edge.adobedc.net *.global-e.com *.bglobale.com https://analytics.tiktok.com https://queue.cokestore.com https://ct.pinterest.com *.my.site.com *.my.salesforce-scrt.com *.salesforce.com *.force.com d1dwsi2ysdg1so.cloudfront.net d15ll0qrusyhmh.cloudfront.net rpxnow.com *.rpxnow.com forty11115.pcapredict.com *.gomoxie.solutions js-agent.newrelic.com *.gstatic.com bam.nr-data.net *.coca-cola.com *.pricespider.com *.googletagmanager.com sc-static.net *.sc-static.net *.pinimg.com cdn.kxrd.net *.userway.org *.doubleclick.net connect.facebook.net cdn.krxd.net cdn.cookielaw.org api.addressy.com *.ccnag.com *.sprinklr.com *.adsrvr.org *.snapchat.com *.googleoptimize.com *.coke.com *.avada.io *.shopify.com https://maps.googleapis.com 'self' 'unsafe-inline' 'unsafe-eval'; style-src *.adobe.com *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com fonts.googleapis.com *.telemetry-dev.adobe.io amcglobal.sc.omtrdc.net plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com *.magento-datasolutions.com *.magento-ds.com assets.braintreegateway.com *.global-e.com *.bglobale.com https://cdn.userway.org *.my.site.com *.my.salesforce-scrt.com d1dwsi2ysdg1so.cloudfront.net d15ll0qrusyhmh.cloudfront.net *.gomoxie.solutions p.typekit.net *.pricespider.com api.addressy.com cdn.cookielaw.org *.fontawesome.com https://fonts.bunny.net 'self' 'unsafe-inline'; object-src 'self' 'unsafe-inline'; media-src *.adobe.com *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com *.telemetry-dev.adobe.io amcglobal.sc.omtrdc.net plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com *.sprinklr.com *.global-e.com *.bglobale.com 'self' 'unsafe-inline'; manifest-src *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com 'self' 'unsafe-inline'; connect-src dpm.demdex.net amcglobal.sc.omtrdc.net *.snplow.net commerce.adobedc.net p13n.adobe.io *.adobedc.net *.demdex.net *.google-analytics.com www.googleadservices.com *.analytics.google.com www.googletagmanager.com *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com *.telemetry-dev.adobe.io telemetry-dev.adobe.io *.telemetry.adobe.io telemetry.adobe.io p13n-mr.adobe.io *.sentry.io *.sentry-cdn.com plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com livesearch-metrics-qa.magento-datasolutions.com livesearch-metrics.magento-ds.com commerce-int.adobe.io commerce.adobe.io *.newrelic.com *.nr-data.net vimeo.com api.magento.com *.adobe.io performance.typekit.net www.sandbox.paypal.com www.paypalobjects.com www.paypal.com pilot-payflowlink.paypal.com *.paypal.com google.com *.google.com *.braintreegateway.com *.braintree-api.com *.magento-datasolutions.com *.magento-ds.com api.braintreegateway.com api.sandbox.braintreegateway.com client-analytics.braintreegateway.com client-analytics.sandbox.braintreegateway.com *.cardinalcommerce.com maps.googleapis.com https://edge.adobedc.net *.sprinklr.com https://analytics.tiktok.com https://privacyportal.onetrust.com https://smetrics.coca-colastore.com https://gem-storefront-service-stg.bglobale.com https://webservices.global-e.com/ https://stgepi.bglobale.com https://gepi.global-e.com *.my.site.com *.my.salesforce-scrt.com *.salesforce.com *.force.com d1dwsi2ysdg1so.cloudfront.net d15ll0qrusyhmh.cloudfront.net *.shareacoke.com *.gomoxie.solutions bam.nr-data.net *.doubleclick.net *.coca-cola.com *.coke.com *.b2clogin.com *.facebook.com ct.pinterest.com *.userway.org api.addressy.com *.ccnag.com *.paypalobjects.com *.snapchat.com *.googleapis.com *.cookielaw.org https://get.geojs.io *.avada.io https://maps.googleapis.com 'self' 'unsafe-inline'; child-src assets.braintreegateway.com c.paypal.com *.paypal.com http: https: blob: 'self' 'unsafe-inline'; default-src *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com *.telemetry-dev.adobe.io telemetry-dev.adobe.io amcglobal.sc.omtrdc.net plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com d1dwsi2ysdg1so.cloudfront.net d15ll0qrusyhmh.cloudfront.net 'self' 'unsafe-inline' 'unsafe-eval'; base-uri 'self' 'unsafe-inline'; report-uri https://cokestore.report-uri.com/r/d/csp/reportOnly; report-to report-endpoint;",
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=31536000; includesubdomains",
+        "x-frame-options": "sameorigin",
+        "x-content-type-options": "nosniff"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.coca-colastore.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "host": "cdn.cookielaw.org",
+          "kind": "classic",
+          "sha256": "85790f64a34a11b341bcda3da51a8093d470f07ccfa16b01a230ff854fbac175",
+          "bytes": 26819,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78"
+        },
+        {
+          "key": "https://cdn.global.gcds.coke.com/naou/sdk/latest.js",
+          "src": "https://cdn.global.gcds.coke.com/naou/sdk/latest.js",
+          "host": "cdn.global.gcds.coke.com",
+          "kind": "classic",
+          "sha256": "6e4c819d320ee8dbbc07c740b9199e1d538a5fe342d6d347fafb98fe4edaa132",
+          "bytes": 285344,
+          "integrity": null,
+          "names_hosts": [
+            "169.254.169.254",
+            "aka.ms",
+            "azuread.github.io",
+            "ccnaprod.onmicrosoft.com",
+            "cdn.global.gcds.coke.com",
+            "docs.microsoft.com",
+            "frontend.naou.gcds.coke.com",
+            "login.chinacloudapi.cn",
+            "login.microsoftonline.com",
+            "login.microsoftonline.de",
+            "login.microsoftonline.us",
+            "login.naou.coca-cola.com",
+            "login.partner.microsoftonline.cn",
+            "login.windows-ppe.net",
+            "tools.ietf.org",
+            "www.coca-cola.com"
+          ],
+          "shape": "2300932e082933290b46d9191d3e839dada754b3cfb4335fec15b312b52d9ece",
+          "builds_address": true
+        },
+        {
+          "key": "https://ecic2.my.site.com/ESWWebNACokestore1785564506350/assets/js/bootstrap.min.js",
+          "src": "https://ecic2.my.site.com/ESWWebNACokestore1785564506350/assets/js/bootstrap.min.js",
+          "host": "ecic2.my.site.com",
+          "kind": "classic",
+          "sha256": "ad4cfbf923609792894b4700caddad7cbeeb8656e064677276a42d20f66ab929",
+          "bytes": 77720,
+          "integrity": null,
+          "names_hosts": [
+            "www.google.com"
+          ],
+          "shape": "ea546891f67dea4e6e94c1c7f4bbbc4aa05d98caa4a916e6008d1be5dc4e13f2",
+          "builds_address": true
+        },
+        {
+          "key": "https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/rum-standalone.js",
+          "src": "https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/rum-standalone.js",
+          "host": "rum.hlx.page",
+          "kind": "classic",
+          "sha256": "7f47269af9952c307148097953146a74aa218c9f1065bc3e7402e87cea68d284",
+          "bytes": 9669,
+          "integrity": null,
+          "names_hosts": [
+            "rum.hlx.page",
+            "www.apache.org"
+          ],
+          "shape": "ed416642bfd6706c86cea83903d36fba7966030ffb5ed772261d016b0ccd8ce9"
+        },
+        {
+          "key": "https://static.queue-it.net/script/queueclient.min.js",
+          "src": "https://static.queue-it.net/script/queueclient.min.js",
+          "host": "static.queue-it.net",
+          "kind": "classic",
+          "sha256": "e0b4797269a5c85236fe3f3ca1a87588c540a376676517e15b551a9e562e3b37",
+          "bytes": 14487,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "dc764ac5d276d75e51cb39b8ffa944ee55b582b2a9fe03280e27f9bb5197fcce",
+          "builds_address": true
+        },
+        {
+          "key": "https://static.queue-it.net/script/queueconfigloader.min.js",
+          "src": "https://static.queue-it.net/script/queueconfigloader.min.js",
+          "host": "static.queue-it.net",
+          "kind": "classic",
+          "sha256": "8287a2ca2061f494f28cc7335834e54a60963a4c5e47ab977141b0e3870aa193",
+          "bytes": 24312,
+          "integrity": null,
+          "names_hosts": [
+            "assets.queue-it.net"
+          ],
+          "shape": "9139ee6cb799431ab2713a8a8d64331429a2f8c3c5ad0e4eb98242aeb51e3976",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/Aheadworks_Followupemail2/js/customer_visited_page.min.js",
+          "src": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/Aheadworks_Followupemail2/js/customer_visited_page.min.js",
+          "host": "www.coca-colastore.com",
+          "kind": "classic",
+          "sha256": "093f9a5be5ffa8a665863195aa42ecc10e9e8fb8368b537bd3586f2d04d5b235",
+          "bytes": 339,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "5328fbfed5d2c2d79b23dd30b2e6402b29ddea83bccfdefacde283357002e3e5"
+        },
+        {
+          "key": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/mage/requirejs/mixins.min.js",
+          "src": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/mage/requirejs/mixins.min.js",
+          "host": "www.coca-colastore.com",
+          "kind": "classic",
+          "sha256": "889cc2ae424a7a53dcd7aa3e2a72996f6b0d013ac756e9c66222bac3580ab14c",
+          "bytes": 2802,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "7af27faed614f8cb9bd55eaf55cb6118a03f12dce39955cc9f1874036b4d9382"
+        },
+        {
+          "key": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/requirejs-config.min.js",
+          "src": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/requirejs-config.min.js",
+          "host": "www.coca-colastore.com",
+          "kind": "classic",
+          "sha256": "ffb8de43f924575fec5694f13e1ed74528c7b3f97d965aa7ebe6cf5ef5760116",
+          "bytes": 32253,
+          "integrity": null,
+          "names_hosts": [
+            "acds-events.adobe.io",
+            "cdn.jsdelivr.net/npm/@adobe",
+            "commerce.adobedtm.com",
+            "js.braintreegateway.com",
+            "pay.google.com",
+            "recommendations-sdk.adobe.io",
+            "unpkg.com/@adobe",
+            "www.paypalobjects.com"
+          ],
+          "shape": "d40df67b05c482f76b7106c9bde18cee23fca91c6a497d5a571b0d3f108e93f7"
+        },
+        {
+          "key": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/requirejs-min-resolver.min.js",
+          "src": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/requirejs-min-resolver.min.js",
+          "host": "www.coca-colastore.com",
+          "kind": "classic",
+          "sha256": "c8abd1bb499f102c636ae1c79cb7fc7826455196d2807298b599f6e6da553aaf",
+          "bytes": 479,
+          "integrity": null,
+          "names_hosts": [
+            "pay.google.com",
+            "www.gstatic.com"
+          ],
+          "shape": "7729d55ac0d695cd9dfe022644126fecce43804687fa3d7dbf5648da41e872ba"
+        },
+        {
+          "key": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/requirejs/require.min.js",
+          "src": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/requirejs/require.min.js",
+          "host": "www.coca-colastore.com",
+          "kind": "classic",
+          "sha256": "381079668b2b08e415309ba4f260d2e3536e5c84d26010f42d58a3d7b9ed1cd4",
+          "bytes": 26499,
+          "integrity": null,
+          "names_hosts": [
+            "requirejs.org",
+            "www.w3.org"
+          ],
+          "shape": "ed684cf2a6ba5dd16053f6b7489a463a994acdf3eb46bfa82304d9e7f129db84",
+          "builds_address": true
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "048f1d08fd6cc10e1fee2535400701abb9659296258f272984e51d724ed3e105",
+          "shape": "feab8a265e7abbf5070f52c1f6a8130cbf437a7cd211df3c3fba8554f4711cbd",
+          "bytes": 357,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0658bef56b36385ccecf45446a9d81745c4ddd47a11055429036d397c3bde2f8",
+          "shape": "d8f7753d3b16abdb4603208fa8c0a02a7034e7d3ea9a688b6d22c25c7b67802b",
+          "bytes": 275,
+          "kind": "classic"
+        },
+        {
+          "sha256": "11ecf65c2955c8e3b4dc4eea4d152a535894c3aacaec939a045f637e5c1a6ca0",
+          "shape": "921fc1321316a2f75a0c4f184fda70d2d918d5d16f813f0cb2014bb736479327",
+          "bytes": 3679,
+          "kind": "classic"
+        },
+        {
+          "sha256": "243c80b889d148de947fa94309719536c7eb7b6612940fc67960902f228d5f58",
+          "shape": "b35e904eaccaea7442e3ddf820f69223ade8f98063fcd442461de8de3ac59e16",
+          "bytes": 1376,
+          "kind": "classic"
+        },
+        {
+          "sha256": "2b0aa2d8f6b81e3260551929ae35cbb5304c09cee95cf0ca741ae04de469a185",
+          "shape": "61e9fd078aa0dbe565e0e8101b41d3ae025247f8523c3911925c1f29f75258af",
+          "bytes": 242,
+          "kind": "classic"
+        },
+        {
+          "sha256": "403715a06a027d8e191bca8e7ccf3c8b42b577c7566da83a7d9cd1cda3219693",
+          "shape": "433e0211c63c787ad3375a508117daa25ffad46b270e28a4d72d088d3bd308f3",
+          "bytes": 799,
+          "kind": "classic"
+        },
+        {
+          "sha256": "50ee14477071fa701b12cd1108bcd2486f3d16c9d35a7541fe3930a75bc30650",
+          "shape": "9afa94e01aecdac4395b78dbbc37ca5fdd10bfc638ce47915a9d292bfb79077c",
+          "bytes": 2052,
+          "kind": "classic"
+        },
+        {
+          "sha256": "53f6c3f8300687ceb73802f6705f04cfa7d325fd69afa63f2cec4c520545bdbe",
+          "shape": "53f6c3f8300687ceb73802f6705f04cfa7d325fd69afa63f2cec4c520545bdbe",
+          "bytes": 340,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7051dfb2215f2f474d8f720e288dc1384285c15c29a8f53ab2f1443ed85b9460",
+          "shape": "7051dfb2215f2f474d8f720e288dc1384285c15c29a8f53ab2f1443ed85b9460",
+          "bytes": 337,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7230e26cda3ea731a2e4c4503d23922dd2bced58016abeb0afc2b387046fbba8",
+          "shape": "7230e26cda3ea731a2e4c4503d23922dd2bced58016abeb0afc2b387046fbba8",
+          "bytes": 559,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a28cce984a8a6229cc49e1617b2935faac7064234d61f3a5c4bec1edaf39db1f",
+          "shape": "95dbc5ee7330be3a724db292947e29e218dab0e08c93b277ba3bacbdc972f5a6",
+          "bytes": 1084,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ac99e738dfb4a003aa429dc785b6d8d644f686e345cc523ade079e91e58bfefa",
+          "shape": "e6f10b40ab56807fd76ccab3ffd55e38f8f32abbb5f66589792bc4fabbe4d7b2",
+          "bytes": 447,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b2400a886d6cd4b96f4e2ffd66ab08676e2e621434e04da335176280c11d61bf",
+          "shape": "b48749e844cb5a50ea052d8ed6a3324f1c6847a6c93d002d2f6ac566c5cbc74a",
+          "bytes": 304,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd17e6f71a257941ea5353627cabd722fb878548d46f9890b6439e0f67ca1259",
+          "shape": "bd17e6f71a257941ea5353627cabd722fb878548d46f9890b6439e0f67ca1259",
+          "bytes": 23,
+          "kind": "handler"
+        },
+        {
+          "sha256": "c6de742205dc4b916b17c1c722ebea43f9f06227ffbe35b2add777a64273de00",
+          "shape": "c6de742205dc4b916b17c1c722ebea43f9f06227ffbe35b2add777a64273de00",
+          "bytes": 207,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c85770a6bae5a4a4865e08235798cfc1048cdc9f8b4f4825da9d3f853b9a6454",
+          "shape": "c85770a6bae5a4a4865e08235798cfc1048cdc9f8b4f4825da9d3f853b9a6454",
+          "bytes": 167,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c93a0ec99b346fe98bdc346e55cff7eafa016fd1d2eafa36d3f235d90e13ab95",
+          "shape": "6762c993f9e5020a00caf990b88953378c1840140c53d2f5cd6c9da1e9ff96e5",
+          "bytes": 28870,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
+          "sha256": "ce666a2ba23a320bf3a2af1029a1d8c06240432b6cf0ab3ad1751bccb79830f4",
+          "shape": "ce666a2ba23a320bf3a2af1029a1d8c06240432b6cf0ab3ad1751bccb79830f4",
+          "bytes": 88,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d0bfbbc38e274a5ef199e9cead20accf20594f8d7a3fe385057fd7c301a72311",
+          "shape": "a341d7d0977602f5718f864ccd4deee4d18c91d9ef0b856d02e127ec953b9f04",
+          "bytes": 1179,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d6f26023fa5f9c7a235c83dbda51e945827880ad3ec89a6732402880acb673bd",
+          "shape": "4248e0d68b83dc01f6d054115b077f1103c3884f4f7ef97f592cf598451e7997",
+          "bytes": 307,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d83c648c09f3be1256036dfad2a5755829f946737073f39106d54652b7383504",
+          "shape": "d83c648c09f3be1256036dfad2a5755829f946737073f39106d54652b7383504",
+          "bytes": 156,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e3cb1be097bb5e84e526298eee99bff9fc17a3904123aa14e15722f90a8adbf2",
+          "shape": "e3cb1be097bb5e84e526298eee99bff9fc17a3904123aa14e15722f90a8adbf2",
+          "bytes": 64,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e93885dfe69ecbba62693da79e425ef5d21624d396f7bd210615efa08c41ae19",
+          "shape": "a6cc449bf1af7ceef05d01cc1af5ecde2b92e662a7762a0b9c7ae5547a724fee",
+          "bytes": 1421,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ee2bf445fbdd437485cdd19af79fa777501fb293a430b8a99e59a0bd5703887e",
+          "shape": "f135f5642a2a8ca55bd480cc23db622e2b103a0b9be3db36580ce4b4d8c61cd6",
+          "bytes": 1760,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
+          "sha256": "fb483cd96707e3dc0415cdc896f899815e173b5a25ae6ec4df809ba3fb7e05d6",
+          "shape": "5828f955126b5997887cd95bf61818e911e13d0228a09a647e48703d494099f8",
+          "bytes": 1010,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "assets.adobedtm.com",
+        "ecic2.my.salesforce-scrt.com",
+        "ecic2.my.site.com",
+        "github.com",
+        "js-agent.newrelic.com",
+        "livesearch-metrics.magento-ds.com",
+        "www.coca-colastore.com",
+        "www.googletagmanager.com",
+        "www.w3.org"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=31536000; includesubdomains"
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          "sameorigin"
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          null
+        ],
+        "csp:report_only": [
+          "font-src fonts.gstatic.com use.typekit.net www.paypalobjects.com *.gstatic.com https://s3-eu-west-1.amazonaws.com/globale-prod/Images/Help-Center/fonts/TitilliumWeb-Regular.ttf https://s3.global-e.com *.my.site.com d1dwsi2ysdg1so.cloudfront.net d15ll0qrusyhmh.cloudfront.net fonts.googleapis.com *.fontawesome.com https://fonts.bunny.net data: 'self' 'unsafe-inline'; form-action pilot-payflowlink.paypal.com www.paypal.com www.sandbox.paypal.com *.paypal.com *.cardinalcommerce.com 3ds-secure.cardcomplete.com www.clicksafe.lloydstsb.com pay.activa-card.com *.wirecard.com acs.sia.eu *.touchtechpayments.com www.securesuite.co.uk rsa3dsauth.com *.monzo.com *.arcot.com *.wlp-acs.com * *.snapchat.com https://plumrocket.com 'self' 'unsafe-inline'; frame-ancestors 'self'; frame-src fast.amc.demdex.net *.adobe.com bid.g.doubleclick.net *.demdex.net *.youtube.com *.youtube-nocookie.com www.paypal.com www.sandbox.paypal.com pilot-payflowlink.paypal.com www.paypalobjects.com player.vimeo.com https://www.google.com/recaptcha/ *.braintreegateway.com *.paypal.com google.com *.google.com www.googletagmanager.com c.paypal.com checkout.paypal.com assets.braintreegateway.com pay.google.com *.cardinalcommerce.com * *.my.site.com *.my.salesforce-scrt.com *.salesforce.com *.force.com *.gomoxie.solutions *.snapchat.com *.doubleclick.net *.paypalobjects.com *.kaptcha.com *.adsrvr.org https://plumrocket.com 'self' 'unsafe-inline'; img-src data: assets.adobedtm.com amcglobal.sc.omtrdc.net dpm.demdex.net *.everesttech.net *.adobe.com widgets.magentocommerce.com www.googleadservices.com *.google-analytics.com googleads.g.doubleclick.net www.google.com bid.g.doubleclick.net *.analytics.google.com www.googletagmanager.com *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com p.typekit.net *.telemetry-dev.adobe.io *.demdex.net plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com *.ftcdn.net *.behance.net t.paypal.com www.paypal.com www.paypalobjects.com fpdbs.paypal.com fpdbs.sandbox.paypal.com *.vimeocdn.com i.ytimg.com *.youtube.com *.paypal.com *.typekit.net *.gstatic.com validator.swagger.io www.sandbox.paypal.com b.stats.paypal.com dub.stats.paypal.com assets.braintreegateway.com c.paypal.com checkout.paypal.com maps.gstatic.com *.sprinklr.com *.global-e.com *.bglobale.com *.ietf.org *.cookielaw.org *.google.ca *.my.site.com *.my.salesforce-scrt.com *.doubleclick.net d1dwsi2ysdg1so.cloudfront.net us.coca-cola.com cocacola.scene7.com ct.pinterest.com *.facebook.com *.userway.org *.agkn.com *.google.com *.snapchat.com https://firebasestorage.googleapis.com data: 'self' 'unsafe-inline'; script-src *.adobedtm.com *.adobe.com unpkg.com/@adobe/ cdn.jsdelivr.net/npm/@adobe/ commerce.adobedtm.com js.magento-datasolutions.com beacon-qa.magento-datasolutions.com beacon-stage.magento-ds.com beacon.magento-ds.com www.googleadservices.com www.google-analytics.com googleads.g.doubleclick.net analytics.google.com www.googletagmanager.com *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com use.typekit.net *.telemetry-dev.adobe.io amcglobal.sc.omtrdc.net *.sentry.io *.sentry-cdn.com plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com livesearch-metrics-qa.magento-datasolutions.com livesearch-metrics.magento-ds.com *.newrelic.com *.nr-data.net assets.adobedtm.com *.adobe.io *.commerce-payment-services.com commerce-payments-sdk.adobe.io *.magento-ds.com www.paypal.com www.sandbox.paypal.com www.paypalobjects.com t.paypal.com magento-recs-sdk.adobe.net s.ytimg.com *.googleapis.com vimeo.com www.vimeo.com *.vimeocdn.com *.youtube.com https://www.gstatic.com/recaptcha/ https://www.google.com/recaptcha/ *.typekit.net google.com *.google.com *.cdn-apple.com *.braintreegateway.com *.magento-datasolutions.com https://rum.hlx.page js.braintreegateway.com assets.braintreegateway.com c.paypal.com pay.google.com api.braintreegateway.com api.sandbox.braintreegateway.com client-analytics.braintreegateway.com client-analytics.sandbox.braintreegateway.com *.paypal.com songbirdstag.cardinalcommerce.com songbird.cardinalcommerce.com maps.googleapis.com https://static.queue-it.net https://assets.queue-it.net https://edge.adobedc.net *.global-e.com *.bglobale.com https://analytics.tiktok.com https://queue.cokestore.com https://ct.pinterest.com *.my.site.com *.my.salesforce-scrt.com *.salesforce.com *.force.com d1dwsi2ysdg1so.cloudfront.net d15ll0qrusyhmh.cloudfront.net rpxnow.com *.rpxnow.com forty11115.pcapredict.com *.gomoxie.solutions js-agent.newrelic.com *.gstatic.com bam.nr-data.net *.coca-cola.com *.pricespider.com *.googletagmanager.com sc-static.net *.sc-static.net *.pinimg.com cdn.kxrd.net *.userway.org *.doubleclick.net connect.facebook.net cdn.krxd.net cdn.cookielaw.org api.addressy.com *.ccnag.com *.sprinklr.com *.adsrvr.org *.snapchat.com *.googleoptimize.com *.coke.com *.avada.io *.shopify.com https://maps.googleapis.com 'self' 'unsafe-inline' 'unsafe-eval'; style-src *.adobe.com *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com fonts.googleapis.com *.telemetry-dev.adobe.io amcglobal.sc.omtrdc.net plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com *.magento-datasolutions.com *.magento-ds.com assets.braintreegateway.com *.global-e.com *.bglobale.com https://cdn.userway.org *.my.site.com *.my.salesforce-scrt.com d1dwsi2ysdg1so.cloudfront.net d15ll0qrusyhmh.cloudfront.net *.gomoxie.solutions p.typekit.net *.pricespider.com api.addressy.com cdn.cookielaw.org *.fontawesome.com https://fonts.bunny.net 'self' 'unsafe-inline'; object-src 'self' 'unsafe-inline'; media-src *.adobe.com *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com *.telemetry-dev.adobe.io amcglobal.sc.omtrdc.net plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com *.sprinklr.com *.global-e.com *.bglobale.com 'self' 'unsafe-inline'; manifest-src *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com 'self' 'unsafe-inline'; connect-src dpm.demdex.net amcglobal.sc.omtrdc.net *.snplow.net commerce.adobedc.net p13n.adobe.io *.adobedc.net *.demdex.net *.google-analytics.com www.googleadservices.com *.analytics.google.com www.googletagmanager.com *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com *.telemetry-dev.adobe.io telemetry-dev.adobe.io *.telemetry.adobe.io telemetry.adobe.io p13n-mr.adobe.io *.sentry.io *.sentry-cdn.com plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com livesearch-metrics-qa.magento-datasolutions.com livesearch-metrics.magento-ds.com commerce-int.adobe.io commerce.adobe.io *.newrelic.com *.nr-data.net vimeo.com api.magento.com *.adobe.io performance.typekit.net www.sandbox.paypal.com www.paypalobjects.com www.paypal.com pilot-payflowlink.paypal.com *.paypal.com google.com *.google.com *.braintreegateway.com *.braintree-api.com *.magento-datasolutions.com *.magento-ds.com api.braintreegateway.com api.sandbox.braintreegateway.com client-analytics.braintreegateway.com client-analytics.sandbox.braintreegateway.com *.cardinalcommerce.com maps.googleapis.com https://edge.adobedc.net *.sprinklr.com https://analytics.tiktok.com https://privacyportal.onetrust.com https://smetrics.coca-colastore.com https://gem-storefront-service-stg.bglobale.com https://webservices.global-e.com/ https://stgepi.bglobale.com https://gepi.global-e.com *.my.site.com *.my.salesforce-scrt.com *.salesforce.com *.force.com d1dwsi2ysdg1so.cloudfront.net d15ll0qrusyhmh.cloudfront.net *.shareacoke.com *.gomoxie.solutions bam.nr-data.net *.doubleclick.net *.coca-cola.com *.coke.com *.b2clogin.com *.facebook.com ct.pinterest.com *.userway.org api.addressy.com *.ccnag.com *.paypalobjects.com *.snapchat.com *.googleapis.com *.cookielaw.org https://get.geojs.io *.avada.io https://maps.googleapis.com 'self' 'unsafe-inline'; child-src assets.braintreegateway.com c.paypal.com *.paypal.com http: https: blob: 'self' 'unsafe-inline'; default-src *.search-admin-ui-qa.magento-datasolutions.com search-admin-ui-qa.magento-datasolutions.com *.search-admin-ui.magento-ds.com search-admin-ui.magento-ds.com *.telemetry-dev.adobe.io telemetry-dev.adobe.io amcglobal.sc.omtrdc.net plp-widgets-ui-qa.magento-datasolutions.com plp-widgets-ui.magento.ds.com searchautocompleteqa.magento-datasolutions.com livesearch-autocomplete.magento-ds.com d1dwsi2ysdg1so.cloudfront.net d15ll0qrusyhmh.cloudfront.net 'self' 'unsafe-inline' 'unsafe-eval'; base-uri 'self' 'unsafe-inline'; report-uri https://cokestore.report-uri.com/r/d/csp/reportOnly; report-to report-endpoint;"
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:15:03.305Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 11 script files"
+    }
+  ]
+}

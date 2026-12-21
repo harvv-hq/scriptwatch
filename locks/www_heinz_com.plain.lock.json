@@ -1,0 +1,369 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:14:08.163Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.heinz.com": {
+      "final_url": "https://www.heinz.com/",
+      "base": null,
+      "csp": {
+        "header": null,
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=31536000; preload",
+        "permissions-policy": "camera=(), display-capture=(), fullscreen=(), geolocation=(), microphone=()",
+        "x-frame-options": "sameorigin",
+        "x-content-type-options": "nosniff",
+        "referrer-policy": "strict-origin-when-cross-origin"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.heinz.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://www.google.com/recaptcha/enterprise.js?waf=session",
+          "src": "https://www.google.com/recaptcha/enterprise.js?render=6LcXRoUpAAAAADJ6CJ5FqaTT4WpekunUmpOZHl7B&waf=session",
+          "host": "www.google.com",
+          "kind": "classic",
+          "masked": {
+            "render": "6LcXRoUpAAAAADJ6CJ5FqaTT4WpekunUmpOZHl7B"
+          },
+          "sha256": "e085608f0eef7b593c42ca3ba5128c6e7a573f3d76f27420eb2905a6e1320888",
+          "bytes": 1775,
+          "integrity": null,
+          "names_hosts": [
+            "www.google.com",
+            "www.gstatic.com"
+          ],
+          "shape": "db8e8b3912c755dfbbc9ad34c39e17644e21cec0443961b9ed09842902500c81",
+          "differs_by_agent": {
+            "bytes_desktop": 1775,
+            "bytes_phone": 1203,
+            "phone_names_hosts": []
+          }
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/304-042b2c60153e253c.js",
+          "src": "https://www.heinz.com/_next/static/chunks/304-042b2c60153e253c.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "afb46968b9f14b5e45eee3282593a2d36e8102199da50075349467fd5ef97741",
+          "bytes": 26968,
+          "integrity": null,
+          "names_hosts": [
+            "www.google.com"
+          ],
+          "shape": "3bc4b7454c4d69b25a1474f73b680902123d2bdac4b597135733385d81768417"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/48-86bb52139de147fa.js",
+          "src": "https://www.heinz.com/_next/static/chunks/48-86bb52139de147fa.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "3d7cf5901c28dcdf8c5f0b2c08dc7081300ba15f82d9e9f1730693ab19c07205",
+          "bytes": 10742,
+          "integrity": null,
+          "names_hosts": [
+            "dummy.com"
+          ],
+          "shape": "d436917581fd18f90581675659c34572f1e14a8b3ea578ed2441498ff8f87690"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/609-c75380503a83da00.js",
+          "src": "https://www.heinz.com/_next/static/chunks/609-c75380503a83da00.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "d90c3112d2bede6bf58a37d76dbfcec2cdb878998c2cd67b5783a1dc7aed82cd",
+          "bytes": 17327,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "f7d200c774f30d13f2f44d6f2c4338eaeca7ed30de1c18ea51b2fee6d9170c81"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/684-f55ed1d1a63a960d.js",
+          "src": "https://www.heinz.com/_next/static/chunks/684-f55ed1d1a63a960d.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "60de50b46eff00ace3789c79577375de55308f4639e13bedf49ba8bf2aa6dcd5",
+          "bytes": 8058,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4e58845d2f73971273d21698b18647d09bbc93607846c22c1ebf81633416fc63"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/928-f599c0ce5dff003c.js",
+          "src": "https://www.heinz.com/_next/static/chunks/928-f599c0ce5dff003c.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "7da31e832cf2701d73f8ff0c30120c1b02012d387bfc3d8056417b7264463eca",
+          "bytes": 149423,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0bce204adf121a4ab61e7b1c001e118763ba2591e63ac8fddfde2633c3dc5ceb"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/framework-2bc10e4cfb4f8913.js",
+          "src": "https://www.heinz.com/_next/static/chunks/framework-2bc10e4cfb4f8913.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "c8c2bf098901afd9b63034d9cff878e92111a838ff30f53e578b8fea98bc9333",
+          "bytes": 377134,
+          "integrity": null,
+          "names_hosts": [
+            "react.dev",
+            "www.w3.org"
+          ],
+          "shape": "44267f842a331dd184a50e1ab301674a9b19ead83e08724e2c7fc242a3231950",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/main-5555c0fe7fca9450.js",
+          "src": "https://www.heinz.com/_next/static/chunks/main-5555c0fe7fca9450.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "2145153d8179b4b9a5957775219f5e8820d5442ead8a188fb07e870c0b561dcb",
+          "bytes": 139499,
+          "integrity": null,
+          "names_hosts": [
+            "nextjs.org",
+            "res.cloudinary.com"
+          ],
+          "shape": "535ec782601ee71e21d573f301b837d63ba5b64276869f5cf9f53057dd0eb618",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/pages/_app-1ad2fc9e2c5fc32d.js",
+          "src": "https://www.heinz.com/_next/static/chunks/pages/_app-1ad2fc9e2c5fc32d.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "225b36af86a0e212fc5c12396927fd42a3a63933ae3720cac4bdd221428cac9a",
+          "bytes": 5294105,
+          "integrity": null,
+          "names_hosts": [
+            "alg.li",
+            "app.contentful.com",
+            "apps.bazaarvoice.com",
+            "brands.dev.kraftheinz.com",
+            "brands.npr.kraftheinz.com",
+            "brands.prv.kraftheinz.com",
+            "brands.stg.kraftheinz.com",
+            "cdn.allotta.io",
+            "cdn.fonts.net",
+            "cdn.jsdelivr.net/npm",
+            "cdn.jsdelivr.net/npm/search-insights",
+            "cloudinary.com",
+            "en.wikipedia.org",
+            "example.com",
+            "flipside.com",
+            "formatjs.github.io",
+            "github.com",
+            "heinz.dev.kraftheinz.com",
+            "heinz.npr.kraftheinz.com",
+            "heinz.prv.kraftheinz.com",
+            "heinz.stg.kraftheinz.com",
+            "html.spec.whatwg.org",
+            "json-schema.org",
+            "kraftheinz.com",
+            "lunchables.dev.kraftheinz.com",
+            "lunchables.npr.kraftheinz.com",
+            "lunchables.prv.kraftheinz.com",
+            "lunchables.stg.kraftheinz.com",
+            "lytics.dev",
+            "nextjs.org",
+            "npms.io",
+            "oscarmayer.dev.kraftheinz.com",
+            "oscarmayer.npr.kraftheinz.com",
+            "oscarmayer.prv.kraftheinz.com",
+            "oscarmayer.stg.kraftheinz.com",
+            "picsum.photos",
+            "placeholder.invalid",
+            "policies.google.com",
+            "privacyportal-uk.onetrust.com",
+            "res.cloudinary.com",
+            "schema.org",
+            "shop.kraftmacandcheese.com",
+            "testing-library.com",
+            "testing-playground.com",
+            "twitter.com",
+            "unpkg.com",
+            "upload-widget.cloudinary.com",
+            "wtb-tag.mikmak.ai",
+            "www.algolia.com",
+            "www.facebook.com",
+            "www.googletagmanager.com",
+            "www.gravatar.com",
+            "www.heinz.com",
+            "www.instagram.com",
+            "www.kraftheinz.com",
+            "www.lunchables.com",
+            "www.myfoodandfamily.com",
+            "www.oscarmayer.com",
+            "www.pinterest.com",
+            "www.tiktok.com",
+            "www.w3.org",
+            "www.wikidata.org",
+            "www.youtube.com"
+          ],
+          "shape": "af99d8c04c5b144b8376ce395e9319fc8969bf6a37e47191012a304be87cf2a0"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/pages/index-655fdc93a43dfd45.js",
+          "src": "https://www.heinz.com/_next/static/chunks/pages/index-655fdc93a43dfd45.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "dffa499df9b9a96fa5d112b9f5c2a4e0bce035ca5b61777865f693b3084bedc2",
+          "bytes": 1822,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c77e27d402d47c9194df547ac70a6fe018ce48218e75cb98bd270680c30ac834"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "src": "https://www.heinz.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+          "bytes": 112594,
+          "integrity": null,
+          "names_hosts": [
+            "github.com"
+          ],
+          "shape": "86c884391bab64de7cf910cbfad18c7cc2977aeee67cd22cbf0405a2b846f4ec",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/vendor-contentful-b95f620c11bc33a0.js",
+          "src": "https://www.heinz.com/_next/static/chunks/vendor-contentful-b95f620c11bc33a0.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "15f0ad8c9baeea9a4b3ee4b5ba7aeb0e5b1e9b40cb43ee47d09d322f3a5c7271",
+          "bytes": 52192,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a15ae793254bf01149fe4c590f7b8930f4c3bf2965b9ceff8e9d46005204cd46"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/vendor-motion-8cc618ccd958f6b6.js",
+          "src": "https://www.heinz.com/_next/static/chunks/vendor-motion-8cc618ccd958f6b6.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "fd14e88900643b8aa72e0562d200593674e92ead6018364a0008b5614585cc52",
+          "bytes": 48234,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "85efcbf79f450c887ce20980dac1b966ba0f246917699352ee520c5d2e79d1f3"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/vendor-ninetailed-08a45af52427470b.js",
+          "src": "https://www.heinz.com/_next/static/chunks/vendor-ninetailed-08a45af52427470b.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "8ced3646aee05444335a3c3b7713ac04d011d4cfe7c356b256d28f07d3cf13b9",
+          "bytes": 97466,
+          "integrity": null,
+          "names_hosts": [
+            "app.ninetailed.io",
+            "docs.ninetailed.io",
+            "experience.ninetailed.co",
+            "ingest.insights.ninetailed.co",
+            "preview.widgets.ninetailed.io"
+          ],
+          "shape": "477dac59fadfa51c58d8e01ebb216b3242ed4ec0c254373faa05d697bb7a66c5"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/chunks/webpack-3b8f294284cd301e.js",
+          "src": "https://www.heinz.com/_next/static/chunks/webpack-3b8f294284cd301e.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "dfaed7be10fbebb460a4134e05f9f19b60a9eff90c1b4498ffbd274240882532",
+          "bytes": 4030,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c3882022b6a3edf78c2899e782f22d53f05006aa5154f7c75cd84dd3eeec424d"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/etkRFx__wRnqec3yYi_Bu/_buildManifest.js",
+          "src": "https://www.heinz.com/_next/static/etkRFx__wRnqec3yYi_Bu/_buildManifest.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "5f2e51de4ef25f443e88375e4ae356d7c0043fd34b6cdb3c9d8563adc4d505aa",
+          "bytes": 11213,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "11fa6867cf12d0caac15b8a88e063a64006538cb060edf5842965f2e4600a829"
+        },
+        {
+          "key": "https://www.heinz.com/_next/static/etkRFx__wRnqec3yYi_Bu/_ssgManifest.js",
+          "src": "https://www.heinz.com/_next/static/etkRFx__wRnqec3yYi_Bu/_ssgManifest.js",
+          "host": "www.heinz.com",
+          "kind": "classic",
+          "sha256": "05f203ccf807eda93920b6dc2bd460afe74bad30aea047d7d46445583606c542",
+          "bytes": 112,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "117dbc7246126d72931c1d10a6ce058dd981e27c9767e345475a6fabb0cb301c"
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "80bc6f20f92bcb392db0fa3ebd7896e1fed72c713e47172dbc4b038883fdfe21",
+          "shape": "80bc6f20f92bcb392db0fa3ebd7896e1fed72c713e47172dbc4b038883fdfe21",
+          "bytes": 166,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ],
+        "permissions-policy": [
+          "camera=(), display-capture=(), fullscreen=(), geolocation=(), microphone=()"
+        ],
+        "x-frame-options": [
+          "sameorigin"
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          "strict-origin-when-cross-origin"
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          null
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:14:08.165Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 17 script files"
+    }
+  ]
+}

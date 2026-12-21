@@ -1,0 +1,348 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:14:37.743Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.nintendo.com/us/": {
+      "final_url": "https://www.nintendo.com/us/",
+      "base": null,
+      "csp": {
+        "header": null,
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=31557600"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.nintendo.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "host": "cdn.cookielaw.org",
+          "kind": "classic",
+          "sha256": "85790f64a34a11b341bcda3da51a8093d470f07ccfa16b01a230ff854fbac175",
+          "bytes": 26819,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78"
+        },
+        {
+          "key": "https://polyfill-fastly.io/v3/polyfill.min.js?features=Intl%2CIntersectionObserver%2CIntl.Locale%2CIntl.NumberFormat%2CResizeObserver%2CMediaQueryList.prototype.removeEventListener%2CMediaQueryList.prototype.addEventListener",
+          "src": "https://polyfill-fastly.io/v3/polyfill.min.js?features=Intl%2CIntersectionObserver%2CIntl.Locale%2CIntl.NumberFormat%2CResizeObserver%2CMediaQueryList.prototype.removeEventListener%2CMediaQueryList.prototype.addEventListener",
+          "host": "polyfill-fastly.io",
+          "kind": "classic",
+          "sha256": "6c68769e8470ce89a0f2270529a5d47db00917e3ef9df946dca202098f09d0a2",
+          "bytes": 104,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "54db8b716a226db21edd731af4582e1624849101d3f208bbf0ac08f106c908e1",
+          "differs_by_agent": {
+            "bytes_desktop": 104,
+            "bytes_phone": 6916,
+            "phone_names_hosts": []
+          }
+        },
+        {
+          "key": "https://www.nintendo.com/us/_next/static/Bf7_twB4wulZeek172q0O/_buildManifest.js",
+          "src": "https://www.nintendo.com/us/_next/static/Bf7_twB4wulZeek172q0O/_buildManifest.js",
+          "host": "www.nintendo.com",
+          "kind": "classic",
+          "sha256": "1de2aa5a57b6ba5018651dad6489e7b050b2ba65b7b35be03a823a8d556e322a",
+          "bytes": 21540,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8654eface160b6a3829035666766bf30ffef2f78ef18a164439a2d4e5dad8247"
+        },
+        {
+          "key": "https://www.nintendo.com/us/_next/static/Bf7_twB4wulZeek172q0O/_ssgManifest.js",
+          "src": "https://www.nintendo.com/us/_next/static/Bf7_twB4wulZeek172q0O/_ssgManifest.js",
+          "host": "www.nintendo.com",
+          "kind": "classic",
+          "sha256": "d3a1340e6ad0f391695db50833f28f1dfa16e245a8d8a3b4073dfd78de52bf43",
+          "bytes": 166,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "34bfd3d79ac78c50fc170e5654bea221e9e36f4688313599fc4978a13a394447"
+        },
+        {
+          "key": "https://www.nintendo.com/us/_next/static/chunks/10246-566015d818603b5a.js",
+          "src": "https://www.nintendo.com/us/_next/static/chunks/10246-566015d818603b5a.js",
+          "host": "www.nintendo.com",
+          "kind": "classic",
+          "sha256": "40ab96f0e2102f06a7530ce4400df85061ccc3f07b075acafa76e9e5469b6c00",
+          "bytes": 9112,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "54998a53cc9fafd344111a4ad8b03988beb7b8144cdaea6deb2c6fed829d25ec"
+        },
+        {
+          "key": "https://www.nintendo.com/us/_next/static/chunks/13279-92f1b81968181194.js",
+          "src": "https://www.nintendo.com/us/_next/static/chunks/13279-92f1b81968181194.js",
+          "host": "www.nintendo.com",
+          "kind": "classic",
+          "sha256": "de8b5d60a087e9d049bbaafe78d09007ab2f724b6ae4c61b0ce88d391265f80a",
+          "bytes": 15896,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "9dd4bb66aa2033c6965ba85be03de8b2a4a956df5a1fbc8d473fc367112f8e5f"
+        },
+        {
+          "key": "https://www.nintendo.com/us/_next/static/chunks/framework-d58543bc8e332f02.js",
+          "src": "https://www.nintendo.com/us/_next/static/chunks/framework-d58543bc8e332f02.js",
+          "host": "www.nintendo.com",
+          "kind": "classic",
+          "sha256": "bc5de1b80fa2535922749e3b2c2a7522954c58714383c5bc29f3165667152f1a",
+          "bytes": 190261,
+          "integrity": null,
+          "names_hosts": [
+            "react.dev",
+            "www.w3.org"
+          ],
+          "shape": "efe45ccba4c4654abc350e0224bd77c54fc7560aaa0b63b803122f18728178a5",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nintendo.com/us/_next/static/chunks/main-db7b809d591af728.js",
+          "src": "https://www.nintendo.com/us/_next/static/chunks/main-db7b809d591af728.js",
+          "host": "www.nintendo.com",
+          "kind": "classic",
+          "sha256": "1f50519be4c38889510297f69b4a3d79d934f19efd329e57578aa000b42abcef",
+          "bytes": 426517,
+          "integrity": null,
+          "names_hosts": [
+            "ec.nintendo.com",
+            "example.com",
+            "nextjs.org",
+            "nintendo.quiq-api.com",
+            "support.nintendo.com",
+            "www.nintendo.com"
+          ],
+          "shape": "26e76d487d11357f8cbdfb0108b69db9aebf1eae1df43f47ded28d906a9294f0",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nintendo.com/us/_next/static/chunks/pages/_app-66f12d4840de0265.js",
+          "src": "https://www.nintendo.com/us/_next/static/chunks/pages/_app-66f12d4840de0265.js",
+          "host": "www.nintendo.com",
+          "kind": "classic",
+          "sha256": "4d3add879fc95c09d6de094f3f7356155975385154dd0bb12f1c1e66f5009760",
+          "bytes": 2903136,
+          "integrity": null,
+          "names_hosts": [
+            "accounts.nintendo.com",
+            "acme.com",
+            "addons.mozilla.org",
+            "alg.li",
+            "api.accounts.nintendo.com",
+            "app.contentful.com",
+            "assets.nintendo.com",
+            "careers.nintendo.com",
+            "caru.bbbprograms.org",
+            "cdn.accounts.nintendo.com",
+            "cdn.cookielaw.org",
+            "cdn.jsdelivr.net/npm",
+            "cdn.pricespider.com",
+            "chrome.google.com",
+            "classindportal.mj.gov.br",
+            "dev.apollodata.com",
+            "ec.nintendo.com",
+            "en-americas-support.nintendo.com",
+            "es-americas-support.nintendo.com",
+            "fb.me",
+            "fr-americas-support.nintendo.com",
+            "github.com",
+            "go.apollo.dev",
+            "graph.nintendo.com",
+            "instagram.com",
+            "my.nintendo.com",
+            "nintendo.quiq-api.com",
+            "nintendoofamerica.co1.qualtrics.com",
+            "play.nintendo.com",
+            "pt-americas-support.nintendo.com",
+            "registry.npmjs.org",
+            "res.cloudinary.com",
+            "schema.org",
+            "support.nintendo.com",
+            "twitter.com",
+            "unpkg.com",
+            "us.app.unleash-hosted.com",
+            "www.esrb.org",
+            "www.facebook.com",
+            "www.googletagmanager.com",
+            "www.instagram.com",
+            "www.nintendo.co.jp",
+            "www.nintendo.com",
+            "www.p65warnings.ca.gov",
+            "www.w3.org",
+            "www.youtube",
+            "www.youtube.com",
+            "yarnpkg.com"
+          ],
+          "shape": "3693b7d87e0f6293eda62eeff50f09677ae9d78f99ef6b605d83afda7277752e",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nintendo.com/us/_next/static/chunks/pages/index-d8987cbc1c23034f.js",
+          "src": "https://www.nintendo.com/us/_next/static/chunks/pages/index-d8987cbc1c23034f.js",
+          "host": "www.nintendo.com",
+          "kind": "classic",
+          "sha256": "a0a25d7d0b8162149d2798b754af9a09596c8b7a3bbfca665e03831d864d20c1",
+          "bytes": 28254,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "50c79f93512bb42346777c843d2bdde5a419f9536da8346ac0cc5a89d399c927"
+        },
+        {
+          "key": "https://www.nintendo.com/us/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "src": "https://www.nintendo.com/us/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "host": "www.nintendo.com",
+          "kind": "classic",
+          "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+          "bytes": 112594,
+          "integrity": null,
+          "names_hosts": [
+            "github.com"
+          ],
+          "shape": "86c884391bab64de7cf910cbfad18c7cc2977aeee67cd22cbf0405a2b846f4ec",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nintendo.com/us/_next/static/chunks/webpack-37571f2c9ed0ef09.js",
+          "src": "https://www.nintendo.com/us/_next/static/chunks/webpack-37571f2c9ed0ef09.js",
+          "host": "www.nintendo.com",
+          "kind": "classic",
+          "sha256": "336c3530470739eb5430690c92754e4378b8cf28d3305f042868fb016928aac9",
+          "bytes": 16151,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "fbaedf1de593d4308424fbc53394288ce339ab1cab06a2a88056ab7f008853c0"
+        },
+        {
+          "key": "https://www.nintendo.com/us/optimizelyjs/6623157105197056.js",
+          "src": "https://www.nintendo.com/us/optimizelyjs/6623157105197056.js",
+          "host": "www.nintendo.com",
+          "kind": "classic",
+          "sha256": "004f3bcad05b15e065652221c7f141033353ff56213f7c3d289988092b84fe1e",
+          "bytes": 430661,
+          "integrity": null,
+          "names_hosts": [
+            "a5740182066954240.cdn.optimizely.com",
+            "api.au1.odp.optimizely.com",
+            "api.eu1.odp.optimizely.com",
+            "api.zaius.com",
+            "app.optimizely.com",
+            "cdn.optimizely.com",
+            "cdn3.optimizely.com",
+            "develrc-app.optimizely.com",
+            "logx.optimizely.com",
+            "prediction.cmab.optimizely.com",
+            "rum.optimizely.com",
+            "v3-staging.api.zaius.com",
+            "www.nintendo.com"
+          ],
+          "shape": "9cea7770ef4cf43ea37fb3cf8984aa34bd7bc16a4196ac95f7396a2890922654",
+          "builds_address": true
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "4009527b06902e2fcd3c2ce78c0652caf43bda1783d1577198d0c3919782c607",
+          "shape": "c67810d5a03b43792a74501db327a6e6263e36965dc284a8504457dcd181335d",
+          "bytes": 845,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4d23f534f97ba2fdd23be5a541152fb4deed7a7aa9a8b7c50ad57b3af48d24e7",
+          "shape": "e24636c759554442b7671b901d2e61d538cc69376cf00910444b02de3a957486",
+          "bytes": 2371,
+          "kind": "classic"
+        },
+        {
+          "sha256": "79235be045b555f45c22a19f3227e30a7ba77184de0fb58fc808177ddbf4590b",
+          "shape": "16ce2f7642a2bc6ce441ec47709b81c23ae39ab0e5451b2924dc2751e87f3488",
+          "bytes": 660,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a2de2e58c50b3a040444955e5bed514b82e241acde87d5586be2336f0097e375",
+          "shape": "8f1a66bb3132bd59867f5baedeb2e755bfbe69ce10d24878f5514897051fe90d",
+          "bytes": 16,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a7b184efc6db3070eb138216ce988c4adb40b13a54bbbc308b9ff0be71f9e0eb",
+          "shape": "8f1a66bb3132bd59867f5baedeb2e755bfbe69ce10d24878f5514897051fe90d",
+          "bytes": 16,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ee6bb81f4e9fc030a39a7c71affc4d1f2b900baa4b4c7af83361388d7c39599b",
+          "shape": "ee6bb81f4e9fc030a39a7c71affc4d1f2b900baa4b4c7af83361388d7c39599b",
+          "bytes": 57,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f62a980a287d929938dbd5222518a9f2493ef3b6f4299d61bd815de5e9465a45",
+          "shape": "1bec016c083e94ecf6576d6ea74ef9e5e2f59a140019cab8bbb5cbe622349b7d",
+          "bytes": 660,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "www.googletagmanager.com"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=31557600"
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          null
+        ],
+        "x-content-type-options": [
+          null
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          null
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:14:37.744Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 13 script files"
+    }
+  ]
+}

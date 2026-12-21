@@ -1,0 +1,653 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:14:11.907Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.nike.com": {
+      "final_url": "https://www.nike.com/",
+      "base": null,
+      "csp": {
+        "header": "frame-ancestors 'self' *.nike.com *.nikecloud.com *.nikedev.com",
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=2628000 ; includesubdomains",
+        "permissions-policy": "ch-ua-model=(\"https://sdk-api-v1.singular.net\"), ch-ua-platform-version=(\"https://sdk-api-v1.singular.net\"), ch-ua-full-version-list=(\"https://sdk-api-v1.singular.net\")",
+        "x-frame-options": "sameorigin"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.nike.com"
+        },
+        {
+          "kind": "frame",
+          "host": "www.nike.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://static-assets.nike.com/video-player/2.2.0/nike-one-video-player.min.js",
+          "src": "https://static-assets.nike.com/video-player/2.2.0/nike-one-video-player.min.js",
+          "host": "static-assets.nike.com",
+          "kind": "classic",
+          "sha256": "c9e558c29be5ceb76dd3422b42c68b287e9d56481ea98e010add7f3d7edb557c",
+          "bytes": 717517,
+          "integrity": null,
+          "names_hosts": [
+            "api.nike.com",
+            "datatracker.ietf.org",
+            "example.com",
+            "git.io",
+            "github.com",
+            "tools.ietf.org",
+            "vjs.zencdn.net",
+            "www.w3.org"
+          ],
+          "shape": "a7a468a000c44ea2d657a166c671fb9bd5e8bba915f35562526ece4a02e7f3a8",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nike.com/149e9513-01fa-4fb0-aad4-566afd725d1b/2d206a39-8ed7-437e-a3be-862e0f06eea3/p.js",
+          "src": "https://www.nike.com/149e9513-01fa-4fb0-aad4-566afd725d1b/2d206a39-8ed7-437e-a3be-862e0f06eea3/p.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "83836328df055c22c9f4ff2c089ac447c22600c4fbe7309030618b7d51c6a758",
+          "bytes": 162565,
+          "integrity": null,
+          "names_hosts": [
+            "github.com"
+          ],
+          "shape": "605d7f17f3508baa378591dd973b11fc54ad74f4dbdf47b32926a3c58cda45d8",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nike.com/_next/static/3rArTrlxil05LpluRpbvW/_buildManifest.js",
+          "src": "https://www.nike.com/_next/static/3rArTrlxil05LpluRpbvW/_buildManifest.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "a44f161f5b35de54e1a75c8eb9b967972c3db90d7d59bd2af728c7b43fa97abb",
+          "bytes": 589,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4a215361e33d0dbb2d2066f675c7c88c83c1e540a7b9aeb78dff3de2c1c9100f"
+        },
+        {
+          "key": "https://www.nike.com/_next/static/3rArTrlxil05LpluRpbvW/_ssgManifest.js",
+          "src": "https://www.nike.com/_next/static/3rArTrlxil05LpluRpbvW/_ssgManifest.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e",
+          "bytes": 77,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e"
+        },
+        {
+          "key": "https://www.nike.com/_next/static/chunks/710-70268ed587ff5229.js",
+          "src": "https://www.nike.com/_next/static/chunks/710-70268ed587ff5229.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "b97160c76ccc8a84700bad427776db74b3da249e182b1a3d8ce74b5a278f8a65",
+          "bytes": 202381,
+          "integrity": null,
+          "names_hosts": [
+            "fb.me"
+          ],
+          "shape": "6d3ca8a8c897ffa0aeaafbe66b48c392be5694cabba305a64d5053f67adf89bc"
+        },
+        {
+          "key": "https://www.nike.com/_next/static/chunks/framework-6f33a84c5592a490.js",
+          "src": "https://www.nike.com/_next/static/chunks/framework-6f33a84c5592a490.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "6c4198ca224d849e9a5ce1deacf59c810ab98c49413babf5bbd668d0a5323e68",
+          "bytes": 834,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4a7858cc751028dd8c825d54c79a37ac6bd4feaf836250708e2b0cd13f883d6e"
+        },
+        {
+          "key": "https://www.nike.com/_next/static/chunks/main-c6a5aa7ea7abe2d7.js",
+          "src": "https://www.nike.com/_next/static/chunks/main-c6a5aa7ea7abe2d7.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "2370103c340fbb7fa30ddfc101ea41e946fd83d67d9faf1bf491c91700b8de3a",
+          "bytes": 125731,
+          "integrity": null,
+          "names_hosts": [
+            "nextjs.org"
+          ],
+          "shape": "75249b410693567bd051a445e7796b63bc110d19afb4d12668de0b78e107fe7f",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nike.com/_next/static/chunks/pages/%5B%5B...page%5D%5D-25c1018136d8eab3.js",
+          "src": "https://www.nike.com/_next/static/chunks/pages/%5B%5B...page%5D%5D-25c1018136d8eab3.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "a6c3ecb1bee5c17e71dd67eb9efdeb10f8061beec5e9c50ae3339b59aefe6e0e",
+          "bytes": 231597,
+          "integrity": null,
+          "names_hosts": [
+            "aeu.alicdn.com",
+            "analytics.nike.com",
+            "api.nike.com",
+            "api.nike.com.cn",
+            "api.segment.io",
+            "assets-commerce-nikecloud-com.s3.amazonaws.com",
+            "assets-commerce-nikecloud-com.s3.us-east-1.amazonaws.com",
+            "assets.pxlecdn.com",
+            "c.static-nike.com",
+            "cdnjs.cloudflare.com",
+            "connect.facebook.net",
+            "en.wikipedia.org",
+            "g.alicdn.com",
+            "insights-collector.newrelic.com",
+            "manifest.prod.boltdns.net",
+            "schema.org",
+            "secure-store.nike.com",
+            "static.nike.com",
+            "twitter.com",
+            "unite.nike.com",
+            "web.nike.com",
+            "www.converse.com",
+            "www.facebook.com",
+            "www.instagram.com",
+            "www.linkedin.com",
+            "www.nike.com",
+            "www.wikidata.org",
+            "www.youtube.com"
+          ],
+          "shape": "a8aa5e856ea2ee499fa99adc7010095583c3eb117b383ca3e9916b58836c85aa"
+        },
+        {
+          "key": "https://www.nike.com/_next/static/chunks/pages/_app-16a16a16e4ce3d00.js",
+          "src": "https://www.nike.com/_next/static/chunks/pages/_app-16a16a16e4ce3d00.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "eec94fa1d093645928e0f5d53a6c2bc8999a4fa2fc97443323e9b83345f45147",
+          "bytes": 283306,
+          "integrity": null,
+          "names_hosts": [
+            "agreementservice.svs.nike.com",
+            "api.nike.com",
+            "assets.nmp.nike.com",
+            "content.services.nike.com",
+            "developer.mozilla.org",
+            "github.com",
+            "redux.js.org",
+            "snkrs.prod.commerce.nikecloud.com",
+            "www.nike.com"
+          ],
+          "shape": "e0a9f06f52f1c788d02ad714199c7f5f3cbb620a3abedaab13bb9913e50f8358",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nike.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "src": "https://www.nike.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+          "bytes": 112594,
+          "integrity": null,
+          "names_hosts": [
+            "github.com"
+          ],
+          "shape": "86c884391bab64de7cf910cbfad18c7cc2977aeee67cd22cbf0405a2b846f4ec",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nike.com/_next/static/chunks/webpack-85c87cfc43f1ad9b.js",
+          "src": "https://www.nike.com/_next/static/chunks/webpack-85c87cfc43f1ad9b.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "89d665a2930fb94077eadf0efc50ae82a86fdc4dd0d8e6ac38fb5c95049b0b94",
+          "bytes": 5344,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c14c3a0456027bdd3b0fa32aa1094c1b2f3eb4dcd4cf17a0eda7c3c63ff37140"
+        },
+        {
+          "key": "https://www.nike.com/assets/measure/data-capture/mc.js",
+          "src": "https://www.nike.com/assets/measure/data-capture/mc.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "3314e55749ec5a40cd760b9a42a322e56e3856a4003912dd33e4a1807d2a0143",
+          "bytes": 30849,
+          "integrity": null,
+          "names_hosts": [
+            "consumersignals.services.nike.com",
+            "github.com",
+            "insights-collector.newrelic.com",
+            "product-proxy-v2.adtech-prod.nikecloud.com",
+            "product-proxy.adtech-prod.nikecloud.com.cn",
+            "www.nike.com.cn"
+          ],
+          "shape": "b7f3035b3b18d45ab05a96ed0e09815e6dacd2a54a0fb50a01a2207a06614085"
+        },
+        {
+          "key": "https://www.nike.com/assets/vendor/@emotion/core/10.3.1/core.umd.min.js",
+          "src": "https://www.nike.com/assets/vendor/@emotion/core/10.3.1/core.umd.min.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "bfdb88f9cd00c2c6835c7356e02a6dba4f95816b44fdf6d5eb0297b632eb9c13",
+          "bytes": 17951,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "27fe7b15e3ab31f207f832c4f15c9dbdffa9b6e1d1d29caf5f91c581d3a3c390"
+        },
+        {
+          "key": "https://www.nike.com/assets/vendor/@emotion/styled-base/10.3.0/styled-base.umd.min.js",
+          "src": "https://www.nike.com/assets/vendor/@emotion/styled-base/10.3.0/styled-base.umd.min.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "959c87640d8ab301082b25ed822eaaf5927961caa9b27596c1c45a0fa024db1e",
+          "bytes": 10353,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "025b1d8a3d761d8f59a2118d69e197be56b9c7306f38da9dc8a0e3a8626a3c19"
+        },
+        {
+          "key": "https://www.nike.com/assets/vendor/@emotion/styled/10.3.0/styled.umd.min.js",
+          "src": "https://www.nike.com/assets/vendor/@emotion/styled/10.3.0/styled.umd.min.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "e0908b82328340667ad95159a2f161f206298a117bca3154b21c56b209a03a8b",
+          "bytes": 11414,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "9255b0dc4e303d5268ad65c7667a037fa218c907e02a36c7960f06f14df8927a"
+        },
+        {
+          "key": "https://www.nike.com/assets/vendor/react-dom/18.3.1/react-dom.production.min.js",
+          "src": "https://www.nike.com/assets/vendor/react-dom/18.3.1/react-dom.production.min.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "35f4f974f4b2bcd44da73963347f8952e341f83909e4498227d4e26b98f66f0d",
+          "bytes": 131835,
+          "integrity": null,
+          "names_hosts": [
+            "reactjs.org",
+            "www.w3.org"
+          ],
+          "shape": "739b0078f68ccee9afbe9ae133351e3947ceb237120524770753d3b67147ca6a",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nike.com/assets/vendor/react/18.3.1/react.production.min.js",
+          "src": "https://www.nike.com/assets/vendor/react/18.3.1/react.production.min.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "d949f1c3687aedadcedac85261865f29b17cd273997e7f6b2bfc53b2f9d4c4dd",
+          "bytes": 10751,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "87f94b3284e1b1e7fa1af291b4ec3aa6f6621adda34da7864851cb19b9c71dea"
+        },
+        {
+          "key": "https://www.nike.com/static/analytics-client/public/analytics-client.min.js",
+          "src": "https://www.nike.com/static/analytics-client/public/analytics-client.min.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "3e752e65943d1514672d6466dd5e9f9c9b19325df895f3cfcd9e2664d41414b0",
+          "bytes": 101414,
+          "integrity": null,
+          "names_hosts": [
+            "github.com",
+            "www.nike.com"
+          ],
+          "shape": "cd3e4ebd51c9d988aaebf38eb6aeacbac346a596ebd983462d93fb2f702f9c0a",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nike.com/static/experience/experimentation-eng/bellotti/playmaker/playmaker.js",
+          "src": "https://www.nike.com/static/experience/experimentation-eng/bellotti/playmaker/playmaker.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "7346720e36db81569e329f864d4029bd0ef366373a3254e0497959caf4cca819",
+          "bytes": 146854,
+          "integrity": null,
+          "names_hosts": [
+            "api-test.nikecloud.com",
+            "api.nike.com",
+            "insights-collector.newrelic.com"
+          ],
+          "shape": "e39731e2c57d178b5a678c3e41485aa927a243244819b47b1489fea631da1362",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nike.com/static/experience/experimentation-eng/gridiron/gridiron.js",
+          "src": "https://www.nike.com/static/experience/experimentation-eng/gridiron/gridiron.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "c2e480ec76949980df8bb5cc2a6b438445eca6b4d96ab95d5cfac4c8f19cbf59",
+          "bytes": 21350,
+          "integrity": null,
+          "names_hosts": [
+            "insights-collector.newrelic.com"
+          ],
+          "shape": "70a4edb51107877215862751556419d7a093ecf9624170f3e399355dc93f2725"
+        },
+        {
+          "key": "https://www.nike.com/static/experience/experimentation-eng/optimization-client/optimization-client.js",
+          "src": "https://www.nike.com/static/experience/experimentation-eng/optimization-client/optimization-client.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "d4281a5f2254db17855e3dee398eca6a6f0067e4cb5ebb21ebe1b46379404eac",
+          "bytes": 403039,
+          "integrity": null,
+          "names_hosts": [
+            "adobe.ly",
+            "experimentation.halfpipe.nike.com",
+            "github.com",
+            "ns.adobe.com",
+            "www.everestjs.net",
+            "www.nike.com",
+            "www.w3.org"
+          ],
+          "shape": "10b9939ddd12f99e019b73056953c8b34f350e042c6da2237092ce1ab961083c",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nike.com/static/privacy-core/public/privacy-core.js",
+          "src": "https://www.nike.com/static/privacy-core/public/privacy-core.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "89a82eba6e424c618b6aa2c4b6b411133a1dc70112a15ea798f682f01fbb8711",
+          "bytes": 58535,
+          "integrity": null,
+          "names_hosts": [
+            "api.nike.com",
+            "redux.js.org"
+          ],
+          "shape": "860fcb0b93b5a03be065b650a3e241e7e385de9bc847fabe3aae94d00104b14c",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/commons.clientBundle.55d12c6ea7804d5c3705.js",
+          "src": "https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/commons.clientBundle.55d12c6ea7804d5c3705.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "ed5ebd5272321161783fd1039e823465b60fea7f753b905bbb3f18e292e57cb1",
+          "bytes": 354988,
+          "integrity": null,
+          "names_hosts": [
+            "content.nike.com",
+            "fb.me",
+            "github.com",
+            "medium.com"
+          ],
+          "shape": "3b4b6bb7b082dc24babf2075017e8c24c84163b2db2a11b91d924f1c38e18b13"
+        },
+        {
+          "key": "https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/footer.clientBundle.55d12c6ea7804d5c3705.js",
+          "src": "https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/footer.clientBundle.55d12c6ea7804d5c3705.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "b875bdc988a7a955b936e72c01698a0264c5d6a9562be09e65d79debede13cb0",
+          "bytes": 152382,
+          "integrity": null,
+          "names_hosts": [
+            "github.com",
+            "tnec.fpg.kr",
+            "www.ftc.go.kr",
+            "www.nike.ae",
+            "www.nike.cl",
+            "www.nike.com",
+            "www.nike.com.ar",
+            "www.nike.com.br",
+            "www.nike.com.cn",
+            "www.nike.com.co",
+            "www.nike.com.hk",
+            "www.nike.com.kw",
+            "www.nike.com.pe",
+            "www.nike.com.uy",
+            "www.nike.in",
+            "www.nike.qa",
+            "www.nike.sa"
+          ],
+          "shape": "06d0d86e0cbcb0790ec70301f4d16b92d1903998b69160d66e2ffcd5aa1f33e8",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/header.clientBundle.55d12c6ea7804d5c3705.js",
+          "src": "https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/header.clientBundle.55d12c6ea7804d5c3705.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "c20b98c6cde22f0e28bffdc1b21f4b251b8a64bf97356b0d6c015f3d28152e70",
+          "bytes": 318125,
+          "integrity": null,
+          "names_hosts": [
+            "developer.mozilla.org",
+            "www.nike.ae",
+            "www.nike.cl",
+            "www.nike.com",
+            "www.nike.com.ar",
+            "www.nike.com.br",
+            "www.nike.com.cn",
+            "www.nike.com.co",
+            "www.nike.com.hk",
+            "www.nike.com.kw",
+            "www.nike.com.pe",
+            "www.nike.com.uy",
+            "www.nike.qa",
+            "www.nike.sa",
+            "www.w3.org"
+          ],
+          "shape": "53163db5474fb736440d74bbfa0f11f9f61bb052b621d790c0f78d3958014a9f"
+        },
+        {
+          "key": "https://www.nike.com/static/uxf/web-shell-client/v1/bundle.umd.js",
+          "src": "https://www.nike.com/static/uxf/web-shell-client/v1/bundle.umd.js",
+          "host": "www.nike.com",
+          "kind": "classic",
+          "sha256": "fa07ccb16ad12f17af746365c3614518e5c98ef2b6852cbfc4cbd76a888dd567",
+          "bytes": 31364,
+          "integrity": null,
+          "names_hosts": [
+            "accounts.nike.com",
+            "github.com",
+            "gs-checkout.nike.com",
+            "gs-profilemanagement.nike.com",
+            "gs.nike.com",
+            "localhost.nike.com",
+            "uat.nike.com",
+            "www.nike.com",
+            "www.nike.com.cn"
+          ],
+          "shape": "9654ea5cb8baa95e923a5a0f26a27f7b20d30aeb10beff10c6c857f4b4f5c076",
+          "builds_address": true
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "0587effb2a899b056bf3c58d560eab13b2533bde07adbece71f29c1157f0176c",
+          "shape": "0587effb2a899b056bf3c58d560eab13b2533bde07adbece71f29c1157f0176c",
+          "bytes": 538,
+          "kind": "classic"
+        },
+        {
+          "sha256": "16ee46fa47cda72d7c783bca0d2d3d2f497f2fd7464ebb97cce3a29eaa27a075",
+          "shape": "16ee46fa47cda72d7c783bca0d2d3d2f497f2fd7464ebb97cce3a29eaa27a075",
+          "bytes": 358,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1bc43d1733de0fbcac19d510fcbf75080ca16f13de55b6639d8bbe5d7de3517b",
+          "shape": "37b416fe70f67d4dcde29964e7a7a71dc9eac38b741bc82e73901ca7617764bb",
+          "bytes": 1141,
+          "kind": "classic"
+        },
+        {
+          "sha256": "27dc13c23905c057b9ff971414f2c0ea5ce68b3173fc81592a7a0770d67679fc",
+          "shape": "8071dc849614f59ef5f7424cdee0c5be38cb51699aad4f630d580916114fe954",
+          "bytes": 4229,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4e2ab400ee8341cee9522333f9ee5e86f989a625a0d3dfeaa56bfaf73a24c2c1",
+          "shape": "1d735ca091c153cbfc4df1ca7c33511f54d09b54dfdf6231b1664f474f85d902",
+          "bytes": 1292,
+          "kind": "classic"
+        },
+        {
+          "sha256": "5a652ab12b8e2253c7ff87d6bb0cb17bf04b54554f3f83fa83221ff86eb78818",
+          "shape": "e8e601a4e1535e3ccbffb41b674b5fcff9bed2a65eed720ed5cf12732b52c9c0",
+          "bytes": 82295,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
+          "sha256": "68f855de6a3e48d4c7107f85d60ba65e93fca7f6033e0ea38e4a6a90c61c7c45",
+          "shape": "cb947d1030320c3f29daffd1dd6390de31efaea8c515153a9fbb75d2b40f4e61",
+          "bytes": 1189,
+          "kind": "classic"
+        },
+        {
+          "sha256": "69f189236d54da04b9865073ebbc6f905b557c44f11b0717277cbe9fd69f85d3",
+          "shape": "0cb537130274f6100f4e08c2b041d392aee1f70d032276102ccf40c1625625a9",
+          "bytes": 832,
+          "kind": "classic"
+        },
+        {
+          "sha256": "731d360324b947d7ab053fd428ee0d3077f045962c809b5a52b9ff9931f67564",
+          "shape": "181e499c483542598c169d358f0bd702458419f537b9bd4d6506b8dfa5c36973",
+          "bytes": 117,
+          "kind": "handler"
+        },
+        {
+          "sha256": "868821dfdd2b0d7a1457da332b35187339effd1d2f422b47b436cd88c2a775d4",
+          "shape": "f68d41605b4a8534f681c2223e0c0b800ca71b9f09841345afb18ee92c9fd8e2",
+          "bytes": 418,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8d134fcfd5fcf4fb5cbadd4e457a778c18b429be054802a093e6b42f0232777d",
+          "shape": "8d134fcfd5fcf4fb5cbadd4e457a778c18b429be054802a093e6b42f0232777d",
+          "bytes": 33,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8ffc3ddfd26c1a9bbebe6f210caae71f97e15447c7ec4287a898a1509723ddfc",
+          "shape": "855ee6393c4d17571b1a4427eb5cf77d0faab56d8d19dabf9a85364cb251bb2c",
+          "bytes": 155362,
+          "kind": "classic"
+        },
+        {
+          "sha256": "93d7d9b50989071754678458545179c3f05161402470f978d62e2e3534642acb",
+          "shape": "d29b1703ebd68a849ef094a5859fdbdea3c6b797b6c68ed6e128f36742c73c9a",
+          "bytes": 1141,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9ac3fb85b5f2a3390467b1202a2bb994dfc9076e206844146a7a426e4539eab5",
+          "shape": "931e81bfaf80d9ab527daa676b2075c94fd67b72c5210c6d442ec274d157ca3a",
+          "bytes": 8961,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bb857d454531e0d3ba7701ae45257645083f4625866a18cbca95af7cb750cab1",
+          "shape": "313c3d38b75c005577ad494cdd10f70d440b55cd55b1b382194578444aa98f19",
+          "bytes": 2426,
+          "kind": "classic"
+        },
+        {
+          "sha256": "cfa8e0c4e0fa4a568bcb092cea93d5ba20194de89454ba701322ac73c45f2b1b",
+          "shape": "e576505c9ebe34906c9d14d2870f4dae9504963980b613c3d21630b754ae8499",
+          "bytes": 1507,
+          "kind": "module"
+        },
+        {
+          "sha256": "d87413dae751a1718a15bde476a8e59e8b2728eecc25cfaf17d81189e91a7362",
+          "shape": "a9df1c29d7b0db2fabf6b0f92ae6c5efe9b522e2cd07d29bd290511019ec1524",
+          "bytes": 10725,
+          "kind": "classic"
+        },
+        {
+          "sha256": "deecb5ef8d06dcd477f6075e9b91b56eaac5d9b774134dde8e5bb678587bd1ba",
+          "shape": "c945bdd6f60a64a18c1b484481a8cd15eb5b04c3bc5d384a58e0855c69d7de6b",
+          "bytes": 1086,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e76489d98801156e1ae99c65a9b7b991a661c702af7d37ebd0d690195085d57f",
+          "shape": "33fa00574a93a667cc33313fbe9dc3ad542b80f071cc3bfcc2aded96cb4920b6",
+          "bytes": 30,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f9d32c087b0a765c0dab30113a69cd799d5abe98264d5e5a1bd2ee0a7ed064a1",
+          "shape": "06ee4acf86f8a85f6da6e635fb1985002671c20e62edc3331682b31c5474a20f",
+          "bytes": 46,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "about.nike.com",
+        "agreementservice.svs.nike.com",
+        "github.com",
+        "instagram.com",
+        "investors.nike.com",
+        "jobs.nike.com",
+        "js-agent.newrelic.com",
+        "news.nike.com",
+        "purpose.nike.com",
+        "s.go-mpulse.net",
+        "s2.go-mpulse.net",
+        "static.nike.com",
+        "twitter.com",
+        "www.facebook.com",
+        "www.nike.com",
+        "www.youtube.com"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=2628000 ; includesubdomains"
+        ],
+        "permissions-policy": [
+          "ch-ua-model=(\"https://sdk-api-v1.singular.net\"), ch-ua-platform-version=(\"https://sdk-api-v1.singular.net\"), ch-ua-full-version-list=(\"https://sdk-api-v1.singular.net\")"
+        ],
+        "x-frame-options": [
+          "sameorigin"
+        ],
+        "x-content-type-options": [
+          null
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          "frame-ancestors 'self' *.nike.com *.nikecloud.com *.nikedev.com"
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:14:11.907Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 26 script files"
+    }
+  ]
+}

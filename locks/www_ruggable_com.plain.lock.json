@@ -1,0 +1,976 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:13:13.844Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.ruggable.com": {
+      "final_url": "https://ruggable.com/",
+      "base": null,
+      "csp": {
+        "header": null,
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=63072000"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "ruggable.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://ruggable.com/_next/static/OKR12smFmQjlWCVv3yHYW/_buildManifest.js",
+          "src": "https://ruggable.com/_next/static/OKR12smFmQjlWCVv3yHYW/_buildManifest.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "07fd1cca74ca99f6315268d17bcc42166e76a713f0e244ea26c6baf8d79482dc",
+          "bytes": 5527,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "bd9333fbb0cc8f8d0a58d4f95f9f72442bcbbe4f8b9429930c67e6bc94c5cb9e"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/OKR12smFmQjlWCVv3yHYW/_ssgManifest.js",
+          "src": "https://ruggable.com/_next/static/OKR12smFmQjlWCVv3yHYW/_ssgManifest.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "145477d9a9b1403653d9b3d5be2dd7200ee2e50bc7afe10af375b6ed13607e1f",
+          "bytes": 291,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "d59a3cb6f8f77c738a313b8a47da658e2fb81bb0ff99626c9843f7a79bf738c4"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/10100dfc1dc2b285.js",
+          "src": "https://ruggable.com/_next/static/chunks/10100dfc1dc2b285.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "83771abd9d1485dd1215ec70d00ce6b43850d4afaa5ef58a80d4f1da1e4a4a1e",
+          "bytes": 138143,
+          "integrity": null,
+          "names_hosts": [
+            "boards-api.greenhouse.io",
+            "sdk.fairing.co",
+            "www.w3.org"
+          ],
+          "shape": "535a1315c795d69602685a6789984b7bc940c0fdbb414f929bbdff260201c20f",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/12d9614166d78e56.js",
+          "src": "https://ruggable.com/_next/static/chunks/12d9614166d78e56.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "d939ca1179bf60f502751794c29867f4720b2a10a9be9489ded607ca42fe7c7d",
+          "bytes": 21545,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6a2223b1dc4404f3f75c7ff16cd9054a3c8ae7ecf7fb7d2b2f346217bc1da81e"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/13cb4b50c25f6ac4.js",
+          "src": "https://ruggable.com/_next/static/chunks/13cb4b50c25f6ac4.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "a35a9d22baaa660273abcaba59064fbba90fe561e041ce799cbfabb3bd006da5",
+          "bytes": 684076,
+          "integrity": null,
+          "names_hosts": [
+            "api-sr.amplitude.com",
+            "api-sr.eu.amplitude.com",
+            "api-sr.stag2.amplitude.com",
+            "api.eu.amplitude.com",
+            "api.lab.amplitude.com",
+            "api.lab.eu.amplitude.com",
+            "api2.amplitude.com",
+            "app.amplitude.com",
+            "app.eu.amplitude.com",
+            "apps.stag2.amplitude.com",
+            "aprci.ruggable.eu",
+            "cdn.amplitude.com",
+            "cdn.roomvo.com",
+            "cdn.shopify.com",
+            "cnstrc.com",
+            "diagnostics.prod.eu-central-1.amplitude.com",
+            "diagnostics.prod.us-west-2.amplitude.com",
+            "flag.lab.amplitude.com",
+            "flag.lab.eu.amplitude.com",
+            "github.com",
+            "images.ctfassets.net",
+            "jocgl.ruggable.de",
+            "ldpns.ruggable.com",
+            "next-auth.js.org",
+            "nextjs.org",
+            "sdk.postscript.io",
+            "smess.ruggable.co.uk",
+            "sr-client-cfg.amplitude.com",
+            "sr-client-cfg.eu.amplitude.com",
+            "static.klaviyo.com",
+            "www.docs.developers.amplitude.com",
+            "www.googletagmanager.com",
+            "zrdaj.ruggable.com.au"
+          ],
+          "shape": "c59bf2228c04961276b40a3c20d0c20c7a1c79e1dc7d45eac794d0321dce0426"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/171ee3c5e185718e.js",
+          "src": "https://ruggable.com/_next/static/chunks/171ee3c5e185718e.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "ea2386f09af2113f00286f190ab2bbaac73e1d4cd9714bfc04b001c959dfd3db",
+          "bytes": 117714,
+          "integrity": null,
+          "names_hosts": [
+            "api-cdn.yotpo.com",
+            "au-ruggable.myshopify.com",
+            "cdn-loyalty.yotpo.com",
+            "cdn-widgetsrepository.yotpo.com",
+            "eu-ruggable.myshopify.com",
+            "experience.ninetailed.co",
+            "germany-ruggable.myshopify.com",
+            "hooks.slack.com",
+            "ruggable.co.uk",
+            "ruggable.com",
+            "ruggable.com.au",
+            "ruggable.de",
+            "ruggable.eu",
+            "ruggable.myshopify.com",
+            "ruggableau.zendesk.com",
+            "ruggablecs.zendesk.com",
+            "ruggableeu.zendesk.com",
+            "ruggableuk.zendesk.com",
+            "uk-ruggable.myshopify.com"
+          ],
+          "shape": "1cf9b83af2d9744f35e2bf27c6d0f929be2d4812d74c8c62703affe35c8f6528"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/1f8b1e7a4b4df684.js",
+          "src": "https://ruggable.com/_next/static/chunks/1f8b1e7a4b4df684.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "973f23d66532f91ceca664de5a57ffe49f23560399023686f5bb9fd861972e8a",
+          "bytes": 362321,
+          "integrity": null,
+          "names_hosts": [
+            "api.loopreturns.com",
+            "app.ninetailed.io",
+            "autopilot.kodif.io",
+            "cdn.shopify.com",
+            "challenges.cloudflare.com",
+            "exchanges.ruggable.com",
+            "experience.ninetailed.co",
+            "images.ctfassets.net",
+            "ingest.insights.ninetailed.co",
+            "ruggable.co.uk",
+            "ruggable.com",
+            "ruggable.com.au",
+            "ruggable.de",
+            "ruggable.eu",
+            "schema.org",
+            "va.vercel-scripts.com",
+            "www.crunchbase.com",
+            "www.facebook.com",
+            "www.instagram.com",
+            "www.linkedin.com",
+            "www.pinterest.com",
+            "www.tiktok.com",
+            "www.w3.org",
+            "www.youtube.com"
+          ],
+          "shape": "c61dac1c701117fd092ca5b642fc43afe8fd7d3185c9da674ddfe2d9e0823584"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/24f6f2f859ce3f6c.js",
+          "src": "https://ruggable.com/_next/static/chunks/24f6f2f859ce3f6c.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "c024f390ffc79e176ef42c2fb2bde9d5c8678b9119e4fc4ba2c5ef2079ab1abb",
+          "bytes": 37154,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "47786b10702083af0f14d1d332bc394321e88f4b38d292194385161357f109af"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/269be4e9e7553752.js",
+          "src": "https://ruggable.com/_next/static/chunks/269be4e9e7553752.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "5869833d2efc16edd4c6b92299633a92d1c7ce8a5d0480ae90dddb9b6da4e00b",
+          "bytes": 210508,
+          "integrity": null,
+          "names_hosts": [
+            "ac.cnstrc.com",
+            "agent.cnstrc.com",
+            "assistant.cnstrc.com",
+            "github.com",
+            "media-cnstrc.com",
+            "quizzes.cnstrc.com"
+          ],
+          "shape": "543cfdc4b333fb31e1544e293751243e6864cc415b06a22b928ef3502861f247",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/28e92693c94f5f82.js",
+          "src": "https://ruggable.com/_next/static/chunks/28e92693c94f5f82.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "c86840bff4063a907876a91fcbd4e139531a543d31c43c87f70503070deedd5e",
+          "bytes": 210508,
+          "integrity": null,
+          "names_hosts": [
+            "ac.cnstrc.com",
+            "agent.cnstrc.com",
+            "assistant.cnstrc.com",
+            "github.com",
+            "media-cnstrc.com",
+            "quizzes.cnstrc.com"
+          ],
+          "shape": "770c2139c76d83748f2e566d351c4d2c543a4fb47bdbdd146721ccf876fc36e7",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/2fed64b49b4f1ec7.js",
+          "src": "https://ruggable.com/_next/static/chunks/2fed64b49b4f1ec7.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "7ae7c05277f8fd3514ba4c8fabf56c424e63b9aeb4e50becd7418925afd57fae",
+          "bytes": 26066,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "328b58455477e0d9eaf82fa020fd77768d9e254b7761d8c74c11f52ee099c8d4"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/3b9775973fa2c6ab.js",
+          "src": "https://ruggable.com/_next/static/chunks/3b9775973fa2c6ab.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "3d4ff5b16b3810c19fd0b67e01c53a07d1fd49500817d8edc9f3eee92d3b80c4",
+          "bytes": 59461,
+          "integrity": null,
+          "names_hosts": [
+            "schema.org",
+            "www.w3.org"
+          ],
+          "shape": "c4093804a2454fd76f7f93c9f1cb13261ceceafb9e31cdd54b99f4c7de5e40e1"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/4232c9b0e4b3dd12.js",
+          "src": "https://ruggable.com/_next/static/chunks/4232c9b0e4b3dd12.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "8b1d6f00a4876204e8f45999e69a5feaa432698b36cc24f46697a0c88f3360f9",
+          "bytes": 22972,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "12770f6fec5d6cb4ceefdd2994dc96c569d8dc0fc0e819fe5bd321e5afd65e11"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/4499e9196a1629d1.js",
+          "src": "https://ruggable.com/_next/static/chunks/4499e9196a1629d1.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "95928efd30b9d83c58f6c85bc8f09a3dcca1aece0e42bc07c2a52117fd5de611",
+          "bytes": 32353,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8a4f4f2efa1deaaa0db66d65e99d9f20918400770ba5efbaf7e1b5591941eeb9",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/4d8302a21fd90f92.js",
+          "src": "https://ruggable.com/_next/static/chunks/4d8302a21fd90f92.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "7aefb7525cbfcf399880646f4cb4b99aa4a67470854f10c5686f461773a38426",
+          "bytes": 63324,
+          "integrity": null,
+          "names_hosts": [
+            "gooeyhome.com",
+            "nextjs.org",
+            "schema.org",
+            "stackoverflow.com",
+            "www.w3.org"
+          ],
+          "shape": "b3bf6498e33bdae2fda802a03eb8d3678a8175d719478b9c0d283eba3bf3ba07"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/4eb5230621f3c77f.js",
+          "src": "https://ruggable.com/_next/static/chunks/4eb5230621f3c77f.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "68e3c69f2f51e075ccb4c84a0b946f209065a18f9d6f4b3ae9f90f4976b80250",
+          "bytes": 82660,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "fabf6c5fe790807b2cfb9c53ed06f9e9a9799ceb46e0958024d24a8d8a529d7e"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/54271bca632fd23c.js",
+          "src": "https://ruggable.com/_next/static/chunks/54271bca632fd23c.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "fb225e76f43caf3980f359ebddc23512b5a2b03db83d491e265c230e11fa5567",
+          "bytes": 37438,
+          "integrity": null,
+          "names_hosts": [
+            "nextjs.org",
+            "react.dev",
+            "www.w3.org"
+          ],
+          "shape": "c37c070222b532e82f5fdf3fda200d4a8bf90b39225328f329e74897520f1fe8"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/5551b741f70b33a2.js",
+          "src": "https://ruggable.com/_next/static/chunks/5551b741f70b33a2.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "7699f537e7f531b916cfa27f3e067f41ee23dcc055bcffff3a63bd67901a8db4",
+          "bytes": 34475,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1b600fb3a4802b0db65151fc3e05a1900fc6d27239e8d31598ecf88688df3140"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/5be3a24394d415db.js",
+          "src": "https://ruggable.com/_next/static/chunks/5be3a24394d415db.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "2833a54d1e60cf15dc8b2893433b0a2a27e650188cda89b072093f7e2a506c38",
+          "bytes": 141937,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "893b73043feb879cb3223d4895ef4ff18ff5c1d4695e507d743e8e0dca72fd22",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/5e56b4eeed968401.js",
+          "src": "https://ruggable.com/_next/static/chunks/5e56b4eeed968401.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "f4b6bd0f2e76a713b0ec4a2c68c8df203a6fdc87e033d9b8bd9a6742a3f53f04",
+          "bytes": 38704,
+          "integrity": null,
+          "names_hosts": [
+            "api-cdn.yotpo.com",
+            "cdn-loyalty.yotpo.com",
+            "cdn-widgetsrepository.yotpo.com",
+            "cloud.axiom.co",
+            "dev1-australia.myshopify.com",
+            "dev1-ruggable.myshopify.com",
+            "github.com"
+          ],
+          "shape": "c03f7ae1aee37085a9e28131e9cb6158ca0dc3e0e9aa6ab7360fc360701a87f4"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/6249f0892e40780c.js",
+          "src": "https://ruggable.com/_next/static/chunks/6249f0892e40780c.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "f1c5406f79ac0bff40e862d6f680a3a6d04c9b8cda673f6bf509c665925de594",
+          "bytes": 46533,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "34d9fbe14e0fd1376ad3ba5cd379bc2a547152a1cc4bab81d6da83d81e9757b5"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/672395204ae115ff.js",
+          "src": "https://ruggable.com/_next/static/chunks/672395204ae115ff.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "31c788232f8c7bbe7d5d015956d4fa4d4fb98bb618c39bd9edddd3a9808b982e",
+          "bytes": 56725,
+          "integrity": null,
+          "names_hosts": [
+            "nextjs.org",
+            "www.w3.org"
+          ],
+          "shape": "5020013ea17a19e4ecc4200cb2e001d9bd1d69196c87d4209daee7f4b739a162"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/6820a33df9dacf2f.js",
+          "src": "https://ruggable.com/_next/static/chunks/6820a33df9dacf2f.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "cb61c125b7e8f06f8245c8a16dcd1561bca984d160e74f1093bbd50782748b0c",
+          "bytes": 259131,
+          "integrity": null,
+          "names_hosts": [
+            "images.ctfassets.net",
+            "schema.org",
+            "www.w3.org"
+          ],
+          "shape": "f797378da545a9256ff55a6d35913d10ccebf6ff0dcbb54bc648078a90f8cdb9"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/6e1ef1220bf7770a.js",
+          "src": "https://ruggable.com/_next/static/chunks/6e1ef1220bf7770a.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "76eb71266c0f04e3c785418d2dc3eaff2002f5459b446a493606d58df315eabe",
+          "bytes": 69006,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org",
+            "yarnpkg.com"
+          ],
+          "shape": "685721c10e2f0ef0ac9c80447f48b65f061f8d4b111be996bd806f3ed093f98c"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/75b9a6b297ad6420.js",
+          "src": "https://ruggable.com/_next/static/chunks/75b9a6b297ad6420.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "14d726de9ed52041b0c36745f2a87e78304fff00905121fbe2c906124aa7c601",
+          "bytes": 132239,
+          "integrity": null,
+          "names_hosts": [
+            "acme.com",
+            "app.contentful.com"
+          ],
+          "shape": "2e446ae7f85accfcf8804fbd76be54f2b42acafbeb4ac6722f996584bbf48699",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/7e9628dff2a35af2.js",
+          "src": "https://ruggable.com/_next/static/chunks/7e9628dff2a35af2.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "e616638a0054b8b47bf932bc1fc432a467848f2f6afb5c2f6ef6d02b281ef0b1",
+          "bytes": 259131,
+          "integrity": null,
+          "names_hosts": [
+            "images.ctfassets.net",
+            "schema.org",
+            "www.w3.org"
+          ],
+          "shape": "750f883f15d240db0e1ffeb697207d36b3c7eb3f8c9bcc8594ca44511820ff3e"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/85bd781858efdfb4.js",
+          "src": "https://ruggable.com/_next/static/chunks/85bd781858efdfb4.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "bb0f2d7913c77eb50c9461d527fba19cf7c036ea4a5bff0dac25bf6bbf2c2817",
+          "bytes": 74738,
+          "integrity": null,
+          "names_hosts": [
+            "docs.ninetailed.io",
+            "github.com",
+            "lytics.dev"
+          ],
+          "shape": "7985479a8a52b3e8c31c6770c1d16090745a892b881a6bfd2418f8c0d30d4935"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/96832f44e749ee78.js",
+          "src": "https://ruggable.com/_next/static/chunks/96832f44e749ee78.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "7c7d0fa7b9bf6e8721d6b118733bee2f7f986e0ccc817e26b9b53dd3fffce70f",
+          "bytes": 141937,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "49c43e9fbbd67edb6a8c84416274635fc653f3067df9941242079387cd5b8029",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/9767b9b6e378c9b5.js",
+          "src": "https://ruggable.com/_next/static/chunks/9767b9b6e378c9b5.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "5078249ff0142d0dc355b2b6ca00eb2a94eb24bca28d1dcaeff0b7cec3976cf5",
+          "bytes": 684076,
+          "integrity": null,
+          "names_hosts": [
+            "api-sr.amplitude.com",
+            "api-sr.eu.amplitude.com",
+            "api-sr.stag2.amplitude.com",
+            "api.eu.amplitude.com",
+            "api.lab.amplitude.com",
+            "api.lab.eu.amplitude.com",
+            "api2.amplitude.com",
+            "app.amplitude.com",
+            "app.eu.amplitude.com",
+            "apps.stag2.amplitude.com",
+            "aprci.ruggable.eu",
+            "cdn.amplitude.com",
+            "cdn.roomvo.com",
+            "cdn.shopify.com",
+            "cnstrc.com",
+            "diagnostics.prod.eu-central-1.amplitude.com",
+            "diagnostics.prod.us-west-2.amplitude.com",
+            "flag.lab.amplitude.com",
+            "flag.lab.eu.amplitude.com",
+            "github.com",
+            "images.ctfassets.net",
+            "jocgl.ruggable.de",
+            "ldpns.ruggable.com",
+            "next-auth.js.org",
+            "nextjs.org",
+            "sdk.postscript.io",
+            "smess.ruggable.co.uk",
+            "sr-client-cfg.amplitude.com",
+            "sr-client-cfg.eu.amplitude.com",
+            "static.klaviyo.com",
+            "www.docs.developers.amplitude.com",
+            "www.googletagmanager.com",
+            "zrdaj.ruggable.com.au"
+          ],
+          "shape": "6f8bb6bdcdcd22a14cc4ea50ba1cd85714e21ee0c7878f18c190c6f6836e6385"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/97e4671de4f32d99.js",
+          "src": "https://ruggable.com/_next/static/chunks/97e4671de4f32d99.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "ab98cb6979666964e5f57e8e4f5ba7db74fb52efe0aa166651354cddf6f5baf4",
+          "bytes": 35453,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "9a988044f105c94e09afdd534bde8b54f950822c3f0f58ea0c1521813467c32f"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/990b772976211ae8.js",
+          "src": "https://ruggable.com/_next/static/chunks/990b772976211ae8.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "f2134980fca4b495fa3973f651ad3e76291ea01922b5577fbe445b16d1cdd717",
+          "bytes": 29412,
+          "integrity": null,
+          "names_hosts": [
+            "nextjs.org"
+          ],
+          "shape": "2c2624a2e3c9cc0d4b0dcf27a91ec9d52f38a11196176b9269abce8752bbfd21"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/9bd9ff6f41cbdc50.js",
+          "src": "https://ruggable.com/_next/static/chunks/9bd9ff6f41cbdc50.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "aae00f1b9ad8c499ab9459a0e0fc38586089f0075208aecc8cd75d349f69454b",
+          "bytes": 37441,
+          "integrity": null,
+          "names_hosts": [
+            "api-cdn.yotpo.com",
+            "www.w3.org"
+          ],
+          "shape": "5ec34edc859824b2c9d5e7ecea6c28f86c2bf3592255deb3c1144c8c50f0e00c"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/ab17182a86c10803.js",
+          "src": "https://ruggable.com/_next/static/chunks/ab17182a86c10803.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "4a46762d3d5d62fc4d2fa0a374e05880aff1a9fdcb4841e9981f94cd42fcc36f",
+          "bytes": 38840,
+          "integrity": null,
+          "names_hosts": [
+            "bit.ly",
+            "redux.js.org",
+            "ruggable.co.uk",
+            "ruggable.com",
+            "ruggable.com.au",
+            "ruggable.de",
+            "ruggable.eu"
+          ],
+          "shape": "04160ec85636fea9da17a522cc4d8dbad29b20bd9684418221792ec5ddf5f0d1",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/acdb3667b288e51e.js",
+          "src": "https://ruggable.com/_next/static/chunks/acdb3667b288e51e.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "e5f7dc710ceadc04b7d3b1779da59c6a9d2b3ab76f8abc0404308c342a94a1e2",
+          "bytes": 434534,
+          "integrity": null,
+          "names_hosts": [
+            "loyalty.yotpo.com",
+            "www.w3.org"
+          ],
+          "shape": "a7184e3b3b5b78d88d4144e866f5da514123da182a29772d2b0af0110b6a7dc2"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/b4134e189373a826.js",
+          "src": "https://ruggable.com/_next/static/chunks/b4134e189373a826.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "bf1cef5c450e143b0ce443b382e51559f7ef8ea86153584a275717043428f80f",
+          "bytes": 132239,
+          "integrity": null,
+          "names_hosts": [
+            "acme.com",
+            "app.contentful.com"
+          ],
+          "shape": "a7ba3e71d5160309d96c7ef93b98d7f1209a9aa96e90fcebaebc5a50385c242d",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/b448ccb83a750a10.js",
+          "src": "https://ruggable.com/_next/static/chunks/b448ccb83a750a10.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "17b3aef2ba531bbc4c6673cee6f86843115196c8634ccde33facfca800ca8879",
+          "bytes": 35576,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "5b7918f5c6730b6e0d5f7b4f01e765898bfd90cfd76c58f8b314afd4c33b2fa5",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/b4e2d45c9b17ad02.js",
+          "src": "https://ruggable.com/_next/static/chunks/b4e2d45c9b17ad02.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "5b7b51e8000866c07e925098515c14601e1caef5f6aa19dbf353326d53afb5ca",
+          "bytes": 69006,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org",
+            "yarnpkg.com"
+          ],
+          "shape": "23f3bb15194015c74c199359d5df2e91adc02d44e831675df7c879ab5c09bff8"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/c89f27b534b1e94d.js",
+          "src": "https://ruggable.com/_next/static/chunks/c89f27b534b1e94d.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "08b20fd6ae9b71fbf5ddcb28dd042b9c882e857eafb4de6c4afc4b4b146e7e64",
+          "bytes": 38840,
+          "integrity": null,
+          "names_hosts": [
+            "bit.ly",
+            "redux.js.org",
+            "ruggable.co.uk",
+            "ruggable.com",
+            "ruggable.com.au",
+            "ruggable.de",
+            "ruggable.eu"
+          ],
+          "shape": "1bb72049a227e2b52cb14bc8b45f8d95340245578b8b7a0720f55a5569a8eed0",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/c8dad725227dd609.js",
+          "src": "https://ruggable.com/_next/static/chunks/c8dad725227dd609.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "b477a70cf2790bcb8ff3ff2c9278dd469a89051d4c10ebb384c17d4617948b45",
+          "bytes": 55052,
+          "integrity": null,
+          "names_hosts": [
+            "js.afterpay.com",
+            "www.w3.org"
+          ],
+          "shape": "e9bf17db59e8ca956477bc59c1981862741a7b5305c763ef080daea2d4d3683f"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/d22719e14c9be4a4.js",
+          "src": "https://ruggable.com/_next/static/chunks/d22719e14c9be4a4.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "0c01a922e3e76c8ab1628f86ad31cf3d7754e6318d56fce529e7cf4d9954672c",
+          "bytes": 6465,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "92c99352e56d02acd0feaae7fc047d3898bd76105b776478acc78eeb7529f469"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/d24046ed1e231b13.js",
+          "src": "https://ruggable.com/_next/static/chunks/d24046ed1e231b13.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "bf1c8621408c02bae6d14ccfb065f715e0189a90c53f74219e05d63552825c72",
+          "bytes": 28204,
+          "integrity": null,
+          "names_hosts": [
+            "js.klarna.com",
+            "widget.trustpilot.com",
+            "www.w3.org"
+          ],
+          "shape": "4a623e403a233d5642c9304dbe51a10546ff286cb71626a8b4b0833685129de1"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/db7f00f29f87e868.js",
+          "src": "https://ruggable.com/_next/static/chunks/db7f00f29f87e868.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "4e539300f970e5a35e9fad2554b5bf5a84c1af25303d4dc63275ad73d675b1be",
+          "bytes": 27869,
+          "integrity": null,
+          "names_hosts": [
+            "a.klaviyo.com"
+          ],
+          "shape": "eb0b6c55b94195e78095645a6b883ddb6ea375a264fb1387551a919a48e9eeb1"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/dc8e69dfcb0d5bf8.js",
+          "src": "https://ruggable.com/_next/static/chunks/dc8e69dfcb0d5bf8.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "299e81e4df01f793b0147a2505ad7a5852892d9f3980fdb26b3d380daf721037",
+          "bytes": 434534,
+          "integrity": null,
+          "names_hosts": [
+            "loyalty.yotpo.com",
+            "www.w3.org"
+          ],
+          "shape": "8e7f26983d64a5dd02486516995a0d5bb399fc5f3266f98fa4ada53c1fc9e6e1",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/f17a208c2a51375e.js",
+          "src": "https://ruggable.com/_next/static/chunks/f17a208c2a51375e.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "c09620431ccd2f3d8b528005a652414edee11b5741ef5c1b5956299f27d75d66",
+          "bytes": 117714,
+          "integrity": null,
+          "names_hosts": [
+            "api-cdn.yotpo.com",
+            "au-ruggable.myshopify.com",
+            "cdn-loyalty.yotpo.com",
+            "cdn-widgetsrepository.yotpo.com",
+            "eu-ruggable.myshopify.com",
+            "experience.ninetailed.co",
+            "germany-ruggable.myshopify.com",
+            "hooks.slack.com",
+            "ruggable.co.uk",
+            "ruggable.com",
+            "ruggable.com.au",
+            "ruggable.de",
+            "ruggable.eu",
+            "ruggable.myshopify.com",
+            "ruggableau.zendesk.com",
+            "ruggablecs.zendesk.com",
+            "ruggableeu.zendesk.com",
+            "ruggableuk.zendesk.com",
+            "uk-ruggable.myshopify.com"
+          ],
+          "shape": "27bf58403d7070e9ee5dbb425c678fbffdf3e9d032f846565e1038e2ab54454a"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/f2bdbf65883f9c86.js",
+          "src": "https://ruggable.com/_next/static/chunks/f2bdbf65883f9c86.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "91acd602ba980b8ff90303f10bed51eec13b16f77c0a9f92af5000a773f2d6ec",
+          "bytes": 48603,
+          "integrity": null,
+          "names_hosts": [
+            "nextjs.org"
+          ],
+          "shape": "665528b9983bbacf3c9fe84f605c78125caa84ff8eb39f481a126c3aa89c970c"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/f4a73f9f7f06e2ef.js",
+          "src": "https://ruggable.com/_next/static/chunks/f4a73f9f7f06e2ef.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "57f9c6089be85e64f2bfc9fa44dbb62395a2d487ba457d371529c6a625b58b6b",
+          "bytes": 38704,
+          "integrity": null,
+          "names_hosts": [
+            "api-cdn.yotpo.com",
+            "cdn-loyalty.yotpo.com",
+            "cdn-widgetsrepository.yotpo.com",
+            "cloud.axiom.co",
+            "dev1-australia.myshopify.com",
+            "dev1-ruggable.myshopify.com",
+            "github.com"
+          ],
+          "shape": "ca739fd2b5d7add65614f36e62678facd5d8337a2779aef586bc1380fddda6d5"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/f5a185f9902145d1.js",
+          "src": "https://ruggable.com/_next/static/chunks/f5a185f9902145d1.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "1b0fe8bf5a8287dee0d98c65bb2c0aa721224647d0adbc2febb7d5e8992be0e9",
+          "bytes": 28204,
+          "integrity": null,
+          "names_hosts": [
+            "js.klarna.com",
+            "widget.trustpilot.com",
+            "www.w3.org"
+          ],
+          "shape": "18c24f085287f358cfe2098565e74fe7351d1b340a9ef387c32edd6a01c80fc8"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/f771e1b29faa284f.js",
+          "src": "https://ruggable.com/_next/static/chunks/f771e1b29faa284f.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "1e45a9fda1640bf1ed467fe921b768d78789ef330ebb53b5993c92893b4c5a07",
+          "bytes": 205231,
+          "integrity": null,
+          "names_hosts": [
+            "nextjs.org",
+            "react.dev",
+            "www.w3.org"
+          ],
+          "shape": "7cb4a039bee7707a8eda84b16dec026f5be2406080dfecb1667231e14e361618",
+          "builds_address": true
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/turbopack-12a99d023dc137b9.js",
+          "src": "https://ruggable.com/_next/static/chunks/turbopack-12a99d023dc137b9.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "998348b4a6cd8fee3ae4357f198439dd2d177bbd5cf9ec009eb42bc0516670e6",
+          "bytes": 10963,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4267e5c3388a634a9b209bbdfd443d3e40d132ac0b1a44b6db8b6e28e299321e"
+        },
+        {
+          "key": "https://ruggable.com/_next/static/chunks/turbopack-50afe38ad5eaeb70.js",
+          "src": "https://ruggable.com/_next/static/chunks/turbopack-50afe38ad5eaeb70.js",
+          "host": "ruggable.com",
+          "kind": "classic",
+          "sha256": "efcad4fdce87e6ff8655d403a4fa3c494990f7127892aebbf3e6503f07925001",
+          "bytes": 10929,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8f5f06f014802da2b17239bfdc6255066385878210199bf5186a1b639438f7bb"
+        },
+        {
+          "key": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "host": "static.cloudflareinsights.com",
+          "kind": "module",
+          "sha256": "637381256384554e1cc3309a62fb238a51b83e7f10b2a56d8ba15dbc73ca762e",
+          "bytes": 31853,
+          "integrity": "sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==",
+          "names_hosts": [
+            "cloudflareinsights.com"
+          ],
+          "shape": "87a08ace8f306feea3ca00279edc29b5b4b00249da79a1c5ade7745e50a21d23",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.googletagmanager.com/gtm.js?id=GTM-PQL52XW&l=dataLayer",
+          "src": "https://www.googletagmanager.com/gtm.js?id=GTM-PQL52XW&l=dataLayer",
+          "host": "www.googletagmanager.com",
+          "kind": "classic",
+          "sha256": "4a87c0ce573354273ce9c69006bad47179690a768995bf66850095ff6277cccc",
+          "bytes": 600221,
+          "integrity": null,
+          "names_hosts": [
+            "ad.doubleclick.net",
+            "ade.googlesyndication.com",
+            "ads.nextdoor-test.com",
+            "ads.nextdoor.com",
+            "adservice.google.com",
+            "bat.bing.com",
+            "c.albss.com",
+            "c.amazon-adsystem.com",
+            "cct.google",
+            "cdn.mgln.ai",
+            "d2hrivdxn8ekm8.cloudfront.net",
+            "flask.nextdoor.com",
+            "m.youtube.com",
+            "pagead2.googlesyndication.com",
+            "pixel-script-bucket-prod.s3.us-west-2.amazonaws.com",
+            "s.amazon-adsystem.com",
+            "s.axon.ai",
+            "static.agentio.com",
+            "static.shopmy.us",
+            "utt.impactcdn.com",
+            "www.google.com",
+            "www.googleadservices.com",
+            "www.googletagmanager.com",
+            "www.mczbf.com",
+            "www.youtube.com"
+          ],
+          "shape": "f114d1ec5a25c2c1eab5bc315990a0852f849dfbf8535d975d48e77d5f8bb991",
+          "builds_address": true
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "1b818e5294c711f851d1baedcf7a693480f1af91846c67d112cb0632e09e39ff",
+          "shape": "1b818e5294c711f851d1baedcf7a693480f1af91846c67d112cb0632e09e39ff",
+          "bytes": 171,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4a10043ddcb4d9a425a23dff1689debcd994a12ae6be4a008feea4bcee2865e4",
+          "shape": "4a10043ddcb4d9a425a23dff1689debcd994a12ae6be4a008feea4bcee2865e4",
+          "bytes": 245,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8bbd0c6aff3100a706d9cd47839fb8cfd0558e7a600c136842518b7090b0131f",
+          "shape": "8bbd0c6aff3100a706d9cd47839fb8cfd0558e7a600c136842518b7090b0131f",
+          "bytes": 291,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bf7c9c4a4d647ee30f8196d3a9cc0eebd18d1232bcc4e88590de9349b606a94e",
+          "shape": "c8eb1ab3baad04ed5b8f635c9843c93e9f3dd32c72e4a7e603e115ec123dab97",
+          "bytes": 1061,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=63072000"
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          null
+        ],
+        "x-content-type-options": [
+          null
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          null
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:13:13.845Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 52 script files"
+    }
+  ]
+}

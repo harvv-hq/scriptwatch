@@ -1,0 +1,882 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:15:02.079Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.natoli.com": {
+      "final_url": "https://natoli.com/",
+      "base": null,
+      "csp": {
+        "header": null,
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {},
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "natoli.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://cdn-cookieyes.com/client_data/f6b28d270bab302d4c2da941/script.js",
+          "src": "https://cdn-cookieyes.com/client_data/f6b28d270bab302d4c2da941/script.js",
+          "host": "cdn-cookieyes.com",
+          "kind": "classic",
+          "sha256": "da9476d30c5ecbe44ada6dbcb9d89ffdc389bd90bb718df7f01ed3577b41ada9",
+          "bytes": 15113,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "ef0e8085a9b93a3da9bab21e2603242363bff387b1fb68f59d4f7e6aa237b14d",
+          "builds_address": true
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/cookie-law-info/lite/frontend/js/gcm.min.js",
+          "src": "https://natoli.com/wp-content/plugins/cookie-law-info/lite/frontend/js/gcm.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "e518ccdd24db421f8bee269b51e83c20bea3099e500fe0d9a37beff20b110173",
+          "bytes": 1765,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6164e078e8c6788a8026c586ae75db48db3cadd542e374e512cc27950aa80e1e"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js",
+          "src": "https://natoli.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "9ba14426c13346bc2e936ea7149aafafede5c7e6719f3b23f3ebba720e8e3417",
+          "bytes": 292261,
+          "integrity": null,
+          "names_hosts": [
+            "connect.facebook.net",
+            "www.w3.org"
+          ],
+          "shape": "1ade2182ef0b62da005243aaa975ddc4a3786da1228071aa70dc9c2930498958"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js",
+          "src": "https://natoli.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "d661526b56a81561d9a0696ec7fb331f05426665f0621148230d297ad9adf956",
+          "bytes": 80170,
+          "integrity": null,
+          "names_hosts": [
+            "img.youtube.com",
+            "vimeo.com",
+            "www.w3.org"
+          ],
+          "shape": "17647d5f2ecc29500a79b93fb808b330bac4e3f00bbff641ac9799979b34c4d4"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js",
+          "src": "https://natoli.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "f9b60ae2f2938c589960ef00d9b9a644f0847f7183f597cdc3fbf8cfe904c552",
+          "bytes": 24109,
+          "integrity": null,
+          "names_hosts": [
+            "vadikom.com",
+            "www.smartmenus.org"
+          ],
+          "shape": "d0ebf3a51e53910a276bd12d878d21bf29aa94a68087db427a3a8d75ef9bf558"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js",
+          "src": "https://natoli.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "34bbd1c367ffc7d80fcff86c7e5f8777e70f4911bb324e8ecfc7dd3604a96e68",
+          "bytes": 3721,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "7b5cdc18dc16cade3ab686d83e58e90af2c368ae71e2aa2f6ae1ff1bd614ad0c"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js",
+          "src": "https://natoli.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "37c4c5a484d96ba34eb3c2b348efaf894a0d8e1e9113d61e7ed8badeb7d82a61",
+          "bytes": 60057,
+          "integrity": null,
+          "names_hosts": [
+            "github.com"
+          ],
+          "shape": "83db9cffab1279c83e5487cc1f99ebda113d4f3023986a24a7677d288693ae84",
+          "builds_address": true
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/elementor/assets/js/frontend.min.js",
+          "src": "https://natoli.com/wp-content/plugins/elementor/assets/js/frontend.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "486dcea926251f1c2c401e9b3bf5b96a59d39c0d4691ecaffa5953a9db0f0333",
+          "bytes": 61180,
+          "integrity": null,
+          "names_hosts": [
+            "github.com",
+            "player.vimeo.com",
+            "www.youtube.com"
+          ],
+          "shape": "52f4a89b9b93f8efbbb89bf233a123e1b3bf161ae3ccfe4c57847c9a6439aac6",
+          "builds_address": true
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js",
+          "src": "https://natoli.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "8d2011a2a7c0d96582f8495b69b6e5f56432ed8b5095cf7aac7e2f259ea2fbfb",
+          "bytes": 103,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8d2011a2a7c0d96582f8495b69b6e5f56432ed8b5095cf7aac7e2f259ea2fbfb"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js",
+          "src": "https://natoli.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "c4a688f2f9d61ad04a9f3791f1327e7ee93cf81f9e810b9849b33f456bace818",
+          "bytes": 143663,
+          "integrity": null,
+          "names_hosts": [
+            "swiperjs.com"
+          ],
+          "shape": "2c986602e39ecb89484f7a85cccfaf28bf92a16943ec91c6595d34f595008f61",
+          "builds_address": true
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+          "src": "https://natoli.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "6bc96e23a1f1789601d89f075245ca622cb2a32a822c7b9498cdb8fad5dd0b72",
+          "bytes": 8306,
+          "integrity": null,
+          "names_hosts": [
+            "player.vimeo.com"
+          ],
+          "shape": "285d4c136f35b3cba4ba8e9c76617a1e0e5edee5bda1d37509ae75417de9a005"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-woocommerce-34ead84191220ca005ad.js",
+          "src": "https://natoli.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-woocommerce-34ead84191220ca005ad.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "a8d8ce37f6f52682bc97251bb7009d65da3599eea3baf113a1530a15d0756572",
+          "bytes": 1991,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "9167005ec9110a26293de4419706edcc7ba6f01e96382bb64a03b6f9a1a98eaf"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/indeed-membership-pro/assets/js/functions.min.js",
+          "src": "https://natoli.com/wp-content/plugins/indeed-membership-pro/assets/js/functions.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "eca3307dd30eb6085f2a4141f98eb124118257624abc7917525ae9a18ecab9ea",
+          "bytes": 911,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "287fac174e0a7bd2b014d5a1ee167f423fe49eff64f36c710ad7d22986f599e4"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/common-frontend.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/common-frontend.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "aa48e959b6f874e833d6ba836dbcc3e7acd7bd36eadfae8a17871e372b9fdce6",
+          "bytes": 2323,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0268397081e2a5053b51abdf7995bc1a8275de24b54938cc1ce4e5edac5c75fc"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/common.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/common.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "c3b35def511317ec3b2153e3fe231a478c47cb32b7ca948f9d0c938620dd008b",
+          "bytes": 2759,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "9f239882980b630aa151e4581b7ebe5b7cf631bb5969198e27f86aa2191186f3"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-account.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-account.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "e09f16e7f331f063bc6417906728d4091a10f0a8f95b49bb57497abd3db8a39d",
+          "bytes": 2909,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0acf99a50e4306fc50694eca366a12b05c741ab2e5384f8e24ae1fae04782d60"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-conditional.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-conditional.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "2f5c6401951b4197532cf9df977374a74bf57f91b26c1d6d2b74b94546005a79",
+          "bytes": 9731,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "5e407e51dbbbafed481a15a44098ac12b49cd0aedafaf3799d6c30f3e568a237"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-functions.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-functions.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "5be3cbd50ba73162e2d6f23be2ae10c4d53aee937a0f56dd3f55bce8f6cfe13b",
+          "bytes": 12597,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6766203ad27dcb6ae752a79db0ef72b0703b9a0bcdee216df3f1fff539203d7c"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-gdpr.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-gdpr.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "3156ac3f8b5c61bf0e9df9e452563b35cdb5fe9f0abbda56d672728fc7119540",
+          "bytes": 388,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3156ac3f8b5c61bf0e9df9e452563b35cdb5fe9f0abbda56d672728fc7119540"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-modal.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-modal.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "861be817ffc2c8b406b90ce0a86bd3a554bfa225b621fae6004ef7a51c6a10bf",
+          "bytes": 4954,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "fa21fd345bb4ec7f26efa204e52b50475c9d186b1e593310b726124cd3ddc156"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-profile.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-profile.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "31e1bf935b984533602d9338f3aa9c8e44ec7420f6aacbe5197a37dfa62f1ee7",
+          "bytes": 3531,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2c6677eeae8a67f6622cb2122c08b20383e2b7d67756cbf2fa2301708f626679"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-responsive.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-responsive.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "e101e32ba6cd535f0c03a4fa80754dfa694b187c713c35bcc72e83438f3d4ee3",
+          "bytes": 384,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "74a250666e44af8a6c4a7173e652b3a9a1b3b99f9e99b23c25e6b869a985e7ef"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-scripts.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/js/um-scripts.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "8aaf6875132fb86d51e31edb2b5c4c15ce33eb9f26bfaf24030231cb7dbe1d99",
+          "bytes": 12133,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1debf34fd706e5251d15d1f63a7bc85e4247b81b7acd6625108271e5adebb0cb"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/cropper/cropper.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/cropper/cropper.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "b20765dff4a5c832a07a5e86d2f46d429ba60024b2c8a0a746d7f5ef5eaad33c",
+          "bytes": 37380,
+          "integrity": null,
+          "names_hosts": [
+            "fengyuanchen.github.io"
+          ],
+          "shape": "cac73561c70f59eea2b88394ee3dbdfdb8d9723285e69be1b016571a4751e8d4",
+          "builds_address": true
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/fileupload/jquery.uploadfile.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/fileupload/jquery.uploadfile.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "63d7be082df3d0a134f41cc55f18c52ce25a8032330ccdad2a2c37ce6a50d84b",
+          "bytes": 9488,
+          "integrity": null,
+          "names_hosts": [
+            "malsup.github.io"
+          ],
+          "shape": "c61720858d9dfabb7d0b3930fd41a75b2ab70eb4be2e9003dbf491d9ff38b6b2"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/jquery-form/jquery-form.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/jquery-form/jquery-form.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "0bf4b3f691ac2a3f4ffdb1ee657cc5991eea1bf796361c2c9b8069648a704ff9",
+          "bytes": 14452,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "23ca79a3f402e1cdc7dddc491566533bd56ee474546d7bb3646a9a9229c4483f",
+          "builds_address": true
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.date.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.date.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "40262d5dcd887efa32be2d9697d54b5b88940928ad0fe7a594075175df66391d",
+          "bytes": 12578,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "41ce0110cba17a35c2af4fc532c1e3f13a755fca085c287e30e2a037368432df"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "b4f6b37beccf9dd518909c6777ed26d3aed7077538ec9f14c0f002604946c82d",
+          "bytes": 8308,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "52beb8b9f1c7dcf70cc1ddec2a92e6f5390b883cf6e51ce80d26814b132804b4"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.time.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.time.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "229960d85c76fd1f3b427ff01039d98723632bc030c4bdc687057f5d3b35cd05",
+          "bytes": 8895,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "45747377ed16b2f86770c4fba9c889b168900b8d14246aeccfb634f2e49f2ab8"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/raty/um-raty.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/raty/um-raty.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "0b38470a40052c9ba91360e670a9f423fbb9e3ff9944f7b39fdd74b489562669",
+          "bytes": 9103,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6c8af1f5c3d160f9ac45217580402bd0da06abbb268472f0324ca8155d9e39da"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/select2/i18n/en.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/select2/i18n/en.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "0bae803be28e5cdb97116c21c1f8d80456b7806708cec3c51d0019f6a4a1dc6a",
+          "bytes": 844,
+          "integrity": null,
+          "names_hosts": [
+            "github.com"
+          ],
+          "shape": "194619425c487236d03c463c97bffce500450a20e133e04630579af97d0237d5"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/select2/select2.full.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/select2/select2.full.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "5c6fdab80cb86a279695dccc226a1fac50e2c922bea70242edaa28f52b7bad2d",
+          "bytes": 79212,
+          "integrity": null,
+          "names_hosts": [
+            "github.com"
+          ],
+          "shape": "42e28ea7ecd99881cd2cee6760556a35cb7ed7a30c7de8b76b96e1d5eb963ef7"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/tipsy/tipsy.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/tipsy/tipsy.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "31e6722068108fda3ffdd3275abfc3600930e7dac9597c7948ab931e8b72ad56",
+          "bytes": 4366,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "fe28b2ca0e6b0c77799c96e2d380b8d44c5d4f40ae4b15c803f4f14034525a8b"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/um-confirm/um-confirm.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/um-confirm/um-confirm.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "c115876f20f61789f14db9ff0bab7a7130e64bdc8cbe27e50bff42152c9374fa",
+          "bytes": 2670,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "bdc6f45d8e2746d713f2ff8a1cf9a77fc5b0dcec1320d79c94d7966282bc585d"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/um-notice/um-notice.min.js",
+          "src": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/um-notice/um-notice.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "96a0453a5b8644e62892124f5b1d0bcf3af3b5e788653ea16c772781122670d3",
+          "bytes": 1062,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "578991179a1ab5283d189850930c4c7b27929ab1c42e3fcc0286d02bc85521d0"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+          "src": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "fca8dd4ee9c93f33dc3149e2c78aec8a28c54036faaf19c7b0ac9ca32293c070",
+          "bytes": 4350,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "cd720fdf99f62ed2655d6d20f27d2c4cede21b1ec0937f2ba4db14b6f0d1635c"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+          "src": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "a1cbce57d1a0d9827db0944b5042b8602f6ba7363384e6b9a98a7aad2734b407",
+          "bytes": 2536,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3c1c1a044a1c677e51ce4eb27098370ca6ae509acdbab2be4571729a4e47d9bf"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+          "src": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "40b72564c9127b5671203f2682f090855f10ab1f8ac3c7ef582e6676cf77a4a2",
+          "bytes": 4735,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "d6a4d0ede6b71638009fad8f81861898b57c9958a7a6e3579917eca64a7c6e8c"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+          "src": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "26c6026801322acab8a9cc4b75e0197926a46a007dfbdc06a52b3ab714385098",
+          "bytes": 9591,
+          "integrity": null,
+          "names_hosts": [
+            "malsup.com",
+            "www.gnu.org",
+            "www.opensource.org"
+          ],
+          "shape": "8cc7d584bfa5872617175d5ac8de3a3d78d2c3cc75a32dfbb775a2142015b37f"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+          "src": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "e4dc712653424d34b8dffe19211fa1ee3cc3e8a7538480684183e899cb89697e",
+          "bytes": 1720,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "68adbf709a95f13d91c57b53435f229c46d0f5353b88e4d188547b4d1c283c82"
+        },
+        {
+          "key": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+          "src": "https://natoli.com/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "028a9bb5c024a5865bd629dd752fa043e1db8b05c20b6dfd9e296678b505f963",
+          "bytes": 19436,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c5e454a50cc5f56402a99449bfb7e5af461234128da1aee0fe643b1eb5dca57c",
+          "builds_address": true
+        },
+        {
+          "key": "https://natoli.com/wp-content/themes/natoli/dist/scripts/main.js",
+          "src": "https://natoli.com/wp-content/themes/natoli/dist/scripts/main.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "749c2a78983fff29805ac91700a8a6626840761179fe3f13049694ca54494b2a",
+          "bytes": 521741,
+          "integrity": null,
+          "names_hosts": [
+            "alg.li",
+            "api.cloudsponge.com",
+            "api.filepicker.io",
+            "cdnjs.cloudflare.com/ajax/libs/jquery-easing",
+            "cdnjs.cloudflare.com/ajax/libs/jquery-scrollto",
+            "getbootstrap.com",
+            "github.com",
+            "goo.gl",
+            "popper.js.org",
+            "www.algolia.com",
+            "www.quirksmode.org",
+            "www.w3.org"
+          ],
+          "shape": "21e58a32bde15e9d115e345c0513b297bac7d9444175fab348577e852e9ad74e"
+        },
+        {
+          "key": "https://natoli.com/wp-includes/js/comment-reply.min.js",
+          "src": "https://natoli.com/wp-includes/js/comment-reply.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "f2cc60607c1d407e194dddc628e9fde74e56b9a60c4ba39d6b17a5e2629c83fb",
+          "bytes": 2950,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8e7083998050d991541f113c2ba761e155947037c86dba13068a8069d8c2c896"
+        },
+        {
+          "key": "https://natoli.com/wp-includes/js/dist/hooks.min.js",
+          "src": "https://natoli.com/wp-includes/js/dist/hooks.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "fc774906082b59dedcfc55b8ef127783b6d056578ff4586a8ebbdb81bbe286f1",
+          "bytes": 5107,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "549b6022a0bbf52fcd63a1fefffec98dfde32b4772482426c1a42c93b6affd73"
+        },
+        {
+          "key": "https://natoli.com/wp-includes/js/dist/i18n.min.js",
+          "src": "https://natoli.com/wp-includes/js/dist/i18n.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "5083905862c2b7aa8a84c4f2313d359d2288fb25fbe1ff577fa7325eff2ed2d9",
+          "bytes": 5791,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a4bf5a755e4470ae2eb20a685322b62e533c20320e95ae7a0c06ac2ab87c7f7f"
+        },
+        {
+          "key": "https://natoli.com/wp-includes/js/imagesloaded.min.js",
+          "src": "https://natoli.com/wp-includes/js/imagesloaded.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "b65b3de1bc923b9355248a0d941a0eaee15dfb9a6b8eadb51323a8df6189dcd1",
+          "bytes": 5520,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "ba97117c58365786876ff3870a7477006909f6a958121a045f98d369a86a7c58"
+        },
+        {
+          "key": "https://natoli.com/wp-includes/js/jquery/jquery-migrate.min.js",
+          "src": "https://natoli.com/wp-includes/js/jquery/jquery-migrate.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "2d6c259781f90000bfdb4807db5345824e2b60cbd986f735283d1ce621bb42f3",
+          "bytes": 19346,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e97162227f4f51dc68f72a32effcd1bc315330b88a35830c5ef5bb0e5135699f"
+        },
+        {
+          "key": "https://natoli.com/wp-includes/js/jquery/jquery.min.js",
+          "src": "https://natoli.com/wp-includes/js/jquery/jquery.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf",
+          "bytes": 87553,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "28c7e584ed5676a5d3d388a17dc0d5d3b3ecd4f5280132a4458d6d3d2166e1b4",
+          "builds_address": true
+        },
+        {
+          "key": "https://natoli.com/wp-includes/js/jquery/ui/core.min.js",
+          "src": "https://natoli.com/wp-includes/js/jquery/ui/core.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "b7a27a4b4abfc300eaf7d9151afeef8df2663d98586e38f59f91bbe98ef30af7",
+          "bytes": 18674,
+          "integrity": null,
+          "names_hosts": [
+            "api.jqueryui.com",
+            "jquery.org",
+            "jqueryui.com"
+          ],
+          "shape": "eb8cf194b38dc35552ba5c91a084182b4bd7e58b580b016bc86b654f9a12e489"
+        },
+        {
+          "key": "https://natoli.com/wp-includes/js/underscore.min.js",
+          "src": "https://natoli.com/wp-includes/js/underscore.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "61ccb2ff314af4b300014f1715b9e9b29f6aede9f25151e00722d5a4455c0ff2",
+          "bytes": 19012,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "bc842489bb1057b7d0bde43749fab1a4891e41bce24b60ba0204c8456f674098",
+          "builds_address": true
+        },
+        {
+          "key": "https://natoli.com/wp-includes/js/wp-util.min.js",
+          "src": "https://natoli.com/wp-includes/js/wp-util.min.js",
+          "host": "natoli.com",
+          "kind": "classic",
+          "sha256": "900f2dd9f6b66295a51f90c15a9271145b7964d8032725b4647ac44b409ceffa",
+          "bytes": 1431,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c60be0bfd02a35e42957f9e51b838c7b1f38d897ee8bcd32e703c0a1d2a85992"
+        },
+        {
+          "key": "https://www.googletagmanager.com/gtag/js?id=G-3CVKMJWCSM",
+          "src": "https://www.googletagmanager.com/gtag/js?id=G-3CVKMJWCSM",
+          "host": "www.googletagmanager.com",
+          "kind": "classic",
+          "sha256": "9a4915dd379fcd422bdc79a79766cb2a395bf5049eb35b563810eb89a00f6a48",
+          "bytes": 555286,
+          "integrity": null,
+          "names_hosts": [
+            "ad.doubleclick.net",
+            "ade.googlesyndication.com",
+            "adservice.google.com",
+            "cct.google",
+            "m.youtube.com",
+            "pagead2.googlesyndication.com",
+            "stats.g.doubleclick.net",
+            "www.facebook.com",
+            "www.google.com",
+            "www.googleadservices.com",
+            "www.googletagmanager.com",
+            "www.merchant-center-analytics.goog",
+            "www.youtube.com"
+          ],
+          "shape": "0b349bb6cedfe4df82d76fd053ac9388fdcb713a09934c34c37ad8faabc98fe7",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.googletagmanager.com/gtag/js?id=GT-578K9RFX",
+          "src": "https://www.googletagmanager.com/gtag/js?id=GT-578K9RFX",
+          "host": "www.googletagmanager.com",
+          "kind": "classic",
+          "sha256": "a9c1ff59941b430e2e52ad1fb254be558c118c156ba10000ae73e2cb66cbdaa2",
+          "bytes": 559169,
+          "integrity": null,
+          "names_hosts": [
+            "ad.doubleclick.net",
+            "ade.googlesyndication.com",
+            "adservice.google.com",
+            "cct.google",
+            "m.youtube.com",
+            "pagead2.googlesyndication.com",
+            "stats.g.doubleclick.net",
+            "www.facebook.com",
+            "www.google.com",
+            "www.googleadservices.com",
+            "www.googletagmanager.com",
+            "www.merchant-center-analytics.goog",
+            "www.youtube.com"
+          ],
+          "shape": "56b4a5ef5a1da71a680c859ad5c3ea0605e019b918c601832e76bed3a6a7fec0",
+          "builds_address": true,
+          "changes_every_load": true
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "0a2e724c04b3fe057a89fdcd29805d2341eb0265baf57b25274faf41233d5e16",
+          "shape": "0b9a577488acf41faddf9eb1ad00d7da29a61b20a8e7d1f8d1cc4e768b0a8676",
+          "bytes": 399,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0f004a5ee2b74a726770906326a5ec9e7a76eaa49db01d346ead0ff688339d78",
+          "shape": "0ec25e4107183f952b57de511674ae664d88aede8e870e7dc25c6131720d3cde",
+          "bytes": 215,
+          "kind": "classic"
+        },
+        {
+          "sha256": "18cf9bcbee084b33585433b824d4f179815e0b148044e5179b06c5640cfff2ba",
+          "shape": "44671422bbf90b88ad6950a1b55a9fc7f92175e5fb0ff82c32c30d7293f6caec",
+          "bytes": 971,
+          "kind": "classic"
+        },
+        {
+          "sha256": "247b08c157024f6bf527b6215359cff41c4f6b377912e97ea5fd098dcf3dfa94",
+          "shape": "247b08c157024f6bf527b6215359cff41c4f6b377912e97ea5fd098dcf3dfa94",
+          "bytes": 99,
+          "kind": "classic"
+        },
+        {
+          "sha256": "293e150e09d8e3af9389311fe2d226af7983d529905094e7eb7390029683fcd6",
+          "shape": "293e150e09d8e3af9389311fe2d226af7983d529905094e7eb7390029683fcd6",
+          "bytes": 82,
+          "kind": "classic"
+        },
+        {
+          "sha256": "392db5fcb0aed1b7e8d553e5bd7984715ba27eef0ceb90c2e6d9664fa48797cd",
+          "shape": "7fd1e50aab93c2f2721b0cb80d153689fe21e8c9ac738e4e9f2aa44e18038b2c",
+          "bytes": 974,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3b4a18d376b5bee1e3082d4b1101cb8b852c37fdaa065b71b0d962c7052a25ff",
+          "shape": "3b4a18d376b5bee1e3082d4b1101cb8b852c37fdaa065b71b0d962c7052a25ff",
+          "bytes": 126,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3f19863249fbd762328beedd0fbd4e3c2ad38a087459c0e86ef321e719a17900",
+          "shape": "3f19863249fbd762328beedd0fbd4e3c2ad38a087459c0e86ef321e719a17900",
+          "bytes": 204,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4336a821d1e16a3ac5d62f25fbe46d0bbe3486c1b70942ee45e65bd297a772ab",
+          "shape": "a2927c7738bc02a44c43b4d13fcc2c8929257070c7d2785fb733412f38f7d596",
+          "bytes": 836,
+          "kind": "classic"
+        },
+        {
+          "sha256": "49b99ce519d4cbd3daaabfa8fdcc001269ca18e6b2ac88ea7415cf394b958ea0",
+          "shape": "517d421f6cfdf43c821d36af98cc6fbcc25e98571c8f90f58a518b59fdbc88eb",
+          "bytes": 2593,
+          "kind": "classic"
+        },
+        {
+          "sha256": "5ecfefc793cb9dbb2a0bc5135b912bdbe0dce4a8a4578c7c526ef765cd22cf22",
+          "shape": "2b61127196d7d049628d41be55031b1a48c74f630726f38ddad3cef6688f223d",
+          "bytes": 259,
+          "kind": "classic"
+        },
+        {
+          "sha256": "620200a210dd2d8c9297f041d99d8e8962849c31110803d568341d9a54e6fd2b",
+          "shape": "a97df14d678144b7ed6f8498032db1af30e285fbdd7a37eee211538273c69f94",
+          "bytes": 105,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6c7ac1626512cb0f3f6e23bc8aa46a14fb512c87ddf270d52a240866ca049c2a",
+          "shape": "0dae2653279ddda9df976205397754789dfd2024f7dd20b98d0881f60336e79f",
+          "bytes": 1485,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7396ff75aa389aadaf1be546f86be2f6b64f79b5bd7f0e3d682c4e19d246f60e",
+          "shape": "7396ff75aa389aadaf1be546f86be2f6b64f79b5bd7f0e3d682c4e19d246f60e",
+          "bytes": 68,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8feec5325e60cff0a0074f8574c445774c53ef710b82eddd5d0baa9c04cdaeed",
+          "shape": "255f7a01d5ba0cf72b4b38ff034c33f6620ddd9e5632259ea5880abf028c7c5e",
+          "bytes": 152,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9108f2b26be008bf8060565a33d05a5ab125672f62fea2212083cf870bff7b51",
+          "shape": "0a1c38739f55299c1984e8ea251855d24fc7f4ac2253413b47708e23b0167c97",
+          "bytes": 287,
+          "kind": "classic"
+        },
+        {
+          "sha256": "91b1ed43260340acf8496310f0e1d5a25dc40b4b77b4710914f092c0d1bd3714",
+          "shape": "91b1ed43260340acf8496310f0e1d5a25dc40b4b77b4710914f092c0d1bd3714",
+          "bytes": 19,
+          "kind": "javascript-url"
+        },
+        {
+          "sha256": "a529529c47aba73497a18c6b519a80dfb48fac9edb02ab0094a377701c56c0b6",
+          "shape": "255c7eb55729a88661bf7ece40a49ae3f5351bda573f443af73b45d88591a760",
+          "bytes": 3175,
+          "kind": "module"
+        },
+        {
+          "sha256": "ad5452d38f97aeba31dd62325fc45b9faabc4109b1922d0d501fc18c3bec15c8",
+          "shape": "ad5452d38f97aeba31dd62325fc45b9faabc4109b1922d0d501fc18c3bec15c8",
+          "bytes": 154,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c007d54071797c9e903284fade59f0ad8c66e3c8c2e4800592ac3b6727081024",
+          "shape": "cea342c239a02932fc6e0a6d3be76c3fc10243e0ab1b81ea05c7850eaa0e9977",
+          "bytes": 365,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c2ff6df28bea9c7e1ac95692e3a2eb68b33be87031c45f96ebe5319876d9ea82",
+          "shape": "cf40ab60d084a0c2f706f7619cf6b8c08041624c146f3733df9e8cece84e1bd3",
+          "bytes": 99,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d972d7fe9df2501b3e639db860a76e1bc8e06269a7d66f2aaa9d17db4336e6bd",
+          "shape": "84a5c24854b64959e368ce3af0922ee848e7416c5ac609684d23761bb1e4dd49",
+          "bytes": 255,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "natoli.com"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          null
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          null
+        ],
+        "x-content-type-options": [
+          null
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          null
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:15:02.079Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 53 script files"
+    }
+  ]
+}

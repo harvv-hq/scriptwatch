@@ -1,0 +1,952 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:13:36.547Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.helzberg.com": {
+      "final_url": "https://www.helzberg.com/",
+      "base": null,
+      "csp": {
+        "header": "frame-ancestors 'self' https://inspiration-data-5731--prxc.scratch.vf.force.com https://helzbergdiamonds2022--prxc.vf.force.com https://helzbergdiamonds2022--dev.sandbox.lightning.force.com https://helzbergdiamonds2022--sitqa.sandbox.my.salesforce.com https://helzbergdiamonds2022--stg.sandbox.my.salesforce.com https://helzbergdiamonds2022.lightning.force.com https://customization-energy-61.scratch.lightning.force.com https://energy-computing-1437--prxc.scratch.vf.force.com https://proximity-transact-qa--prxc.vf.force.com https://proximity-transact-qa.lightning.force.com https://v18testing--prxc.vf.force.com https://v18testing.lightning.force.com https://helzbergdiamonds2022--proxdev2--prxc.sandbox.vf.force.com https://helzbergdiamonds2022--sitqa--prxc.sandbox.vf.force.com",
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "x-content-type-options": "nosniff"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.helzberg.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://534002847.collect.igodigital.com/collect.js",
+          "src": "https://534002847.collect.igodigital.com/collect.js",
+          "host": "534002847.collect.igodigital.com",
+          "kind": "classic",
+          "sha256": "463faad63e59f653f8367ca1bd38629a240ebd4f2165c313e660933acc322b04",
+          "bytes": 8440,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0fbcc9821dbf7e396c26fbf6d86170a6cc31e642b9206160fce58135983730aa"
+        },
+        {
+          "key": "https://cdn.attn.tv/helzberg/dtag.js",
+          "src": "https://cdn.attn.tv/helzberg/dtag.js",
+          "host": "cdn.attn.tv",
+          "kind": "classic",
+          "sha256": "f401f504e413f3e39d2af77e06e91c230eac8527d4f6fa1a2e2db8be92fad915",
+          "bytes": 6648,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.attn.tv",
+            "events.attentivemobile.com"
+          ],
+          "shape": "c29619f8dc7a917cabc699d3d35224baf40290998e2d3b5643329cc8ebbac33b",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "host": "cdn.cookielaw.org",
+          "kind": "classic",
+          "sha256": "85790f64a34a11b341bcda3da51a8093d470f07ccfa16b01a230ff854fbac175",
+          "bytes": 26819,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78"
+        },
+        {
+          "key": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "src": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "host": "cdn.cquotient.com",
+          "kind": "classic",
+          "sha256": "0a994dc1f72298f4dcaaf0a3e99c181a9d1598c7fd98e911ea6929ba437796b9",
+          "bytes": 75045,
+          "integrity": null,
+          "names_hosts": [
+            "api.cquotient.com",
+            "github.com"
+          ],
+          "shape": "c950df990d888810764714235695d0726abbeb4f76c25d3825639a121db48be2",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.evgnet.com/beacon/e55685555557k3lam3n3n3r089557392/production/scripts/evergage.min.js",
+          "src": "https://cdn.evgnet.com/beacon/e55685555557k3lam3n3n3r089557392/production/scripts/evergage.min.js",
+          "host": "cdn.evgnet.com",
+          "kind": "classic",
+          "sha256": "17e13d3b01689bf4a7a6284bf231072807447c3d4f6c0de1ba4f5e97db3be2b9",
+          "bytes": 207958,
+          "integrity": null,
+          "names_hosts": [
+            "bhdw-015.dx.commercecloud.salesforce.com",
+            "cdn.evergage.com",
+            "e55685555557k3lam3n3n3r089557392.us-5.evergage.com",
+            "handlebarsjs.com",
+            "helzberg.com",
+            "next-marketing-cloud-personalizatio.vercel.app",
+            "publicsuffix.org",
+            "translate.googleusercontent.com",
+            "www.microsofttranslator.com",
+            "www.worldlingo.com"
+          ],
+          "shape": "ee68e38305d1f1cc1b88c5de7b5c79ead58fddf86444ae70bb9920baa59f1e7d",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.jsdelivr.net/npm/@dragdroptouch/drag-drop-touch@latest/dist/drag-drop-touch.esm.min.js",
+          "src": "https://cdn.jsdelivr.net/npm/@dragdroptouch/drag-drop-touch@latest/dist/drag-drop-touch.esm.min.js",
+          "host": "cdn.jsdelivr.net",
+          "kind": "module",
+          "sha256": "119fba63ae4cb989a6cff4dd291d2937a93fbbcdaf2714f9ec02ff85c08f001c",
+          "bytes": 7731,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "d557b38533dcbe8326e8bcd13af5bb43c81de394502d0e161da5686b84d031d0"
+        },
+        {
+          "key": "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js",
+          "src": "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js",
+          "host": "cdn.jsdelivr.net",
+          "kind": "classic",
+          "sha256": "862504070144a4b17a0e507cb065e52a8e243d9e3a522e2a1a9774beb5643a6e",
+          "bytes": 142361,
+          "integrity": null,
+          "names_hosts": [
+            "i.ytimg.com",
+            "maps.google",
+            "player.vimeo.com",
+            "www.w3.org"
+          ],
+          "shape": "ec38b9bdc8aef2b1c2e3b1a92d4b964e50676c71726ad1304a0036b98b8dd619"
+        },
+        {
+          "key": "https://cdn.optimizely.com/js/29086100055.js",
+          "src": "https://cdn.optimizely.com/js/29086100055.js",
+          "host": "cdn.optimizely.com",
+          "kind": "classic",
+          "sha256": "5cd6f3be8809bb13dc62556223cbd4e828a0ab323ff7f0829f4bac08e390f35c",
+          "bytes": 483133,
+          "integrity": null,
+          "names_hosts": [
+            "a29086100055.cdn.optimizely.com",
+            "app.optimizely.com",
+            "cdn.optimizely.com",
+            "cdn3.optimizely.com",
+            "dam.helzberg.com",
+            "develrc-app.optimizely.com",
+            "helzberg.com",
+            "logx.optimizely.com",
+            "prediction.cmab.optimizely.com",
+            "rum.optimizely.com",
+            "sfdevelopment.helzberg.com",
+            "sfstaging.helzberg.com",
+            "www.helzberg.com",
+            "www.sfstaging.helzberg.com",
+            "www.w3.org"
+          ],
+          "shape": "4d914db3a34a380bb5a37c816f14e226dcfb75ddf79149e26eb93d3e72503805",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.ywxi.net/js/1.js",
+          "src": "https://cdn.ywxi.net/js/1.js",
+          "host": "cdn.ywxi.net",
+          "kind": "classic",
+          "sha256": "ac3675c05bad9ae3f3badad189b7b52b9b95d208388150302d16f20193e91f6f",
+          "bytes": 21678,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.ywxi.net",
+            "s3-us-west-2.amazonaws.com",
+            "www.trustedsite.com"
+          ],
+          "shape": "90af8c0e300a513c0773919aa2174a55b8dc88cf1dba1d4492e4c5418ec89258",
+          "builds_address": true
+        },
+        {
+          "key": "https://connect.breadpayments.com/unified.sdk.js",
+          "src": "https://connect.breadpayments.com/unified.sdk.js",
+          "host": "connect.breadpayments.com",
+          "kind": "classic",
+          "served_from": "brand-sdk.kmsmep.com",
+          "sha256": "aa0537f583d6e9e61f5435fb81caba0c505c966f17ee3b46ed664af7ef42e8f5",
+          "bytes": 372326,
+          "integrity": null,
+          "names_hosts": [
+            "acquire1.comenity.net",
+            "acquire1stage.comenity.net",
+            "acquire1uat.comenity.net",
+            "api.ep.ads.com",
+            "brand-sdk-az.adcsep.com",
+            "brand-sdk.kmsmep.com",
+            "brands-az.adcsep.com",
+            "brands.kmsmep.com",
+            "connect-preview.breadpayments.com",
+            "connect.breadpayments.com",
+            "github.com",
+            "metrics.kmsmep.com",
+            "www.google.com",
+            "www.w3.org"
+          ],
+          "shape": "f96fbd3ffd1883bdee8997cd20c2a4d4b932aef5c1ed62dda6835fafee730fea",
+          "builds_address": true
+        },
+        {
+          "key": "https://js.klarna.com/web-sdk/v1/klarna.js",
+          "src": "https://js.klarna.com/web-sdk/v1/klarna.js",
+          "host": "js.klarna.com",
+          "kind": "classic",
+          "sha256": "cc0c195ded700b45fc29b077174e8321ecab9d0f499b5aa3121dbbd2318f648e",
+          "bytes": 84857,
+          "integrity": null,
+          "names_hosts": [
+            "ap-assets.playground.klarnaservices.com",
+            "eu-assets.klarnaservices.com",
+            "eu-assets.playground.klarnaservices.com",
+            "eu.klarnaevt.com",
+            "frontend-event-router-us.staging.c2c.klarna.net",
+            "js.klarna.com",
+            "js.playground.klarna.com",
+            "na-assets.klarnaservices.com",
+            "na-assets.playground.klarnaservices.com",
+            "na-library.klarnaservices.com",
+            "oc-assets.klarnaservices.com",
+            "oc-assets.playground.klarnaservices.com",
+            "osm.klarnaservices.com",
+            "payments.klarna.com",
+            "payments.playground.klarna.com",
+            "s3.int.klarna.net",
+            "x.klarnacdn.net",
+            "x.nonprod.us1.js.klarna.net"
+          ],
+          "shape": "eb3d5ba8c67fa670c5cda0473172c5eac9c80dcc28d2320f20a927a80fcf1635",
+          "builds_address": true
+        },
+        {
+          "key": "https://js.squarecdn.com/square-marketplace.js",
+          "src": "https://js.squarecdn.com/square-marketplace.js",
+          "host": "js.squarecdn.com",
+          "kind": "classic",
+          "sha256": "edfefc013577375aac86f350c3f075288e96c2106985105c42a3e28e0f1dc711",
+          "bytes": 517980,
+          "integrity": null,
+          "names_hosts": [
+            "api-plus.us-sandbox.afterpay.com",
+            "api-plus.us.afterpay.com",
+            "bs-local.com",
+            "checkout-dev.consumer.au.platform.afterpay-beta.com",
+            "checkout-dev.consumer.eu.platform.afterpay-beta.com",
+            "checkout-dev.consumer.us.platform.afterpay-beta.com",
+            "checkout-qa.consumer.au.platform.afterpay-beta.com",
+            "checkout-qa.consumer.eu.platform.afterpay-beta.com",
+            "checkout-qa.consumer.us.platform.afterpay-beta.com",
+            "checkout-sbox.consumer.au.platform.afterpay-beta.com",
+            "checkout-sbox.consumer.eu.platform.afterpay-beta.com",
+            "checkout-sbox.consumer.us.platform.afterpay-beta.com",
+            "checkout-stg.consumer.au.platform.afterpay-beta.com",
+            "checkout-stg.consumer.eu.platform.afterpay-beta.com",
+            "checkout-stg.consumer.us.platform.afterpay-beta.com",
+            "checkout.afterpay.com",
+            "checkout.clearpay.co.uk",
+            "checkout.consumer.au.platform.afterpay.com",
+            "checkout.consumer.eu.platform.afterpay.com",
+            "checkout.consumer.us.platform.afterpay.com",
+            "checkout.sandbox.afterpay.com",
+            "checkout.sandbox.clearpay.co.uk",
+            "checkout.us-sandbox.afterpay.com",
+            "checkout.us.afterpay.com",
+            "github.com",
+            "iq.afterpay-beta.com",
+            "iq.afterpay.com",
+            "js.afterpay.com",
+            "js.sandbox.afterpay.com",
+            "kit.cash.app",
+            "kit.cashstaging.app",
+            "placement-api-sandbox.clearpay.co.uk",
+            "placement-api.afterpay.com",
+            "placement-api.clearpay.co.uk",
+            "placement-api.dev.afterpay-alpha.com",
+            "placement-api.eu-dev.clearpay-alpha.co.uk",
+            "placement-api.eu-qa.clearpay-beta.co.uk",
+            "placement-api.eu-stage.clearpay-beta.co.uk",
+            "placement-api.eu.clearpay.co.uk",
+            "placement-api.qa.afterpay-beta.com",
+            "placement-api.sandbox.afterpay.com",
+            "placement-api.stage.afterpay-beta.com",
+            "placement-api.us-dev.afterpay-alpha.com",
+            "placement-api.us-qa.afterpay-beta.com",
+            "placement-api.us-sandbox.afterpay.com",
+            "placement-api.us-stage.afterpay-beta.com",
+            "placement-api.us.afterpay.com",
+            "polyfill-fastly.io",
+            "portal-sandbox.afterpay.com",
+            "portal.afterpay.com",
+            "portal.clearpay.co.uk",
+            "portal.dev.afterpay-alpha.com",
+            "portal.dev.clearpay-alpha.co.uk",
+            "portal.eu-dev.paylater-alpha.net",
+            "portal.qa.afterpay-beta.com",
+            "portal.qa.clearpay-beta.co.uk",
+            "portal.qa.clearpay-beta.com",
+            "portal.sandbox.afterpay.com",
+            "portal.sandbox.clearpay.co.uk",
+            "portal.stage.afterpay-beta.com",
+            "portal.stage.clearpay-beta.co.uk",
+            "portal.us-dev.afterpay-alpha.com",
+            "portal.us-qa.afterpay-beta.com",
+            "portal.us-qa.paylater-beta.net",
+            "portal.us-stage.afterpay-beta.com",
+            "portalapi-sandbox.afterpay.com",
+            "portalapi.afterpay.com",
+            "portalapi.dev.afterpay-alpha.com",
+            "portalapi.eu-dev.clearpay-alpha.co.uk",
+            "portalapi.eu-dev.paylater-alpha.net",
+            "portalapi.eu-qa.clearpay-beta.co.uk",
+            "portalapi.eu-sandbox.clearpay.co.uk",
+            "portalapi.eu-stage.clearpay-beta.co.uk",
+            "portalapi.eu.clearpay.co.uk",
+            "portalapi.qa.afterpay-beta.com",
+            "portalapi.stage.afterpay-beta.com",
+            "portalapi.us-dev.afterpay-alpha.com",
+            "portalapi.us-qa.afterpay-beta.com",
+            "portalapi.us-sandbox.afterpay.com",
+            "portalapi.us-stage.afterpay-beta.com",
+            "portalapi.us.afterpay.com",
+            "sandbox.kit.cash.app",
+            "site-assets.afterpay.com",
+            "static.afterpay.com",
+            "static.sandbox.afterpay.com",
+            "www.afterpay.com",
+            "www.clearpay.co.uk",
+            "www.w3.org"
+          ],
+          "shape": "7239164d37c4d4a422856f6aed9d5b2c744a77a0243780a26427cb8f43941c7f",
+          "builds_address": true
+        },
+        {
+          "key": "https://pay.google.com/gp/p/js/pay.js",
+          "src": "https://pay.google.com/gp/p/js/pay.js",
+          "host": "pay.google.com",
+          "kind": "classic",
+          "sha256": "d0548cadda2890cd2a051ae18461bedb145e2272be609fcea490622f5f41024a",
+          "bytes": 257949,
+          "integrity": null,
+          "names_hosts": [
+            "example.com",
+            "github.com",
+            "google.com",
+            "ibfe-canary.corp.google.com",
+            "pay-preprod.sandbox.google.com",
+            "pay.google.com",
+            "pay.sandbox.google.com",
+            "www.apache.org",
+            "www.broofa.com",
+            "www.gstatic.com",
+            "www.w3.org"
+          ],
+          "shape": "403eee420437ef50344f39c6512da6bb2960b012bce69e65eb01641cf990f314",
+          "builds_address": true
+        },
+        {
+          "key": "https://rapid-cdn.yottaa.com/rapid/lib/IdZnwZh8NJM5XA.js",
+          "src": "https://rapid-cdn.yottaa.com/rapid/lib/IdZnwZh8NJM5XA.js",
+          "host": "rapid-cdn.yottaa.com",
+          "kind": "classic",
+          "sha256": "cf87aa86f502d4ee5f876d2b39a28ca71a8a4eed5954adcbd443a5e3005431b9",
+          "bytes": 178625,
+          "integrity": null,
+          "names_hosts": [
+            "qoe-1.rapid.yottaa-network.net",
+            "qoe-1.yottaa.net",
+            "www.yottaa.com"
+          ],
+          "shape": "7f34dad4fd80fb5ce688acc293bdc3516e713422c3f94bad102d0e4ac15a4a53",
+          "builds_address": true
+        },
+        {
+          "key": "https://services.sheerid.com/jsapi/SheerID.js",
+          "src": "https://services.sheerid.com/jsapi/SheerID.js",
+          "host": "services.sheerid.com",
+          "kind": "classic",
+          "sha256": "c7826e7ce84d03ed44b49ea45ea761db261d3ac156168e4e102d14d9c923a111",
+          "bytes": 3239,
+          "integrity": null,
+          "names_hosts": [
+            "services.sheerid.com"
+          ],
+          "shape": "b744ba8225435a699873b4125be8c9318caff75ade337068a367c4525688e6ac"
+        },
+        {
+          "key": "https://widgets.turnto.com/v5/widgets/unAhDE5lWrRFoKRsite/js/turnto.js",
+          "src": "https://widgets.turnto.com/v5/widgets/unAhDE5lWrRFoKRsite/js/turnto.js",
+          "host": "widgets.turnto.com",
+          "kind": "classic",
+          "sha256": "d621684bc722d5912abe3fb86f1c1c6e5015f4c5a47f5e88cde8a1ba310f53be",
+          "bytes": 4571,
+          "integrity": null,
+          "names_hosts": [
+            "imagex.turnto.com",
+            "we.turnto.com",
+            "widgets.turnto.com"
+          ],
+          "shape": "765fcf508374bc0eb52884cbb942223329b94737504517786087d52341a7d842"
+        },
+        {
+          "key": "https://www.google.com/recaptcha/api.js",
+          "src": "https://www.google.com/recaptcha/api.js?render=6Lcm6OUUAAAAAHnO4YovTl0qO5pFBZs7u-WgnRKU",
+          "host": "www.google.com",
+          "kind": "classic",
+          "masked": {
+            "render": "6Lcm6OUUAAAAAHnO4YovTl0qO5pFBZs7u-WgnRKU"
+          },
+          "sha256": "77e3c1a1ff6214fa430bfe24ebb5eb1ed59b45c51c9d366ce65d74636b2e90cb",
+          "bytes": 1582,
+          "integrity": null,
+          "names_hosts": [
+            "www.google.com",
+            "www.gstatic.com"
+          ],
+          "shape": "1015f703379ab7dc41fd500c6a39154481d27f196d86930d079d7ea3087f6b95",
+          "differs_by_agent": {
+            "bytes_desktop": 1582,
+            "bytes_phone": 1010,
+            "phone_names_hosts": []
+          }
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/custom/cybersource-custom.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/custom/cybersource-custom.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "ca947743fba005cc15f0febced56e8934bcd89abdde80ad4c89a002f0a7d63e0",
+          "bytes": 17181,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "31997c78a25358380c48af417659ae19b8c576d0b2259200a8f242f6e5c28d1c"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/custom/googlepay.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/custom/googlepay.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "c1eae1b33170eef42801e6032a6020af5a695e4e2175aeff679833835400e418",
+          "bytes": 8013,
+          "integrity": null,
+          "names_hosts": [
+            "developers.google.com"
+          ],
+          "shape": "38f6224a5c95b3f07da24412eebadfd6b19aa400457535840308eade19178371"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/custom/lib/jquery/jquery-3.5.1.min.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/custom/lib/jquery/jquery-3.5.1.min.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "f7f6a5894f1d19ddad6fa392b2ece2c5e578cbf7da4ea805b6885eb6985b6e3d",
+          "bytes": 89476,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "adb9740c13466da035ecd4534c613211711a31522d8621037fe9b0f0aa230aba",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/internal/jscript/applepay.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/internal/jscript/applepay.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "3e7938fd5c17bb1b600de328beb4372fd16d07ef78ec200436f4b683d465ffa0",
+          "bytes": 14297,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "f4688c79f145014c2443112146bb7a2dfc27787737bdebe59f2ab676070e8303"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/internal/jscript/dwac-21.7.1.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/internal/jscript/dwac-21.7.1.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
+          "bytes": 6652,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0cf2f6f15f6e87a780b5dd83decc77d4860d78dc2655941ffc98496c5c005069"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/internal/jscript/dwanalytics-22.2.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
+          "bytes": 10743,
+          "integrity": null,
+          "names_hosts": [
+            "piwik.org",
+            "www.gnu.org"
+          ],
+          "shape": "78fa2d310908fbcb7d3c382e4242a9aec57bc16fc5d6983215f29853c8194236"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/main.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/js/main.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "5dd8f1d8d5046edaa131df6557df1832f3212ec20f4f7ad090cd782992e0145c",
+          "bytes": 790939,
+          "integrity": null,
+          "names_hosts": [
+            "assets.pixlee.com",
+            "cloud.emails.helzberg.com",
+            "dam.helzberg.com",
+            "player.vimeo.com",
+            "popper.js.org",
+            "vimeo.com",
+            "www.w3.org",
+            "www.youtube.com"
+          ],
+          "shape": "11fdb9042192403c794c2958ba03817dffca574770223d731982a208f260163c"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/pageDesignerCommon.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/js/pageDesignerCommon.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "c7ca5807733381d54252877947d8179f7000c6d9dc7bef6a28ff7ff2af7b3974",
+          "bytes": 24475,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "07cd4a154f8b210abdbf5a003df3d3a7c01a054e79b93d8cfcbf6eaf43298b2d"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/pdCarousel.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/js/pdCarousel.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "2c1b228d3c3ff0ed5109f84013168a65dc88e5b02e106dcfa90abf1ac34a7694",
+          "bytes": 14484,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e5cf9901fa34ad4fe67725698969363c3dbb062f9d4c11ffb61220607f0be61c"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/pdHeroVideoLoadCheck.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/js/pdHeroVideoLoadCheck.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "1fadc42e301283366763c13700fcc81b160666d820f8c9c2bebbefd781782407",
+          "bytes": 261,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1fadc42e301283366763c13700fcc81b160666d820f8c9c2bebbefd781782407"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/promotionalDrawer.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/js/promotionalDrawer.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "5fa87ef782fe6f3a98472db45fd497c6c7e95ea9309b06078398532c97d74ba0",
+          "bytes": 141165,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "66f3f2c1d4c50f6c7bf3927b0a854799aae7371e8350f0d640792837e7bac795",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/resendEmail.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/js/resendEmail.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "1f6f00f4a8cacea65dde36c7f9a9ff7bf7743aaa61b588876dc3dcee2a5736a2",
+          "bytes": 4478,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2e0e981a324ab03cc1094bdd7f9cffae15da9ef733fc613a37cbfb667f48e919"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/teasers.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/js/teasers.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "4b8e0b300aa0dd28f252fc76c43f8aa4c00fed6986a26eea1678314510ae66f4",
+          "bytes": 3470,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "2af6866b52ce4f8b07a259082a296e23c2bae2bf9ce472844e40af83ee6a5dd9"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/teasersProductGrid.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/js/teasersProductGrid.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "9cad6f03a2dd42aa864866b44cadb194186477d0c454a9dd4425d3fa600cc962",
+          "bytes": 3599,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "2af6866b52ce4f8b07a259082a296e23c2bae2bf9ce472844e40af83ee6a5dd9"
+        },
+        {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/vcn.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1797757568513/js/vcn.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "2697aafb89817b0c03c3910583c214614ffbd06e532fb2ebe4fed850994bd03b",
+          "bytes": 2572,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "257387b00c170a0e0d0ecca31e3e522d9ae238f6c079d9c1066d2d534e4b8890"
+        },
+        {
+          "key": "https://www.paypalobjects.com/api/checkout.min.js",
+          "src": "https://www.paypalobjects.com/api/checkout.min.js",
+          "host": "www.paypalobjects.com",
+          "kind": "classic",
+          "sha256": "2d525e753b0589e2241c295f8adce2e7f824582582bf4c301026f9729f565ff6",
+          "bytes": 883563,
+          "integrity": null,
+          "names_hosts": [
+            "cors.api.paypal.com",
+            "cors.api.sandbox.paypal.com",
+            "developer.paypal.com",
+            "localhost.paypal.com",
+            "www.bohemiancoding.com",
+            "www.paypal.com",
+            "www.paypalobjects.com",
+            "www.sandbox.paypal.com",
+            "www.w3.org"
+          ],
+          "shape": "eb7d18ef83314b0c80d7c7eb3f2e7d7473a58c9ca21db3cf01a21058b9478c4f",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.surveycarrot.com/js/image_view.js",
+          "src": "https://www.surveycarrot.com/js/image_view.js",
+          "host": "www.surveycarrot.com",
+          "kind": "classic",
+          "sha256": "93efd56fed68070ec0b2c4264dc90f246a8ef54daf37a2898adcac70d1289bc6",
+          "bytes": 520,
+          "integrity": null,
+          "names_hosts": [
+            "www.surveycarrot.com"
+          ],
+          "shape": "828ccc91b2001c2b56d725c1f06604accd4d36b2cf18bc6f152bb96edd166831"
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "shape": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "bytes": 11,
+          "kind": "handler"
+        },
+        {
+          "sha256": "127b930840366d485ae8ef419fef4b5ff76d89f3b9a29de2b8141f15f4128df6",
+          "shape": "127b930840366d485ae8ef419fef4b5ff76d89f3b9a29de2b8141f15f4128df6",
+          "bytes": 1311,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1759e8c6c2ce9c987245281cd33bb9260ce82e31b604131a5da486db89369913",
+          "shape": "1759e8c6c2ce9c987245281cd33bb9260ce82e31b604131a5da486db89369913",
+          "bytes": 21,
+          "kind": "handler"
+        },
+        {
+          "sha256": "1889e150ac8f4c5dda1d0af0843567a13175bd3564d4ef53bd7be8f1e0676b77",
+          "shape": "1889e150ac8f4c5dda1d0af0843567a13175bd3564d4ef53bd7be8f1e0676b77",
+          "bytes": 275,
+          "kind": "classic"
+        },
+        {
+          "sha256": "20fec4926565c6a4de598347fdfe6e1ff7029d862a2d27cfd688c1baafe7a3cd",
+          "shape": "20fec4926565c6a4de598347fdfe6e1ff7029d862a2d27cfd688c1baafe7a3cd",
+          "bytes": 48,
+          "kind": "handler"
+        },
+        {
+          "sha256": "390e8b88e561fe56123b648e614ceb65dce3a4bd1009e022df2f57961e36a2cb",
+          "shape": "390e8b88e561fe56123b648e614ceb65dce3a4bd1009e022df2f57961e36a2cb",
+          "bytes": 438,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3c57844c37a171cddbe43543c36e34ff433867851582ff1261ae0ea8348bc00e",
+          "shape": "0376ff791070938c79bc891e411a9b125a768878bc0daaf6afd4d723ed7653aa",
+          "bytes": 3614,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3df83ca6d0549c22e722e585083b14f63ac5a1ae638402cc9005fef6c12a3626",
+          "shape": "9427cd1b5ee474881e7a57a1d9cae2012105a4bbc2602a2ba71755e795c8fee9",
+          "bytes": 3075,
+          "kind": "classic"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "shape": "40fa9cad24eb3edf4dac3cb7f75990003e33cacd1dcac4c2007c8fb8da5e7681",
+          "bytes": 26,
+          "kind": "handler"
+        },
+        {
+          "sha256": "484290f94f96639a5fac76c9e9ddc32c3d5d5f56a8b663b31c48163928c08f98",
+          "shape": "484290f94f96639a5fac76c9e9ddc32c3d5d5f56a8b663b31c48163928c08f98",
+          "bytes": 410,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4afa6a61a594dcea93a8e503b7087be2c67928d9c0736ca7711ff468ed1e34f3",
+          "shape": "4afa6a61a594dcea93a8e503b7087be2c67928d9c0736ca7711ff468ed1e34f3",
+          "bytes": 21,
+          "kind": "classic"
+        },
+        {
+          "sha256": "50056fc923ae9ac2d5bb07314b2885ad4cb262079661b4985e4463908bc07d7f",
+          "shape": "0ac4cb71e1e4f42caafe0fbf6274e35be5b7f73f684bc6be5498b5aea5feebec",
+          "bytes": 231,
+          "kind": "classic"
+        },
+        {
+          "sha256": "514ebae50d50cbcbc96ee62d313562996a4c6e6c799a80b059982c651ec7b7a7",
+          "shape": "db3e3c80540f6d12c381477504cd5c3d7450ef4fec8ef3101b5815e8a33bb327",
+          "bytes": 790,
+          "kind": "classic"
+        },
+        {
+          "sha256": "616767cfa123c4595d337c0a21e7bdcf8e60682edc5eb0209e694f83626d2297",
+          "shape": "616767cfa123c4595d337c0a21e7bdcf8e60682edc5eb0209e694f83626d2297",
+          "bytes": 17,
+          "kind": "classic"
+        },
+        {
+          "sha256": "870c7ae6634180a5cf0b8a09140fbdc09ff066bb7bcb65839c5f2880c0a417b4",
+          "shape": "ee43d93381deb4a73295af08b1cf8854adfcca3ec10d8e4baebc71a3196e83e4",
+          "bytes": 974,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8aa38f691970c20b4dcbb277be1ffe2d25bdfd055d37e165f987cc4bcf8670fa",
+          "shape": "8aa38f691970c20b4dcbb277be1ffe2d25bdfd055d37e165f987cc4bcf8670fa",
+          "bytes": 31,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8e8a2c313092ea8c4b5cdfe9e66ba721c8674d2fd5785c79b709cc6a432321b5",
+          "shape": "8e8a2c313092ea8c4b5cdfe9e66ba721c8674d2fd5785c79b709cc6a432321b5",
+          "bytes": 21,
+          "kind": "handler"
+        },
+        {
+          "sha256": "8e8a2c313092ea8c4b5cdfe9e66ba721c8674d2fd5785c79b709cc6a432321b5",
+          "shape": "8e8a2c313092ea8c4b5cdfe9e66ba721c8674d2fd5785c79b709cc6a432321b5",
+          "bytes": 21,
+          "kind": "handler"
+        },
+        {
+          "sha256": "a00b8571005c7abbdc20a084b89ae01c80c752848a4ad184bfb63664b8934cea",
+          "shape": "a00b8571005c7abbdc20a084b89ae01c80c752848a4ad184bfb63664b8934cea",
+          "bytes": 73,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a46a6bf85aa169d86dec4b7bbd92ecf464c908240fc776ce8ecb65c0ef3fce6a",
+          "shape": "a46a6bf85aa169d86dec4b7bbd92ecf464c908240fc776ce8ecb65c0ef3fce6a",
+          "bytes": 46,
+          "kind": "handler"
+        },
+        {
+          "sha256": "a718213c21d556344a98e9ecc89e270a9a8ea1272a8efbe2b72b872999c382bd",
+          "shape": "b94ef96373e634fb9014da706904f1ec1335f9a18d2264c43cc395cc39cb75f9",
+          "bytes": 659,
+          "kind": "classic"
+        },
+        {
+          "sha256": "afb00d29bbf7522974440414d94a7c6f8b1cea4bbb8f2475081a25a384e2d384",
+          "shape": "afb00d29bbf7522974440414d94a7c6f8b1cea4bbb8f2475081a25a384e2d384",
+          "bytes": 1599,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bbe744969ab7fb565cdfa4d4c3634a68a831c7fd49673b07eba722f2633a1955",
+          "shape": "1228f67714031b2aa6f32b4357b11d324a5d00f8db4a3bfd59147938aa4f1d4d",
+          "bytes": 237,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
+          "sha256": "c1ef2f44a1ac5830d040a082504d315bdd2be03a72b5c9fad35f1379b1c5218f",
+          "shape": "055f588b501c0541290041fcf56db2e4daf7d811d4e3fca41a821b9927089333",
+          "bytes": 70,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ccc9289c4074591099ea0d1f18e6330e2d0fb5c80b484907a6c6331b175eea2b",
+          "shape": "f42b7299581b4297e725f92f8b1fb325761d78da748ecefcaabfa5fce7edf054",
+          "bytes": 20,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d43f0b2b84ba6095f7d295d0fa913e8217756424250f5b59a45bd9626bb96c7e",
+          "shape": "15a42247550effb0d8af4335ca4bc0a118dc651b4defe339afa843876decebcc",
+          "bytes": 334,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f901e61459a05eeaf5308c1bf47c1006cb58d626173224aac9a5feb53fd1384c",
+          "shape": "7c85682110084c1c54bffe7b4436181139743a02de747d31d8235f6393d64d46",
+          "bytes": 656,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "cdn.heapanalytics.com",
+        "cdn1.affirm.com",
+        "www.googletagmanager.com",
+        "www.helzberg.com"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          null
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          null
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          "frame-ancestors 'self' https://inspiration-data-5731--prxc.scratch.vf.force.com https://helzbergdiamonds2022--prxc.vf.force.com https://helzbergdiamonds2022--dev.sandbox.lightning.force.com https://helzbergdiamonds2022--sitqa.sandbox.my.salesforce.com https://helzbergdiamonds2022--stg.sandbox.my.salesforce.com https://helzbergdiamonds2022.lightning.force.com https://customization-energy-61.scratch.lightning.force.com https://energy-computing-1437--prxc.scratch.vf.force.com https://proximity-transact-qa--prxc.vf.force.com https://proximity-transact-qa.lightning.force.com https://v18testing--prxc.vf.force.com https://v18testing.lightning.force.com https://helzbergdiamonds2022--proxdev2--prxc.sandbox.vf.force.com https://helzbergdiamonds2022--sitqa--prxc.sandbox.vf.force.com"
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:13:36.547Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 34 script files"
+    }
+  ]
+}

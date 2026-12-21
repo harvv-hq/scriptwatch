@@ -1,0 +1,1478 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:13:06.296Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.burton.com": {
+      "final_url": "https://www.burton.com/en-us",
+      "base": null,
+      "csp": {
+        "header": "block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;",
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=7889238",
+        "x-frame-options": "deny",
+        "x-content-type-options": "nosniff"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.burton.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://cdn-loyalty.yotpo.com/loader/8Xak2lAthmSbCqUFHfEcNA.js?shop=www.burton.com",
+          "src": "https://cdn-loyalty.yotpo.com/loader/8Xak2lAthmSbCqUFHfEcNA.js?shop=www.burton.com",
+          "host": "cdn-loyalty.yotpo.com",
+          "kind": "classic",
+          "sha256": "d0087067514a8a00fee53fb22bc2e536d90104aa7260b151564ddcbff06447ba",
+          "bytes": 46364,
+          "integrity": null,
+          "names_hosts": [
+            "burton-na-production.myshopify.com",
+            "cdn-swell-assets.yotpo.com",
+            "loyalty.yotpo.com",
+            "rwrd.io",
+            "www.tiktok.com",
+            "youtube.com"
+          ],
+          "shape": "3cfc67ab7268866a12525fef87ca9010015fc98bd605ff4a9ed899e61f317464"
+        },
+        {
+          "key": "https://cdn-widgetsrepository.yotpo.com/v1/loader/8Xak2lAthmSbCqUFHfEcNA",
+          "src": "https://cdn-widgetsrepository.yotpo.com/v1/loader/8Xak2lAthmSbCqUFHfEcNA",
+          "host": "cdn-widgetsrepository.yotpo.com",
+          "kind": "classic",
+          "sha256": "b6d45d8004583b2233ec826a94920889d8bcfe7f8799d95fc1d57edd333888a6",
+          "bytes": 534152,
+          "integrity": null,
+          "names_hosts": [
+            "burton-na-production.myshopify.com",
+            "cdn-widget-assets.yotpo.com",
+            "cdn-widgetsrepository.yotpo.com",
+            "example.net",
+            "fonts.googleapis.com",
+            "rwrd.io",
+            "www.burton.com"
+          ],
+          "shape": "714282c17b65c7a811699fc23604d442e4b818142a48323f25bcd1aa28c90144"
+        },
+        {
+          "key": "https://cdn-widgetsrepository.yotpo.com/v1/loader/bvtBsZIO72nL0aBglzQnDt18cWTh5sHBRHMezEZ7?languageCode=en",
+          "src": "https://cdn-widgetsrepository.yotpo.com/v1/loader/bvtBsZIO72nL0aBglzQnDt18cWTh5sHBRHMezEZ7?languageCode=en",
+          "host": "cdn-widgetsrepository.yotpo.com",
+          "kind": "classic",
+          "sha256": "6f4a49258445d732b8be7b12b2647d1ee9b91c7b70082066172ff0c515f53b9f",
+          "bytes": 93770,
+          "integrity": null,
+          "names_hosts": [
+            "cdn-widget-assets.yotpo.com",
+            "cdn-widgetsrepository.yotpo.com",
+            "www.w3.org"
+          ],
+          "shape": "b66cd8f082efae0c4ac92ce04f141684d19b943846f8d5514b5b3a033abfda93"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a1ea3c-bd1a-74bd-82be-be47f164f6e8/v1.2.1/assets/performer-cart-toggle.js",
+          "src": "https://cdn.shopify.com/extensions/01a1ea3c-bd1a-74bd-82be-be47f164f6e8/v1.2.1/assets/performer-cart-toggle.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "2792a92a3ffc0021a4633060db0e74275b4d55344190e73de792267a165e391d",
+          "bytes": 5594,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "56dd3e2b0ee531a250e67741e11ed7509767d9c83272595bcf68cf2516537fd7"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a283bd-c8cf-7c96-bae5-29495fbaefbe/gdpr-cookie-consent-445/assets/pandectes-core-latest.js",
+          "src": "https://cdn.shopify.com/extensions/01a283bd-c8cf-7c96-bae5-29495fbaefbe/gdpr-cookie-consent-445/assets/pandectes-core-latest.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "a485f0aa907d13679689ad93d4e3a1617c92c7e667e3dd2b03280d260c9fa450",
+          "bytes": 160713,
+          "integrity": null,
+          "names_hosts": [
+            "a.pandect.es",
+            "consents.pandect.es",
+            "geo.pandect.es",
+            "pandectes.io",
+            "svelte.dev",
+            "tailwindcss.com",
+            "www.w3.org"
+          ],
+          "shape": "0a95a665b8a147b3026d4617c4e0120abe2b275ef4174f23639a464dbb27108f",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/s/shopify/shopify_common.js",
+          "src": "https://cdn.shopify.com/s/shopify/shopify_common.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "02cf0b5c63e3aa374bbe54be21f57fa6fbb67ee74f698c32f8e0034bb004325e",
+          "bytes": 2483,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "25c353649c4b9582bcacf35210efff5767dcc84c897c24ca440252f7725833af"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "module",
+          "sha256": "6b3bc6ce762bce6291925240aec618e1dd482d04e5c2dcaa66c15b8bdb13c2f7",
+          "bytes": 751,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4438bf6c5accc34011f815d130a7438fbcbd0079bb06633ee146d48a973c0785"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
+          "src": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "9afd55527428b29940a8f1aa716d96788e44d5c242c53382b41ce85a3a0c9e18",
+          "bytes": 1406,
+          "integrity": "sha256-mv1VUnQosplAqPGqcW2WeI5E1cJCxTOCtBzoWjoMnhg=",
+          "names_hosts": [],
+          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43"
+        },
+        {
+          "key": "https://cdn.shopify.com/storefront/standard-actions.js",
+          "src": "https://cdn.shopify.com/storefront/standard-actions.js",
+          "host": "cdn.shopify.com",
+          "kind": "module",
+          "sha256": "f3477cc15f0e2a60c9965aa59deb5e3b389d5bbcce1df0d1459ff0fa52b453b9",
+          "bytes": 11389,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29"
+        },
+        {
+          "key": "https://config.gorgias.chat/bundle-loader/shopify/burton-na-production.myshopify.com",
+          "src": "https://config.gorgias.chat/bundle-loader/shopify/burton-na-production.myshopify.com",
+          "host": "config.gorgias.chat",
+          "kind": "classic",
+          "sha256": "c950756b5bfa76749f1ce559c0367bdd3b84463e65c7fed1731c54e5c5400648",
+          "bytes": 1869,
+          "integrity": null,
+          "names_hosts": [
+            "config.gorgias.chat",
+            "docs.gorgias.com"
+          ],
+          "shape": "16650ec9e90f6210d653181cb8489797e3bdf3ba2eea4ef225f2327332dfe21a"
+        },
+        {
+          "key": "https://config.gorgias.help/api/contact-forms/replace-mailto-script.js?shopName=burton-na-production",
+          "src": "https://config.gorgias.help/api/contact-forms/replace-mailto-script.js?shopName=burton-na-production",
+          "host": "config.gorgias.help",
+          "kind": "classic",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "key": "https://content.9gtb.com/loader.js",
+          "src": "https://content.9gtb.com/loader.js",
+          "host": "content.9gtb.com",
+          "kind": "classic",
+          "sha256": "11a4f90dd1bb70b913d9e6d4827853fe0f71bd98dcf68b55e4e51dc376ae9683",
+          "bytes": 2094,
+          "integrity": null,
+          "names_hosts": [
+            "files.9gtb.com",
+            "gorgias-convert.com"
+          ],
+          "shape": "41baa688fa35ae4c7673492ba8f74d850ed047a26c13fbb64a081d9a94a82c82"
+        },
+        {
+          "key": "https://shop.app/checkouts/internal/preloads.js?locale=en-US",
+          "src": "https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=3821863169&shop_id=80440623361",
+          "host": "shop.app",
+          "kind": "classic",
+          "masked": {
+            "default_configuration_id": "3821863169",
+            "shop_id": "80440623361"
+          },
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "key": "https://static.klaviyo.com/onsite/js/VBxQ9i/klaviyo.js?company_id=VBxQ9i",
+          "src": "https://static.klaviyo.com/onsite/js/VBxQ9i/klaviyo.js?company_id=VBxQ9i",
+          "host": "static.klaviyo.com",
+          "kind": "classic",
+          "sha256": "faf41ab3613b57908051ed39b323a30f08be4fcf9c5146bc41b74709272c00ed",
+          "bytes": 13337,
+          "integrity": null,
+          "names_hosts": [
+            "a.klaviyo.com",
+            "static.klaviyo.com"
+          ],
+          "shape": "3ef7c094fbb4ce2c0eb152b730c7dc962b18a5cdebd7d5cc2119a5363cd74a46"
+        },
+        {
+          "key": "https://static.runconverge.com/pixels/zkBsBF.js",
+          "src": "https://static.runconverge.com/pixels/zkBsBF.js",
+          "host": "static.runconverge.com",
+          "kind": "classic",
+          "sha256": "5d748c0cf4ece63f4d14582d7e9263f0ce11668153612da74676814c9830a329",
+          "bytes": 234703,
+          "integrity": null,
+          "names_hosts": [
+            "analytics.tiktok.com",
+            "app.runconverge.com",
+            "bat.bing.com",
+            "bzrcdn.openai.com",
+            "calendly.com",
+            "cdn-4.convertexperiments.com",
+            "cdn.jsdelivr.net/npm/@segment",
+            "cdn.segment.com",
+            "connect.facebook.net",
+            "dynamic.criteo.com",
+            "github.com",
+            "gum.criteo.com",
+            "res4.applovin.com",
+            "s.axon.ai",
+            "s.pinimg.com",
+            "s.vibe.co",
+            "sc-static.net",
+            "static.ads-twitter.com",
+            "static.klaviyo.com",
+            "static.runconverge.com",
+            "tr.runconverge.com",
+            "www.awin1.com",
+            "www.dwin1.com",
+            "www.googletagmanager.com",
+            "www.redditstatic.com"
+          ],
+          "shape": "d63151f875a48d80736f79be48f086166b7e6fd9ea5b6dd9fdbda68fd73c4dd1",
+          "builds_address": true
+        },
+        {
+          "key": "https://storage.googleapis.com/tagalys-public-assets/api-connector-3.0.11.min.js",
+          "src": "https://storage.googleapis.com/tagalys-public-assets/api-connector-3.0.11.min.js",
+          "host": "storage.googleapis.com",
+          "kind": "classic",
+          "sha256": "71bc74d6fd4fe0ef1077d46ec6aa8377ca79164114bb9bd9fc1b78e38ce0c9f2",
+          "bytes": 185416,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "9272f86601d10cc82326b853ecb42e827862315a57369f2fd46482948f873eb9",
+          "builds_address": true
+        },
+        {
+          "key": "https://swish.app/cdn/sdk@0.158.0/swish.js",
+          "src": "https://swish.app/cdn/sdk@0.158.0/swish.js",
+          "host": "swish.app",
+          "kind": "preload",
+          "sha256": "fafa394e620847899731a9f441c7f086eddb195fba1d374e53db3a613f82024e",
+          "bytes": 291206,
+          "integrity": null,
+          "names_hosts": [
+            "swish.app"
+          ],
+          "shape": "9c8b43a91344ef2c94359b254bf7d3b47ecca36f5622c5f9fd1739d44784dad3"
+        },
+        {
+          "key": "https://unpkg.com/@ungap/custom-elements@1.0.0/min.js",
+          "src": "https://unpkg.com/@ungap/custom-elements@1.0.0/min.js",
+          "host": "unpkg.com",
+          "kind": "classic",
+          "sha256": "6e2fb384024de2340df6e83c2bdfea9275af9aceb21da130a4e00a4501e90cf8",
+          "bytes": 6373,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "12942aea2632c2949fa89d49a3535e8e9cadb25c0401a573553ec892db60505e"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/files/pandectes-rules.js",
+          "src": "https://www.burton.com/cdn/shop/files/pandectes-rules.js?v=11212507682046994954",
+          "host": "www.burton.com",
+          "kind": "classic",
+          "sha256": "c96424e8862552aa587d173ca2259ea26e0526e36b697facf96d9f3e73ffbe8e",
+          "bytes": 26246,
+          "integrity": null,
+          "names_hosts": [
+            "bat.bing.com",
+            "c.amazon-adsystem.com",
+            "connect.facebook.net",
+            "help.pandectes.io",
+            "www.clarity.ms",
+            "www.googletagmanager.com"
+          ],
+          "shape": "c5c5d8f43d9c31840a3d2b8c5c66fff0381c391ec3d69b0cd3810deec03e251e",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/accordion-group.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/accordion-group.js?v=38475178617294064691792419240",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "5fb4500852e2e12114f4ff7ccf659fd28fb5bf01189ce78016e985d899448053",
+          "bytes": 2205,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c3fecba0aa2f437b8149c36197613f33a37449912319480b3b9e8bee60a9ed7c"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-carousel.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-carousel.js?v=52730735770225108591790863440",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "546826784991be2d13e9abaefe68ef8d268a1bcfa937768cdae863fb8e0e7252",
+          "bytes": 3573,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b5b309c18b529e563cb49f7f3b9de8e98e3014e1befa7bb11c3a875be474096a"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-cart.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-cart.js?v=30551506454348350151790863440",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "5c1fe55d240e5ec1b4aafdbdf830da50ad49ea629b6d05b98deff8772e664d36",
+          "bytes": 8835,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a8cc32d3ecb3f03be90a784919ff2534444fd5a02a7ed769acf60f498c175ba6"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-custom-element.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-custom-element.js?v=166085879487581956251790863441",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "4bc5eaed8ae3187044aa2fd1a166236e80d1ef456c6f716913aa00efeb6e4c16",
+          "bytes": 5648,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "979fe6cc796d90b392e48e87552a3d3e8d1cbe299b64354c680b46642a97403c"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-cycler.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-cycler.js?v=21525716723937485251790863441",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "fd7a7b01a74f8b52d0feab1a9de60a92b3457cfc396894c83c32ced49795b69b",
+          "bytes": 496,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "02e215ae069f6b846be61d453ed73e89dac4233e2e6cc4353882d4c7c8ead7c8"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-details-disclosure.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-details-disclosure.js?v=75718277762601428951790863441",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "117561669dbf019784037f2d0f226882ef46686791d6dcf4e66be5f5badb7fe9",
+          "bytes": 724,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "13fefe81305268dbfc860ea59ce81256638f3fc925497f58aa2eeeca0c0ad518"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-event-bus.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-event-bus.js?v=120213979582113567311790863442",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "2df52c596bc0dac1fe860e6e28317b0509c6a3a715518ba2aed6ba703418a96c",
+          "bytes": 426,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "7aadb30f8d5ff11c9384c61b9742b04f2a7a15722f25b9e831435c7f56f5c32c"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-events.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-events.js?v=149977624445123325901790863442",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "45bfac42ca91f8e2f7bf647249789b20449acedeb98985e6c92746515b66d3ec",
+          "bytes": 1343,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4b5107c87d955cbee52c600d5c57c7133832e24f5a6d0a26246d3e087f13a603"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-listeners.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-listeners.js?v=87240129845085296921790863443",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "200e4eb49ccc3e7eb6a91f891c28865e976bc7320fa857c14da1c22f353a0550",
+          "bytes": 706,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b80e86dc37c816cac3ee46e86586c0cb800faa2bf4a673404f8fa806f23ff4a0"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-media.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-media.js?v=145747973704402995021790863443",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "657b6d087e00449a668b089bc66cdccc91214dc897cb13e170c8ce0be12200b4",
+          "bytes": 1139,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "874895c576850728af872808c590b57f509cdd24e65c57c0e3c197a67142dc72"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-reactive-state.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-reactive-state.js?v=61933209685463784261790863444",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "804e0fdd267c7736a6a4e6b3dfdec2802cedb48afe5f60696a19da623b9236f9",
+          "bytes": 1631,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6e847a330ac87566894d852aeb5532196db1a639bdf81ac476ef3c5d030a1a77"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-section-rendering.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-section-rendering.js?v=125844375017508263241790863444",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "d8c7fa9d169b28209c89b92c8ec57558732b267f8e55de47719148ed4351478f",
+          "bytes": 2451,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3cb6d0d21ed2ec94fc446287947fdd30d5a716025663b632aad2d0b6a17c0ccd"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-utils.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/bao-utils.js?v=90742732358075814381790863445",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "b6d1d504df67446a8114cf0e885cd4bd29529549af30d1c9729103ecfcc2d6a5",
+          "bytes": 5582,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6165e517e917ba77ab2abd916e7b36127d81b5b80bf43b91d74fb79584300473"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/blurred-title.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/blurred-title.js?v=99913818278774751361790863445",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "7808c5e60347c83e5f6688b4db145d3a040c4d82648157ac7641707997111c45",
+          "bytes": 1237,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "99d137b79687536513ebdcaac833d739624a5c843f87ac930dc114c31ce3c6df"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-address.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-address.js?v=93420848476904709191790863446",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "1e9434730ff954164eaa9013ca5fe7555cc126e921b41cd64f1ab5b16788ff18",
+          "bytes": 2726,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "f9da9a0c5d39dfb6737fc46eca53c2d1a83062c06b5a698bc78b71b3acd291f5"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-core.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-core.js?v=76622740995493209761790863446",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "f99259e94de6699dc519210df6f8b6b0cd1f4929c1a6221550fd5a0cf9b7eb6e",
+          "bytes": 1049,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8dbf2969cc033db4e8f59bb4c5ab07bc8d17d22fe59fc1831015629e9e66c3e3"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-subdivision-options.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-subdivision-options.js?v=63258098114125725781790863447",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "ac2e265d6f39b59acd69e58c6f1a897be79c28352903cdd4b40f821228c5ba66",
+          "bytes": 3875,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "923c912fc4d9bb649eb10f26b8b17b0882516c7147de96fd69d5e88099a182cb"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-validate.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-validate.js?v=176156767330544714101790863447",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "aa7658b20b82d3aa9600b0a89f7cd99019762877d8e42e25c0f44294b7a352b8",
+          "bytes": 6424,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a2cb65e572c3f9184138f0f8a5788f4b10b6c1c6d9a02d01667ffd63ac1d9a20"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-validators.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-validators.js?v=69089152811919335551790863447",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "df73c88a98de748350dbd6cf873dbe582365a8d9cf8542197ff81fea4227e227",
+          "bytes": 4805,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3807104eb1f811b06b2c61126a29445f78d85f552f4f68c09d9e5271719728a1"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-wrapper.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-wrapper.js?v=144655448701443173251790863448",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "c33e08b826a49069459c80091a83828dd8c74eccf8e55a90872b38f83f70aafa",
+          "bytes": 4030,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a7478fc74558ea3eb621f3bb9778855a10d57a4aa2677ee16317f1326b322f41"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/cart-carousel.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/cart-carousel.js?v=181875260349719038491790863448",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "91e4a6a4d78090e03dc531e34255a4c32099940923d6839bd3b0d9e840d4c6ba",
+          "bytes": 871,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "37ffec6e11452413beea093e7e5fd8b41f30e8f30ba94bbb1160c5ff643f228f"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/cart-count.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/cart-count.js?v=105561291094620610201790863448",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "fd7a80c58892729b07b089a5fa2b364516e4f7c5295bcd2d0cba3a827c7052b1",
+          "bytes": 829,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "fcf4eb5c4f56ff9ac7594a8d26bd1082cbb62d00d9377fc0d5a71499f7bf3f92"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/cart-item.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/cart-item.js?v=18562099208064536851790863449",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "a8f7d18ce070205402640f3af46e06e0bf5d139998c11c6579a37265c3acd5a1",
+          "bytes": 1823,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1121b06e8d7ac6fd73973774b905bf5c6fa8bdfe1b392548108c0211f15ef8e8"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/cart-upsells.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/cart-upsells.js?v=7008566772774359171794509948",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "c39c9a1924949a04a6fa36d5d4b011c2188db595571de5feb947f12c3dec6501",
+          "bytes": 2146,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8b7e8550e623911c421a86d8826b5e05d9970ee345c2b4e5cef503632a738dec"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/circle-cta.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/circle-cta.js?v=147629886644449685381790863450",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "2e36268d796a6d01b538999fced844664f2381e2492121f6bdcd910f401565ee",
+          "bytes": 811,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "f3aeaf3c5d02f4eccea4ce0dc432f62c918c0e60687990b0538bcad831435e46"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/collection-scroll-position.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/collection-scroll-position.js?v=135671795014220904351790863451",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "c6c17796f0b3b107fb7106b80a4dfa91962544a1174e866f72ae9665daa9f584",
+          "bytes": 3452,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "5044f167727c70e32fb5fd870e97cc788bf209a7acbd1ced81aff75f723765d7"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/discount-code.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/discount-code.js?v=28081788878195824541793889746",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "8a2643126fe49e0b993e09c58ecf0a93470963cdcb54f3952ded8392497fb789",
+          "bytes": 3826,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "9ab4025dde8b83231fee0abdd1f2b4be715b73af508e83b8ebf437bfd3f80f9d"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/gift-with-purchase.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/gift-with-purchase.js?v=144496659255256355051790863458",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "d9285a963e9d9f73cc2ab50fa4d8223663d43601c4f2fa77e8808f5d8ae6f1bc",
+          "bytes": 6933,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "603a12cff3c13bf2593df685146a3728a6a92cde3bde656ec9fc5282806f501e"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/global.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/global.js?v=58707065058282247761790863458",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "fda1236e9f6998382f086bec5e5d00ee85fe8a68feb4c881f619892ede825c52",
+          "bytes": 3158,
+          "integrity": null,
+          "names_hosts": [
+            "twitter.com",
+            "www.facebook.com",
+            "www.linkedin.com"
+          ],
+          "shape": "b6451ef9ea47d37a4a57bef29c21b1fdc64faec71ebc4705db41b8054abc5a4d"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/header-dropdown.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/header-dropdown.js?v=34476348409885106051790863459",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "e9f19bc3e404be5a990f2319e77d89aa5b1946d7c927fbd8a05a7c71a2534a19",
+          "bytes": 3964,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b817eff3b00b299ac7e059c578a2e3f5bf279b4f1735aac9e55f6d199464897f"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/header-ticker.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/header-ticker.js?v=56634970331669919921790863459",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "037dad70a022cf6695f7d132489554b2a5b4ebc58c7b13c6dd1fdb1bd41cdb82",
+          "bytes": 733,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "dd177932792d584a257cfe679a981b7b2d2d36415becd8a0bb6c5c5279a5156c"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/lazy-video.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/lazy-video.js?v=72751212282452983431790863463",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "4971e2e686b435864730c77997ce8b4a8e0807b6b8c9d7b6d3083aeaf24103db",
+          "bytes": 5007,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "d726aa01ade58668fcbfd836f108b3de022bf635cecdbed85e655e05db945fbe"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/message-ticker-scroller.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/message-ticker-scroller.js?v=70107433066962829001790863463",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "a22464fc26ddc8684ba16c0ba6a8dd55893434c9be831f583ac50d795a65567c",
+          "bytes": 553,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b54a258180e04678775573251501f837045fb136d2bc632d07fe8a9c7d2486d1"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/mobile-menu.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/mobile-menu.js?v=143265584284317017921790863464",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "eb39dd1e2ad25ccb7e10f440a4d4656bbd0bcaf064b020d1ba5fa329f627a356",
+          "bytes": 1815,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "dc6709d1700d8133ea5c1996c3ee5458a074d6634c88b5417609b8ba58085d95"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/mobile-promo-carousel.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/mobile-promo-carousel.js?v=63520893883574317151790863464",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "6364659bd47c82ffced78d645b8619a0d6c3933d362a401aeb83165eca44f7c9",
+          "bytes": 693,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "521805fe249e4523af0711b4d719a7027a529b740071d740fa3812f07b43e274"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/parallax-image.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/parallax-image.js?v=68407552361136337351790863465",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "bf2a707cb5a4d62b6472a441c8fbe2ad2f2195bef87a3052ec664e841e1a3e97",
+          "bytes": 2741,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "54ebf3efb216c85e62b5010eb0f81fee5a542e089a121d04da6747209fa783a8"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/product-card.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/product-card.js?v=10428947340306247801794938661",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "0abb34f1be01575f3d1e1789620cbb77c675ab27d7fd5d96f39299078172eebb",
+          "bytes": 2515,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1dc0609a652437b413dfe448ad4a03f14a9e00423c3eb60e521dd8e1ae4d625a"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/product-feed.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/product-feed.js?v=74314073069226504351790863467",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "a2bc7ba44adf3960eb2c003ec8f9733f250754f7c95811633bcead3c11a797d5",
+          "bytes": 724,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "461c8200c4fafb0e3230d7ee8cbebd50a0663ccd309a6cfe63cf64317d86f9e7"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/product-form.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/product-form.js?v=184408981124770210551790863467",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "93c7cf0b6631e02820d3dffba2556dde30f371c4b504fd4d22e425406fbd0be1",
+          "bytes": 668,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "42efda8397290ea6b452f95e7d62604baf538a275f3658a4c4713541d8f16c49"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/product-info.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/product-info.js?v=62853795831663259411794509948",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "38fc49c011a944ec2777f1d8e0ed366f86eed999962b51b0bdbfcb4abdce3d5f",
+          "bytes": 10453,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "28ee7178715398c0140cee1c1dd0a95f4b645d966aa49dcba0bff6348624b72a"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/product-labels.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/product-labels.js?v=123860529461973890241790863468",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "1681a4e54517c6569987c9873801d04c4a031c5cf4902ad62267f00508b4ab6f",
+          "bytes": 806,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4bffe5899fd09a28ea43d4827a0ac9cc39d9c618cb3e65cf36b18876476ed1dc"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/product-options.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/product-options.js?v=98205728310245536001790863469",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "7249380e7dee6d45eb03f7a518a7a70c128b15bc570cf9565e006ca255add0a1",
+          "bytes": 3281,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "189efb9099f3ae987dfd9dde05f1c4459bc214f323b5a325ee498a9baf2bbc8e"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/promo-carousel.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/promo-carousel.js?v=56623298474423718081790863472",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "93dcd7a798262cfc0a37328bb8f1b6c549f735e021fae600171cd0b677ec8b81",
+          "bytes": 749,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "f08b6853aee125a00d26581fa1cf64c397adb99db77c9314a692fac8d417fa79"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/push-cart-error.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/push-cart-error.js?v=35144863473639573891790863472",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "b7b5500c5dc039294fbe5374f5a0aeac8351d1737c7fc9fb66ccdf813b5334c7",
+          "bytes": 501,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "f31144679b48112f6086b51ed428a3160f23dcb258677c4c1b098c02c955eec7"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/push-cart.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/push-cart.js?v=182884166157039491631790863473",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "6c2562a3c0fa0e42089ed6fd11897a39444024f61e544dacd4ea5b848d68e5bd",
+          "bytes": 4360,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "17ba5d9fd5b25ee3223a476774f18ca5a698b5287aa4404b327afa9c8199d0ea"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/quantity-adjuster.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/quantity-adjuster.js?v=164791595334343789391790863473",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "5442c7bea570e711e50ef812869d04d550a96adf2e3871fbdf25b624797446c9",
+          "bytes": 3086,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "f76c9d21491e387db67c2cc57ad9aabf85c01498011f82c261e8e6ac9355a681"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/quick-view.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/quick-view.js?v=18683037958703827201790863473",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "0ba4960237586b76ec5489191347d92dd4b497b8c5716e4e7f970fa764150dab",
+          "bytes": 1038,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "7608a84f7e0fc12d44e2afd565135418ffac044e563aa431361b870bf798ab8f"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/site-drawer.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/site-drawer.js?v=176656752713342077021790863476",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "e8c1ec3ca8d1c2774e967504ab2fcd047047dfd72c5f2b57d3b276964433de29",
+          "bytes": 1866,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2aac16b2330b9bf080098c34828a97bc357447b335ffe2aafd5fa65a623ebcf8"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/site-drawers.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/site-drawers.js?v=25718412252044918341790863476",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "97bf082ec08f3bbf72d6caeade00b4c30d6cb0e8bc3fb49703c8e18cae40c3e1",
+          "bytes": 4511,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "560c6551935f9673a259c5cc5f42561c0d300f6cd3a6270d08d6cf80701bc818"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/site-modal.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/site-modal.js?v=94273845886146856571790863477",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "2d8b75e9c6f5f062b70037f69fcfe589be5f137e65a4ef2e646bfc22ab7627b5",
+          "bytes": 1260,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6006c325630241659c20cdf229c2f2bb2b93cdc010c250b1e8b54a6c66560133"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/sticky-header.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/sticky-header.js?v=154246777818934910841790863479",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "5f374defea4087694ed4a9a73b12186eb58a8aaf8eeb3e78cb629879ac28d7b7",
+          "bytes": 2058,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a9d592ad56db0543db5cd21f543143bb057ad3d44dfecb32701587273f3ef865"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/store-switcher.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/store-switcher.js?v=7276886246521416391790863479",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "422c20f6298499df2c38637756cf70857bf9444a06bca8d705f2186709abb50b",
+          "bytes": 14191,
+          "integrity": null,
+          "names_hosts": [
+            "burton-eu-production.myshopify.com",
+            "burton-jp-production.myshopify.com",
+            "burton-na-production.myshopify.com",
+            "cdn.shopify.com",
+            "www.w3.org"
+          ],
+          "shape": "038e28e53221cc6fe520044d83cee1296a6b6314698db2454566780f8561a5da"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/styled-select.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/styled-select.js?v=146548285936570896741790863480",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "61cc81bbca26b26829392938ce45df9ae455b8f7e157d2feb773c59a94cf3e6a",
+          "bytes": 576,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1024825c3086bb5f3c0bd73553075ee57ee79e44dc169679211d93f39c75d21b"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/tabs-list.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/tabs-list.js?v=82462124441086735531790863480",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "0e41c9e3e3ea1ef44361a572caeb9e34b1fd206f3427ca7c5f8d39520b002826",
+          "bytes": 1392,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "4d93581b23a7f6848fbe73ded61fef355c675445a3a4feef9efa7809b0289e66"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/tagalys-quick-search.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/tagalys-quick-search.js?v=165448629541803349241794509948",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "985ad880f05f5bb0bc79d5cdccc57377ba69d515df0ed5ace60505beefa9b396",
+          "bytes": 8768,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2c9d3f12a2b191064dbce3b53e99d67ff0b9380604a92eff2a4d50e87cd096e6"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/team-carousel.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/team-carousel.js?v=50747767125243486511790863481",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "84becdb95dab5e80d66116fb40a2a39f57f3a4a8eebe0d83b210e9662e182f74",
+          "bytes": 2582,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "bd334faa9f5506c763f5053c4efaf3fdbc19b15df257064fc19ab9b1cd11bcb5"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/three-cta.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/three-cta.js?v=2977497577415582381790863483",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "6b382f044fc43a6f81e6fcab6f66fb40560c312967a27a1160e1a2959efd4178",
+          "bytes": 848,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "1c94609c8345a4fc15e41df2407824b503d7dc9502ada42702646f32eac99d5f"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/vendor-date-fns.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/vendor-date-fns.js?v=106536665844072533531790863484",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "9d67f9bedfece1dfdb71ecb8bfc7bbf1678d494fee0a1bbeba212a2400ebf348",
+          "bytes": 94862,
+          "integrity": null,
+          "names_hosts": [
+            "github.com"
+          ],
+          "shape": "4f94a90d7751db7231cdc69bd5293183234e1462cec1f70807522a25d5c68f67"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/vendor-keen-slider.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/vendor-keen-slider.js?v=51097834193392103911790863484",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "094d02a0a9273924af006871b3bb1f2f40b01620f9ee4675b27e010064b12551",
+          "bytes": 16319,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "01f70466b00eac61286c2d5b472af8904198357a4cba970faeb79e3cc0303e87"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/wishlist-button.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/wishlist-button.js?v=54891775449233922081794846259",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "8d27483d4d79077a00b05f9005af67962f2027958a7c9035dd1eb5e08cdd65bd",
+          "bytes": 2575,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "47732942483625f230b8e7971bb4cc1989559b0c6453e58cd632174dbf3b30fb"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/wishlist-modal.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/wishlist-modal.js?v=162677449633168731291794846259",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "4e638c33d307bde4cf33799f0f8389c221bb22dab2b68372a0a96182311a06af",
+          "bytes": 5772,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c160c02185287651a8bad70ad693479a31b9b0c6f287381aa0814de279a55407"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/wishlist.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/wishlist.js?v=5469188526966048181794846259",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "e7f75fee2fb4460fa4a1aeccec0ab182e14067420c792bf36d512b9ffb778123",
+          "bytes": 2788,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6a642ad27c4aa9414e64246698d54a24ce0066e38ba884f904933af3f03e30ef"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shop/t/97/assets/youtube-video.js",
+          "src": "https://www.burton.com/cdn/shop/t/97/assets/youtube-video.js?v=41425002528982485581790863486",
+          "host": "www.burton.com",
+          "kind": "module",
+          "sha256": "d0002d01a70a15420c8400479531afeed8b1a90d5acd1275c01d8138786f7050",
+          "bytes": 2747,
+          "integrity": null,
+          "names_hosts": [
+            "i.ytimg.com",
+            "www.w3.org",
+            "www.youtube.com"
+          ],
+          "shape": "48c3d819741440e223f8a6229f1ed9e42a0f074a6829bd2c68a80a837615d24a"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
+          "src": "https://www.burton.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
+          "host": "www.burton.com",
+          "kind": "classic",
+          "sha256": "2ae2623fc7f63403fd5ba6a7654e99857716419b19d01abeb8ac653bc0d4626b",
+          "bytes": 113292,
+          "integrity": null,
+          "names_hosts": [
+            "frontend-event-collector-staging.shopifysvc.com",
+            "frontend-event-collector.shopifysvc.com",
+            "monorail-edge-ca.shopifycloud.com",
+            "monorail-edge-staging.shopifycloud.com",
+            "monorail-edge.shopifysvc.com",
+            "otlp-http-production.shopifysvc.com"
+          ],
+          "shape": "f1da8258f19845311ddc4cff91ee5c71924f2d98c620fb686ec19d2fae1b9410",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.burton.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js",
+          "src": "https://www.burton.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js?v=20250812",
+          "host": "www.burton.com",
+          "kind": "classic",
+          "sha256": "5a9a02d73211f2a00e28389890e60bc9febd8e71a95058446f69ddcc318c15ef",
+          "bytes": 44312,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+          "src": "https://www.burton.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+          "host": "www.burton.com",
+          "kind": "classic",
+          "sha256": "1581f38daff95d29b3923cfacc78fbb38ac0089185b95a1865dba68283b611cb",
+          "bytes": 14007,
+          "integrity": "sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=",
+          "names_hosts": [],
+          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe"
+        },
+        {
+          "key": "https://www.burton.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
+          "src": "https://www.burton.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
+          "host": "www.burton.com",
+          "kind": "classic",
+          "sha256": "ab4e91daaab3708f395368c86324eb333851683d399018fae97dd0935158b85d",
+          "bytes": 42715,
+          "integrity": "sha256-q06R2qqzcI85U2jIYyTrMzhRaD05kBj66X3Qk1FYuF0=",
+          "names_hosts": [],
+          "shape": "5126154c39f097acbd1e9ee8af56debe85b7f14b3e9758d399694267effdba8f",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.burton.com/checkouts/internal/preloads.js?locale=en-US",
+          "src": "https://www.burton.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=3821863169",
+          "host": "www.burton.com",
+          "kind": "classic",
+          "masked": {
+            "default_configuration_id": "3821863169"
+          },
+          "sha256": "b1f4e375500a77e43ec5b2b2d21d6131bbc2d07c25478b689828e5f89c7c034a",
+          "bytes": 16788,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.shopify.com",
+            "extensions.shopifycdn.com"
+          ],
+          "shape": "cd94e936b8d064d1cce8be21571452d8006fdfe68b451794240cd83ad96621ec"
+        },
+        {
+          "key": "https://www.zeropartyforms.com/w37htfhcq2/vendor/c5c5bcb8-e4bb-4fb9-af4d-61c92f51d347/lightbox_speed.js",
+          "src": "https://www.zeropartyforms.com/w37htfhcq2/vendor/c5c5bcb8-e4bb-4fb9-af4d-61c92f51d347/lightbox_speed.js",
+          "host": "www.zeropartyforms.com",
+          "kind": "classic",
+          "sha256": "147899e3c54243824323763cc2b686ce79babef18990c1f6c46ef86bda180dcb",
+          "bytes": 4221,
+          "integrity": null,
+          "names_hosts": [
+            "www.zeropartyforms.com"
+          ],
+          "shape": "a9393054f694f5c15a274f1077d8b21c16e6d674441e51f4c0ea9711bae77a58"
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "06ce9cf3fe370dd008cd0c08c98b2656e6a04e087d3ccbc3d29543e4e5550eb2",
+          "shape": "06ce9cf3fe370dd008cd0c08c98b2656e6a04e087d3ccbc3d29543e4e5550eb2",
+          "bytes": 346,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0f0850103417d9e81332b90821f6000006ad1fa8aa187a95203dc167357822db",
+          "shape": "16580894a826fcdb0cc1bc163520278965b26e679336ce7fcad6b4f31c39778c",
+          "bytes": 6206,
+          "kind": "classic"
+        },
+        {
+          "sha256": "104264e0887dc96d33b9d2d3dae3842a269d5b1dc678305b8a5c9c88f2b1ca0a",
+          "shape": "104264e0887dc96d33b9d2d3dae3842a269d5b1dc678305b8a5c9c88f2b1ca0a",
+          "bytes": 59,
+          "kind": "module"
+        },
+        {
+          "sha256": "149d03953e958ced732245ce9e86b16ca01525ab52d93d1da55f61fe3dde64a6",
+          "shape": "149d03953e958ced732245ce9e86b16ca01525ab52d93d1da55f61fe3dde64a6",
+          "bytes": 1566,
+          "kind": "classic"
+        },
+        {
+          "sha256": "15052a94a912ce722866c44ff093237c10192080f51cdeddaa291bffefdc54c2",
+          "shape": "9aedb476f7bc514a5c8432cce0846976183fa86ea5f514a44e70ef542e2b5121",
+          "bytes": 48,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1929aa5d1e0cb3bc556fc290df55a7fd34e95c5960f704d2e054ba4cd2d41ca2",
+          "shape": "1929aa5d1e0cb3bc556fc290df55a7fd34e95c5960f704d2e054ba4cd2d41ca2",
+          "bytes": 177,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
+          "shape": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
+          "bytes": 352,
+          "kind": "classic"
+        },
+        {
+          "sha256": "330ec4641f37eb96cf4960eddfd5dedecb2bdb08cd29f36c11b47f0ef1cbf0ae",
+          "shape": "330ec4641f37eb96cf4960eddfd5dedecb2bdb08cd29f36c11b47f0ef1cbf0ae",
+          "bytes": 213,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4070a300cacdeda12d102a2687467a69c3471631e81813025d61c87085ec95d7",
+          "shape": "8a7342d096ca7858cfaa1e647d84694014098790b508addab3acca363727915a",
+          "bytes": 1296,
+          "kind": "classic"
+        },
+        {
+          "sha256": "42d5e87ece853cb277eaae0ee352e37d85f2c7ba92e4a8f337d43ec6f36de741",
+          "shape": "826a151bafd6bf51c43bece6c24539bec8b73fb9f0d8e7f8afae3135cbb9ffbe",
+          "bytes": 1334,
+          "kind": "classic"
+        },
+        {
+          "sha256": "498281f347e4bfb853a9861efa10d7a05db124a62b100065c8542b2280e235a9",
+          "shape": "498281f347e4bfb853a9861efa10d7a05db124a62b100065c8542b2280e235a9",
+          "bytes": 342,
+          "kind": "classic"
+        },
+        {
+          "sha256": "57598b030a704a297451fef3819fcfbcb023f0d2b58e4468be7d0cdd200c2ca8",
+          "shape": "57598b030a704a297451fef3819fcfbcb023f0d2b58e4468be7d0cdd200c2ca8",
+          "bytes": 267,
+          "kind": "classic"
+        },
+        {
+          "sha256": "5bc5718cd94c78488dc6c7e9785d67927535962cfadb3fe95c5661ccb4436539",
+          "shape": "721636fb35e2e2bf884984937a9ce9b7ed70c91084fcd089102afce6e19bf295",
+          "bytes": 475,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6103a44faa6ad3f7fb9b18275375584fe5b59147a8326060a6dc9ad0d531abd6",
+          "shape": "6103a44faa6ad3f7fb9b18275375584fe5b59147a8326060a6dc9ad0d531abd6",
+          "bytes": 1171,
+          "kind": "classic"
+        },
+        {
+          "sha256": "657c58dacaef353ae7a2692981e85998fdd8c898c99653650ae7202f3b249a21",
+          "shape": "b190133f0c59087e014fc078a5abceb9ce46438f85fbb3979d696265ede37b85",
+          "bytes": 577,
+          "kind": "classic"
+        },
+        {
+          "sha256": "681714a0cdc7f577577d0beeace2abd42edee7718b9f6ec98970c3bf2ebc67bd",
+          "shape": "1d4ea10f375c2dee7df1dd3f9ce08930062d9a04d268a6e4f255510b94fb2020",
+          "bytes": 2588,
+          "kind": "classic"
+        },
+        {
+          "sha256": "698a5669f3e87e1043c54926455c134866eb833f427c9ed6c5071f2a41c9d959",
+          "shape": "cfb7e615011c20a5d97263add26506d36cbcf1bcca3c4216f815dd1ae1d80184",
+          "bytes": 170732,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
+          "sha256": "6e0d486c41b05f8a5f985a37394a2e6fda801bea9fcbf69870142932ff42a8c3",
+          "shape": "16890a3156df728cbe439cd86729fccfb7b4d8ce75c1374bd5f0a64655519948",
+          "bytes": 732,
+          "kind": "classic"
+        },
+        {
+          "sha256": "782eff35f6372f65e5ae1b512ea7da32542e80997323ba17da1c95b6983c6581",
+          "shape": "782eff35f6372f65e5ae1b512ea7da32542e80997323ba17da1c95b6983c6581",
+          "bytes": 34,
+          "kind": "module"
+        },
+        {
+          "sha256": "7a27243d81f84a55f976096c772a64569d1de616177da513ca6f83e171d88654",
+          "shape": "d9deb28e0092f4e219be8b712f5fbb9951b129fc32fd1e05ffc34dcc41fc2060",
+          "bytes": 231,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "shape": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "bytes": 39,
+          "kind": "handler"
+        },
+        {
+          "sha256": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "shape": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
+          "bytes": 39,
+          "kind": "handler"
+        },
+        {
+          "sha256": "82091488863909741b29bbc8d68ca3a686b6cf958ae3f91e094870a0346cfea0",
+          "shape": "b314d427821d5f1d7268be2dc6a8ad04df0bc3d907480bbfe71257c15c7a8428",
+          "bytes": 1577,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8ca21aed2922634e4aacff2d35cc3dae754da6724138aa732e3b9b8dd644434a",
+          "shape": "ae69fe581ba5018bd7fdb9f0b42a25c6105cbc5bc7c035f753f2369fb944640a",
+          "bytes": 3377,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8d27e4a0a5e993b1a2af9a968afae8f9be438798a76e6c8a8c4f10ec88a4236f",
+          "shape": "daf721ead6dfb1bf7badc1d0be8e435f8b9b70681b5457764aa9fe0437555b4b",
+          "bytes": 1868,
+          "kind": "classic"
+        },
+        {
+          "sha256": "920e863dfca272e2375665101bc5e58521f6d4193013692fefa09baef535f5e5",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9231fdb227cc4f46781998671767516348a4f289d526b8cc1c629413766f7f7a",
+          "shape": "188991920f6a3ac211e839f4605fd7c99894de10f91b211d05469cb570166a00",
+          "bytes": 773,
+          "kind": "classic"
+        },
+        {
+          "sha256": "979874caad01d77e8def4d3cfb30154efd1da1dc84fadc160c25a0ccafa762d9",
+          "shape": "66134fec6cc79416bfd0b40d3cca8f086e7ebf24e4375f7a0fb2f76872eda9c5",
+          "bytes": 165,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9a6f7cc7fafd72e26a884f6ebc148708959db3684b4c2bfa9e7ffacfd0d0f126",
+          "shape": "9a6f7cc7fafd72e26a884f6ebc148708959db3684b4c2bfa9e7ffacfd0d0f126",
+          "bytes": 54,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
+          "shape": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
+          "bytes": 68,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
+          "shape": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
+          "bytes": 109,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ab159ceb8dc1b44574c428d0686adc750a927a43a850b71c3928f9a21c83493b",
+          "shape": "221f58bab58ceb998ca077001728713685ded9ad8c6de0745f72aa77278279ae",
+          "bytes": 4050,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b2976b2a133fa0d9c0521bc54280bf728dd9de5f358dc0d2d9ea3df3a24d3cfa",
+          "shape": "5d85b7d642f1278dc1a50424b9c89bfd01c1971bf6deaf0e3fff5a973171a29f",
+          "bytes": 273,
+          "kind": "module"
+        },
+        {
+          "sha256": "b51dfde4c5e26f18dfa2eb38138a10d1a9ec6327c4e4acc0e2b0f4c0f5c77e16",
+          "shape": "49e22c032611ac1e994264cfbcb284bc5652995057a0b0206893ab8b9a96d681",
+          "bytes": 1138,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b62ab68d7e981b1d267b0224c01ffa00f3a99a4a3d860534036c2b4c716012f8",
+          "shape": "37420938524e705cb5d99bf265a9e7326dfe622e80300feb5c0e98bda2bbc0b6",
+          "bytes": 3023,
+          "kind": "module"
+        },
+        {
+          "sha256": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
+          "shape": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
+          "bytes": 75,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd2d219e2ac4290121dc9a900e62db77920e2f756c3b68ee4b35d898b77b833b",
+          "shape": "bd2d219e2ac4290121dc9a900e62db77920e2f756c3b68ee4b35d898b77b833b",
+          "bytes": 191,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd3654835375bdfecf37c1607d2f414a55b7f692b401de99879d87a82dc7f186",
+          "shape": "8007ccbeda542e195fad01cba329becd6a684a4de0fa2258412ddc48187de85a",
+          "bytes": 23203,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd4adb05ab746d47c0be895fcf9266e02f8fafa7131c034ecc60c42ca8387b33",
+          "shape": "c0266daae8e2f3642ea9da8a81ebf10362c09d9687e95b3bdf05f41cc7bf0205",
+          "bytes": 22486,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd54ad3de6b743f97fe9df3a61d075b7eaf117d5827e8c55bd0795f7b8be5aeb",
+          "shape": "9bbbd4db11c9a6c8cc3f09e4fb4a17c277e586071a248f29aae934014e36732d",
+          "bytes": 1601,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bf3be66a44954f79d189d80eecbeacdac419f25116e031d1d3ea93ab51b0d114",
+          "shape": "bf3be66a44954f79d189d80eecbeacdac419f25116e031d1d3ea93ab51b0d114",
+          "bytes": 221,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c420dd42c68731e178c1f045fb41d1dc545aa9649982a35feea70e6afa1bbabf",
+          "shape": "c420dd42c68731e178c1f045fb41d1dc545aa9649982a35feea70e6afa1bbabf",
+          "bytes": 107,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c8212bd0f4c25320c068f043b49ae28413ad951892cf596f4f950f25119e95a4",
+          "shape": "c8212bd0f4c25320c068f043b49ae28413ad951892cf596f4f950f25119e95a4",
+          "bytes": 137,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e404c8427df99e12b54dcca9d1afcb44a09f9a48b154d6c9c4610310a383d5d5",
+          "shape": "1ec355cc8bdeab68e82c14a35750b9a3a20ec8ad492f1c850a084fcb5514db15",
+          "bytes": 1462,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
+          "shape": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
+          "bytes": 234,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
+          "shape": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
+          "bytes": 234,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
+          "shape": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
+          "bytes": 234,
+          "kind": "classic"
+        },
+        {
+          "sha256": "faf4ecce5d2bd9fc3d0714ef053538e944187324aa39247357c85410eab848c1",
+          "shape": "73dd367fe8e1d77435e0eaf3e4f23022d6324552e56fac86d6f05d708b92a3d2",
+          "bytes": 102893,
+          "kind": "classic"
+        },
+        {
+          "sha256": "fcaa28f8d9823c14f503251c63a240b8de7f4e053a061050405593e650f7263b",
+          "shape": "982a260213dd68a9571838eadbd0b9abfc40089d750191df313c3bfbb6bcc938",
+          "bytes": 1299,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "api-r3.tagalys.com",
+        "app.shoplift.ai",
+        "burton-na-production.myshopify.com",
+        "burton-na-production.shopify-checkout.config.gorgias.chat",
+        "business.safety.google",
+        "cdn.shopify.com",
+        "events.shoplift.ai",
+        "extensions.shopifycdn.com",
+        "nngaq3.burton.com",
+        "services.nofraud.com",
+        "shop.app",
+        "static-resources.botnot.io",
+        "swish.app",
+        "www.burton.co.kr",
+        "www.burton.com",
+        "www.google.com",
+        "www.google.ie",
+        "www.googletagmanager.com",
+        "www.pandectes.io",
+        "www.paypal.com",
+        "www.w3.org",
+        "www.zeropartyforms.com"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=7889238"
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          "deny"
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          "block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;"
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:13:06.297Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 88 script files"
+    }
+  ]
+}

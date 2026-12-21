@@ -1,0 +1,651 @@
+{
+  "version": 3,
+  "taken_at": "2026-12-21T03:14:02.038Z",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "strict": true,
+  "compare_agents": true,
+  "pages": {
+    "https://www.loft.com": {
+      "final_url": "https://www.loft.com/",
+      "base": null,
+      "csp": {
+        "header": "frame-ancestors 'self' http://api.securedvisit.com http://track.securedvisit.com http://content.securedvisit.com http://images.securedvisit.com http://track.sv.rkdms.com https://cdn-us.algoliaradar.com https://insights.algolia.io/1/events https://insights.algolia.io/1/searches",
+        "report_only": null,
+        "meta": []
+      },
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "x-content-type-options": "nosniff"
+      },
+      "read_twice": true,
+      "phone_only_inline": [],
+      "varying_params": [],
+      "targets": [
+        {
+          "kind": "form",
+          "host": "www.loft.com"
+        }
+      ],
+      "scripts": [
+        {
+          "key": "https://assets.adobedtm.com/277be795f67a/4b1fb8bca147/launch-9a73d60ee7dc.min.js",
+          "src": "https://assets.adobedtm.com/277be795f67a/4b1fb8bca147/launch-9a73d60ee7dc.min.js",
+          "host": "assets.adobedtm.com",
+          "kind": "classic",
+          "sha256": "d2ec3eb82671f421c42c2e9c0aad93eeb0fce905d46f7bdab8968f31cc73bc7e",
+          "bytes": 753171,
+          "integrity": null,
+          "names_hosts": [
+            "10353491.fls.doubleclick.net",
+            "10370452.fls.doubleclick.net",
+            "a42cdn.usablenet.com",
+            "amt.adeptmind.ai",
+            "analytics.tiktok.com",
+            "api.bluecore.com",
+            "assets.adobedtm.com",
+            "bat.bing.com",
+            "cdn.liveshopping.bambuser.com",
+            "cdn.pbbl.co",
+            "cdn.quantummetric.com",
+            "cdn.tt.omtrdc.net",
+            "connect.facebook.net",
+            "docs.adobe.com",
+            "dpm.demdex.net",
+            "handlebarsjs.com",
+            "js.findmine.com",
+            "lcx-embed.bambuser.com",
+            "lcx-widgets.bambuser.com",
+            "live.rezync.com",
+            "pixel.byspotify.com",
+            "s.pinimg.com",
+            "static.criteo.net",
+            "t.contentsquare.net",
+            "utt.impactcdn.com",
+            "v.408",
+            "www.anntaylor.com",
+            "www.bluecore.com",
+            "www.googletagmanager.com",
+            "www.loft.com"
+          ],
+          "shape": "a2fd15029e1dcc359540fe8e02a8f08a82ae0cf46f6d93f0a8a87417d6248e35",
+          "builds_address": true
+        },
+        {
+          "key": "https://assets.eshopworld.com/public/extensions/purpur/40960d34-83df-46f1-9008-350c430d9ef1.js",
+          "src": "https://assets.eshopworld.com/public/extensions/purpur/40960d34-83df-46f1-9008-350c430d9ef1.js",
+          "host": "assets.eshopworld.com",
+          "kind": "classic",
+          "sha256": "78fbcd3e47917c80982d2480366adfff84970affa342e666c4355f07ee58bd45",
+          "bytes": 563181,
+          "integrity": null,
+          "names_hosts": [
+            "assets.eshopworld.com",
+            "breeze.aimon.applicationinsights.io",
+            "checkout.loft.com",
+            "dc-int.services.visualstudio.com",
+            "dc.services.visualstudio.com",
+            "js.maxmind.com"
+          ],
+          "shape": "2d6abbbe2fcf12ed65593b6ffdda2f06efd5e06318810136751fe2d2d1f3821f",
+          "builds_address": true
+        },
+        {
+          "key": "https://brand-sdk.kmsmep.com/unified/unified.sdk.js",
+          "src": "https://brand-sdk.kmsmep.com/unified/unified.sdk.js",
+          "host": "brand-sdk.kmsmep.com",
+          "kind": "classic",
+          "sha256": "aa0537f583d6e9e61f5435fb81caba0c505c966f17ee3b46ed664af7ef42e8f5",
+          "bytes": 372326,
+          "integrity": null,
+          "names_hosts": [
+            "acquire1.comenity.net",
+            "acquire1stage.comenity.net",
+            "acquire1uat.comenity.net",
+            "api.ep.ads.com",
+            "brand-sdk-az.adcsep.com",
+            "brand-sdk.kmsmep.com",
+            "brands-az.adcsep.com",
+            "brands.kmsmep.com",
+            "connect-preview.breadpayments.com",
+            "connect.breadpayments.com",
+            "github.com",
+            "metrics.kmsmep.com",
+            "www.google.com",
+            "www.w3.org"
+          ],
+          "shape": "f96fbd3ffd1883bdee8997cd20c2a4d4b932aef5c1ed62dda6835fafee730fea",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.cookielaw.org/consent/1d420468-0ff5-4493-82ac-25a817dcfc21/OtAutoBlock.js",
+          "src": "https://cdn.cookielaw.org/consent/1d420468-0ff5-4493-82ac-25a817dcfc21/OtAutoBlock.js",
+          "host": "cdn.cookielaw.org",
+          "kind": "classic",
+          "sha256": "2b38f314191aa62335d747cfbbeeaf0f0f43b4ce838cdd93f8388d5fcdcec796",
+          "bytes": 5693,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "c9d2cebd8dbb6c5d1d39c1b82fe3ff8c10aa26d34842a0bc78ddd052147cd4bf",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "host": "cdn.cookielaw.org",
+          "kind": "classic",
+          "sha256": "85790f64a34a11b341bcda3da51a8093d470f07ccfa16b01a230ff854fbac175",
+          "bytes": 26819,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78"
+        },
+        {
+          "key": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "src": "https://cdn.cquotient.com/js/v2/gretel.min.js",
+          "host": "cdn.cquotient.com",
+          "kind": "classic",
+          "sha256": "0a994dc1f72298f4dcaaf0a3e99c181a9d1598c7fd98e911ea6929ba437796b9",
+          "bytes": 75045,
+          "integrity": null,
+          "names_hosts": [
+            "api.cquotient.com",
+            "github.com"
+          ],
+          "shape": "c950df990d888810764714235695d0726abbeb4f76c25d3825639a121db48be2",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/barcodes/JsBarcode.code128.min.js",
+          "src": "https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/barcodes/JsBarcode.code128.min.js",
+          "host": "cdn.jsdelivr.net",
+          "kind": "classic",
+          "sha256": "121f8fe289902935c65abf3677a39d56cadae2aa2e92036116697dbe19374be8",
+          "bytes": 27651,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "f4438a59228d0fd16be0bba3da4b1c8a0435b85447cd418dc07f262f38efc65e",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.quantummetric.com/network-interceptor/quantum-loft.js",
+          "src": "https://cdn.quantummetric.com/network-interceptor/quantum-loft.js",
+          "host": "cdn.quantummetric.com",
+          "kind": "classic",
+          "sha256": "7e3f513a83a1ec68dc0c7c8e3603c1f3d11bd9207ed6c3de1fef85e0f95fc869",
+          "bytes": 6477,
+          "integrity": null,
+          "names_hosts": [
+            "www.quantummetric.com"
+          ],
+          "shape": "ab48ceb35d8d4674074f88a850f56fc48831e733e6fbd11601e76d0d934d89c9",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.us2.hxplatform.com/loader?programKey=zuNSbR",
+          "src": "https://cdn.us2.hxplatform.com/loader?programKey=zuNSbR",
+          "host": "cdn.us2.hxplatform.com",
+          "kind": "classic",
+          "sha256": "019c6041978bcef0d9fe3b9843f5d54c634a31db352a745a8adb4da759262fd6",
+          "bytes": 2868,
+          "integrity": null,
+          "names_hosts": [
+            "cdn.us2.hxplatform.com"
+          ],
+          "shape": "721b6eebf10c87987c80612c6def857d55862e17411cf2b27cc0f3b9c463f57e"
+        },
+        {
+          "key": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+          "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+          "host": "challenges.cloudflare.com",
+          "kind": "classic",
+          "sha256": "0aec11c9eaa6855d2db80607bd386af7c7ac31d190c2ee4b8de9989ee2aa8f0a",
+          "bytes": 90678,
+          "integrity": null,
+          "names_hosts": [
+            "challenges-staging.cloudflare.com",
+            "challenges.cloudflare-cn.com",
+            "challenges.cloudflare.com",
+            "challenges.fed.cloudflare.com",
+            "www.w3.org"
+          ],
+          "shape": "6d647ce95199c80c5a90e7000f548856a2c4187336795d8352f53529f50ac8ba",
+          "builds_address": true
+        },
+        {
+          "key": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "host": "static.cloudflareinsights.com",
+          "kind": "module",
+          "sha256": "637381256384554e1cc3309a62fb238a51b83e7f10b2a56d8ba15dbc73ca762e",
+          "bytes": 31853,
+          "integrity": "sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==",
+          "names_hosts": [
+            "cloudflareinsights.com"
+          ],
+          "shape": "87a08ace8f306feea3ca00279edc29b5b4b00249da79a1c5ade7745e50a21d23",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.google.com/recaptcha/api.js",
+          "src": "https://www.google.com/recaptcha/api.js?render=6Ld5V4AUAAAAAIojTc8gJjNbgHuSzCK6cqTATnlS",
+          "host": "www.google.com",
+          "kind": "classic",
+          "masked": {
+            "render": "6Ld5V4AUAAAAAIojTc8gJjNbgHuSzCK6cqTATnlS"
+          },
+          "sha256": "056bb575d3d58e9f55ac67a07fb6e708b24bfbb7cf642dd88ac8497198b9189a",
+          "bytes": 1582,
+          "integrity": null,
+          "names_hosts": [
+            "www.google.com",
+            "www.gstatic.com"
+          ],
+          "shape": "1015f703379ab7dc41fd500c6a39154481d27f196d86930d079d7ea3087f6b95",
+          "differs_by_agent": {
+            "bytes_desktop": 1582,
+            "bytes_phone": 1010,
+            "phone_names_hosts": []
+          }
+        },
+        {
+          "key": "https://www.loft.com/on/demandware.static/-/Sites-Loft-Library/default/*/webassets/homepage/2025/hpNavPopUp.js",
+          "src": "https://www.loft.com/on/demandware.static/-/Sites-Loft-Library/default/v1797793523483/webassets/homepage/2025/hpNavPopUp.js",
+          "host": "www.loft.com",
+          "kind": "classic",
+          "sha256": "7853ecaf95d1b75a860e4902dbf8604d6da96a3b8a44883b3363d3a7dd576522",
+          "bytes": 647,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "7853ecaf95d1b75a860e4902dbf8604d6da96a3b8a44883b3363d3a7dd576522"
+        },
+        {
+          "key": "https://www.loft.com/on/demandware.static/-/Sites-Loft-Library/default/*/webassets/homepage/2026/LOFT-HP-components-v1.js",
+          "src": "https://www.loft.com/on/demandware.static/-/Sites-Loft-Library/default/v1797793523483/webassets/homepage/2026/LOFT-HP-components-v1.js",
+          "host": "www.loft.com",
+          "kind": "classic",
+          "sha256": "3b5b47e187b9943349b7585360cb88a5f5dd435e64ded85b37665aea67454d2b",
+          "bytes": 11841,
+          "integrity": null,
+          "names_hosts": [
+            "www.w3.org"
+          ],
+          "shape": "8aa925a9edd18bdea01f0b492cf069b1548037ae1b0fd538373cb27c680caf82"
+        },
+        {
+          "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/internal/jscript/dwac-21.7.1.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1797793523483/internal/jscript/dwac-21.7.1.js",
+          "host": "www.loft.com",
+          "kind": "classic",
+          "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
+          "bytes": 6652,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "0cf2f6f15f6e87a780b5dd83decc77d4860d78dc2655941ffc98496c5c005069"
+        },
+        {
+          "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1797793523483/internal/jscript/dwanalytics-22.2.js",
+          "host": "www.loft.com",
+          "kind": "classic",
+          "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
+          "bytes": 10743,
+          "integrity": null,
+          "names_hosts": [
+            "piwik.org",
+            "www.gnu.org"
+          ],
+          "shape": "78fa2d310908fbcb7d3c382e4242a9aec57bc16fc5d6983215f29853c8194236"
+        },
+        {
+          "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/EswHooks.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1797793523483/js/EswHooks.js",
+          "host": "www.loft.com",
+          "kind": "classic",
+          "sha256": "50a0589ec037b65020dbeed4d05354b2374c3b9bc8be2916a2993d333986336e",
+          "bytes": 10055,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "631301abc0d3b0af95f9f7d0ad24f475e93fcfd10cb9697eeef6e452e6e752f5"
+        },
+        {
+          "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/adobeLaunch.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1797793523483/js/adobeLaunch.js",
+          "host": "www.loft.com",
+          "kind": "classic",
+          "sha256": "b7d63b01bc41545be96de2d702f582569ddbf015b5f8d8451334dfd2a96b8448",
+          "bytes": 3579,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "693aefcaa0162950ba3c883be0393d06185c5a5913c59ca25a5c6647e8fdc772"
+        },
+        {
+          "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/dw_cart.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1797793523483/js/dw_cart.js",
+          "host": "www.loft.com",
+          "kind": "classic",
+          "sha256": "60b713d129964d5268a34f886344b5bffebe128676ff289496f2183402ea241c",
+          "bytes": 25303,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "71920d17bdc90a38f5a2ea025b019e75fefdfc54e84c1505dd6498bcb326a6dd"
+        },
+        {
+          "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/kwgCountrySelector.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1797793523483/js/kwgCountrySelector.js",
+          "host": "www.loft.com",
+          "kind": "classic",
+          "sha256": "09cc0294e013f8ca862c231e4a5e8b8f1405be65d638a11fc548c6d8bb867e26",
+          "bytes": 4023,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "a7b42ab341f188209fbc4c6d7cc617b05be3ac67f707f7229a6bdfe57cfe821c"
+        },
+        {
+          "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/lazyload.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1797793523483/js/lazyload.js",
+          "host": "www.loft.com",
+          "kind": "classic",
+          "sha256": "75ab37c67b09cc1a111e60e119bb733d4cb84aa3059301be516434f95b29f8a0",
+          "bytes": 2496,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "d998c14615000609105dde42632f044c5117c2f2be2b0ec1a3639eed3e3d8f0f"
+        },
+        {
+          "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/main.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1797793523483/js/main.js",
+          "host": "www.loft.com",
+          "kind": "classic",
+          "sha256": "1c0de9432e6b1eca098e630467c0539be8facdfe06cf397220d71eb6b1013494",
+          "bytes": 1429849,
+          "integrity": null,
+          "names_hosts": [
+            "applepay.cdn-apple.com",
+            "docs.klarna.com",
+            "js.braintreegateway.com",
+            "popper.js.org",
+            "www.paypal.com",
+            "x.klarnacdn.net"
+          ],
+          "shape": "5a0406988d17a57e1b4b296207907587ad1bcbe8dd72c53c02fe9412901f4318",
+          "builds_address": true
+        },
+        {
+          "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/productTile.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1797793523483/js/productTile.js",
+          "host": "www.loft.com",
+          "kind": "classic",
+          "sha256": "045e47e8757f604cf4c9b5d30f54933ba258e82742e45e9b3a2620e98d8b172b",
+          "bytes": 20523,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "02c4c52a7b4626e5fb47ca5fada8e9167b5004adc9f1bd059ea45cbf97e66c0b"
+        }
+      ],
+      "inline": [
+        {
+          "sha256": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "shape": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
+          "bytes": 11,
+          "kind": "handler"
+        },
+        {
+          "sha256": "0979a9648056a3ec8d36cf0db3d5e3594b5dbe01a9e29182aecfb542e2343a4e",
+          "shape": "1b999b79a2ebac88655b9035a85a605f6d458300aa49124bea96f5f615b06918",
+          "bytes": 2275,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1310099be9af32d7465ae408e5365ffe8a001fe59aa23260e28c7e32c2863f79",
+          "shape": "39c5fac8ed5d76d989ca1172d80c07baf120813e756f69ad6c23bd7560ad897c",
+          "bytes": 3731,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1759e8c6c2ce9c987245281cd33bb9260ce82e31b604131a5da486db89369913",
+          "shape": "1759e8c6c2ce9c987245281cd33bb9260ce82e31b604131a5da486db89369913",
+          "bytes": 21,
+          "kind": "handler"
+        },
+        {
+          "sha256": "1759e8c6c2ce9c987245281cd33bb9260ce82e31b604131a5da486db89369913",
+          "shape": "1759e8c6c2ce9c987245281cd33bb9260ce82e31b604131a5da486db89369913",
+          "bytes": 21,
+          "kind": "handler"
+        },
+        {
+          "sha256": "1759e8c6c2ce9c987245281cd33bb9260ce82e31b604131a5da486db89369913",
+          "shape": "1759e8c6c2ce9c987245281cd33bb9260ce82e31b604131a5da486db89369913",
+          "bytes": 21,
+          "kind": "handler"
+        },
+        {
+          "sha256": "1759e8c6c2ce9c987245281cd33bb9260ce82e31b604131a5da486db89369913",
+          "shape": "1759e8c6c2ce9c987245281cd33bb9260ce82e31b604131a5da486db89369913",
+          "bytes": 21,
+          "kind": "handler"
+        },
+        {
+          "sha256": "1cf7997553a06969aa887e1e8534f3a997cb3152fe5655f6a9ef02ac82c24c82",
+          "shape": "1cf7997553a06969aa887e1e8534f3a997cb3152fe5655f6a9ef02ac82c24c82",
+          "bytes": 36,
+          "kind": "classic"
+        },
+        {
+          "sha256": "237266231fe9e3a2ef1132a89cc358c62aac6ac77d19f011e4a7f1865f426ce6",
+          "shape": "5e2cd6ebc5f24bed526dbb4efdcfe9f956b6b33aa83095ea261db284c4ba5463",
+          "bytes": 617,
+          "kind": "classic"
+        },
+        {
+          "sha256": "245ce0f07bd8ec184aba74a1c6f81f04a04a090ccf9b473cd31aa44af177e3fd",
+          "shape": "5bdd15cb833db17c677ea923e514a269417c1518eef481a20cfaa84655187fab",
+          "bytes": 8264,
+          "kind": "classic"
+        },
+        {
+          "sha256": "32da656207cd45d5408ffe8cbcddc75458f7dad9f2a62c025263b536ff06af73",
+          "shape": "2d8724ff08e450a16309249cac8c5a90a7670a09b09c6bd7b35a7d421e1f076f",
+          "bytes": 334,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4afa6a61a594dcea93a8e503b7087be2c67928d9c0736ca7711ff468ed1e34f3",
+          "shape": "4afa6a61a594dcea93a8e503b7087be2c67928d9c0736ca7711ff468ed1e34f3",
+          "bytes": 21,
+          "kind": "classic"
+        },
+        {
+          "sha256": "59f93540b74f84b5df0a91bd5403ef883b4fad27dc05a4d1154f464f2803689a",
+          "shape": "d7af9f41a7a61a7b0ee8bf9eb6c84635980708f81708426b0144c075e9fb6bdb",
+          "bytes": 945,
+          "kind": "classic"
+        },
+        {
+          "sha256": "5e841dc1ee04f3e93c478dfdc5f3b943485f8d724808b3171a2ab47cdba6cc55",
+          "shape": "7f186f7e9fc467f9ce20c00ad10fd661a12dd0de8e3a4fe4e3ef9d5d439aa962",
+          "bytes": 703,
+          "kind": "classic"
+        },
+        {
+          "sha256": "62fe930e5fab890a605130fdcb32f966991e2a72c468be0b9e00ab98ed65f3a6",
+          "shape": "62fe930e5fab890a605130fdcb32f966991e2a72c468be0b9e00ab98ed65f3a6",
+          "bytes": 29,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6529ce9388fc684c6e75b3c7b13dd0971514bfbafe5bdce800472fb26ecc5ed6",
+          "shape": "5bb0424b325de86a4fb813a025d672034e147e3a9231dd80457bddb52209ec16",
+          "bytes": 1169,
+          "kind": "classic"
+        },
+        {
+          "sha256": "665bd2988d1e22b73733cf0b0cfda75b32f4dbca970e3edffb389b0a06091f39",
+          "shape": "665bd2988d1e22b73733cf0b0cfda75b32f4dbca970e3edffb389b0a06091f39",
+          "bytes": 133,
+          "kind": "classic"
+        },
+        {
+          "sha256": "67cb1bcac7db90bd0b888783da2ccc7aab6db16d0d60084a2a0b89bae7a8ffbf",
+          "shape": "c16592ec1efd9d44bc99ef8d32d347e834dc11411f42d42df3d9b336924a34c7",
+          "bytes": 683,
+          "kind": "classic"
+        },
+        {
+          "sha256": "682a4bdb4d173ae381f63ba7a8313e60e446aac6622b9a0c857d8da87a7268bc",
+          "shape": "a066195e56bb5280f8cae117966525447329fa2222d36cbb9ca2a9dd0b7daad8",
+          "bytes": 6786,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8725d26ad9df19ecb449c3bf76eda6515ed07928706d5687b2eb656806d583b3",
+          "shape": "3cb7df1b077ac147e65267eae6fc1b5d49f684b4ff1c6dc93b60ee39148883b8",
+          "bytes": 882,
+          "kind": "classic"
+        },
+        {
+          "sha256": "8802de598f5adea13afa82a267e86ec0fc7ad5cbb4203f2dbf1167134303c656",
+          "shape": "8802de598f5adea13afa82a267e86ec0fc7ad5cbb4203f2dbf1167134303c656",
+          "bytes": 1311,
+          "kind": "classic"
+        },
+        {
+          "sha256": "91b1ed43260340acf8496310f0e1d5a25dc40b4b77b4710914f092c0d1bd3714",
+          "shape": "91b1ed43260340acf8496310f0e1d5a25dc40b4b77b4710914f092c0d1bd3714",
+          "bytes": 19,
+          "kind": "javascript-url"
+        },
+        {
+          "sha256": "9682e208ce6f551adebee196214174b14ff9f2574a9c4496170c15fe69ab1bdc",
+          "shape": "9682e208ce6f551adebee196214174b14ff9f2574a9c4496170c15fe69ab1bdc",
+          "bytes": 349,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9d9b6b611d7b92d698a1e29d9368baafc979341483a6a5f50cae171e71e77900",
+          "shape": "0fe5333066db1c3d0653122a78f2f8e239f02fe906065ad7ca34b0dfa6337648",
+          "bytes": 1704,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a57734ba75c91c46e0ba317bf61e1c136e09c569fb05af3d707e9e2be88ec1b2",
+          "shape": "12bb7d4422b43d1c3aa1b8df1b8a85215e8ecf58b36ab9da6c5f07db20cbdcaf",
+          "bytes": 3069,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ad131d92c859c899429835f6ed79cbee0df35dac6fede8ba4a0fb2b78477b2f5",
+          "shape": "ad131d92c859c899429835f6ed79cbee0df35dac6fede8ba4a0fb2b78477b2f5",
+          "bytes": 18,
+          "kind": "javascript-url"
+        },
+        {
+          "sha256": "ad131d92c859c899429835f6ed79cbee0df35dac6fede8ba4a0fb2b78477b2f5",
+          "shape": "ad131d92c859c899429835f6ed79cbee0df35dac6fede8ba4a0fb2b78477b2f5",
+          "bytes": 18,
+          "kind": "javascript-url"
+        },
+        {
+          "sha256": "ad131d92c859c899429835f6ed79cbee0df35dac6fede8ba4a0fb2b78477b2f5",
+          "shape": "ad131d92c859c899429835f6ed79cbee0df35dac6fede8ba4a0fb2b78477b2f5",
+          "bytes": 18,
+          "kind": "javascript-url"
+        },
+        {
+          "sha256": "b5ee3c02ff252a60b361e5870542b38b8d34ecf67727b434a55c525f2492ebf9",
+          "shape": "ad0170bcd95ec48b1faa479d04ef4e71f35eabbac16ba15463c749bb376f5507",
+          "bytes": 2757,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b620b2058f68af9e16e17895c82c5480775bf51207a91ac4a130fc17298be0c7",
+          "shape": "3bf389cacdd8333347e86256886a9bdd43d8366fafcb729599ffecb9bafecd73",
+          "bytes": 2659,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bac3344afed46e3045e4e052919aefcc5aa8bf9cb5d95f694e0cacfd6718eaa8",
+          "shape": "4bcde9aeae7c2b4c46a55b2fad807c6d3b961ef6dc00717271fdadfaff69ea12",
+          "bytes": 349,
+          "kind": "classic"
+        },
+        {
+          "sha256": "de2b2ce93932e1115cebdd74b2b7806d186ad57175415296b267329282d74df9",
+          "shape": "45a253244ebf5ae4a38d971af77eb1be805c01e9ce7c590d3c26208c88d56470",
+          "bytes": 7790,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
+          "sha256": "df92dbc090fe1da02386ca6f84cd0391ffe942ac04649048847621912dbe1d8d",
+          "shape": "5ee026bf35eb5458d36fcb9220b08420f1b641dc5c958633d22dc57390773dcf",
+          "bytes": 364,
+          "kind": "classic"
+        },
+        {
+          "sha256": "df92dbc090fe1da02386ca6f84cd0391ffe942ac04649048847621912dbe1d8d",
+          "shape": "5ee026bf35eb5458d36fcb9220b08420f1b641dc5c958633d22dc57390773dcf",
+          "bytes": 364,
+          "kind": "classic"
+        },
+        {
+          "sha256": "fe984afbb07d073c6a064f24c1b531d83f2e641c877b9fda7c0d8c2f50e696d4",
+          "shape": "fe984afbb07d073c6a064f24c1b531d83f2e641c877b9fda7c0d8c2f50e696d4",
+          "bytes": 432,
+          "kind": "classic"
+        }
+      ],
+      "inline_names_hosts": [
+        "cdn.curalate.com",
+        "client.px-cloud.net",
+        "tdgii.loft.com",
+        "use.typekit.net",
+        "web-modules-de-na1.niceincontact.com",
+        "www.loft.com"
+      ],
+      "header_seen": {
+        "strict-transport-security": [
+          "max-age=31536000"
+        ],
+        "permissions-policy": [
+          null
+        ],
+        "x-frame-options": [
+          null
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "referrer-policy": [
+          null
+        ],
+        "cross-origin-opener-policy": [
+          null
+        ],
+        "cross-origin-embedder-policy": [
+          null
+        ],
+        "cross-origin-resource-policy": [
+          null
+        ],
+        "csp:header": [
+          "frame-ancestors 'self' http://api.securedvisit.com http://track.securedvisit.com http://content.securedvisit.com http://images.securedvisit.com http://track.sv.rkdms.com https://cdn-us.algoliaradar.com https://insights.algolia.io/1/events https://insights.algolia.io/1/searches"
+        ],
+        "csp:report_only": [
+          null
+        ]
+      }
+    }
+  },
+  "concurrency": 3,
+  "audit": [
+    {
+      "at": "2026-12-21T03:14:02.039Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "1 page(s), 23 script files"
+    }
+  ]
+}
