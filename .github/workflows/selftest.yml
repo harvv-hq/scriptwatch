@@ -21,17 +21,20 @@ jobs:
           lock: selftest.lock.json
           pages: |
             https://harvv.com/
-      - run: test "${{ steps.record.outputs.result }}" = recorded && test -f selftest.lock.json && git log -1 --format=%s | grep -q "scriptwatch: record"
+      - run: |
+          test "${{ steps.record.outputs.result }}" = recorded && test -f selftest.lock.json && git log -1 --format=%s | grep -q "scriptwatch: record"
       - id: accept
         uses: ./
         with:
           mode: accept
           lock: selftest.lock.json
           reason: selftest
-      - run: test "${{ steps.accept.outputs.result }}" = accepted && node -e 'const l=require("./selftest.lock.json");const a=l.audit.map(x=>x.action);if(a[0]!=="init"||a[a.length-1]!=="accept")process.exit(1)'
+      - run: |
+          test "${{ steps.accept.outputs.result }}" = accepted && node -e 'const l=require("./selftest.lock.json");const a=l.audit.map(x=>x.action);if(a[0]!=="init"||a[a.length-1]!=="accept")process.exit(1)'
       - id: check
         uses: ./
         with:
           lock: selftest.lock.json
           state: none
-      - run: test "${{ steps.check.outputs.result }}" = clean -o "${{ steps.check.outputs.result }}" = findings
+      - run: |
+          test "${{ steps.check.outputs.result }}" = clean -o "${{ steps.check.outputs.result }}" = findings
