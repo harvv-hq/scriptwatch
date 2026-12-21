@@ -31,9 +31,13 @@ The `pr-review` check reads the change as text. It never runs the contributed co
 cannot write to the repository. Tests for pull requests from forks run without secrets, and no workflow runs
 for someone outside the project until a maintainer has looked at the change and approved the run.
 
-Every pull request to `main` needs an approval from someone who did not write it, given after its last push, and the tests (Node 20, 22, 24 and Chrome) must pass. A listed line does not mean the change is bad. It means a person, not a bot or an AI assistant, has to read
-it. Maintainers do not merge on an AI assistant's review alone, and do not merge their own change to a
-guarded file without a second code owner.
+Every pull request to `main` needs an approval from an account other than its author, given after its
+last push, and the tests (Node 20, 22, 24 and Chrome) must pass. A listed line does not mean the change is
+bad. It means a person, not a bot or an AI assistant, has to read it.
+
+Today one person is the human code owner, so a change by that person is approved by the project's
+second account rather than by a second person. When the project has a second human code owner, a change
+to a guarded file will need that second person's approval.
 
 ## Releases
 

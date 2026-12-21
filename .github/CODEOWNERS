@@ -9,3 +9,4 @@
 /src/pins.js               @harvv-app @harvv-agent
 /src/workflow.js           @harvv-app @harvv-agent
 /scripts/pr-review.js      @harvv-app @harvv-agent
+/test/                     @harvv-app @harvv-agent

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-20T20:18:21.868Z",
+  "taken_at": "2026-12-21T06:26:44.492Z",
   "user_agent": null,
   "strict": true,
   "pages": {
@@ -47,7 +47,7 @@
             "www.facebook.com",
             "www.instagram.com"
           ],
-          "shape": "1f64afd32f99964589afc3bd75a0e6f85bdb1d17ada3b01ae50933aaeaead7f8",
+          "shape": "34d47d1fd8d098eccab84fe51f19e4e0bd762494bb4a18df74754c844f930329",
           "builds_address": true
         },
         {
@@ -95,7 +95,7 @@
             "harvv-spillover.cloudflare-spillover.workers.dev",
             "harvv.com"
           ],
-          "shape": "9b7b6488b8b2cc7d2478fb4f575bad5fc0b6857fe74634426a80ef8877bae54f",
+          "shape": "3e98436c26fe137667906d9a6a6ffedeab52d6573a28317e989b116fe2a28d81",
           "builds_address": true
         }
       ],
@@ -238,7 +238,7 @@
             "harvv-spillover.cloudflare-spillover.workers.dev",
             "harvv.com"
           ],
-          "shape": "9b7b6488b8b2cc7d2478fb4f575bad5fc0b6857fe74634426a80ef8877bae54f",
+          "shape": "3e98436c26fe137667906d9a6a6ffedeab52d6573a28317e989b116fe2a28d81",
           "builds_address": true
         }
       ],
@@ -309,5 +309,14 @@
       ]
     }
   },
-  "browser": true
+  "browser": true,
+  "require_accept_reason": true,
+  "audit": [
+    {
+      "at": "2026-12-21T06:26:44.493Z",
+      "by": "harvv-agent",
+      "action": "init",
+      "detail": "2 page(s), 7 script files"
+    }
+  ]
 }

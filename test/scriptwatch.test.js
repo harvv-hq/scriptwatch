@@ -262,3 +262,13 @@ test('a vendor naming its own subdomain is not a new host; another company is', 
     assert.deepStrictEqual(levels(compare(lock, await snapshot([s.url], P))), ['critical:script_changed_names_new_host']);
   } finally { s.server.close(); }
 });
+
+test('--version and -v print the package version', () => {
+  const { spawnSync } = require('child_process');
+  const v = require('../package.json').version;
+  for (const a of [['--version'], ['-v'], ['version']]) {
+    const r = spawnSync(process.execPath, [require('path').join(__dirname, '..', 'bin', 'scriptwatch.js'), ...a], { encoding: 'utf8' });
+    assert.strictEqual(r.status, 0);
+    assert.strictEqual(r.stdout.trim(), v, a.join(' '));
+  }
+});

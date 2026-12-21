@@ -1,7 +1,7 @@
 {
   "name": "scriptwatch",
-  "version": "0.4.3",
-  "description": "Free, open-source Magecart detection: fingerprints every script and the Content-Security-Policy of your checkout pages and fails a build when a script is added, changed or starts naming a new website. Nothing added to the page.",
+  "version": "0.4.4",
+  "description": "Tells you when any third-party script on your site changes (a tag manager, chat, reviews, analytics, a payment widget), from fingerprints and the CSP, and fails a GitHub Actions run. Nothing added to the page.",
   "main": "src/index.js",
   "bin": {
     "scriptwatch": "bin/scriptwatch.js"
@@ -14,6 +14,7 @@
     "browser/package-lock.json",
     "browser/CHROME_BUILD",
     "README.md",
+    "docs",
     "AGENTS.md",
     "CHANGELOG.md",
     "SECURITY.md",

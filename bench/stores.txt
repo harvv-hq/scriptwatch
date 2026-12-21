@@ -1,6 +1,8 @@
 # Public online stores rechecked every day by .github/workflows/bench.yml.
 # url  platform  [browser]    (browser = also checked in Chrome)
-# None of these is a Harvv customer, and nothing is changed on any of them: the check only reads public pages.
+# Nothing is changed on any of them: the check only reads public pages. These stores are not affiliated
+# with this project and do not endorse it, and an alert on one means a script changed, not that the store
+# was compromised. None of them is a Harvv customer.
 https://allbirds.com/cart            Shopify      browser
 https://gymshark.com                 Shopify      browser
 https://kyliecosmetics.com           Shopify

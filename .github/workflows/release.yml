@@ -9,12 +9,13 @@ on:
 permissions:
   contents: read
 jobs:
-  build:
+  # Runs the tests (Chrome included) with read access only. The job that can attest and publish
+  # needs this one and runs no tests and loads no page.
+  test:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
-      contents: write
-      id-token: write
-      attestations: write
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -23,13 +24,6 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
-      - run: npm ci --ignore-scripts --no-audit --no-fund
-      # The same tests as main's required checks, Chrome included: a release never ships with the browser tests skipped.
-      - run: npm ci --ignore-scripts --no-audit --no-fund --prefix browser && browser/node_modules/.bin/puppeteer browsers install "chrome@$(cat browser/CHROME_BUILD)"
-      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
-      - run: npm test 2>&1 | tee test-output.txt; test "${PIPESTATUS[0]}" = 0
-      - run: |
-          if grep -q 'Puppeteer is not installed' test-output.txt; then echo "::error::browser tests were skipped"; exit 1; fi
       - name: the tag names this package's version
         run: |
           v="v$(node -p 'require("./package.json").version')"
@@ -38,7 +32,26 @@ jobs:
         run: |
           git fetch -q --no-tags origin main
           git merge-base --is-ancestor "$GITHUB_SHA" origin/main || { echo "::error::the tag is not on main"; exit 1; }
-      - run: rm -f test-output.txt && npm pack --ignore-scripts
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      # The same tests as main's required checks, Chrome included: a release never ships with the browser tests skipped.
+      - run: npm ci --ignore-scripts --no-audit --no-fund --prefix browser && browser/node_modules/.bin/puppeteer browsers install "chrome@$(cat browser/CHROME_BUILD)"
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - run: npm test 2>&1 | tee test-output.txt; test "${PIPESTATUS[0]}" = 0
+      - run: |
+          if grep -q 'Puppeteer is not installed' test-output.txt; then echo "::error::browser tests were skipped"; exit 1; fi
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: npm pack --ignore-scripts
       - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with:
           subject-path: scriptwatch-*.tgz

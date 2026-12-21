@@ -1,5 +1,5 @@
 'use strict';
-// The fifth outside review (0.4.2) found one kind of failure in two places: scriptwatch said
+// One kind of failure, found in two places in 0.4.2: scriptwatch said
 // "all clear" after a run that could not read what it was checking, and a receiver outage never
 // reached the webhook. The rule these tests hold, for every input: a problem is resolved only by a
 // run that read everything; anything that could not be read is a problem of its own, alerted once,
@@ -41,7 +41,7 @@ test('a damaged report line never gives an all clear, and the open incident stay
     let r = await run(['reports', 'check', '--in', rep, '--webhook', hookUrl], dir);
     assert.strictEqual(r.code, 1, r.out);
     assert.strictEqual(h.got.length, 1); assert.match(h.got[0], /new problem/);
-    // The reviewer's case: the window now holds only a line cut off mid-write.
+    // The window now holds only a line cut off mid-write.
     fs.writeFileSync(file, '{"time":"2026-12-21T00:00:00Z","blo');
     r = await run(['reports', 'check', '--in', rep, '--webhook', hookUrl], dir);
     assert.strictEqual(r.code, 3, 'an unreadable window is incomplete, not clean: ' + r.out);

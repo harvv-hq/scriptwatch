@@ -12,8 +12,33 @@ const DEFAULT_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/
 // running the check or its network (cloud metadata, localhost, the office LAN)
 // unless the person asked for it with --allow-private.
 const PRIVATE = new net.BlockList();
-for (const [a, b] of [['0.0.0.0', 8], ['10.0.0.0', 8], ['100.64.0.0', 10], ['127.0.0.0', 8], ['169.254.0.0', 16], ['172.16.0.0', 12], ['192.168.0.0', 16], ['198.18.0.0', 15], ['224.0.0.0', 3]]) PRIVATE.addSubnet(a, b, 'ipv4');
-for (const [a, b] of [['::', 128], ['::1', 128], ['fc00::', 7], ['fe80::', 10], ['ff00::', 8]]) PRIVATE.addSubnet(a, b, 'ipv6');
+for (const [a, b] of [['0.0.0.0', 8], ['10.0.0.0', 8], ['100.64.0.0', 10], ['127.0.0.0', 8], ['169.254.0.0', 16], ['172.16.0.0', 12], ['192.0.0.0', 24], ['192.168.0.0', 16], ['198.18.0.0', 15], ['224.0.0.0', 3]]) PRIVATE.addSubnet(a, b, 'ipv4');
+// 64:ff9b:1::/48 is NAT64 for a local network only (RFC 8215).
+for (const [a, b] of [['::', 128], ['::1', 128], ['64:ff9b:1::', 48], ['fc00::', 7], ['fe80::', 10], ['ff00::', 8]]) PRIVATE.addSubnet(a, b, 'ipv6');
+
+// The IPv4 address inside an IPv6 one: ::ffff:a.b.c.d (IPv4 written as IPv6) and 64:ff9b::/96
+// (NAT64, RFC 6052). Both are judged as the IPv4 address they carry. Blocking 64:ff9b::/96 whole
+// would refuse every public site on an IPv6-only network with DNS64, which answers with it.
+function embeddedV4(addr) {
+  if (net.isIP(addr) !== 6) return null;
+  const sa = new net.SocketAddress({ address: addr, family: 'ipv6' }).address;
+  const parts = expand(sa);
+  if (!parts) return null;
+  const mapped = parts.slice(0, 5).every(x => x === 0) && parts[5] === 0xffff;
+  const nat64 = parts[0] === 0x64 && parts[1] === 0xff9b && parts.slice(2, 6).every(x => x === 0);
+  if (!mapped && !nat64) return null;
+  return [parts[6] >> 8, parts[6] & 255, parts[7] >> 8, parts[7] & 255].join('.');
+}
+function expand(a) {
+  let s = a.toLowerCase();
+  const v4 = /(\d+)\.(\d+)\.(\d+)\.(\d+)$/.exec(s);
+  if (v4) s = s.slice(0, v4.index) + ((+v4[1] << 8) | +v4[2]).toString(16) + ':' + ((+v4[3] << 8) | +v4[4]).toString(16);
+  const [head, tail] = s.split('::');
+  const h = head ? head.split(':') : [], t = tail !== undefined && tail ? tail.split(':') : [];
+  const fill = s.includes('::') ? 8 - h.length - t.length : 0;
+  const all = [...h, ...Array(fill).fill('0'), ...t].map(x => parseInt(x, 16));
+  return all.length === 8 && all.every(x => x >= 0 && x <= 0xffff) ? all : null;
+}
 
 async function privateAddress(host) {
   const h = host.replace(/^\[|\]$/g, '');
@@ -21,10 +46,8 @@ async function privateAddress(host) {
   if (net.isIP(h)) addrs = [{ address: h, family: net.isIP(h) }];
   else { try { addrs = await dns.lookup(h, { all: true }); } catch (_) { return null; } }
   for (const a of addrs) {
-    // IPv4 written as IPv6 (::ffff:10.0.0.1) is judged as the IPv4 address.
     // (A BlockList rule for ::ffff:0:0/96 would match every IPv4 address.)
-    const mapped = /^::ffff:(\d+\.\d+\.\d+\.\d+)$/i.exec(a.address);
-    const addr = mapped ? mapped[1] : a.address;
+    const addr = embeddedV4(a.address) || a.address;
     const fam = net.isIP(addr) === 6 ? 'ipv6' : 'ipv4';
     if (PRIVATE.check(addr, fam)) return addr;
   }
@@ -104,4 +127,4 @@ async function fetchText(url, opts = {}) {
   return { ok: false, error: 'too_many_redirects', url: current };
 }
 
-module.exports = { fetchText, privateAddress, DEFAULT_UA };
+module.exports = { fetchText, privateAddress, embeddedV4, DEFAULT_UA };

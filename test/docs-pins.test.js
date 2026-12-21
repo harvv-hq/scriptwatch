@@ -1,7 +1,7 @@
 'use strict';
 // Every command a person or an AI assistant copies must name the release it ships in. Before this
 // test, each release fixed the README by hand and the 0.4.2 package still told people to install
-// 0.4.1 (outside reviews, 0.4.2). It reads the files as they will be packed and fails on any
+// 0.4.1. It reads the files as they will be packed and fails on any
 // install command, action pin, download name or tag check that names another version.
 const test = require('node:test');
 const assert = require('node:assert');
@@ -12,7 +12,8 @@ const { execFileSync } = require('child_process');
 const ROOT = path.join(__dirname, '..');
 const V = require('../package.json').version;
 const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
-const FILES = ['README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'SECURITY.md', 'action.yml', 'bin/scriptwatch.js',
+const DOCS = ['README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'SECURITY.md', ...fs.readdirSync(path.join(ROOT, 'docs')).filter(f => f.endsWith('.md')).map(f => 'docs/' + f)];
+const FILES = [...DOCS, 'action.yml', 'bin/scriptwatch.js',
   ...fs.readdirSync(path.join(ROOT, 'src')).map(f => 'src/' + f)].filter(f => fs.existsSync(path.join(ROOT, f)));
 
 function problems(name, text) {
@@ -64,4 +65,36 @@ test('the README example workflow is exactly what setup writes', () => {
   const k = block(readme);
   assert.ok(k, 'the README lost its generated workflow block');
   assert.strictEqual(readme.slice(k.a, k.b), wf(), 'README workflow differs from src/workflow.js: run node scripts/readme-workflow.js');
+});
+
+// Moving a section between README.md and docs/ must not leave a link behind: every relative link
+// names a file that exists, and every #anchor names a heading in that file.
+function slug(h) { return h.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-'); }
+function headings(text) {
+  const out = new Set(); let fence = false;
+  for (const l of text.split('\n')) { if (l.startsWith('```')) fence = !fence; const m = !fence && /^#{1,6} (.+)$/.exec(l); if (m) out.add(slug(m[1].trim())); }
+  return out;
+}
+function brokenLinks(file, text) {
+  const out = []; let fence = false;
+  for (const l of text.split('\n')) {
+    if (l.startsWith('```')) { fence = !fence; continue; }
+    if (fence) continue;
+    for (const m of l.matchAll(/\]\(([^)\s]+)\)/g)) {
+      const href = m[1];
+      if (/^(https?:|mailto:)/.test(href)) continue;
+      const [p, a] = href.split('#');
+      const target = p ? path.normalize(path.join(path.dirname(file), p)) : file;
+      if (!fs.existsSync(path.join(ROOT, target))) { out.push(`${file}: ${href} (no such file)`); continue; }
+      if (a && target.endsWith('.md') && !headings(read(target)).has(a)) out.push(`${file}: ${href} (no such heading)`);
+    }
+  }
+  return out;
+}
+test('every link in the README and docs/ reaches a file and a heading that exist', () => {
+  assert.ok(DOCS.includes('docs/advanced.md') && DOCS.includes('docs/reference.md'));
+  assert.deepStrictEqual(DOCS.flatMap(f => brokenLinks(f, read(f))), []);
+  // The check's own control: a link to a heading that is not there.
+  assert.strictEqual(brokenLinks('README.md', '[x](docs/advanced.md#no-such-part)').length, 1);
+  assert.ok(require('../package.json').files.includes('docs'), 'docs/ is not in the package');
 });

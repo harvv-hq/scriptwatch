@@ -35,11 +35,11 @@ scriptwatch needs none.
 ## Basic setup
 
 1. Check Node is 20 or newer: `node --version`. If not, use the no-code route below.
-2. Look at the pages without writing anything: `npx github:harvv-hq/scriptwatch#v0.4.3 show <url> [<url>...]`
+2. Look at the pages without writing anything: `npx github:harvv-hq/scriptwatch#v0.4.4 show <url> [<url>...]`
    Exit 3 means a page or script could not be read. Tell them which, and try again later; do not go on.
    A `bot_challenge` error means their bot protection blocked the check: tell them.
 3. In the repository they want to keep it in (their site's repository, or a new private one):
-   `npx github:harvv-hq/scriptwatch#v0.4.3 setup <url> [<url>...]`
+   `npx github:harvv-hq/scriptwatch#v0.4.4 setup <url> [<url>...]`
    Add `--browser` when the pages load a tag manager (Google Tag Manager, Segment, Tealium).
    This writes `scriptwatch.lock.json` and `.github/workflows/scriptwatch.yml` with every action pinned.
 4. Commit both files and push. Tell them: GitHub checks about every 6 hours and emails them when a run fails;

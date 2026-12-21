@@ -1,5 +1,45 @@
 # Changelog
 
+## 0.4.4 (2026-12-21)
+
+Addresses are read the way the browser reads them, and nothing that loads outside pages can write.
+
+- **Hidden addresses.** A script that names a host with a `user@` part in front
+  (`https://cdn.known-vendor.com@collector.example/c` goes to `collector.example`), with string
+  escapes (`\x68ttps://`, `\u0065`, `\u{65}`, an escaped dash), with backslashes for slashes, as an
+  international name or as a percent-encoded host was read as the decoy host or not at all. On a
+  path that makes a change a note (a known vendor, bot protection, a file rebuilt per visit,
+  `--volatile`, a file served in two versions, values-only changes) that came out as info, exit 0,
+  even with `--strict`. Now the host is read as the URL parser reads it; a new host named that way is
+  CRITICAL, and a known host newly named in one of those forms is HIGH (`script_hides_address`,
+  `inline_hides_address`), on every path, in files, in page code, in scripts added while the page
+  runs, in phone-only code, and in browser reports. Tests: `test/hidden-addresses.test.js`.
+- **Browser mode and private addresses.** Request interception does not see WebSockets or what a
+  worker opens, so a page could still reach this machine or its network that way. Chrome now sends
+  every connection through a proxy scriptwatch runs on the same machine; it resolves each host
+  itself, refuses private addresses and connects to the address it checked. Tests:
+  `test/browser-private-network.test.js` (real Chrome).
+- **More private addresses.** `192.0.0.0/24` and local-use NAT64 (`64:ff9b:1::/48`) are refused; an
+  address in the NAT64 prefix `64:ff9b::/96` or written as `::ffff:7f00:1` is judged by the IPv4
+  address it carries. (Blocking `64:ff9b::/96` whole would refuse every public site on an IPv6-only
+  network with DNS64.)
+- **Our own workflows.** The benchmark is two jobs: one loads the 27 stores with read access only and
+  uploads its results; one that loads no page commits them to `bench-data`. The release is two jobs:
+  the tests run read-only, then a job that runs no tests builds, attests and publishes. A new test
+  fails when any job that loads outside pages or runs tests holds a write permission. The one-off
+  self-test workflow is gone.
+- **The pull request check reads tests too.** Files under `test/` are checked like other code and
+  need a code owner; only the check's own list of attack lines is not read.
+- `--version` and `-v`.
+- The benchmark keeps labels a person checked and labels an AI wrote in separate columns and never
+  counts an AI label as checked by a person. It says that an alert is a script change, not a sign the
+  store was compromised, and that the stores are not affiliated with this project.
+- The README keeps setup, the findings, and what it does not see; the advanced setup and the
+  reference moved to `docs/advanced.md` and `docs/reference.md`. A test checks every link and
+  heading between them.
+- Test files are named by what they test. SECURITY.md names GitHub's private vulnerability reporting
+  and which versions get fixes.
+
 ## 0.4.3 (2026-12-21)
 
 One rule now runs every alert: a problem is resolved only by a run that read everything.
@@ -40,7 +80,7 @@ One rule now runs every alert: a problem is resolved only by a run that read eve
 ## 0.4.0 (2026-12-21)
 
 For any third-party script, not only checkout, and safe to run on a schedule in someone else's repository.
-What the fourth round of outside reviews asked for is in `test/review4.test.js` and `test/supply-chain.test.js`.
+Tests: `test/reports-and-change-record.test.js` and `test/supply-chain.test.js`.
 
 Detection:
 - A changed script that starts building an address from pieces or decoding text (`atob`, `fromCharCode`,
@@ -83,8 +123,8 @@ A public benchmark of 27 named stores runs every day (`bench/`, results on the `
 
 ## 0.3.0 (2026-12-20)
 
-Hearing from real shoppers' browsers, and quiet on real stores. What the third round of outside reviews found
-is in `test/review3.test.js`; what a run on 27 public stores found is in `test/bench.test.js`.
+Hearing from real shoppers' browsers, and quiet on real stores. Tests: `test/quiet-paths.test.js`, and
+`test/bench.test.js` for what a run on 27 public stores found.
 
 New:
 - `csp` builds a Report-Only Content-Security-Policy from the lock file; `reports serve` receives the reports
@@ -127,7 +167,7 @@ Quieter on real stores (the benchmark):
 - A vendor's phone build (Google Pay ships one) is a note unless the phone copy names a new website; the
   store's own code served differently to phones stays HIGH.
 
-Fixed from the third reviews:
+Also fixed:
 - An old lock (0.2.0) now says, in one note, which checks it has no record for; `accept` turns them on.
 - An incomplete check says "Check incomplete ... Your lock file is unchanged", not "run accept".
 - A token that is a hash or a timestamp is never called an account id; `--ignore-param` for any other token.
@@ -136,7 +176,7 @@ Fixed from the third reviews:
 
 ## 0.2.1 (2026-12-20)
 
-What the second round of outside reviews found in 0.2.0. Each is a test in `test/review2.test.js`.
+Security headers, a newly added CSP, unlisted ids and the incomplete-run exit code. Tests: `test/headers-and-alerts.test.js`.
 
 - `setup --browser` and `--strict` now write `browser: true` and `strict: true` into the workflow, and the
   Action turns browser mode on when the lock file was recorded with `--browser`. Before, the generated
@@ -163,7 +203,7 @@ What the second round of outside reviews found in 0.2.0. Each is a test in `test
 
 ## 0.2.0 (2026-12-20)
 
-Fixes for everything four outside reviews found in 0.1.0. Each is a test in `test/review.test.js`.
+Ways to slip a change past 0.1.0, each closed and kept as a test in `test/bypasses.test.js`.
 
 **Detection**
 - The page's Content-Security-Policy and Report-Only headers and CSP `<meta>` tags are read. A policy that newly
