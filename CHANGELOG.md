@@ -37,6 +37,7 @@ Addresses are read the way the browser reads them, and nothing that loads outsid
 - The README keeps setup, the findings, and what it does not see; the advanced setup and the
   reference moved to `docs/advanced.md` and `docs/reference.md`. A test checks every link and
   heading between them.
+- The README's "Who built it" no longer describes how Harvv checks its own script.
 - Test files are named by what they test. SECURITY.md names GitHub's private vulnerability reporting
   and which versions get fixes.
 
