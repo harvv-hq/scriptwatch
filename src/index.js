@@ -46,7 +46,9 @@ const NAMED = '(named in the code; scriptwatch reads code, it cannot see whether
 const SECURITY_HEADERS = ['strict-transport-security', 'permissions-policy', 'x-frame-options', 'x-content-type-options', 'referrer-policy',
   'cross-origin-opener-policy', 'cross-origin-embedder-policy', 'cross-origin-resource-policy'];
 // Findings that say a check could not be done, not that something changed. Alone, they exit 3.
-const INCOMPLETE_CODES = new Set(['page_not_checked', 'script_not_checked', 'page_baseline_missing', 'too_many_scripts']);
+// A finding with one of these codes means scriptwatch could not check something. A run with one
+// never counts as all clear, and the problems it could not re-check stay open.
+const INCOMPLETE_CODES = new Set(['page_not_checked', 'script_not_checked', 'page_baseline_missing', 'too_many_scripts', 'reports_unreadable', 'reports_rows_unreadable']);
 
 const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 
@@ -127,6 +129,14 @@ const DEFAULT_VOLATILE = [
   'https://connect.facebook.net/en_US/fbevents.js',
   'https://bat.bing.com/bat.js',
   'https://analytics.tiktok.com/i18n/pixel/',
+  // Added 2026-12-21 from the public benchmark: each changed within three hours on a store that
+  // changed nothing. They are per-account settings files the vendor rebuilds (ad tag settings,
+  // cookie banner settings, A/B test bundles, a tracking pixel's settings). A change is a note;
+  // one that names a new website, or starts decoding text or building an address, is not.
+  'https://bat.bing.com/p/action/',
+  'https://consent.cookiebot.com/',
+  'https://cdn.intelligems.io/',
+  'https://static.runconverge.com/pixels/',
 ];
 
 // A file that did not decode text or build addresses when the lock was
@@ -139,11 +149,23 @@ function newlyBuilds(o, s) {
 // Bot protection served from the store's own address, rebuilt every few
 // minutes: Kasada (/<uuid>/<uuid>/p.js or ips.js) and Akamai Bot Manager (five
 // or more random path segments, no file name). Treated like DEFAULT_VOLATILE.
+// A Google Tag Manager container served from the store's own address (Google's tag gateway):
+// it is gtm.js under another name, and it changes whenever someone publishes in Tag Manager.
+function isFirstPartyTagManager(src, pageHost) {
+  let u; try { u = new URL(src); } catch (_) { return false; }
+  if (pageHost && siteOf(u.host) !== siteOf(pageHost)) return false;
+  return /^GTM-[A-Z0-9]{4,10}$/.test(u.searchParams.get('id') || '');
+}
+
 function isBotDefense(src, pageHost) {
   let u; try { u = new URL(src); } catch (_) { return false; }
   if (pageHost && siteOf(u.host) !== siteOf(pageHost)) return false;
   if (/^\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\/(p|ips)\.js$/i.test(u.pathname)) return true;
+  // Akamai Bot Manager's script, /akam/13/59af23dc (seen on the benchmark, 2026-12-21).
+  if (!u.search && /^\/akam\/\d{1,3}\/[0-9a-f]{6,16}$/i.test(u.pathname)) return true;
   const segs = u.pathname.split('/').filter(Boolean);
+  // Its sensor under a store-chosen folder: one short folder, then one long random name.
+  if (!u.search && segs.length === 2 && /^[A-Za-z0-9_-]{60,}$/.test(segs[1]) && /[A-Z]/.test(segs[1]) && /[a-z]/.test(segs[1]) && /\d/.test(segs[1]) && /^[A-Za-z0-9_-]{2,16}$/.test(segs[0])) return true;
   return !u.search && segs.length >= 5 && !/\.[a-z0-9]{1,5}$/i.test(u.pathname) && segs.every(x => /^[A-Za-z0-9_-]{2,24}$/.test(x)) && segs.filter(x => /[A-Z]/.test(x) && /[a-z]/.test(x)).length >= 3;
 }
 
@@ -157,7 +179,8 @@ function scriptKey(abs, extraIgnore = [], keepRandom = false) {
   for (const [k, v] of u.searchParams) if (!CACHE_PARAMS.has(k.toLowerCase()) && !extraIgnore.includes(k) && (keepRandom || ID_PARAMS.has(k.toLowerCase()) || !looksRandom(v))) keep.push([k, v]);
   keep.sort((a, b) => (a[0] + '=' + a[1] < b[0] + '=' + b[1] ? -1 : 1));
   const q = keep.map(([k, v]) => encodeURIComponent(k) + '=' + encodeURIComponent(v)).join('&');
-  const pathname = u.pathname.split('/').map(seg => (PATH_BUSTER.test(seg) ? '*' : seg)).join('/');
+  // Akamai Bot Manager renames its script (/akam/13/<id>) every few hours; it is one script.
+  const pathname = /^\/akam\/\d{1,3}\/[0-9a-f]{6,16}$/i.test(u.pathname) ? u.pathname.replace(/[0-9a-f]+$/i, '*') : u.pathname.split('/').map(seg => (PATH_BUSTER.test(seg) ? '*' : seg)).join('/');
   return u.origin + pathname + (q ? '?' + q : '');
 }
 
@@ -608,7 +631,9 @@ function compare(lock, now) {
         out.push(finding('high', 'script_now_builds_address', url, `${s.src}, added while the page ran, changed and now puts a web address together from pieces or decodes text at run time, which it did not do before`, { script: s.src }));
       } else if (prev && !prev.error && prev.sha256 !== s.sha256 && !fresh.length) {
         const onlyValues = prev.shape && s.shape && prev.shape === s.shape && !s.builds_address;
-        out.push(finding(strict && !onlyValues && !prev.changes_every_load && !isVolatile(volatile, s.key) ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes) and names no new host`, { script: s.src }));
+        const pageHost = hostOf(((lock.pages[url] || {}).final_url) || url);
+        const vendorRebuilt = !(lock.no_default_volatile || now.no_default_volatile) && (isBotDefense(s.src, pageHost) || isFirstPartyTagManager(s.src, pageHost));
+        out.push(finding(strict && !onlyValues && !prev.changes_every_load && !vendorRebuilt && !isVolatile(volatile, s.key) ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes) and names no new host`, { script: s.src }));
       }
       if (fresh.length) out.push(finding('high', 'runtime_names_new_host', url, `a script added while the page ran names ${fresh.slice(0, 5).join(', ')}${fresh.length > 5 ? ' and more' : ''} ${NAMED}: ${s.src}`, { script: s.src, new_hosts: fresh }));
     }
@@ -675,6 +700,7 @@ function compare(lock, now) {
         else if (newlyBuilds(o, s)) out.push(finding('high', 'script_now_builds_address', url, `${s.src} changed and now puts a web address together from pieces or decodes text at run time (atob, fromCharCode, string joins, eval), which it did not do before; a skimmer does this to hide where it sends data`, extra));
         else if (o.shape && s.shape && o.shape === s.shape && !s.builds_address) out.push(finding('info', 'script_values_changed', url, `${s.src} changed only in its strings and numbers (tokens, ids, prices); its code is the same`, extra));
         else if (!(lock.no_default_volatile || now.no_default_volatile) && isBotDefense(s.src, hostOf(old.final_url || url))) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it is bot protection served from the store's own address (Akamai, Kasada), rebuilt every few minutes, and it names no new host`, extra));
+        else if (!(lock.no_default_volatile || now.no_default_volatile) && isFirstPartyTagManager(s.src, hostOf(old.final_url || url))) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it is a Google Tag Manager container served from the store's own address, which changes whenever someone publishes in Tag Manager, and it names no new host`, extra));
         else if (o.changes_every_load) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed; it also changed between two downloads when the lock was written, so it is rebuilt per visitor (bot protection does this), and it names no new host`, extra));
         else if (isVolatile(volatile, s.key)) out.push(finding('info', 'volatile_script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes); it is on your list of scripts that change often, and it names no new host`, extra));
         else out.push(finding('high', 'script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes)`, extra));
@@ -783,4 +809,4 @@ function findingId(f) {
   return sha256(Buffer.from([f.code, f.page, f.script || '', (f.new_hosts || []).join(','), f.header || '', (f.params || []).join(',')].join('|'))).slice(0, 12);
 }
 
-module.exports = { confirmChanges, snapshot, compare, exitCodeFor, findingId, INCOMPLETE_CODES, incomplete, hostKey, extractScripts, isBotDefense, shapeOf, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };
+module.exports = { confirmChanges, snapshot, compare, exitCodeFor, findingId, INCOMPLETE_CODES, incomplete, hostKey, extractScripts, isBotDefense, isFirstPartyTagManager, DEFAULT_VOLATILE, shapeOf, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };

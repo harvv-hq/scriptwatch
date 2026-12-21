@@ -5,11 +5,11 @@
 **Set it up in two minutes:** [no code](#set-it-up-with-no-code) · [with an AI assistant](#set-it-up-with-an-ai-assistant) · [from a terminal](#set-it-up-from-a-terminal) · [advanced](#advanced-setup)
 
 ```bash
-npx github:harvv-hq/scriptwatch init https://your-site.example/checkout https://your-site.example/cart
+npx github:harvv-hq/scriptwatch#v0.4.3 init https://your-site.example/checkout https://your-site.example/cart
 # https://your-site.example/checkout: 14 script files, 6 scripts in the page
 # Wrote scriptwatch.lock.json. Commit it, then run scriptwatch check on a schedule.
 
-npx github:harvv-hq/scriptwatch check
+npx github:harvv-hq/scriptwatch#v0.4.3 check
 # https://your-site.example/checkout
 #   CRITICAL https://cdn.reviews.example/widget.js changed and now names collect.evil.example
 ```
@@ -35,11 +35,12 @@ You need a GitHub account (free). Nothing to install.
 2. Click **creating a new file**, and name it `.github/workflows/scriptwatch.yml`.
 3. Paste this, put your own pages under `pages:`, and click **Commit changes**:
 
+<!-- Generated from src/workflow.js: node scripts/readme-workflow.js. test/docs-pins.test.js fails if it differs. -->
 ```yaml
 # Written by scriptwatch setup: tells you when a script on these pages changes.
 # Docs: https://github.com/harvv-hq/scriptwatch   What a finding means: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=workflow
 # GitHub starts scheduled jobs late (often hours apart); a failed run emails you.
-# Every 'uses:' is pinned to a commit SHA on purpose. Do not change one to a tag such as @v0 or @main,
+# scriptwatch is pinned to the release tag v0.4.3, which cannot be moved; scriptwatch setup writes its commit SHA instead. Never change one to @v0 or @main,
 # and do not give the 'check' job more permissions: it runs on a schedule, with no one watching.
 name: scriptwatch
 on:
@@ -53,7 +54,7 @@ on:
         options: [check, record, accept]
         default: check
       reason:
-        description: 'For accept: what changed and who approved it'
+        description: 'For accept (needed): what changed and who approved it'
         default: ''
 permissions: {}
 jobs:
@@ -64,7 +65,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: harvv-hq/scriptwatch@9903f677dc38fcc426d403adba77605c3a4bea77 # v0.4.1
+      - uses: harvv-hq/scriptwatch@v0.4.3
         with:
           mode: ${{ inputs.action }}
           reason: ${{ inputs.reason }}
@@ -73,6 +74,8 @@ jobs:
             https://your-site.example/checkout
           lock: scriptwatch.lock.json
           browser: true
+          strict: true
+          compare-agents: true
   check:
     needs: record
     if: always() && (needs.record.result == 'success' || needs.record.result == 'skipped')
@@ -84,14 +87,16 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
           persist-credentials: false
-      - uses: harvv-hq/scriptwatch@9903f677dc38fcc426d403adba77605c3a4bea77 # v0.4.1
+      - uses: harvv-hq/scriptwatch@v0.4.3
         with:
           lock: scriptwatch.lock.json
           browser: true
-          # webhook: ${{ secrets.SLACK_WEBHOOK }}   # optional: Slack, Discord or Teams
-          # Optional: hear from real shoppers' browsers too (see the README, "Hear from real browsers").
-          # reports-url: https://reports.your-site.example/r/<path secret>/summary
-          # reports-token: ${{ secrets.SCRIPTWATCH_READ_TOKEN }}
+          strict: true
+          compare-agents: true
+          # Each of these is off while it is empty. Set them in Settings > Secrets and variables > Actions.
+          webhook: ${{ secrets.SCRIPTWATCH_WEBHOOK }}                # Slack, Discord or Teams
+          reports-url: ${{ vars.SCRIPTWATCH_REPORTS_URL }}           # your reports serve receiver's /summary address
+          reports-token: ${{ secrets.SCRIPTWATCH_READ_TOKEN }}
 ```
 
 4. Open the **Actions** tab, pick **scriptwatch**, click **Run workflow**, choose **record**, and run it. That records every script on those pages as `scriptwatch.lock.json`.
@@ -119,7 +124,7 @@ https://your-site.example/checkout
 
 ```bash
 cd your-site-repo
-npx github:harvv-hq/scriptwatch setup https://your-site.example/ https://your-site.example/checkout
+npx github:harvv-hq/scriptwatch#v0.4.3 setup https://your-site.example/ https://your-site.example/checkout
 git add scriptwatch.lock.json .github/workflows/scriptwatch.yml && git commit -m "Watch site scripts" && git push
 ```
 
@@ -172,7 +177,7 @@ A check from outside sees what a clean machine gets. Code that shows scanners a 
 **1. The receiver**, on a small server behind HTTPS (browsers report only to HTTPS):
 
 ```bash
-SCRIPTWATCH_READ_TOKEN=<a long random string> npx github:harvv-hq/scriptwatch reports serve
+SCRIPTWATCH_READ_TOKEN=<a long random string> npx github:harvv-hq/scriptwatch#v0.4.3 reports serve
 # Report address to put in the policy: https://<this server>/r/<path secret>
 ```
 
@@ -181,14 +186,14 @@ It accepts reports only at its secret path, only with a report content type, and
 **2. The header**, built from what the lock file recorded, so it allows exactly what your page uses today:
 
 ```bash
-npx github:harvv-hq/scriptwatch csp --report-uri https://<this server>/r/<path secret>
+npx github:harvv-hq/scriptwatch#v0.4.3 csp --report-uri https://<this server>/r/<path secret>
 #   Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://cdn.shopify.com ...
 #   What this cannot see: a skimmer that sends only to a website the policy already allows. Those are your own site and 13: ...
 ```
 
 **What this cannot see:** code that sends only to a website the policy already allows (your own site, or a compromised analytics account), and code in the page while the policy allows `'unsafe-inline'` (most stores do; nonces remove that). `csp` prints that list for your pages every time. scriptwatch still reports a changed script on those websites; only code running in the page could see more ([see below](#what-sees-the-shoppers-browser)).
 
-**3. The weekly check**, in the workflow you already have: uncomment `reports-url` (`https://<this server>/r/<path secret>/summary`) and `reports-token` (a repository secret holding the read token). Each run then also reads the last 7 days of reports, and two reports naming a website the page never used fail the run. Two reports carry nothing that tells visitors apart, so they may come from one browser: the finding says so, and lists the steps to look into it. A website you have checked is added with `scriptwatch reports allow <host> "<why>"`, kept in the lock file. Without GitHub: `scriptwatch reports check` on the receiver's own machine.
+**3. The weekly check**, in the workflow you already have: in GitHub, Settings > Secrets and variables > Actions, add the variable `SCRIPTWATCH_REPORTS_URL` (`https://<this server>/r/<path secret>/summary`) and the secret `SCRIPTWATCH_READ_TOKEN` (the read token). The workflow already reads both; nothing to edit. Each run then also reads the last 7 days of reports, and two reports naming a website the page never used fail the run. Two reports carry nothing that tells visitors apart, so they may come from one browser: the finding says so, and lists the steps to look into it. A website you have checked is added with `scriptwatch reports allow <host> "<why>"`, kept in the lock file. Without GitHub: `scriptwatch reports check` on the receiver's own machine.
 
 **Storage**, with defaults that need no attention: one file a day in `scriptwatch-reports/`, a new file past 50 MB, days older than 30 deleted, and at most 500 MB in all (the oldest days go first; when today alone fills it, new reports are counted and dropped, and the check says so). Reports are read one line at a time, so a large folder never has to fit in memory.
 
@@ -207,7 +212,7 @@ npx github:harvv-hq/scriptwatch csp --report-uri https://<this server>/r/<path s
 ### Stricter checks for payment pages
 
 ```bash
-npx github:harvv-hq/scriptwatch setup <pages> --browser --strict --compare-agents
+npx github:harvv-hq/scriptwatch#v0.4.3 setup <pages> --browser --strict --compare-agents
 ```
 
 (In the workflow: `strict: true`, `compare-agents: true`, `browser: true`.)
@@ -220,11 +225,11 @@ npx github:harvv-hq/scriptwatch setup <pages> --browser --strict --compare-agent
 
 ### Change record and evidence
 
-`init`, `accept`, `note` and `reports allow` each add an entry to the lock file's change record: when, who (`GITHUB_ACTOR`, or your login), what changed, and the reason you give with `--reason`. The lock file's git history keeps every version.
+`init`, `accept`, `note` and `reports allow` each add an entry to the lock file's change record: when, who (`GITHUB_ACTOR`, or your login), what changed, and the reason you give with `--reason`. A lock written by 0.4.3 or later refuses an accept with no reason (in the workflow, the reason box), so no entry says "(none given)"; `init --no-require-reason` turns that off. The lock file's git history keeps every version.
 
 ```bash
-npx github:harvv-hq/scriptwatch accept --reason "Reviews app update, approved by Sam"
-npx github:harvv-hq/scriptwatch evidence --out scriptwatch-evidence.md   # or --json
+npx github:harvv-hq/scriptwatch#v0.4.3 accept --reason "Reviews app update, approved by Sam"
+npx github:harvv-hq/scriptwatch#v0.4.3 evidence --out scriptwatch-evidence.md   # or --json
 ```
 
 `evidence` writes one dated report: the pages and how they are checked, every script with its reason and fingerprint, the websites browser reports may name and why, the change record, what is open, and which controls it supports evidence for (PCI DSS 4.0 6.4.3 and 11.6.1, SOC 2 CC7.1, CC7.2 and CC8.1). It supports evidence; it does not make anyone compliant, and your assessor decides what counts.
@@ -234,16 +239,16 @@ npx github:harvv-hq/scriptwatch evidence --out scriptwatch-evidence.md   # or --
 6.4.3 wants a written reason for every script on a payment page. Write one per script, or per vendor by URL prefix; it is kept in the lock file:
 
 ```bash
-npx github:harvv-hq/scriptwatch note https://www.googletagmanager.com "Tag Manager: marketing tags. Owner: Sam"
-npx github:harvv-hq/scriptwatch note "https://your-site.example/checkout#inline" "Theme code: cart totals, consent banner"
-npx github:harvv-hq/scriptwatch inventory                     # a Markdown table: page, script, SRI, SHA-256, reason
-npx github:harvv-hq/scriptwatch inventory --require-reasons   # exit 1 while any script has no reason (put it in CI)
+npx github:harvv-hq/scriptwatch#v0.4.3 note https://www.googletagmanager.com "Tag Manager: marketing tags. Owner: Sam"
+npx github:harvv-hq/scriptwatch#v0.4.3 note "https://your-site.example/checkout#inline" "Theme code: cart totals, consent banner"
+npx github:harvv-hq/scriptwatch#v0.4.3 inventory                     # a Markdown table: page, script, SRI, SHA-256, reason
+npx github:harvv-hq/scriptwatch#v0.4.3 inventory --require-reasons   # exit 1 while any script has no reason (put it in CI)
 ```
 
 ### Pin what never changes (`sri`)
 
 ```bash
-npx github:harvv-hq/scriptwatch sri
+npx github:harvv-hq/scriptwatch#v0.4.3 sri
 # <script src="https://cdn.example/lib@1.2.3/lib.min.js" integrity="sha384-..." crossorigin="anonymous"></script>
 ```
 
@@ -251,7 +256,7 @@ Prints an `integrity` attribute for each outside script whose address names a ve
 
 ### Quieter alerts
 
-- **Webhooks.** `webhook: ${{ secrets.SLACK_WEBHOOK }}` (or `--webhook`): Slack, Discord or Teams hears about a problem **once** when it is new, a **reminder** every 24 hours while it stays open (`remind-hours`), and **all clear** once when it is gone. Browser reports work the same way, with their own history. The history is kept in GitHub's cache (`state: cache`, the default; if GitHub clears it, an open problem is announced once more), or committed next to the lock file (`state: commit`, which needs `contents: write` on the check job), or not at all (`state: none`).
+- **Webhooks.** Add the secret `SCRIPTWATCH_WEBHOOK` (the workflow reads it), or `--webhook` in a terminal: Slack, Discord or Teams hears about a problem **once** when it is new, a **reminder** every 24 hours while it stays open (`remind-hours`), and **all clear** once when it is gone. Browser reports work the same way, with their own history. The history is kept in GitHub's cache (`state: cache`, the default; if GitHub clears it, an open problem is announced once more), or committed next to the lock file (`state: commit`, which needs `contents: write` on the check job), or not at all (`state: none`).
 - **Files that change by design.** A vendor file that changes by region or day: `volatile:` with its URL prefix (in a terminal, `--volatile <prefix>`). It stays an alarm if it starts naming a new website, or starts building an address from pieces. Never mark a payment provider's script volatile.
 - **Sites that limit downloads (429).** `--concurrency 2`; it is saved in the lock file.
 
@@ -260,7 +265,7 @@ Prints an `integrity` attribute for each outside script whose address names a ve
 GitHub does not keep a short schedule: in our own repository it started a 15-minute job 27 times in 8 days (median gap about 6 hours). It turns scheduled workflows off in a public repository with no activity for 60 days, and in a private repository each run costs minutes. For every 15 minutes, use cron on a server you control:
 
 ```bash
-*/15 * * * * cd /srv/scriptwatch && npx github:harvv-hq/scriptwatch check --webhook "$SLACK_WEBHOOK"
+*/15 * * * * cd /srv/scriptwatch && npx github:harvv-hq/scriptwatch#v0.4.3 check --webhook "$SLACK_WEBHOOK"
 ```
 
 In Node (`npm install github:harvv-hq/scriptwatch`):
@@ -276,19 +281,19 @@ const findings = compare(lock, await snapshot(Object.keys(lock.pages)));
 Each release is built by the `release` workflow in this repository, from its tag, with a signed build-provenance attestation. To check a download came from this repository at that commit:
 
 ```bash
-gh attestation verify scriptwatch-0.4.1.tgz --repo harvv-hq/scriptwatch
+gh attestation verify scriptwatch-0.4.3.tgz --repo harvv-hq/scriptwatch
 ```
 
 Release tags from 0.4.2 on are signed. GitHub shows them as **Verified**. To check one yourself:
 
 ```bash
 git clone https://github.com/harvv-hq/scriptwatch && cd scriptwatch
-git -c gpg.ssh.allowedSignersFile=.github/release-signers verify-tag v0.4.2
+git -c gpg.ssh.allowedSignersFile=.github/release-signers verify-tag v0.4.3
 ```
 
 It prints `Good "git" signature` for the key in [.github/release-signers](.github/release-signers). A new release key is a change to that file, and it needs a code owner's approval like any other.
 
-Releases are immutable once published: the tag cannot be moved to other code. Pin the commit SHA the release names (as `setup` does), not a tag. In a terminal, `npx github:harvv-hq/scriptwatch#v0.4.1` runs that exact release; without `#v...` it runs the newest code on main.
+Releases are immutable once published, and a ruleset stops anyone moving or deleting a `v*.*.*` tag (`gh api repos/harvv-hq/scriptwatch/rules/branches/main` and the repository's rulesets are public). So `@v0.4.3` above always means the same code. `setup` goes one step further and writes the release's commit SHA, which is the safest pin; `git rev-list -n 1 v0.4.3` prints it. Every command in this README names `#v0.4.3`, so it runs that release; `npx github:harvv-hq/scriptwatch` with no `#v...` runs the newest code on main, which is not a release. A test fails the build if any command here names another version.
 
 ## What changes on its own, and what is still an alarm
 
@@ -383,7 +388,7 @@ scriptwatch sri                            integrity attributes for versioned ou
 
 --lock <file>   --json   --user-agent <ua>   --webhook <url>   --force   --yes   --reason <text>
 --volatile <url prefix>   --allow-private   --browser   --strict   --compare-agents
---allow-incomplete   --require-reasons   --state <file>   --remind-hours <n>
+--allow-incomplete   --require-reasons   --no-require-reason   --state <file>   --remind-hours <n>
 --ignore-param <name>   --concurrency <n>   --no-default-volatile
 --retention-days <n>   --rotate-mb <n>   --max-mb <n>   --secret <s>   --since <hours>   --min <n>
 ```

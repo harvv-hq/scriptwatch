@@ -2,6 +2,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const VERSION = require('../package.json').version;
 const { snapshot, compare, confirmChanges, exitCodeFor, incomplete, findingId, INCOMPLETE_CODES } = require('../src');
 
 const HELP = `scriptwatch: did a script on your page change?
@@ -69,6 +70,8 @@ function parseArgs(argv) {
     else if (a === '--allow-incomplete') o.allowIncomplete = true;
     else if (a === '--strict') o.strict = true;
     else if (a === '--require-reasons') o.requireReasons = true;
+    else if (a === '--no-require-reason') o.noRequireReason = true;
+    else if (a === '--basic') o.basic = true;
     else if (a === '--compare-agents') o.compareAgents = true;
     else if (a === '--no-default-volatile') o.noDefaultVolatile = true;
     else if (a === '--ignore-param') { if (i + 1 >= argv.length) throw new Error('--ignore-param needs a value'); (o.ignoreParam = o.ignoreParam || []).push(argv[++i]); }
@@ -135,23 +138,37 @@ function readState(file) {
   try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch (_) { return { findings: {}, alerting: false, last_notified_at: null }; }
 }
 
+// The one rule behind every alert: a problem is only resolved by a run that read everything.
+// When a run is incomplete, every problem open before it stays open (it could not be
+// re-checked), and it is listed as still open.
 function trackFindings(findings, state, now) {
   const bad = findings.filter(f => f.level !== 'info');
+  const complete = !bad.some(f => INCOMPLETE_CODES.has(f.code));
   const next = {};
   for (const f of bad) {
     f.id = findingId(f);
     const before = state.findings[f.id];
     f.first_seen = before ? before.first_seen : now;
-    next[f.id] = { first_seen: f.first_seen, level: f.level, code: f.code, page: f.page };
+    next[f.id] = { first_seen: f.first_seen, level: f.level, code: f.code, page: f.page, detail: f.detail };
+  }
+  const carried = [];
+  if (!complete) {
+    for (const [id, was] of Object.entries(state.findings)) {
+      if (next[id] || INCOMPLETE_CODES.has(was.code)) continue;
+      next[id] = was;
+      carried.push({ ...was, id, detail: (was.detail || was.code) + ' (not re-checked: this run was incomplete)' });
+    }
   }
   const fresh = bad.filter(f => !state.findings[f.id]);
-  const cleared = Object.keys(state.findings).filter(id => !next[id]).length;
-  return { bad, fresh, cleared, next };
+  const gone = Object.keys(state.findings).filter(id => !next[id]);
+  const resumed = gone.filter(id => INCOMPLETE_CODES.has(state.findings[id].code)).length;
+  return { bad: bad.concat(carried), carried, fresh, cleared: gone.length - resumed, resumed, complete, next };
 }
 
-function alertText(kind, bad, fresh, cleared) {
+function alertText(kind, bad, fresh, cleared, resumed) {
   const line = (f) => `- [${f.level}] ${f.page}: ${f.detail} (id ${f.id}${f.first_seen ? `, first seen ${f.first_seen.slice(0, 16).replace('T', ' ')} UTC` : ''})`;
-  if (kind === 'clear') return `scriptwatch: all clear. Every page was read and nothing is left to look at${cleared ? ` (${cleared} problem(s) resolved)` : ''}.`;
+  if (kind === 'clear') return `scriptwatch: all clear. Everything was read and nothing is left to look at${cleared ? ` (${cleared} problem(s) resolved)` : ''}${resumed ? '; checking works again' : ''}.`;
+  if (kind === 'resumed') return `scriptwatch: checking works again, and everything was read. ${bad.length} problem(s) still open:\n` + bad.slice(0, 10).map(line).join('\n');
   const list = kind === 'new' ? fresh : bad;
   const head = kind === 'new' ? `scriptwatch: ${fresh.length} new problem(s)${bad.length > fresh.length ? `, ${bad.length - fresh.length} still open` : ''}` : `scriptwatch reminder: ${bad.length} problem(s) still open`;
   return head + '\n' + list.slice(0, 10).map(line).join('\n') + (list.length > 10 ? `\n- and ${list.length - 10} more` : '');
@@ -179,16 +196,18 @@ async function finish(findings, o, stateFile, footer) {
   const state = keepState ? readState(stateFile) : { findings: {} };
   const now = new Date().toISOString();
   const t = trackFindings(findings, state, now);
-  print(findings, o.json);
+  print(findings.concat(t.carried), o.json);
   if (footer && !o.json) console.log(footer);
   if (keepState) {
     const remindMs = (o.remindHours === undefined ? 24 : Number(o.remindHours)) * 3600e3;
     let kind = null;
     if (t.fresh.length) kind = 'new';
+    else if (t.complete && t.resumed && t.bad.length) kind = 'resumed';
     else if (t.bad.length && (!state.last_notified_at || Date.now() - Date.parse(state.last_notified_at) >= remindMs)) kind = 'remind';
-    else if (!t.bad.length && state.alerting) kind = 'clear';
+    // "All clear" needs a complete run with nothing open; trackFindings keeps problems open otherwise.
+    else if (!t.bad.length && t.complete && state.alerting) kind = 'clear';
     let sent = true;
-    if (kind && o.webhook) sent = await webhook(o.webhook, alertText(kind, t.bad, t.fresh, t.cleared));
+    if (kind && o.webhook) sent = await webhook(o.webhook, alertText(kind, t.bad, t.fresh, t.cleared, t.resumed));
     // A failed send is tried again next run: the history is not moved on.
     if (sent) {
       // Only what decides the next alert is kept, so the file changes only when
@@ -218,6 +237,9 @@ async function main() {
   const o = parseArgs(process.argv.slice(2));
   const cmd = o._.shift();
   if (o.help || !cmd) { console.log(HELP); return 0; }
+  // setup writes the checks a payment page needs: strict code checks and the phone comparison.
+  // On 25 public stores they were quiet 10 minutes later on 23; the other 2 were real changes.
+  if (cmd === 'setup' && !o.basic) { o.strict = true; o.compareAgents = true; }
   const opts = { userAgent: o.userAgent, volatile: o.volatile, allowPrivate: o.allowPrivate, browser: o.browser, strict: o.strict, ignoreParams: o.ignoreParam || [], compareAgents: o.compareAgents, learn: true, concurrency: o.concurrency ? Math.max(1, Math.min(16, Number(o.concurrency))) : undefined };
   const file = path.resolve(o.lock);
 
@@ -231,6 +253,8 @@ async function main() {
     if (o.compareAgents) snap.compare_agents = true;
     if (o.noDefaultVolatile) snap.no_default_volatile = true;
     if (o.concurrency) snap.concurrency = Math.max(1, Math.min(16, Number(o.concurrency)));
+    // New locks need a reason on every accept, so the change record always says why.
+    if (!o.noRequireReason) snap.require_accept_reason = true;
     for (const [url, p] of Object.entries(snap.pages)) {
       console.log(p.error ? `${url}: could not read it (${p.error})` : `${url}: ${p.scripts.length} script files, ${p.inline.length} scripts in the page`);
     }
@@ -248,10 +272,12 @@ async function main() {
         console.log(`Wrote ${path.relative(process.cwd(), wf)}${self.pinned ? ` (scriptwatch pinned to ${self.ref.slice(0, 12)}, v${self.version})` : ` (could not read the release commit; pinned to the tag v${self.version} instead, replace it with the commit SHA)`}.`);
       }
       console.log('Next: commit both files and push. GitHub then checks your pages every 6 hours and emails you when something changes.');
+      console.log('For Slack, Discord or Teams too: add the secret SCRIPTWATCH_WEBHOOK (Settings > Secrets and variables > Actions).');
       console.log('\nOptional, to hear from real shoppers\' browsers too (free, a header only, nothing added to the page):');
-      console.log('  1. On a small server behind HTTPS:  SCRIPTWATCH_READ_TOKEN=<a long random string> npx github:harvv-hq/scriptwatch reports serve');
-      console.log('  2. Add the header it suggests:        npx github:harvv-hq/scriptwatch csp --report-uri https://<that server>/r/<path secret>');
-      console.log('  3. In the workflow, uncomment reports-url and reports-token (a repository secret).');
+      console.log(`  1. On a small server behind HTTPS:  SCRIPTWATCH_READ_TOKEN=<a long random string> npx github:harvv-hq/scriptwatch#v${VERSION} reports serve`);
+      console.log(`  2. Add the header it suggests:        npx github:harvv-hq/scriptwatch#v${VERSION} csp --report-uri https://<that server>/r/<path secret>`);
+      console.log('  3. In GitHub, Settings > Secrets and variables > Actions: add the variable SCRIPTWATCH_REPORTS_URL');
+      console.log('     (https://<that server>/r/<path secret>/summary) and the secret SCRIPTWATCH_READ_TOKEN. The workflow reads them; no edit needed.');
       console.log('  It cannot see a skimmer that sends only to a website the page already allows; scriptwatch csp lists those.');
       console.log('What each finding means: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=cli_setup');
     } else console.log('Commit it, then run scriptwatch check on a schedule (or run scriptwatch setup to write the GitHub workflow).');
@@ -309,7 +335,7 @@ async function main() {
           const sinceH = Math.min(24 * 400, Math.max(1, Number(String(u.searchParams.get('since') || '168').replace(/h$/, '')) || 168));
           const rows = [];
           R.readRows(where, Date.now() - sinceH * 3600e3, (x) => { rows.push(x); if (rows.length >= 20000) { const s2 = R.summarise(rows); rows.length = 0; rows.push(...s2); } })
-            .then(() => { res.writeHead(200, { 'Content-Type': 'application/json' }); res.end(JSON.stringify({ since_hours: sinceH, health: store.health(), rows: R.summarise(rows) })); })
+            .then((c) => { res.writeHead(200, { 'Content-Type': 'application/json' }); res.end(JSON.stringify({ since_hours: sinceH, read: c.read, unreadable: c.unreadable, health: store.health(), rows: R.summarise(rows) })); })
             .catch((e) => { res.writeHead(500); res.end(); });
           return;
         }
@@ -361,28 +387,40 @@ async function main() {
       const lock = readLock(file);
       const sinceH = Number(String(o.since || '168').replace(/h$/, '')) || 168;
       const tally = reportTally(lock, { min: o.min ? Number(o.min) : 2 });
-      let n = 0, health = null;
+      let n = 0, unreadable = 0, health = null;
+      const stateFile = o.state ? path.resolve(o.state) : file.replace(/\.json$/, '') + '.reports-state.json';
+      const findings = [];
       if (o.from) {
         const token = process.env.SCRIPTWATCH_READ_TOKEN;
         if (!token) throw new Error('reports check --from needs SCRIPTWATCH_READ_TOKEN (the token the receiver was started with)');
         let r;
         try { r = await fetch(`${o.from.replace(/\/$/, '')}?since=${sinceH}`, { headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(30000) }); } catch (e) { r = { ok: false, status: e.message }; }
-        if (!r.ok) {
-          const f = [{ level: 'high', code: 'reports_unreadable', source: 'reports', page: '(reports)', detail: `could not read the browser reports from the receiver (${r.status}); nothing from shoppers' browsers was checked` }];
-          print(f, o.json); return 3;
+        let j = null;
+        if (r.ok) { try { j = await r.json(); } catch (_) { j = null; } }
+        if (!r.ok || !j || !Array.isArray(j.rows)) {
+          // Goes through finish() like any problem: the webhook hears once, reminders follow, and
+          // a recovery message when the receiver answers again. Earlier problems stay open.
+          findings.push({ level: 'high', code: 'reports_unreadable', source: 'reports', page: '(reports)', detail: `could not read the browser reports from the receiver (${r.ok ? 'not a report summary' : r.status}); nothing from shoppers' browsers was checked, and earlier problems stay open` });
+          return await finish(findings, o, stateFile, '');
         }
-        const j = await r.json();
         health = j.health;
-        for (const x of j.rows || []) { tally.add(x); n += Number(x.count) || 1; }
+        unreadable = Number(j.unreadable) || 0;
+        for (const x of j.rows) { tally.add(x); n += Number(x.count) || 1; }
       } else {
-        n = await R.readRows(where, Date.now() - sinceH * 3600e3, tally.add);
+        let c;
+        try { c = await R.readRows(where, Date.now() - sinceH * 3600e3, tally.add); }
+        catch (e) {
+          findings.push({ level: 'high', code: 'reports_unreadable', source: 'reports', page: '(reports)', detail: `could not read the browser reports (${e.message}); earlier problems stay open` });
+          return await finish(findings, o, stateFile, '');
+        }
+        n = c.read; unreadable = c.unreadable;
         health = { ...R.usage(where, storeOpts) };
       }
-      const findings = tally.findings();
+      findings.push(...tally.findings());
+      if (unreadable) findings.push({ level: 'high', code: 'reports_rows_unreadable', source: 'reports', page: '(reports)', detail: `${unreadable} report line(s) could not be read (cut off or damaged), so this check is not complete; earlier problems stay open` });
       if (health && (health.full || health.used_pct >= 100)) findings.push({ level: 'high', code: 'reports_storage_full', source: 'reports', page: '(reports)', detail: `the report folder is full (${health.used_mb} of ${health.max_mb} MB), so new reports are being dropped. Raise --max-mb or lower --retention-days on reports serve.` });
       else if (health && health.used_pct >= 80) findings.push({ level: 'info', code: 'reports_storage_high', source: 'reports', page: '(reports)', detail: `the report folder is ${health.used_pct}% full (${health.used_mb} of ${health.max_mb} MB); the oldest days are deleted first` });
-      const stateFile = o.state ? path.resolve(o.state) : file.replace(/\.json$/, '') + '.reports-state.json';
-      return await finish(findings, o, stateFile, `\n${n} report(s) read from the last ${sinceH} hours.`);
+      return await finish(findings, o, stateFile, `\n${n} report(s) read from the last ${sinceH} hours${unreadable ? `, ${unreadable} line(s) could not be read` : ''}.`);
     }
     throw new Error('reports needs serve, check, status or allow');
   }
@@ -475,6 +513,9 @@ async function main() {
   }
   if (cmd === 'check' || cmd === 'accept') {
     const lock = readLock(file);
+    if (cmd === 'accept' && lock.require_accept_reason === true && !String(o.reason || '').trim()) {
+      throw new Error('this lock needs a reason for every accept, for example: scriptwatch accept --reason "Klaviyo update, approved by Sam"');
+    }
     const urls = Object.keys(lock.pages);
     const volatile = [...new Set([...(lock.volatile || []), ...o.volatile])];
     const allowPrivate = o.allowPrivate || lock.allow_private === true;
@@ -492,6 +533,7 @@ async function main() {
     if (lock.notes) snap.notes = lock.notes;
     if (lock.report_allowed) snap.report_allowed = lock.report_allowed;
     if (lock.audit) snap.audit = lock.audit;
+    if (lock.require_accept_reason === true) snap.require_accept_reason = true;
     const findings = cmd === 'check' ? await confirmChanges(lock, snap, compare(lock, snap)) : compare(lock, snap);
     if (cmd === 'accept') {
       print(findings, o.json);

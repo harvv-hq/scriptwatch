@@ -193,6 +193,12 @@ test('a script that starts building an address is HIGH on every quiet path', asy
     'rebuilt per visitor (learned)': row('https://cdn.example/rot.js', { changes_every_load: true }),
     'on your --volatile list': row('https://cdn.example/vol.js'),
     'only tokens changed (same shape)': row('https://cdn.example/same.js'),
+    // Added in 0.4.3 from the public benchmark: each is quiet now, and each must still flip to HIGH.
+    'bot protection: Akamai /akam/': row('https://shop.example/akam/13/59af23dc'),
+    'bot protection: Akamai sensor': row('https://shop.example/mtrx9k/uFj3l8bZFSZTesEPnhaDW95r4NEfbNttbdRzH_B0-eBGqYyf1oUdBAcrgh7MWYgM3mCp0UMq1T562iyQhQ'),
+    'Google Tag Manager from the store address': row('https://shop.example/mtrx9k/?id=GTM-NTF2X45&l=dataLayer'),
+    'known vendor: Bing ad tag settings': row('https://bat.bing.com/p/action/5152131.js'),
+    'known vendor: Cookiebot settings': row('https://consent.cookiebot.com/3753511b-377f-4ac9-a07f-46307a1ba7c6/cc.js?renew=false'),
   };
   for (const [name, sc] of Object.entries(paths)) {
     await t.test(name, () => {
@@ -201,10 +207,20 @@ test('a script that starts building an address is HIGH on every quiet path', asy
       assert.deepStrictEqual(codesOf(compare(lock, now)), ['high:script_now_builds_address']);
       // Without the flip the same change is a note, so the test bites on the rule order.
       const quiet = page(name.includes('same shape') ? { ...sc, sha256: 'b' } : { ...flip(sc), builds_address: undefined });
-      if (!name.includes('Google') && !name.includes('same shape') && !name.includes('bot') && !name.includes('learned') && !name.includes('volatile')) return;
+      if (!name.includes('Google') && !name.includes('vendor') && !name.includes('same shape') && !name.includes('bot') && !name.includes('learned') && !name.includes('volatile')) return;
       assert.deepStrictEqual(codesOf(compare(lock, quiet)), [], name + ' should be a note without the flip');
     });
   }
+  await t.test('added while the page runs, strict: Bing, Akamai and first-party Tag Manager are notes, and still flip', () => {
+    for (const src of ['https://bat.bing.com/p/action/175017889.js', 'https://shop.example/mtrx9k/?id=GTM-NTF2X45&l=dl', 'https://shop.example/mtrx9k/uFj3l8bZFkgvGqZs53j5LalU-9BDc9F6cthpEd1_0-lBuKaK5oUlBDIviV3dB9YXxWT72wpzjTx8i34fgpCF']) {
+      const sc = row(src, { kind: 'runtime' });
+      const lock = { ...page(sc), strict: true };
+      assert.deepStrictEqual(codesOf(compare(lock, page({ ...flip(sc), builds_address: undefined }))), [], src);
+      assert.deepStrictEqual(codesOf(compare(lock, page(flip(sc)))), ['high:script_now_builds_address'], src);
+    }
+    const other = row('https://shop.example/assets/app.js', { kind: 'runtime' });
+    assert.deepStrictEqual(codesOf(compare({ ...page(other), strict: true }, page({ ...flip(other), builds_address: undefined }))), ['high:runtime_script_changed'], 'an ordinary runtime script is still HIGH in strict');
+  });
   await t.test('a script added while the page runs', () => {
     const sc = row('https://cdn.example/rt.js', { kind: 'runtime', changes_every_load: true });
     const lock = { ...page(sc), strict: true };

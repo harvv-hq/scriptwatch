@@ -97,7 +97,10 @@ class Store {
 
 /**
  * Read rows from a folder (only the days at or after `sinceMs`) or a single
- * file, one line at a time, and hand each to `onRow`. Returns the count read.
+ * file, one line at a time, and hand each to `onRow`. Returns
+ * { read, unreadable }: a line that is not a whole JSON row (a write cut off, a
+ * damaged file) is counted, never skipped in silence, so a check can tell an
+ * empty window from one it could not read.
  */
 async function readRows(where, sinceMs, onRow) {
   let files;
@@ -107,17 +110,18 @@ async function readRows(where, sinceMs, onRow) {
     const fromDay = sinceMs ? day(sinceMs) : '0000';
     files = listFiles(where).filter(f => f.day >= fromDay).map(f => f.file);
   } else files = [where];
-  let n = 0;
+  let n = 0, bad = 0;
   for (const f of files) {
     const rl = readline.createInterface({ input: fs.createReadStream(f, { encoding: 'utf8' }), crlfDelay: Infinity });
     for await (const line of rl) {
       if (!line) continue;
-      let r; try { r = JSON.parse(line); } catch (_) { continue; }
+      let r; try { r = JSON.parse(line); } catch (_) { bad++; continue; }
+      if (!r || typeof r !== 'object' || Array.isArray(r)) { bad++; continue; }
       if (sinceMs && r.time && Date.parse(r.time) < sinceMs) continue;
       n++; onRow(r);
     }
   }
-  return n;
+  return { read: n, unreadable: bad };
 }
 
 /** Rows grouped by what they say, so a summary can be sent instead of every row. */

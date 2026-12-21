@@ -158,6 +158,13 @@ test('bot protection from the store address is recognised; a look-alike elsewher
   assert.ok(!isBotDefense('https://evil.example/jxQyZ2GMx/xNgejmi/0Ev/-CaGds8s/JEuczNY13ES98Gi7', 'www.lacoste.com'), 'another site');
   assert.ok(!isBotDefense('https://www.lacoste.com/assets/js/app/checkout/main', 'www.lacoste.com'), 'an ordinary path');
   assert.ok(!isBotDefense('https://www.lacoste.com/static/js/main.4f9a1c2b.js', 'www.lacoste.com'));
+  assert.ok(isBotDefense('https://www.lacoste.com/akam/13/59af23dc', 'www.lacoste.com'));
+  assert.ok(!isBotDefense('https://evil.example/akam/13/59af23dc', 'www.lacoste.com'), 'akam on another site');
+  assert.ok(!isBotDefense('https://www.nike.com/assets/checkout-payment-form-v2-bundle-final', 'www.nike.com'), 'a long readable name is not a sensor');
+  const { scriptKey, isFirstPartyTagManager } = require('../src');
+  assert.strictEqual(scriptKey('https://www.lacoste.com/akam/13/59af23dc'), scriptKey('https://www.lacoste.com/akam/13/1a2b3c4d'));
+  assert.ok(isFirstPartyTagManager('https://www.nike.com/mtrx9k/?id=GTM-NTF2X45&l=x', 'www.nike.com'));
+  assert.ok(!isFirstPartyTagManager('https://evil.example/x?id=GTM-NTF2X45', 'www.nike.com'));
 });
 
 test('a short hex id is a token; a file that differs on every request is not phone-only', async (t) => {
