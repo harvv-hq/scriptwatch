@@ -64,7 +64,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: harvv-hq/scriptwatch@9903f677dc38fcc426d403adba77605c3a4bea77 # v0.4.1
+      - uses: harvv-hq/scriptwatch@920544343eae28507b90e2fcd0a26e256436438b # v0.4.2
         with:
           mode: ${{ inputs.action }}
           reason: ${{ inputs.reason }}
@@ -84,7 +84,7 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
           persist-credentials: false
-      - uses: harvv-hq/scriptwatch@9903f677dc38fcc426d403adba77605c3a4bea77 # v0.4.1
+      - uses: harvv-hq/scriptwatch@920544343eae28507b90e2fcd0a26e256436438b # v0.4.2
         with:
           lock: scriptwatch.lock.json
           browser: true
@@ -276,7 +276,7 @@ const findings = compare(lock, await snapshot(Object.keys(lock.pages)));
 Each release is built by the `release` workflow in this repository, from its tag, with a signed build-provenance attestation. To check a download came from this repository at that commit:
 
 ```bash
-gh attestation verify scriptwatch-0.4.1.tgz --repo harvv-hq/scriptwatch
+gh attestation verify scriptwatch-0.4.2.tgz --repo harvv-hq/scriptwatch
 ```
 
 Release tags from 0.4.2 on are signed. GitHub shows them as **Verified**. To check one yourself:
@@ -288,7 +288,7 @@ git -c gpg.ssh.allowedSignersFile=.github/release-signers verify-tag v0.4.2
 
 It prints `Good "git" signature` for the key in [.github/release-signers](.github/release-signers). A new release key is a change to that file, and it needs a code owner's approval like any other.
 
-Releases are immutable once published: the tag cannot be moved to other code. Pin the commit SHA the release names (as `setup` does), not a tag. In a terminal, `npx github:harvv-hq/scriptwatch#v0.4.1` runs that exact release; without `#v...` it runs the newest code on main.
+Releases are immutable once published: the tag cannot be moved to other code. Pin the commit SHA the release names (as `setup` does), not a tag. In a terminal, `npx github:harvv-hq/scriptwatch#v0.4.2` runs that exact release; without `#v...` it runs the newest code on main.
 
 ## What changes on its own, and what is still an alarm
 
