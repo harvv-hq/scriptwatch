@@ -106,7 +106,13 @@ function codeShape(text, keepStrings = false) {
       while (k < lim) { const d = t.charCodeAt(k); if (d === 92) { k += 2; continue; } if (d === c || (c !== 96 && d === 10)) break; k++; }
       // keepStrings (the strict shape of a script file): a long string, or a token over 40
       // characters, is kept as it is, so a payload swapped into one is a code change.
-      if (keepStrings && (k - i - 1 > 40)) { out.push(t.slice(i, k + 1)); i = k + 1; continue; }
+      // One generated token (letters and digits, no spaces) is still a value: a payload in that form
+      // only runs if the file decodes it, and a file that starts decoding is HIGH on every path.
+      if (keepStrings && (k - i - 1 > 40)) {
+        const inner = t.slice(i + 1, k);
+        out.push(/^[A-Za-z0-9+\/_=.-]+$/.test(inner) && /\d/.test(inner) && /[A-Za-z]/.test(inner) ? t[i] + 'T' + t[i] : t.slice(i, k + 1));
+        i = k + 1; continue;
+      }
       if (k - i - 1 > 200) { out.push('"L"'); i = k + 1; continue; }
       // A short string that is one generated token (base64 of a timestamp,
       // a signed value): 12 or more token characters with a digit, no spaces.
@@ -279,7 +285,7 @@ function buildsAddress(text) {
   const t = String(text).slice(0, 200000);
   return /["'`](?:https?:)?\/\/["'`]\s*\+/.test(t) || /\batob\s*\(/.test(t) || /String\.fromCharCode\s*\(/.test(t) || /\bfromCodePoint\s*\(/.test(t)
     // A quoted address cut off inside its host ('https://ev' + 'il.example'): the rest is added at run time.
-    || /["'`](?:https?:|wss?:)?\/\/(?!localhost["'`])[a-z0-9-]{1,63}["'`]\s*\+/i.test(t)
+    || /["'`](?:https?:|wss?:)?\/\/(?!localhost["'`])[a-z0-9-]{1,63}["'`]/i.test(t)
     || /\.join\(\s*["'`]\.["'`]\s*\)/.test(t) || /\beval\s*\(/.test(t) || /new\s+Function\s*\(/.test(t)
     || /(?:\\x[0-9a-f]{2}){6,}/i.test(t) || /(?:\\u00[0-9a-f]{2}){6,}/i.test(t) || /\.reverse\(\)\.join\(\s*["'`]{2}\s*\)/.test(t);
 }
