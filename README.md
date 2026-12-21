@@ -24,6 +24,7 @@ Example output; the hosts are made up. One dependency, [parse5](https://github.c
 | **Checkout and payments** | Cart, checkout, payment, order confirmation | Card skimming (Magecart, formjacking): a changed script that sends card details to a new website. Supports evidence for PCI DSS 4.0 6.4.3 and 11.6.1. |
 | **Sign-in and account pages** | Login, sign-up, password reset, account | A script that reads what people type into the password or email field. |
 | **Lead and contact forms** | Quote, contact, booking, application forms | Names, phone numbers and messages are as easy to copy as card numbers. |
+| **Donation, member and patient portals** | Donate, renew, sign-in, forms | The same scripts and the same risk as a checkout, often with fewer people watching them. |
 | **Agencies and freelancers** | Each client's key pages, one lock file each | Hear about a changed script before the client does. |
 | **Change control for an audit** | Any of the above | Every accepted change is kept with when, who and why, and `scriptwatch evidence` prints the report ([change record](docs/advanced.md#change-record-and-evidence)). |
 
@@ -229,6 +230,12 @@ CI runs them on Node 20, 22 and 24, and in Chrome, on every push and pull reques
 ## Who built it
 
 [Harvv](https://harvv.com/?utm_source=github&utm_medium=scriptwatch&utm_campaign=readme_about) runs a script on its customers' pages, checkout included, which makes it the kind of trusted tag attackers ride in on. scriptwatch is the check we wanted for that kind of script, made general so you can point it at every script on your own pages.
+
+## Maintenance
+
+Harvv maintains scriptwatch and uses it on its own pages. Every release is a signed tag that cannot be moved, with its changes in [CHANGELOG.md](CHANGELOG.md); a change that makes something louder or quieter is called out there, and a lock file written by one 0.3 or 0.4 release is read by every other ([going back](docs/reference.md#going-back-to-an-earlier-version)). It is MIT, so every release stays yours to run and fork whatever happens to us. Security reports: [SECURITY.md](SECURITY.md).
+
+**Using it?** [Tell us where and how it has gone](https://github.com/harvv-hq/scriptwatch/issues/new?template=using-it.md), false alarms included. It is the most useful thing you can send us, and it helps the next person decide whether to trust it.
 
 ## License
 
