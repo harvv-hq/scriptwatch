@@ -132,7 +132,28 @@ function codeShape(text, keepStrings = false) {
   return out.join('');
 }
 const shapeOf = (text) => sha256(Buffer.from(codeShape(text)));
-const strictShapeOf = (text) => sha256(Buffer.from(codeShape(text, true)));
+// A list that grew or shrank by token-shaped items (a preload list) is data, not code.
+// A run of the same item (after masking: "T","T","T" or the same URL with its token taken out) is
+// one item, so a list that grew or shrank is data, not code.
+const strictShapeOf = (text) => sha256(Buffer.from(codeShape(text, true).replace(/((["'`])[^"'`\n]{0,300}\2)(?:\s*,\s*\1)+/g, '$1*')));
+
+// The words a vendor file's code uses (names and words of 4 or more letters, strings included),
+// stored as short hashes. Google rebuilding a Tag Manager container renames its short keys and keeps
+// its words; code added to it brings words it never used (a function, a field name, a new call).
+const WORD_FILE = (src) => isVolatile(DEFAULT_VOLATILE, src) || /[?&]id=GTM-/i.test(src);
+function wordsOf(text) {
+  const t = String(text).slice(0, 16 * 1024 * 1024);
+  const set = new Set();
+  for (const m of t.matchAll(/[A-Za-z_$][A-Za-z_$]{3,}/g)) set.add(sha256(Buffer.from(m[0])).slice(0, 6));
+  return [...set].sort().join('');
+}
+const wordList = (w) => (w ? w.match(/.{6}/g) || [] : []);
+// How many words the new code uses that the old did not; null when either side has no words.
+function newWordCount(o, s) {
+  if (typeof o.words !== 'string' || typeof s.words !== 'string') return null;
+  const before = new Set(wordList(o.words));
+  return wordList(s.words).filter((w) => !before.has(w)).length;
+}
 
 // Loaders their vendors rebuild several times a day. A change is a note unless
 // it names a website the page never used. Turn off with --no-default-volatile.
@@ -342,6 +363,7 @@ function scriptRow(s, body, finalUrl, integrity, ignore) {
     ...(() => { const a = addressScan(body.toString('utf8')); return { names_hosts: [...a.hosts].sort(), ...(a.hidden.length ? { hides_address: a.hidden } : {}) }; })(),
     shape: shapeOf(body.toString('latin1')),
     shape_strict: strictShapeOf(body.toString('latin1')),
+    ...(WORD_FILE(s.src) ? { words: wordsOf(body.toString('latin1')) } : {}),
     ...(buildsAddress(body.toString('utf8')) ? { builds_address: true } : {}),
   };
 }
@@ -668,7 +690,13 @@ function compare(lock, now) {
   const defaultsOn = !(lock.no_default_volatile || now.no_default_volatile);
   // Same code: the same shape, and in strict mode the same long strings and long tokens too (a
   // lock from before 0.4.5 has no strict shape, so it is compared by shape until it is accepted).
-  const sameCode = (o, s) => !!(o.shape && s.shape && o.shape === s.shape && !s.builds_address && (!strict || !o.shape_strict || !s.shape_strict || o.shape_strict === s.shape_strict));
+  const sameCode = (o, s) => {
+    if (s.builds_address) return false;
+    // Strict, both recorded by 0.4.5 or later: the strict shape decides (it keeps long strings and
+    // only folds a run of the same list item into one).
+    if (strict && o.shape_strict && s.shape_strict) return o.shape_strict === s.shape_strict;
+    return !!(o.shape && s.shape && o.shape === s.shape);
+  };
   for (const [url, cur] of Object.entries(now.pages)) {
     const old = lock.pages[url];
     if (!old) { out.push(finding('info', 'page_new', url, 'page is not in the lock file yet; run accept to add it')); continue; }
@@ -709,7 +737,10 @@ function compare(lock, now) {
         // Rebuilt on every download (bot protection, a learned per-visit file): its code cannot be
         // compared, so only new websites and decoding are watched (listed in the run's coverage).
         const rebuilt = prev.changes_every_load || (defaultsOn && isBotDefense(s.src, pageHost));
-        out.push(finding(strict && !sameCode(prev, s) && !rebuilt && !isVolatile(userVolatile, s.key) ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes)${sameCode(prev, s) ? ' in its strings and numbers only' : ''} and names no new host`, { script: s.src, ...(rebuilt ? { rebuilt: true } : {}) }));
+        // A vendor file (Tag Manager, Bing...) is HIGH only for code with new words, as for files.
+        const vendor = defaultsOn && (WORD_FILE(s.src) || isFirstPartyTagManager(s.src, pageHost));
+        const vendorQuiet = vendor && !newWordCount(prev, s);
+        out.push(finding(strict && !sameCode(prev, s) && !rebuilt && !vendorQuiet && !isVolatile(userVolatile, s.key) ? 'high' : 'info', 'runtime_script_changed', url, `${s.src}, added while the page ran, changed (${prev.bytes} to ${s.bytes} bytes)${sameCode(prev, s) ? ' in its strings and numbers only' : ''} and names no new host`, { script: s.src, ...(rebuilt ? { rebuilt: true } : {}) }));
       }
       if (fresh.length) out.push(finding('high', 'runtime_names_new_host', url, `a script added while the page ran names ${fresh.slice(0, 5).join(', ')}${fresh.length > 5 ? ' and more' : ''} ${NAMED}: ${s.src}`, { script: s.src, new_hosts: fresh }));
     }
@@ -785,9 +816,12 @@ function compare(lock, now) {
           const what = isFirstPartyTagManager(s.src, hostOf(old.final_url || url)) ? 'a Google Tag Manager container served from the store\'s own address' : 'a vendor file that is often rebuilt';
           // In strict mode new code is new code, whoever usually ships it: a tag manager or an A/B
           // tool is how a skimmer reaches a checkout. Without --strict it stays a note.
-          out.push(strict
-            ? finding('high', 'vendor_script_code_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes) and its code is not the same; it is ${what}, so this is often a publish or a vendor update, but new code is checked whoever ships it`, extra)
-            : finding('info', 'volatile_script_changed', url, `${s.src} changed; it is ${what}, and it names no new host`, extra));
+          // Strict: new words in the code are HIGH. The same words rearranged (Google rebuilding the
+          // container) is a note. A lock from before 0.4.5 has no words: as before, a note.
+          const added = newWordCount(o, s);
+          out.push(strict && added
+            ? finding('high', 'vendor_script_code_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes) and its code uses ${added} word(s) it did not use before; it is ${what}, so this is often a publish or a vendor update, but new code is checked whoever ships it`, extra)
+            : finding('info', 'volatile_script_changed', url, `${s.src} changed; it is ${what}, and it names no new host${strict && added === 0 ? ' and uses no word its code did not use before' : ''}${strict && added === null ? ' (the lock was written before 0.4.5: run accept once so its code is compared)' : ''}`, extra));
         }
         else out.push(finding('high', 'script_changed', url, `${s.src} changed (${o.bytes} to ${s.bytes} bytes)`, extra));
       }
@@ -897,4 +931,4 @@ function findingId(f) {
   return sha256(Buffer.from([f.code, f.page, f.script || '', (f.new_hosts || []).join(','), f.header || '', (f.params || []).join(',')].join('|'))).slice(0, 12);
 }
 
-module.exports = { coverage, scriptRow, confirmChanges, snapshot, compare, exitCodeFor, findingId, INCOMPLETE_CODES, incomplete, hostKey, extractScripts, isBotDefense, isFirstPartyTagManager, DEFAULT_VOLATILE, shapeOf, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };
+module.exports = { codeShape, coverage, scriptRow, confirmChanges, snapshot, compare, exitCodeFor, findingId, INCOMPLETE_CODES, incomplete, hostKey, extractScripts, isBotDefense, isFirstPartyTagManager, DEFAULT_VOLATILE, shapeOf, scriptKey, sriMatches, siteOf, LOCK_VERSION, looksLikeChallenge };

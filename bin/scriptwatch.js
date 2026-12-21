@@ -581,6 +581,8 @@ async function main() {
     }
     if (lock) {
       if (lock.strict !== true) add('warn', 'the lock uses basic rules', 'for a payment page, run init again with --strict (setup does this): a code change in a vendor file is then HIGH');
+      const scripts = Object.values(lock.pages || {}).flatMap(p => p.scripts || []).filter(x => x.sha256);
+      if (lock.strict === true && scripts.length && !scripts.some(x => x.shape_strict)) add('warn', 'the lock was written before 0.4.5, so vendor files are not compared as code yet', 'run accept once (or check, then accept) to record what 0.4.5 compares');
       const bad = incomplete(lock);
       if (bad.length) add('warn', `the lock was written while ${bad.length} item(s) could not be read`, 'run accept when they answer, so they are watched');
       if (lock.browser === true) {

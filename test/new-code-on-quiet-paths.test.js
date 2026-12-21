@@ -31,6 +31,13 @@ test('Tag Manager on the default quiet list, strict: new code is HIGH in every s
       assert.ok(alarms(f), `${name}: ${JSON.stringify(f.map(x => x.code))}`);
     });
   }
+  await t.test('Google rebuilding the container (short keys renamed, measured on a public store) is a note', () => {
+    const c = (k1, k2) => `gtm({"rules":["AK",[0,"f"],"${k1}",[0,"r"],"${k2}",[0,"q"]],"vtp_trackType":"pageView"})`;
+    const lock = page(rowOf(GTM, c('EF', 'DX')), { strict: true });
+    assert.deepStrictEqual(codesOf(compare(lock, page(rowOf(GTM, c('EE', 'DW'))))), []);
+    // The same container with one new call is HIGH.
+    assert.deepStrictEqual(codesOf(compare(lock, page(rowOf(GTM, c('EE', 'DW') + ';document.querySelector("#card").addEventListener("input",grab)')))), ['high:vendor_script_code_changed']);
+  });
   await t.test('only a value changed is still a note', () => {
     const lock = page(rowOf(GTM, 'gtm({id:12345})'), { strict: true });
     assert.deepStrictEqual(codesOf(compare(lock, page(rowOf(GTM, 'gtm({id:67890})')))), []);
@@ -74,6 +81,9 @@ test('a first-party file in strict mode: a replaced long string is HIGH; a repla
   assert.deepStrictEqual(codesOf(compare(page(rowOf(src, cb(1797841200000)), { strict: true }), page(rowOf(src, cb(1797841500000))))), []);
   // A new host inside the same string is not.
   assert.ok(codesOf(compare(page(rowOf(src, cb(1)), { strict: true }), page(rowOf(src, cb(1).replace('shop.myshopify.com', 'evil.example'))))).includes('critical:script_changed_names_new_host'));
+  // A preload list one file longer (Shopify's checkout preloads.js, measured) is a note.
+  const pre = (n) => `preload([${Array.from({ length: n }, (_, i) => `"x9Kd2LmQpZr8vTnB${i}a"`).join(',')}])`;
+  assert.deepStrictEqual(codesOf(compare(page(rowOf(src, pre(30)), { strict: true }), page(rowOf(src, pre(31))))), []);
   const n = page(rowOf(src, 'pay(1001)'), { strict: true });
   assert.deepStrictEqual(codesOf(compare(n, page(rowOf(src, 'pay(2002)')))), []);
 });

@@ -7,7 +7,10 @@ what it found.
 
 - **New code on a quiet path stays HIGH in `--strict`** (what `setup` uses). A change to a known
   vendor loader's code (Google Tag Manager, Meta, Bing, TikTok, a first-party Tag Manager container)
-  is HIGH (`vendor_script_code_changed`); a change to its ids and settings only is still a note.
+  that uses words the code never used before is HIGH (`vendor_script_code_changed`); a change to its
+  ids and settings, or Google rebuilding the same container (short keys renamed, measured on a
+  public store), is still a note. A lock written before 0.4.5 has no words to compare: run `accept`
+  once (`scriptwatch doctor` says so).
   Before, any change there that named no new host was a note, so an address written in a spelling the
   scanner did not read (an IPv6 literal, a host split across two strings, `String.fromCodePoint`, a
   full-width dot) came out as info, exit 0. Without `--strict` nothing changes. Bot protection and
@@ -17,7 +20,9 @@ what it found.
 - **Long strings are code in `--strict` files.** A string over 40 characters in a script file is
   compared as code, so a payload swapped into one is HIGH. One generated token (letters and digits,
   no spaces, such as a signed value a Shopify app sends on every download) is still a value: it can
-  only run if the file decodes it, and a file that starts decoding is HIGH. (Locks from before 0.4.5 have no strict
+  only run if the file decodes it, and a file that starts decoding is HIGH. Numbers and tokens inside
+  a long string (a cache-buster in a URL) are values, and a list that grew by the same kind of item
+  (Shopify's checkout preload list) is data. (Locks from before 0.4.5 have no strict
   shape: they are compared as before until the next `accept`.)
 - **Hosts the browser would reach.** Scripts are read as UTF-8 (a full-width dot was lost before),
   IPv6 addresses are read as hosts, and `fromCodePoint` and an address cut off inside its host count
