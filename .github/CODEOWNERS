@@ -1,0 +1,11 @@
+# Changes to these files reach every user or every AI assistant that installs scriptwatch,
+# so a pull request that touches one needs an approval from a code owner who did not write it.
+/action.yml                @harvv-app @harvv-agent
+/.github/                  @harvv-app @harvv-agent
+/AGENTS.md                 @harvv-app @harvv-agent
+/package.json              @harvv-app @harvv-agent
+/package-lock.json         @harvv-app @harvv-agent
+/browser/                  @harvv-app @harvv-agent
+/src/pins.js               @harvv-app @harvv-agent
+/src/workflow.js           @harvv-app @harvv-agent
+/scripts/pr-review.js      @harvv-app @harvv-agent
