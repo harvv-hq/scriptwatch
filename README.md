@@ -279,6 +279,15 @@ Each release is built by the `release` workflow in this repository, from its tag
 gh attestation verify scriptwatch-0.4.1.tgz --repo harvv-hq/scriptwatch
 ```
 
+Release tags from 0.4.2 on are signed. GitHub shows them as **Verified**. To check one yourself:
+
+```bash
+git clone https://github.com/harvv-hq/scriptwatch && cd scriptwatch
+git -c gpg.ssh.allowedSignersFile=.github/release-signers verify-tag v0.4.2
+```
+
+It prints `Good "git" signature` for the key in [.github/release-signers](.github/release-signers). A new release key is a change to that file, and it needs a code owner's approval like any other.
+
 Releases are immutable once published: the tag cannot be moved to other code. Pin the commit SHA the release names (as `setup` does), not a tag. In a terminal, `npx github:harvv-hq/scriptwatch#v0.4.1` runs that exact release; without `#v...` it runs the newest code on main.
 
 ## What changes on its own, and what is still an alarm
