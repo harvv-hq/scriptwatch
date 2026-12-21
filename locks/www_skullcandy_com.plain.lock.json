@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:13:02.416Z",
+  "taken_at": "2026-12-21T19:17:51.913Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -33,8 +33,8 @@
           "src": "https://assets.videowise.com/client.js.gz",
           "host": "assets.videowise.com",
           "kind": "classic",
-          "sha256": "1b7f70caefe482b11f59a4419ffaf531ed392febaeec93eeddb65075bc12858a",
-          "bytes": 103708,
+          "sha256": "d86e78ad4c0671e3c0e2773442f425f43a235376eccc635bbafffa4617491403",
+          "bytes": 103789,
           "integrity": null,
           "names_hosts": [
             "api-cdn.videowise.com",
@@ -45,7 +45,8 @@
             "schema.org",
             "videowise.com"
           ],
-          "shape": "980b4187be87e5387c84eee2367e842233264000f32b82b1a73bc887002fd2cb",
+          "shape": "9cc221e565b88fe167814c4ebf2715fb0132450945a0809e344fadf9a3b0c48e",
+          "shape_strict": "e751fd993a149b6b45be19fcbab0a7a9984b2a3515d6dd9c6341b6f5d75126b0",
           "builds_address": true
         },
         {
@@ -59,22 +60,24 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "33b7fd7b079dc660cef2b2af6c11b3c52c2a6918977fdbf1a294c3f24139aa48"
+          "shape": "33b7fd7b079dc660cef2b2af6c11b3c52c2a6918977fdbf1a294c3f24139aa48",
+          "shape_strict": "926593c9a2c0555759ae44110319b2df9f4ed78bfe392f392d776bd470df1766"
         },
         {
           "key": "https://backinstock.useamp.com/widget/90908_1792615660.js?category=bis",
           "src": "https://backinstock.useamp.com/widget/90908_1792615660.js?category=bis&v=6",
           "host": "backinstock.useamp.com",
           "kind": "classic",
-          "sha256": "dd4a35726c8fb7632b9462bc7cd2d97b9f37143019f72b39a9043e8be3e4a865",
-          "bytes": 220371,
+          "sha256": "007b775d982a8fa07f928d0654d53e7e48040cfa50f030ed7c9828b56c8572e5",
+          "bytes": 220403,
           "integrity": null,
           "names_hosts": [
             "backinstock.org",
             "cdnjs.cloudflare.com/ajax/libs/intl-tel-input",
             "www.w3.org"
           ],
-          "shape": "8c12181370b56a05fb9ac948e3e0fcd8de7b447d734d0b67b9d1d990f879eaed",
+          "shape": "49930591638c98df2cfaa49111553c992cbe61d5b3f32e431c0343bc8143c42d",
+          "shape_strict": "d854f4718b533bff28db3cac7cc82bd5969c27c25414969c4a45192e20318461",
           "builds_address": true
         },
         {
@@ -82,8 +85,8 @@
           "src": "https://cdn-loyalty.yotpo.com/loader/Wz3yVFHte9i9flc6mEhjFw.js?shop=www.skullcandy.com",
           "host": "cdn-loyalty.yotpo.com",
           "kind": "classic",
-          "sha256": "ccf3f40ea3c8542c2a0872bdd291f60397c34ef0f3e594886d7595977ad69ae3",
-          "bytes": 48206,
+          "sha256": "d1d4e92fb494647aa0eeeeab7423f4468229949e73e55d12b94039cfa753d5a0",
+          "bytes": 48094,
           "integrity": null,
           "names_hosts": [
             "cdn-swell-assets.yotpo.com",
@@ -92,7 +95,8 @@
             "skullcandyus.myshopify.com",
             "www.tiktok.com"
           ],
-          "shape": "6dc3a5ccaa5c4f175d3417425d979b2424adf2d5dd234152d66b769f00de7a13"
+          "shape": "6dc3a5ccaa5c4f175d3417425d979b2424adf2d5dd234152d66b769f00de7a13",
+          "shape_strict": "1985fe0c548535320613bbe9a6e20f18c03a105b9ad0b71431c8a6329444e680"
         },
         {
           "key": "https://cdn-widgetsrepository.yotpo.com/v1/loader/DMWE2vqdaiL2vSEKQf2zWCbC2i8wc1uLafmvoCNG?languageCode=en",
@@ -106,7 +110,8 @@
             "cdn-widgetsrepository.yotpo.com",
             "www.w3.org"
           ],
-          "shape": "8f6ae06aae7e96f8b3b3e7299ebf087d398cba134a0ec9c9ddc00474dd222a7b"
+          "shape": "8f6ae06aae7e96f8b3b3e7299ebf087d398cba134a0ec9c9ddc00474dd222a7b",
+          "shape_strict": "4ae4f528380dd55d0c124f98a0aa695ec10f5b49cab2a2adc535592d9a272b39"
         },
         {
           "key": "https://cdn-widgetsrepository.yotpo.com/v1/loader/Wz3yVFHte9i9flc6mEhjFw",
@@ -124,7 +129,8 @@
             "skullcandyus.myshopify.com",
             "www.skullcandy.com"
           ],
-          "shape": "80318777855a9a37b7a5ed2d01dd73fc2724de7e293f6bbe6e5c8577e758ac49"
+          "shape": "80318777855a9a37b7a5ed2d01dd73fc2724de7e293f6bbe6e5c8577e758ac49",
+          "shape_strict": "0983ed025caf125a66dcbbe110e772ba25e7dd329684f769aeb82fe081c3195b"
         },
         {
           "key": "https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js",
@@ -138,7 +144,8 @@
             "github.com",
             "www.jsdelivr.com"
           ],
-          "shape": "c3afbe5d1a53d4946792ff8e4bba158479f2e0410532f41f3fa676428b006e44"
+          "shape": "c3afbe5d1a53d4946792ff8e4bba158479f2e0410532f41f3fa676428b006e44",
+          "shape_strict": "953735f1ce59d2cbe582aef2440d600f5d5af372e9652668a5018bb3ebe72463"
         },
         {
           "key": "https://cdn.shopify.com/extensions/01a27944-ba99-77d0-86f0-5c1a4583cae6/back-in-stock-88/assets/preorder-product-page-updater.js",
@@ -149,7 +156,8 @@
           "bytes": 22413,
           "integrity": null,
           "names_hosts": [],
-          "shape": "626592c0850976c8f38830ccf162ae5036a4e79802426cd2efecfdc460271e45"
+          "shape": "626592c0850976c8f38830ccf162ae5036a4e79802426cd2efecfdc460271e45",
+          "shape_strict": "6d87a382074e8e463a951ab763c3628e6823a531e95161217ed645b26d0bcf1e"
         },
         {
           "key": "https://cdn.shopify.com/extensions/01a27e98-7a8e-7641-b24a-5a8eaeb58a15/orbe-geolocation-543/assets/orbe.min.js",
@@ -164,6 +172,7 @@
             "ecomposer.app"
           ],
           "shape": "bb6e776375d5b8e609f082581d9421dad9010d761ced6de5ee48e47b0510c284",
+          "shape_strict": "2aefb9d2d19118adf1cc70263ca783a07d733d464cf46b645ff6ca68e077f268",
           "builds_address": true
         },
         {
@@ -185,6 +194,7 @@
             "www.w3.org"
           ],
           "shape": "0468ef5ef13b686971bdc3960a3bd2c48a42cb20352a1ad0521e00e080653f30",
+          "shape_strict": "da3ba16c54ce0f52c07685f332fef82c641e7d56f8d6244f9ec97d4263535f71",
           "builds_address": true
         },
         {
@@ -192,11 +202,12 @@
           "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
           "host": "cdn.shopify.com",
           "kind": "module",
-          "sha256": "6b3bc6ce762bce6291925240aec618e1dd482d04e5c2dcaa66c15b8bdb13c2f7",
-          "bytes": 751,
+          "sha256": "6fa689b5e2f2e7b4e8281f9f2d5f2415333ee90a182bf09709d75b5a8aa93b97",
+          "bytes": 778,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4438bf6c5accc34011f815d130a7438fbcbd0079bb06633ee146d48a973c0785"
+          "shape": "ed4250edd009fd7787bba9e0cec8ff5f4484aab874bf104296280908df3306ac",
+          "shape_strict": "d059b9abe5f341852f455c0af8242ba9824c3d144185a2d26c39133501ff657f"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
@@ -207,7 +218,8 @@
           "bytes": 1406,
           "integrity": "sha256-mv1VUnQosplAqPGqcW2WeI5E1cJCxTOCtBzoWjoMnhg=",
           "names_hosts": [],
-          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43"
+          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43",
+          "shape_strict": "ea860c6a41a4e5f3c8454b02a5c1b9a3a6fd14be465aec732273be6f594afdfa"
         },
         {
           "key": "https://cdn.shopify.com/storefront/standard-actions.js",
@@ -218,7 +230,8 @@
           "bytes": 11389,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29"
+          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29",
+          "shape_strict": "7b7e71c439c8c6bc21afa3bd568f55aa421868025c0d105a69d946a58c2d83db"
         },
         {
           "key": "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js",
@@ -230,6 +243,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "c68da8247138149960b05057caf7c580f19d60dab8cefe33ff0369c41d0137fa",
+          "shape_strict": "be4d29a955fd12201829746c1a52865b5ae7626fa2983ad17ea0b2c3218c4ecf",
           "builds_address": true
         },
         {
@@ -244,7 +258,8 @@
             "chat-cdn.vipdesk.com",
             "r4.nexus.yellow.ai"
           ],
-          "shape": "12d0728739a23cf2e49f260aac3b61250da6333f3f383764df83548bd10cdeff"
+          "shape": "12d0728739a23cf2e49f260aac3b61250da6333f3f383764df83548bd10cdeff",
+          "shape_strict": "dd215660bcc91f73dd409694558882438a2afeca5b8a303dba15768addc8197f"
         },
         {
           "key": "https://js.adsrvr.org/up_loader.1.1.0.js",
@@ -261,6 +276,7 @@
             "prod.euid.eu"
           ],
           "shape": "19c3d0dc1583e15848d68444402866b6439b3b73057dfe8f740b7609bc31bd41",
+          "shape_strict": "b3249558cd13f64eae173b5e58ecaf176f6d7c87b55d09b953791c40336660d7",
           "builds_address": true
         },
         {
@@ -278,6 +294,7 @@
             "partner.getmulberry.com"
           ],
           "shape": "90247f3037449155cebc57bf89f2293b8cc97daf94b0fd07eff9fb99ad96919e",
+          "shape_strict": "cacfa018306ba16a89c31079f39f6982bfe3f989d0db4d0d56d6124e00ba0263",
           "builds_address": true
         },
         {
@@ -293,21 +310,27 @@
           "bytes": 0,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "shape_strict": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/Q58vDd/klaviyo.js?company_id=Q58vDd",
           "src": "https://static.klaviyo.com/onsite/js/Q58vDd/klaviyo.js?company_id=Q58vDd",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "41ba0813c9243f4a76c1c6bcf18bfe6a9a155919602680010d5de668a666c479",
-          "bytes": 14802,
+          "sha256": "2055d1ac1d70e6fc92063933bd0704120cdd047c1a15b383261129766ace9418",
+          "bytes": 15159,
           "integrity": null,
           "names_hosts": [
             "a.klaviyo.com",
+            "static-tracking.klaviyo.com",
             "static.klaviyo.com"
           ],
-          "shape": "5e52dea643eefe24f35517131933278759bdc08bb77951a32b7abb60bd2cbb17"
+          "hides_address": [
+            "static-tracking.klaviyo.com"
+          ],
+          "shape": "5e52dea643eefe24f35517131933278759bdc08bb77951a32b7abb60bd2cbb17",
+          "shape_strict": "f31cf34b6c18315f98f119c0fb39bb4e4af200980b02e5c5b6c42587b70f140c"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/bootstrap.bundle.min.js",
@@ -322,7 +345,8 @@
             "github.com",
             "popper.js.org"
           ],
-          "shape": "b00de39391a1674bcfbcd60aac79983ea9ce8b553639cd5a9c6db081a7614d53"
+          "shape": "b00de39391a1674bcfbcd60aac79983ea9ce8b553639cd5a9c6db081a7614d53",
+          "shape_strict": "94e9e32761706045350f0b88362d7529e7a0b413ab2e8512eb78985316ef3cec"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/bundle-integrity.js",
@@ -333,7 +357,8 @@
           "bytes": 2918,
           "integrity": null,
           "names_hosts": [],
-          "shape": "d518edf931c8f2fe5c3e93503e2e6f42988de629ea96b2cc6a2c44ef5bf85c66"
+          "shape": "d518edf931c8f2fe5c3e93503e2e6f42988de629ea96b2cc6a2c44ef5bf85c66",
+          "shape_strict": "61c173e1e11edb7040ed4e9e80b7758b5c979efd5558d54c7f9413906d12aa17"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/cart-drawer-cross-sell.js",
@@ -344,7 +369,8 @@
           "bytes": 11572,
           "integrity": null,
           "names_hosts": [],
-          "shape": "81527d7f224a9c7cec6bf98fba73c55d902447e1763ec1c38461765196e527c1"
+          "shape": "81527d7f224a9c7cec6bf98fba73c55d902447e1763ec1c38461765196e527c1",
+          "shape_strict": "1e30f46aba53ab3f5356f17e844258e36a2e2a262776092006228a404128b5fb"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/cart-drawer-v2.js",
@@ -355,7 +381,8 @@
           "bytes": 11193,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ce20eb567592b24a6c0281033b3cf748afc47ec909a48597fed73e06324e59a7"
+          "shape": "ce20eb567592b24a6c0281033b3cf748afc47ec909a48597fed73e06324e59a7",
+          "shape_strict": "f00e80fb43429d62adbde5680f6f3dcd8d4b7eef058b4611fad3bf25aac5adf7"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/cart-drawer.js",
@@ -366,7 +393,8 @@
           "bytes": 3372,
           "integrity": null,
           "names_hosts": [],
-          "shape": "d31c7ea47633f2bda43e68b068bee7fe6dce6f3332630a879cfc01829e278f2f"
+          "shape": "d31c7ea47633f2bda43e68b068bee7fe6dce6f3332630a879cfc01829e278f2f",
+          "shape_strict": "0a20e8da57093304522720c13afd0d235e4338ca9ae33fcb74d0c2fd8e68e281"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/cart-notification.js",
@@ -377,7 +405,8 @@
           "bytes": 1915,
           "integrity": null,
           "names_hosts": [],
-          "shape": "770731cdf9c8797869ca6afdfc95e1525adaca577c408b82f40c4f9a7c94eda9"
+          "shape": "770731cdf9c8797869ca6afdfc95e1525adaca577c408b82f40c4f9a7c94eda9",
+          "shape_strict": "34ca397ea0c748ef2556947934af17debadb15ecb073e9ca9b7ef004e416e178"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/cart.js",
@@ -388,7 +417,8 @@
           "bytes": 5987,
           "integrity": null,
           "names_hosts": [],
-          "shape": "331e4a994b00ae0afcd74211e9c09bb4abdd26f0dd52304c0755db11fac4f318"
+          "shape": "331e4a994b00ae0afcd74211e9c09bb4abdd26f0dd52304c0755db11fac4f318",
+          "shape_strict": "62e5bd75c4116c155a0d4b25e996696b10199f4a13a6ea44255a016fb9bdc7c1"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/details-disclosure.js",
@@ -399,7 +429,8 @@
           "bytes": 1441,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3a82a633480c347285f25206ccb97d9db8a00e4764cd2801ce49a5fa69af9cf3"
+          "shape": "3a82a633480c347285f25206ccb97d9db8a00e4764cd2801ce49a5fa69af9cf3",
+          "shape_strict": "2e5bc1902152744a8358d82377daadc6c20782afcfb561b3cc20bc15e5888277"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/details-modal.js",
@@ -410,7 +441,8 @@
           "bytes": 1553,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6c48c47dc3a97cd04b413af5855a85459f4d8f926bd279a0669efb6e080b000f"
+          "shape": "6c48c47dc3a97cd04b413af5855a85459f4d8f926bd279a0669efb6e080b000f",
+          "shape_strict": "c268fc2fb94bb4faf47a9bfb5f37a30b96f8ee833e808974658385a176771c84"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/flickity.min.js",
@@ -425,7 +457,8 @@
             "flickity.metafizzy.co",
             "www.w3.org"
           ],
-          "shape": "6664fa91461774f1bf98bebee1bd258aba05c69ba1f72de4f7bf253cc6b45812"
+          "shape": "6664fa91461774f1bf98bebee1bd258aba05c69ba1f72de4f7bf253cc6b45812",
+          "shape_strict": "fceebf3f5ab6e838666ec201a14590c884bb3e020a3de4be635b48ded3e0fd9f"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/glider.min.js",
@@ -439,7 +472,8 @@
             "nickpiscitelli.com",
             "nickpiscitelli.github.io"
           ],
-          "shape": "911ddb02ac82ac1732134aa812f925ed601b0df44cff7e04779db634eb0c36e3"
+          "shape": "911ddb02ac82ac1732134aa812f925ed601b0df44cff7e04779db634eb0c36e3",
+          "shape_strict": "df9d1daa982e2a36e03b52181793a2930fd3d20c53a78e7aa69a2420abd739d1"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/global.js",
@@ -455,7 +489,8 @@
             "schema.org",
             "www.w3.org"
           ],
-          "shape": "f91a9e87d2eda95bb66c7b71c5fa5980086995710783fb7b912509591fd80e21"
+          "shape": "f91a9e87d2eda95bb66c7b71c5fa5980086995710783fb7b912509591fd80e21",
+          "shape_strict": "a8eba46bfc375e406c45e3b3d22285f8e20f166a0b8a1068fe6a97ab80ca1816"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/mulberry.js",
@@ -466,7 +501,8 @@
           "bytes": 10748,
           "integrity": null,
           "names_hosts": [],
-          "shape": "d43abe9094d194691c9fc7ddef0867d955d36af33ab006d08d847598afd367a0"
+          "shape": "d43abe9094d194691c9fc7ddef0867d955d36af33ab006d08d847598afd367a0",
+          "shape_strict": "f679467d51b9338e73570ac945459a08a2997226df774f3e575ac24306bc6e04"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/predictive-search.js",
@@ -477,7 +513,8 @@
           "bytes": 4986,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c7dd2fac3ce0f64208baf243e7e4d8c4b41e3343f5fb1f792d149ba1ea5f6a51"
+          "shape": "c7dd2fac3ce0f64208baf243e7e4d8c4b41e3343f5fb1f792d149ba1ea5f6a51",
+          "shape_strict": "3c131edacef12ab4945de1c6add87311a563d53bccb7314d5aa35ac7c3b770a8"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/compiled_assets/scripts.js",
@@ -488,7 +525,8 @@
           "bytes": 27809,
           "integrity": null,
           "names_hosts": [],
-          "shape": "fcbd95b13924f8b576e858c77dc017b2d4ae5b27f0150ec9e1e9ed0f2df509c9"
+          "shape": "fcbd95b13924f8b576e858c77dc017b2d4ae5b27f0150ec9e1e9ed0f2df509c9",
+          "shape_strict": "18e731be81b2490069d660338884b2981eab59c5008df3777cf415698afcdd7d"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
@@ -507,6 +545,7 @@
             "otlp-http-production.shopifysvc.com"
           ],
           "shape": "f1da8258f19845311ddc4cff91ee5c71924f2d98c620fb686ec19d2fae1b9410",
+          "shape_strict": "2ed48ece943071b6b680a7122de0b995f6ffd7172866fc5bf608d7e65ea76084",
           "builds_address": true
         },
         {
@@ -518,7 +557,8 @@
           "bytes": 44312,
           "integrity": null,
           "names_hosts": [],
-          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d"
+          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d",
+          "shape_strict": "e8a2abcc4458a08f92bcb77e664b22b53147b80aa0dc62e35f2a2c5f7c68c565"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
@@ -529,7 +569,8 @@
           "bytes": 14007,
           "integrity": "sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=",
           "names_hosts": [],
-          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe"
+          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe",
+          "shape_strict": "7a207bf73008cd6aa8034b66a07cfc218310d24411389cb327c47d08a5f7ccc6"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
@@ -541,6 +582,7 @@
           "integrity": "sha256-q06R2qqzcI85U2jIYyTrMzhRaD05kBj66X3Qk1FYuF0=",
           "names_hosts": [],
           "shape": "5126154c39f097acbd1e9ee8af56debe85b7f14b3e9758d399694267effdba8f",
+          "shape_strict": "3401f4fd7261ae1e9e298b7e1e3d91f55367c37d7ee3614054bcac4aa22e50b4",
           "builds_address": true
         },
         {
@@ -551,18 +593,25 @@
           "masked": {
             "default_configuration_id": "3839426617"
           },
-          "sha256": "48f1ce17ebac5b1c326b68c77492e4dc4a405363d0dda8ef92566f9a37f51c42",
-          "bytes": 16905,
+          "sha256": "289c8732ce04a5e605f349c948321e101452d49ff85efdac9799990043f28d92",
+          "bytes": 16777,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
             "extensions.shopifycdn.com",
             "fonts.shopifycdn.com"
           ],
-          "shape": "9a4da20de571e8d2585bd0e33815d3891f1bffffe5fc20d6ee262b9d386ebd65"
+          "shape": "d8ab5c566c6a45c1f2bf5e8d0724829268d6a3599597b8a9b04ba61dc8542faa",
+          "shape_strict": "9cde615cdc68cc32dc708cf4c460c794c7d50b419d7f5897b24ff6813b9844db"
         }
       ],
       "inline": [
+        {
+          "sha256": "02cda85b89df601e0e2079090f09c4e697821071b6b468fe9c8e20671ce22cab",
+          "shape": "1cc3fc3e7c9998a9e9aaa20475b3e9e204d5116263836e7889adffec6f25c6bd",
+          "bytes": 3523,
+          "kind": "classic"
+        },
         {
           "sha256": "02dbe29b86a536a2134e61e4b5279310c4a91037bdcdad69bb7f019ee6290893",
           "shape": "26307d56b77716459238b6cc406382d67ce2bd78a9e715b2a296065df39fedd5",
@@ -615,6 +664,18 @@
           "sha256": "270904fd7fbb2d4f7737bea70aa74950bb4746a24e45983a63303d8a495d01f6",
           "shape": "df5b9b33eb0a6196dcdbfd09cbca6d719294bccce2722248694d71bd86f06f68",
           "bytes": 2334,
+          "kind": "classic"
+        },
+        {
+          "sha256": "27485668a67d724b071de6983a5c08ec5b9b7b218cfa2c27fe6f75e1259aba63",
+          "shape": "dbfe905cd7579dc7316b78fcc2ac23a7e7357cc35ecf99cab4307a5a40883c94",
+          "bytes": 15706,
+          "kind": "classic"
+        },
+        {
+          "sha256": "2f0481c212a4ae130c33341b2abe395d5902ea4d757609a466075105896fcae5",
+          "shape": "f21bcc4ecf608c1c4f5c1bb229e02aa1a5344d6788c4fa1da71e007232dc95b6",
+          "bytes": 710,
           "kind": "classic"
         },
         {
@@ -702,12 +763,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "5e88c6f2f05d546073a469eb784028e3f53191cade9964766799297120f12e0c",
-          "shape": "484c2cfb36e22605949cb6c760cba454439024eb818aeb61aa6aeac570802c16",
-          "bytes": 164,
-          "kind": "classic"
-        },
-        {
           "sha256": "6101bc62c756493e6b315ae8e11b1191f8105e28f9234a344e9e88e58da810e1",
           "shape": "bb51c4c207e69848305314be719bd7dfdc1bee3f8668516f9a0f08e24d55d517",
           "bytes": 6070,
@@ -732,17 +787,16 @@
           "kind": "classic"
         },
         {
+          "sha256": "6c5915804d0fee4cc6ab28b3ae14bcd82ac11568817cbddee0884e1c85387479",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
+          "kind": "classic"
+        },
+        {
           "sha256": "6ef5cdd7f3d6fd3706b01432146f6e10f5afcd7a01ba89ce70065c40a408b403",
           "shape": "6ef5cdd7f3d6fd3706b01432146f6e10f5afcd7a01ba89ce70065c40a408b403",
           "bytes": 992,
           "kind": "classic"
-        },
-        {
-          "sha256": "6f06a7609bfd6515925a8273ca80b11849e9541a46f61ddca42429a3ae066bee",
-          "shape": "cfb7e615011c20a5d97263add26506d36cbcf1bcca3c4216f815dd1ae1d80184",
-          "bytes": 174427,
-          "kind": "classic",
-          "builds_address": true
         },
         {
           "sha256": "745e3a6a6cc317e6a621e18865615dd15e45bf52632e31c4516db2a04af5fdb1",
@@ -811,6 +865,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "9a6624876a44b74cc5f55bbbdb4af71d7b23d88c5883b2afdc1df51026d6e16b",
+          "shape": "a71e8f5b7d2ebf0d5a1823097ade3075ad5e5d406cc6cca6f45c897c3e756326",
+          "bytes": 1143,
+          "kind": "classic"
+        },
+        {
           "sha256": "9a6f7cc7fafd72e26a884f6ebc148708959db3684b4c2bfa9e7ffacfd0d0f126",
           "shape": "9a6f7cc7fafd72e26a884f6ebc148708959db3684b4c2bfa9e7ffacfd0d0f126",
           "bytes": 54,
@@ -826,6 +886,12 @@
           "sha256": "9fd64f360d89f5f4e652a01d32ad2df6d1cb33392e0c56bfdf3ad4497c4a2668",
           "shape": "9fd64f360d89f5f4e652a01d32ad2df6d1cb33392e0c56bfdf3ad4497c4a2668",
           "bytes": 382,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a1eab0a7804fe2584ca1e8283c98999c9e48b892b602d33f202fd1051feea70a",
+          "shape": "484c2cfb36e22605949cb6c760cba454439024eb818aeb61aa6aeac570802c16",
+          "bytes": 164,
           "kind": "classic"
         },
         {
@@ -853,10 +919,11 @@
           "kind": "classic"
         },
         {
-          "sha256": "afc6be5ff440365d48248482c537ec5c8938e4985187d69a715a82242183d7ff",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
-          "kind": "classic"
+          "sha256": "b4bdb0f5447945f83900347ec3f29069083770e10d5267d0917c3b8f281d2c8d",
+          "shape": "cfb7e615011c20a5d97263add26506d36cbcf1bcca3c4216f815dd1ae1d80184",
+          "bytes": 174427,
+          "kind": "classic",
+          "builds_address": true
         },
         {
           "sha256": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
@@ -868,12 +935,6 @@
           "sha256": "b8b1ada2deef4bfce24d62191706f06e86e14463fb922207fd191e391e0461f0",
           "shape": "b1a9424cb31c62d15b2a1cf39025181b8b6fac50faba65c1a748e5068fc0f925",
           "bytes": 559,
-          "kind": "classic"
-        },
-        {
-          "sha256": "ba7b6f0cf6050a998c4cffcfeefd99d23c1f2fccd581ce4ef08cdf77ad5f070a",
-          "shape": "c0b5355f649335a7a4aa44567b21b868c58ebb7c1b5bde7b7af7cfbd18c7cb46",
-          "bytes": 1142,
           "kind": "classic"
         },
         {
@@ -939,22 +1000,10 @@
           "kind": "classic"
         },
         {
-          "sha256": "cfe5b93ef4b9804c11540605c0e5a970d7422acbd8ffaf19f679ec1d982c75f5",
-          "shape": "1d4ea10f375c2dee7df1dd3f9ce08930062d9a04d268a6e4f255510b94fb2020",
-          "bytes": 2592,
-          "kind": "classic"
-        },
-        {
           "sha256": "d63026c985dc46aeb316574b7bf1828080c906238e35d5e34cb80414c0e70d23",
           "shape": "d63026c985dc46aeb316574b7bf1828080c906238e35d5e34cb80414c0e70d23",
           "bytes": 38,
           "kind": "handler"
-        },
-        {
-          "sha256": "d8d4f435c358deae130e6a5af1c434b1396895e89d870543e11d0d4162cfe4ca",
-          "shape": "9d94494c2b97db33b4690f3193cc4089b6534afdb05cd7f0eaaeb6cd6cdf83fa",
-          "bytes": 4055,
-          "kind": "classic"
         },
         {
           "sha256": "dd8805ae07aa90cdc38313614b529679669079f9306e1b2f8abe39e2eaae81d3",
@@ -970,9 +1019,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "e7c1a15855406c69eb6a1586642540d591b5e52a6164967cfdf1ac6c9af812de",
-          "shape": "dbfe905cd7579dc7316b78fcc2ac23a7e7357cc35ecf99cab4307a5a40883c94",
-          "bytes": 15706,
+          "sha256": "eb9870902760dcdd70db025b7633b9bd6a1cdbc737bac395e96b31455dd9e4ec",
+          "shape": "9d94494c2b97db33b4690f3193cc4089b6534afdb05cd7f0eaaeb6cd6cdf83fa",
+          "bytes": 4055,
           "kind": "classic"
         },
         {
@@ -1042,6 +1091,12 @@
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 39 script files"
+    },
+    {
+      "at": "2026-12-21T19:17:51.926Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "4 high:script_changed, 1 high:script_hides_address, 1 high:inline_changed; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

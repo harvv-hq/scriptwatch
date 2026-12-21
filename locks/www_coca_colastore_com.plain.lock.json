@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:15:03.304Z",
+  "taken_at": "2026-12-21T19:21:09.335Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -37,7 +37,8 @@
           "bytes": 26819,
           "integrity": null,
           "names_hosts": [],
-          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78"
+          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78",
+          "shape_strict": "4e8b9396b099b163177e95a075c4de7bac30ad47df0df1626165cba448e6714d"
         },
         {
           "key": "https://cdn.global.gcds.coke.com/naou/sdk/latest.js",
@@ -66,6 +67,7 @@
             "www.coca-cola.com"
           ],
           "shape": "2300932e082933290b46d9191d3e839dada754b3cfb4335fec15b312b52d9ece",
+          "shape_strict": "fc4ac33eec9e2476d5e618e19a1e60c4a409368ba40ad8808bcf494959bd99c3",
           "builds_address": true
         },
         {
@@ -80,6 +82,7 @@
             "www.google.com"
           ],
           "shape": "ea546891f67dea4e6e94c1c7f4bbbc4aa05d98caa4a916e6008d1be5dc4e13f2",
+          "shape_strict": "f30b47b33f53c9e63c03996441ab9cca748106d93af1d805c325a6fe56c981d8",
           "builds_address": true
         },
         {
@@ -94,7 +97,8 @@
             "rum.hlx.page",
             "www.apache.org"
           ],
-          "shape": "ed416642bfd6706c86cea83903d36fba7966030ffb5ed772261d016b0ccd8ce9"
+          "shape": "ed416642bfd6706c86cea83903d36fba7966030ffb5ed772261d016b0ccd8ce9",
+          "shape_strict": "9f0ff7e4502f6a60617083eaf5dcc12cc3a6c9853987af29508ecee60f072853"
         },
         {
           "key": "https://static.queue-it.net/script/queueclient.min.js",
@@ -106,6 +110,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "dc764ac5d276d75e51cb39b8ffa944ee55b582b2a9fe03280e27f9bb5197fcce",
+          "shape_strict": "4d153a5d8f939fdfbad1599cf6c43d3f80d7384840e6adb900091a4eef0c3b1c",
           "builds_address": true
         },
         {
@@ -120,6 +125,7 @@
             "assets.queue-it.net"
           ],
           "shape": "9139ee6cb799431ab2713a8a8d64331429a2f8c3c5ad0e4eb98242aeb51e3976",
+          "shape_strict": "a0cc33c7be96fe6bcdee340c0905b0654bc5841d51779319573b5f23703b2f6b",
           "builds_address": true
         },
         {
@@ -131,7 +137,8 @@
           "bytes": 339,
           "integrity": null,
           "names_hosts": [],
-          "shape": "5328fbfed5d2c2d79b23dd30b2e6402b29ddea83bccfdefacde283357002e3e5"
+          "shape": "5328fbfed5d2c2d79b23dd30b2e6402b29ddea83bccfdefacde283357002e3e5",
+          "shape_strict": "117717b6f09ed20ed4c4df5edb970b18bf1843087b2e092aa8fc2279d8d83a49"
         },
         {
           "key": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/mage/requirejs/mixins.min.js",
@@ -142,7 +149,8 @@
           "bytes": 2802,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7af27faed614f8cb9bd55eaf55cb6118a03f12dce39955cc9f1874036b4d9382"
+          "shape": "7af27faed614f8cb9bd55eaf55cb6118a03f12dce39955cc9f1874036b4d9382",
+          "shape_strict": "235e7f55b952116ffce18e5203521e8c34ef6cbfeb26617591a85f8ccf1ed357"
         },
         {
           "key": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/requirejs-config.min.js",
@@ -162,7 +170,8 @@
             "unpkg.com/@adobe",
             "www.paypalobjects.com"
           ],
-          "shape": "d40df67b05c482f76b7106c9bde18cee23fca91c6a497d5a571b0d3f108e93f7"
+          "shape": "d40df67b05c482f76b7106c9bde18cee23fca91c6a497d5a571b0d3f108e93f7",
+          "shape_strict": "e8c53f00dab091f88089cc066462d0256a0ad7e5723c180bfe45473611d8675c"
         },
         {
           "key": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/requirejs-min-resolver.min.js",
@@ -176,7 +185,8 @@
             "pay.google.com",
             "www.gstatic.com"
           ],
-          "shape": "7729d55ac0d695cd9dfe022644126fecce43804687fa3d7dbf5648da41e872ba"
+          "shape": "7729d55ac0d695cd9dfe022644126fecce43804687fa3d7dbf5648da41e872ba",
+          "shape_strict": "7729d55ac0d695cd9dfe022644126fecce43804687fa3d7dbf5648da41e872ba"
         },
         {
           "key": "https://www.coca-colastore.com/static/version1796813211/frontend/Coke/cokestore2_aem/en_US/requirejs/require.min.js",
@@ -191,6 +201,7 @@
             "www.w3.org"
           ],
           "shape": "ed684cf2a6ba5dd16053f6b7489a463a994acdf3eb46bfa82304d9e7f129db84",
+          "shape_strict": "3e73883593004f90d403e2ff4c23127be3e9c9fd4f51913ef7182abeb6c54d63",
           "builds_address": true
         }
       ],
@@ -211,12 +222,6 @@
           "sha256": "11ecf65c2955c8e3b4dc4eea4d152a535894c3aacaec939a045f637e5c1a6ca0",
           "shape": "921fc1321316a2f75a0c4f184fda70d2d918d5d16f813f0cb2014bb736479327",
           "bytes": 3679,
-          "kind": "classic"
-        },
-        {
-          "sha256": "243c80b889d148de947fa94309719536c7eb7b6612940fc67960902f228d5f58",
-          "shape": "b35e904eaccaea7442e3ddf820f69223ade8f98063fcd442461de8de3ac59e16",
-          "bytes": 1376,
           "kind": "classic"
         },
         {
@@ -274,10 +279,28 @@
           "kind": "classic"
         },
         {
+          "sha256": "b51ba492b36afac8af8550e02b8337ea8e7c40ad0bd88b5cd2d0427bdd61088e",
+          "shape": "4248e0d68b83dc01f6d054115b077f1103c3884f4f7ef97f592cf598451e7997",
+          "bytes": 307,
+          "kind": "classic"
+        },
+        {
           "sha256": "bd17e6f71a257941ea5353627cabd722fb878548d46f9890b6439e0f67ca1259",
           "shape": "bd17e6f71a257941ea5353627cabd722fb878548d46f9890b6439e0f67ca1259",
           "bytes": 23,
           "kind": "handler"
+        },
+        {
+          "sha256": "c0e14347f20644451d2adbf8c2fa5e483cf94b81da9cbc94d607c5b4cda4b086",
+          "shape": "2d8c990340f3fed9a0280a0d8f4b907a8329e58365663a4ac79cd56a2e7af1a1",
+          "bytes": 1010,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c606b1bb1e2ad4e122543dfb177438006ab56e5d60d57a9ce73f101e63cca3f1",
+          "shape": "b35e904eaccaea7442e3ddf820f69223ade8f98063fcd442461de8de3ac59e16",
+          "bytes": 1376,
+          "kind": "classic"
         },
         {
           "sha256": "c6de742205dc4b916b17c1c722ebea43f9f06227ffbe35b2add777a64273de00",
@@ -311,12 +334,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "d6f26023fa5f9c7a235c83dbda51e945827880ad3ec89a6732402880acb673bd",
-          "shape": "4248e0d68b83dc01f6d054115b077f1103c3884f4f7ef97f592cf598451e7997",
-          "bytes": 307,
-          "kind": "classic"
-        },
-        {
           "sha256": "d83c648c09f3be1256036dfad2a5755829f946737073f39106d54652b7383504",
           "shape": "d83c648c09f3be1256036dfad2a5755829f946737073f39106d54652b7383504",
           "bytes": 156,
@@ -340,12 +357,6 @@
           "bytes": 1760,
           "kind": "classic",
           "builds_address": true
-        },
-        {
-          "sha256": "fb483cd96707e3dc0415cdc896f899815e173b5a25ae6ec4df809ba3fb7e05d6",
-          "shape": "5828f955126b5997887cd95bf61818e911e13d0228a09a647e48703d494099f8",
-          "bytes": 1010,
-          "kind": "classic"
         }
       ],
       "inline_names_hosts": [
@@ -355,9 +366,14 @@
         "github.com",
         "js-agent.newrelic.com",
         "livesearch-metrics.magento-ds.com",
+        "maps.googleapis.com",
         "www.coca-colastore.com",
         "www.googletagmanager.com",
         "www.w3.org"
+      ],
+      "inline_hides_address": [
+        "maps.googleapis.com",
+        "www.coca-colastore.com"
       ],
       "header_seen": {
         "strict-transport-security": [
@@ -400,6 +416,12 @@
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 11 script files"
+    },
+    {
+      "at": "2026-12-21T19:21:09.348Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 critical:inline_names_new_host, 1 high:inline_hides_address, 1 high:inline_changed; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:13:22.168Z",
+  "taken_at": "2026-12-21T19:18:35.652Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -28,24 +28,25 @@
       ],
       "scripts": [
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/Aside-BhNoq5vO.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/Aside-BhNoq5vO.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/Aside-YVO_9I3d.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/Aside-YVO_9I3d.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "82a86c54ba32836a2cd617aef952b35a684cd854a6359322369aeedb190ab5c8",
-          "bytes": 3432,
+          "sha256": "b887224bab68cbee05b2b1769633ff360a5f40e0d9c350498ff7def1f8738c74",
+          "bytes": 3343,
           "integrity": null,
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "df8f99465fc6919aaa73f96f76629f6ad2ceb1dc217d4d4d235fb2f9fb969b0c"
+          "shape": "34718160a005c0b3072afed285151d1a751032fc72a0df3ad2d374cb64dc57a7",
+          "shape_strict": "ad6827cfad9a408eeb4b99654ac1f49dacc41107958e98c2ee2719bb9c0852d5"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/DynamicContentSection-DEFpINlW.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/DynamicContentSection-DEFpINlW.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/DynamicContentSection-Brrck4Pp.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/DynamicContentSection-Brrck4Pp.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "4c868b1716844a068ce28c204887dfb577c07d527083dba44b150fb21a2a5f1e",
+          "sha256": "6e08bd24d32cf4a764cd3c5b6b1d0cb2b5ea33755fe9ab0e720ddfb52adc8651",
           "bytes": 194060,
           "integrity": null,
           "names_hosts": [
@@ -56,52 +57,56 @@
             "www.w3.org"
           ],
           "shape": "62237a691a0f431178d6e26a89fb69dcb91d1269ac8219b5065264a9e75a364a",
+          "shape_strict": "9f8811cf8973e6f9ae1119097af5364d7b41cf272a36fc9bd3b099f5c4593c55",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/Image-CbLemMEH.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/Image-CbLemMEH.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/Image-BK1BFZv4.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/Image-BK1BFZv4.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "8712bb0ce12cb1ad6fac36daa2fbf376838780b57ed659526b95f1c34b80d376",
+          "sha256": "d04c4c854519912120b3cd33094956f46ee42cbeb5f7d0e6501f003080f41f0c",
           "bytes": 4133,
           "integrity": null,
           "names_hosts": [
             "placeholder.shopify.com"
           ],
-          "shape": "030a6fc66a453ccc6edb545bc3add6c2a8d2347a9dd7f6860d58f8e34b599294"
+          "shape": "f371787ec55f1c6a8235b5d52f6641a5a93c57cbfa244d4c73ee4b208ae33657",
+          "shape_strict": "6412029810507108716346135407eb0575ea43e4a64436916fee1f9b6c81507a"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/MiniCartPromoTracker-k3vqYBi1.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/MiniCartPromoTracker-k3vqYBi1.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/MiniCartPromoTracker-u3iv7PBU.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/MiniCartPromoTracker-u3iv7PBU.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "2f064dd87e39c4406d636756f68ad0ddca6b2e5330e70353034f9cf27954c13b",
-          "bytes": 22014,
+          "sha256": "8d2e6694505981591b9c45e93186ff48a8bd5753466bb5cef5be646912fa8cff",
+          "bytes": 22015,
           "integrity": null,
           "names_hosts": [
             "cdn.sanity.io",
             "www.w3.org"
           ],
-          "shape": "5a0103929e2ae52a952b39bd04722b63b23dd4871578b46535f497e3e99dfdbd"
+          "shape": "b97e24f574c66c3eb271190e9f2dd9dbf415a743a8f61a46324cc79f738428b9",
+          "shape_strict": "5790080a5e9fb147026a5db47fbe80e22fc80c070bdff3d3972c999f0ffaf437"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/Money-Cxx3-Fod.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/Money-Cxx3-Fod.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/Money-BzPaZAGy.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/Money-BzPaZAGy.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "fcaa4802da3fa16da00442605bd2771d08492af6e04934a384fafa9ab88094ef",
+          "sha256": "bbd4a4422d6a4b6663e964be54689a8eb553f20b297425ae4fec8e2ce58a818d",
           "bytes": 3732,
           "integrity": null,
           "names_hosts": [],
-          "shape": "030a6fc66a453ccc6edb545bc3add6c2a8d2347a9dd7f6860d58f8e34b599294"
+          "shape": "f371787ec55f1c6a8235b5d52f6641a5a93c57cbfa244d4c73ee4b208ae33657",
+          "shape_strict": "dd37fe8f14ae9ca630e69dafabbed026ff29f7911d9fb04eb76aa6d22d9b8041"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/ProductItem-D5Ydv14-.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/ProductItem-D5Ydv14-.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ProductItem-Bh9VUkKG.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ProductItem-Bh9VUkKG.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "b257e6cd8204322b79a1b9193316dd926b9d58a598ef86a1e6f162f154913018",
+          "sha256": "bd8af99cdb3db7c2cae392cbe42be291e2bd21fe9e992a9bf0c020003045cbbc",
           "bytes": 27271,
           "integrity": null,
           "names_hosts": [
@@ -109,159 +114,176 @@
             "burrow.com",
             "cdn.sanity.io"
           ],
-          "shape": "e9a29e096b2efb256b8fc17bce8df27108c15c17974d0934eed3c82ca99f018c"
+          "shape": "e9a29e096b2efb256b8fc17bce8df27108c15c17974d0934eed3c82ca99f018c",
+          "shape_strict": "f987db4f24212569bcb4990915ce2ef9a992c8fad660c5795e1dd02554c8efee"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/ShippingInfo-BTjgJ9MW.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/ShippingInfo-BTjgJ9MW.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ShippingInfo-E4OBc4dc.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ShippingInfo-E4OBc4dc.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "b63097b30c0df471f9e421344c723a67c2d898028ea0a3368158fbe9700a73e6",
+          "sha256": "e4ee8b3545fdeceec97643d908a33250d40d0be60e5f17cd8ac434c1d70d670a",
           "bytes": 2405,
           "integrity": null,
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "8ce7f74672535493c94946dd4fe9ce02b81123f672e7ae295ff9c976d6e7c9ec"
+          "shape": "8ce7f74672535493c94946dd4fe9ce02b81123f672e7ae295ff9c976d6e7c9ec",
+          "shape_strict": "3fcf16ed6e740af8355ac9593bbf35662f3f329eb43d518a6ed6f5fc2c5c9dfa"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/ShippingInfo.helpers-DNy3uZqT.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/ShippingInfo.helpers-DNy3uZqT.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ShippingInfo.helpers-3cA_rzu8.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ShippingInfo.helpers-3cA_rzu8.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "d1db7dd92f4a779f5f80a7f622c26e7c7797e91893b123d8aa4ce95be7aec82e",
+          "sha256": "7607b39fe84d30935f53b951e7ce92afb5c31e998536af4e676dff26ed7c5f7a",
           "bytes": 1842,
           "integrity": null,
           "names_hosts": [],
-          "shape": "00b664389bee2a9c67f8145c7b245d89da02b5709c41dd4cda62397c8e8dcb62"
+          "shape": "00b664389bee2a9c67f8145c7b245d89da02b5709c41dd4cda62397c8e8dcb62",
+          "shape_strict": "cfb0c0c60b6d62c7ccabd2ab623616ddfc3d22f228a8d28c1031779118f66742"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/_index-CtsP5CiK.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/_index-CtsP5CiK.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/_index-DvxGiDXJ.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/_index-DvxGiDXJ.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "26ada5d44832b0ba90bf2da64b000343bb6053e8184b6a5312aa8fbe799e8bb7",
+          "sha256": "0502a542e950e73f804cef0a468e4c45f1594dfab7eed713cc6320eae1df23af",
           "bytes": 2633,
           "integrity": null,
           "names_hosts": [
             "burrow.com",
             "schema.org"
           ],
-          "shape": "a9fb1ee352a3491d97695e830e845dfd7c4ecbb841f2d698ed82f3ae4e6f2f8e"
+          "shape": "a9fb1ee352a3491d97695e830e845dfd7c4ecbb841f2d698ed82f3ae4e6f2f8e",
+          "shape_strict": "65bb8a4d8eff68e58de26c95a5e03cee913395597e68a0a2a92a46f8ddf55b1a"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/analytics.utils-CP4dKloP.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/analytics.utils-CP4dKloP.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/analytics.utils-DYfEfFIJ.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/analytics.utils-DYfEfFIJ.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "fea036ff2b5b855d82b547fc8d6d63724ea8d1092f30a3670167ccc297ed94f4",
+          "sha256": "28c1072febd65605c8d977507c5cefffecc928f24777a9b2d3f96b3efe83b9df",
           "bytes": 3675,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8877307aad441d9640ad220d5ad0ac9772aeb8a9c5e6cf5d756a69f544869d0b"
+          "shape": "8877307aad441d9640ad220d5ad0ac9772aeb8a9c5e6cf5d756a69f544869d0b",
+          "shape_strict": "3d0061bbf63c21c82e25d45317933e62199a79acd69ffbc81eeca8ac7d5c22e3"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/cartActionChannel-DV8U1H7N.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/cartActionChannel-DV8U1H7N.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/cartActionChannel-CmZaYTYN.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/cartActionChannel-CmZaYTYN.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "d065f5f6ec823917f2e079df653ed38c04e8a49a9dd9cb27068f862aeaada63a",
+          "sha256": "65e698577f0a18dea89c648bb2b72c8b197655359ef592d32320bcc73cf8f431",
           "bytes": 810,
           "integrity": null,
           "names_hosts": [],
-          "shape": "b4d225a57c6b2e7d2f1bf684d77bd33bd398a0efc0141ba16b2b6877f2dcd908"
+          "shape": "b4d225a57c6b2e7d2f1bf684d77bd33bd398a0efc0141ba16b2b6877f2dcd908",
+          "shape_strict": "3c18e7e25e79722c8453a49c6460eca3d6e6f9908ad1f8729ceb487de75fc87d"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/chunk-QUQL4437-81ZSO8xk.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/chunk-QUQL4437-81ZSO8xk.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/chunk-QUQL4437-B_1Zkh_3.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/chunk-QUQL4437-B_1Zkh_3.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "a0da235c8786c3736b1e561b537dc4c8ee137989fc412fef727c1ee8644eb8c2",
+          "sha256": "285fde9bf5229b4722696a85ec8d44ada95ba0570d16b95bacdb440d67c7bf0d",
           "bytes": 124026,
           "integrity": null,
           "names_hosts": [
             "github.com",
             "reactrouter.com"
           ],
-          "shape": "8886f3b2f8827f3c28e1bfb6e0eff94834412864b40bb546e261c60f0a8bd80d"
+          "shape": "3a12b82314e0e5a4496fa050a57dba80d16dc2079ce6649097036fc3d6821d4a",
+          "shape_strict": "c9ec21a34f25b9181f3fe6dce6a162391aa14c6cb5aff110ca210646f3339c84"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/client-BI1K1cOO.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/client-BI1K1cOO.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/client-BzM2414J.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/client-BzM2414J.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "ceb5456244421ac48b072472dd7868926541fea84ae1b0ad400ed0eb3242d079",
+          "sha256": "8760e9b283013cfedc1a05acb7ef82bc2702c31b882b72a350d0e3eafe4199f3",
           "bytes": 371,
           "integrity": null,
           "names_hosts": [],
-          "shape": "115d86abd426ce89b9496d4b1fcff333f655e2775f36a51bd125f6781b5e2349"
+          "shape": "527ce5b09c548863ed2b917e833b89121f00ff10813235a02fe6570008c882ef",
+          "shape_strict": "bf56699d8d3a78a9b5fcf7841bf59762f489083c3df4172e054566026a00419d"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/clsx-DNZYKKCq.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/clsx-DNZYKKCq.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/clsx-NYmZt-nN.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/clsx-NYmZt-nN.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "58a0be7291d6ec1d86f1eaf5c110578645b17245e9bb38cd81f8492a71d9f3f8",
+          "sha256": "207dbf6722f86bc484302511c8a6604c82407db91a444c66d07b40dd38ebe664",
           "bytes": 565,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8c0ecef3e3d70d73a62f5ee9aff12f0b85855fd0c61e0da3c43ea1ee9d070c7d"
+          "shape": "8c0ecef3e3d70d73a62f5ee9aff12f0b85855fd0c61e0da3c43ea1ee9d070c7d",
+          "shape_strict": "8c0ecef3e3d70d73a62f5ee9aff12f0b85855fd0c61e0da3c43ea1ee9d070c7d"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/constants-BATcgPm0.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/constants-BATcgPm0.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/constants-B9-c8iJh.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/constants-B9-c8iJh.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "a03d0ae4ae200f769e5ac8f161cc50bc5499fcfd8980a4bba203020fc2a4681a",
+          "sha256": "8b5216c68df6c27ed95cda4b9aee94b7e15cd68d7248ffb06327fbf4e1bc156a",
           "bytes": 303,
           "integrity": null,
           "names_hosts": [],
-          "shape": "9f5bc782a3376219c4a324cf806c7386c30d8a0b84ffce44f06f88006ed6e979"
+          "shape": "8e4940c15fe0dd684e5ba8c85594fa870bfbf3861072fa12a0752b0f847e7ea3",
+          "shape_strict": "8d572d2b9b31c269a5c8f7a1cd3d3f3a62db4e48f2aebf570f0b88f70187307f"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/dist-CYuQ9dWf.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/dist-CYuQ9dWf.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/dist-Djlpc4Ys.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/dist-Djlpc4Ys.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "188d791f3ccc788b9f7e00be0b37c951f6422ec34c107183d3c56a9dc4743f76",
+          "sha256": "f5cb7b438790743d0a7de7807fe61e226596725d29d3536df521f7516ed19903",
           "bytes": 4589,
           "integrity": null,
           "names_hosts": [
             "cdn.sanity.io"
           ],
-          "shape": "b3d5240d750b5f9567c7c54db1026a990e31950dbf6b9ad772958e75d4d339ed"
+          "shape": "b3d5240d750b5f9567c7c54db1026a990e31950dbf6b9ad772958e75d4d339ed",
+          "shape_strict": "c19bda5b32827104547f5e73c1658d144be08136f7fc1fcfd7d9a312cc7b7c45"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/emotion-unitless.esm-ByfCSGCs.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/emotion-unitless.esm-ByfCSGCs.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/emotion-unitless.esm-CFmDQ4j7.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/emotion-unitless.esm-CFmDQ4j7.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "7b4805cbd0173e4142110936c21dec45387eb19765a21e381e5d8a7375bc746f",
+          "sha256": "5bbb0247539694c979ec9926c32d4a61c15daacba023ad5c4c0f1c8c171189b5",
           "bytes": 1042,
           "integrity": null,
           "names_hosts": [],
-          "shape": "5ca7766e81e8c0d972e7f39f1538ac341a9cc80b0883b8d9cf0287d2fedcd4d9"
+          "shape": "5ca7766e81e8c0d972e7f39f1538ac341a9cc80b0883b8d9cf0287d2fedcd4d9",
+          "shape_strict": "94437e3f419bdfa4a2a9d33543db2a8fb018b1c1e6f6d7cf1b4ed226f7ce01af"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/entry.client-xEGYT6xb.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/entry.client-xEGYT6xb.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/entry.client-DOgZDLZf.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/entry.client-DOgZDLZf.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "7ae43ce7cb8952d6037abeeede29e9c4e597f1fe21c30d11bab48c745f693f23",
+          "sha256": "2e1ce05613cb4ecf599ba3848c96f25e4d93775ef76c6098b0ffcd8a4df921ad",
           "bytes": 6441,
           "integrity": null,
           "names_hosts": [
+            "o443403.ingest.us.sentry.io",
             "www.googletagmanager.com"
           ],
-          "shape": "2746f5fc5538c0a1945c22fe88a19c19af5ec4e188db5e3d927c9ce68223f65f"
+          "hides_address": [
+            "o443403.ingest.us.sentry.io"
+          ],
+          "shape": "2746f5fc5538c0a1945c22fe88a19c19af5ec4e188db5e3d927c9ce68223f65f",
+          "shape_strict": "cc81311ca996965e638bd6cd8bb5ae5b67e6b4cd9de8e276997fc4c20e816c34"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/errorUtils-C1fQUhEM.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/errorUtils-C1fQUhEM.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/errorUtils-rjxj4GMX.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/errorUtils-rjxj4GMX.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "6b72e3a7644027896341d21788995c5ce44461fff076bdd7fa4d4a18eafd1869",
-          "bytes": 342487,
+          "sha256": "771510df887c43f8e7752c8a38f0c2b2077a7f74969bd013d857b6e7424734e1",
+          "bytes": 343105,
           "integrity": null,
           "names_hosts": [
             "browser.sentry-cdn.com",
@@ -270,41 +292,44 @@
             "sentry.io",
             "www.w3.org"
           ],
-          "shape": "bf7286d6543caa51910e8e992639d671c59b7a45b41d5c250c19f673908403bc",
+          "shape": "f76734ce4ffa18b4bcbbd49c2103db087ada1479542aec06d26aebabb05a8d19",
+          "shape_strict": "04c743f20dcff5211c941d60b260309315d39224bf485d1e9cfd04eddd219fb7",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/faqSchema-CXeuNik9.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/faqSchema-CXeuNik9.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/faqSchema-BhDovVgu.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/faqSchema-BhDovVgu.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "8ebdfd517472fe4bfa6297471bff0ed4f8819e116d19ff983dadd473bd8b5694",
+          "sha256": "4f60676e25be62bb7fb62e481f194041c601a1ff84cce270af822a8556593171",
           "bytes": 1389,
           "integrity": null,
           "names_hosts": [
             "schema.org"
           ],
-          "shape": "8de210cace23ad8c65668e5de980505379b410c1eebb53bcd9d5f911d74144b1"
+          "shape": "8de210cace23ad8c65668e5de980505379b410c1eebb53bcd9d5f911d74144b1",
+          "shape_strict": "a2ac4066eb1a41611031d1ec4fce94e34e00ac4f80400cc107a3baaf0c433e32"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/filterInteraction-BEa-4uKm.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/filterInteraction-BEa-4uKm.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/filterInteraction-C7iIe3Wq.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/filterInteraction-C7iIe3Wq.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "4c5fea9ca658860a0861a7f13f0b189b383542595ff74f43f524575b14f48af7",
+          "sha256": "72b3930f474cdc21b8102fb4141d554d5789cad83871a5851cc551585a9e28ce",
           "bytes": 6509,
           "integrity": null,
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "d4f945754d19e7840e6ef6263907076564607e4b4e613604a2197cb929f41ecb"
+          "shape": "d4f945754d19e7840e6ef6263907076564607e4b4e613604a2197cb929f41ecb",
+          "shape_strict": "1a048d1b399a8326b1e722c66f9faa89c0861cc87d3b2958d561c4f76bd07aea"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/gladlyHelpCenter.constants-DLjsLiMX.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/gladlyHelpCenter.constants-DLjsLiMX.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/gladlyHelpCenter.constants-D0Ox36F7.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/gladlyHelpCenter.constants-D0Ox36F7.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "5deeb5299f64250598e260fd3a41277bdfc6c36bc62235d35464ff8bb4aa0234",
+          "sha256": "852870dcb18aef85c1c3369d305d61b2a61e620d36388c293916df3ece10051f",
           "bytes": 732,
           "integrity": null,
           "names_hosts": [
@@ -313,25 +338,27 @@
             "havenly.us-1.gladly.com",
             "havenly.us-uat.gladly.qa"
           ],
-          "shape": "350571f5e342c2fdaff7542918d8fda63c7c2f89ef121da2121cc1ff2501b986"
+          "shape": "350571f5e342c2fdaff7542918d8fda63c7c2f89ef121da2121cc1ff2501b986",
+          "shape_strict": "4a2ca48f58e1deec229ff839180b91c9d5737b23f0f701e92326fbba391b1431"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/gutters.css-B8gWfqE5.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/gutters.css-B8gWfqE5.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/gutters.css-DTVL41Tv.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/gutters.css-DTVL41Tv.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "13d94a18109333e5c2e5ba3ea39fb18a0ca3b9f2acaaa13c9dcf3d7bdf6691e1",
+          "sha256": "bba6d6313de9cce759c750ab6e2df5909742016dbefcf307af69454cab34b8bb",
           "bytes": 401,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6fddb5e20dbc1eb4e4cbf24ca92a71209a0cd6b506fef0708a90af7475454d73"
+          "shape": "6fddb5e20dbc1eb4e4cbf24ca92a71209a0cd6b506fef0708a90af7475454d73",
+          "shape_strict": "6fddb5e20dbc1eb4e4cbf24ca92a71209a0cd6b506fef0708a90af7475454d73"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/hydrogen-DYRvoAhi.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/hydrogen-DYRvoAhi.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/hydrogen-z0-Y2DqW.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/hydrogen-z0-Y2DqW.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "8a66b062059da5ce98ed07b2e62573e279320d274d8030832631cb31231d1aec",
+          "sha256": "681fafec778f57ef18603bb76c8e969d4ed3fc71bae461892aec7b6589bdc8c5",
           "bytes": 245371,
           "integrity": null,
           "names_hosts": [
@@ -342,15 +369,16 @@
             "dev.apollodata.com",
             "yarnpkg.com"
           ],
-          "shape": "e6c3176b393e520a28308bfb4d169a73ed96bc994aafc0aed6feecbdd59b26e9",
+          "shape": "b4063e58b4d268f9d7007a75f6fe7de5837c1d6713a8a7bd3fc9a078915be3ec",
+          "shape_strict": "bcdaea80c8ddae96719366f81a5b76bca2f7dd86c12b8e6a8ccd7a7777f56e04",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/index.browser-DX1DEj0E.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/index.browser-DX1DEj0E.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/index.browser-VFcHTAW2.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/index.browser-VFcHTAW2.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "7a961e1a1fb6ab60d3dd38cd2af061ac55b2bbb73c46a80a0eb915933e45033b",
+          "sha256": "f3611c32620a11a0d4d5710405caf7068a0094e908142b23a257d922eafb27b5",
           "bytes": 92726,
           "integrity": null,
           "names_hosts": [
@@ -359,75 +387,81 @@
             "sanity.io",
             "www.sanity.io"
           ],
-          "shape": "f7647f12ddf452f037659ffae9113ab4bf6f31302d378c462ec64d321229bc91",
+          "shape": "f3a54baccda57ff43ae339d905a3d5184cb956b2a10429ef77ce919da02544e9",
+          "shape_strict": "0e2b8d32fb2f8e2d31855878b0c705909fbf41dfa7505a74cdfe7332068da8ec",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/interpolateTemplate-BOg0X6jf.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/interpolateTemplate-BOg0X6jf.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/interpolateTemplate-Y0qA5b3F.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/interpolateTemplate-Y0qA5b3F.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "a81b959e843be5dfeb2362f8601ba340a3127fc05004631c73103e0d8eacb7e3",
-          "bytes": 5557,
+          "sha256": "74d542862b18f08d1a2aeb6841d5dadafd8450403fab2232733060d82eab8416",
+          "bytes": 4956,
           "integrity": null,
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "ec55b2512ad56743f9811be06bc2e3fca385e50c0678c4517e3b4ab40cd2f314"
+          "shape": "9ff594634c4316ac00bf8339b0ea5cf94f504b4efb679f731fc5885afafbbd90",
+          "shape_strict": "487f455056422fd38e641a60b5888ba2af948ddfb12b97eeec3e238bb292e6c5"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/jsx-runtime-DxFFYk14.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/jsx-runtime-DxFFYk14.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/jsx-runtime-GB5LtDVb.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/jsx-runtime-GB5LtDVb.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "77ebb91035c98e8d274b8022a6b909bf27f4fcdcfd47f3b0523846b7160b966d",
+          "sha256": "5a2d8cd85a6234162d6ca9958c688e1458789950b41e5d07afd6b413f291ec35",
           "bytes": 864,
           "integrity": null,
           "names_hosts": [],
-          "shape": "b0e8ae1026141b4e79c7af33723eada99766a2e104fce6645e4df08cca678e00"
+          "shape": "072a484b79c88e15ff66dadd96fb405af5146d5d1c970d2e5e05a57a80f23b0c",
+          "shape_strict": "d5d9aeaf2c66696de0d1701cd96dcfa543bda06893afa462352f2f79f8454530"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/maxModuleWidths.css-CKgsW7B6.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/maxModuleWidths.css-CKgsW7B6.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/maxModuleWidths.css-DTlR9Mc_.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/maxModuleWidths.css-DTlR9Mc_.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "929c7ff7eab0c2b6292f89c54334ef9b2c7e255d91e37aba9f9453fb8bd76987",
+          "sha256": "67c4edb5ddaac8766bb54bb23f2b353af161e796c1cd13f44101f11ab4a5cb4d",
           "bytes": 280,
           "integrity": null,
           "names_hosts": [],
-          "shape": "32894592640b41f174a640a873a44de1424ed846f24d1c248dc6058d98b9176f"
+          "shape": "32894592640b41f174a640a873a44de1424ed846f24d1c248dc6058d98b9176f",
+          "shape_strict": "32894592640b41f174a640a873a44de1424ed846f24d1c248dc6058d98b9176f"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/middleware-BMw3xHYX.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/middleware-BMw3xHYX.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/middleware-3p6SInGv.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/middleware-3p6SInGv.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "e5655747991231613eb899023b41ab7ee3effabbbad9801b1ef9be6641409666",
+          "sha256": "7562c953ed95081d0508d417171c8169151b3fb3b6a24fc3849e7882ede7b531",
           "bytes": 27045,
           "integrity": null,
           "names_hosts": [],
-          "shape": "cb0b97f63ee0c175cdee75d51d3bce00dfda9f9ee58215785a92065e2d0e02fb",
+          "shape": "1e730f3aa5e1345020f02a0f0fa01e93ec36bea7e56d21e9e75b045e62cb838c",
+          "shape_strict": "acaab08120d8eb2d3dab251bceb0e4aa083a71c2dbdd8e206258b22ed26dcb8b",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/ogImage-D2ML34vv.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/ogImage-D2ML34vv.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ogImage-Bjgl8PNn.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ogImage-Bjgl8PNn.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "b3caf73946828927ac98e43a1328ac1b83e83da89f4285cfd8424778ce8677d9",
+          "sha256": "c35003236f1589d72885759018c24eaf6eb491883bd30e5e62c72878ffc1e068",
           "bytes": 729,
           "integrity": null,
           "names_hosts": [
             "burrow.com"
           ],
-          "shape": "79c0b4b4be7ae4117488cb75be7f2c05e266860cd35571f2599702230d978aad"
+          "shape": "79c0b4b4be7ae4117488cb75be7f2c05e266860cd35571f2599702230d978aad",
+          "shape_strict": "79c0b4b4be7ae4117488cb75be7f2c05e266860cd35571f2599702230d978aad"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/production-D3cB6yxv.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/production-D3cB6yxv.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/production-CRatoei_.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/production-CRatoei_.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "0f2a7f97ffd64326189a5102b08536183b0a681deb56302f39efc70567ae3819",
+          "sha256": "2325dd5364cd31fe5c1726dd1335170295fc152354f9dba944d8eea2a081df83",
           "bytes": 31838,
           "integrity": null,
           "names_hosts": [
@@ -437,47 +471,51 @@
             "monorail-edge.shopifysvc.com"
           ],
           "shape": "8cd65a755c4f5a26c419524f6c4a22f349ce136bae6e1085e344b1086ec1ab28",
+          "shape_strict": "e842277779d211cab44f88cbc6f868d5948ea072486848d0a26a35bcbde1d04c",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/provider-Djf2FA9J.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/provider-Djf2FA9J.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/provider-BFeI77v-.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/provider-BFeI77v-.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "ef34ad0e33e2018be6422e24ac4667e2d6ba6c3b52d9d485eacb57f65256ac3f",
+          "sha256": "d03c86e52a775b8032a1c8b36bd9524f1d4cc70fb131648898b8697353a12bbf",
           "bytes": 765,
           "integrity": null,
           "names_hosts": [],
-          "shape": "878e5fc2093292ffa529d7575f0195d4e6f68c873c39bbdf9e450e16864f6d74"
+          "shape": "878e5fc2093292ffa529d7575f0195d4e6f68c873c39bbdf9e450e16864f6d74",
+          "shape_strict": "ecef97470a5d0d267f1e03e5cb1896f47381cf93e1f8515da7be44916c4f7cee"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/quickShipTabTracking-CyOg5SsV.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/quickShipTabTracking-CyOg5SsV.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/quickShipTabTracking-CBEfkmba.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/quickShipTabTracking-CBEfkmba.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "98180ced67c34c39977faeb4312743c7ff530b73ff4e297e46bd1f86414b80d3",
+          "sha256": "ae021038edcfedc4896ca5f382c558e6eabb5d1c7868709ba554c55bb950f96e",
           "bytes": 1331,
           "integrity": null,
           "names_hosts": [],
-          "shape": "46c885df6cca4e27aa7204dd1fbc0e4015388448d6bf8308f8942caac966c0cf"
+          "shape": "46c885df6cca4e27aa7204dd1fbc0e4015388448d6bf8308f8942caac966c0cf",
+          "shape_strict": "1c3fedb918146124377de01ed89ba6d6d948b466997d0fc73ec95957c0b16aec"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/react-CZ4JcPhN.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/react-CZ4JcPhN.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/react-BEz68c0r.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/react-BEz68c0r.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "3cb4a069fc17562e50404856523de3522487fccb009184dad6f99d0c12a77f24",
+          "sha256": "70b112e991a7598e7dc877d6bd5b08467d38cfd1606a7752f48a34fddb52d44c",
           "bytes": 7467,
           "integrity": null,
           "names_hosts": [],
-          "shape": "111fe0287cb17020f21bb196c2470a1901d237d310c27c048670b8193a2004e5"
+          "shape": "111fe0287cb17020f21bb196c2470a1901d237d310c27c048670b8193a2004e5",
+          "shape_strict": "6a0806729bcad8b7557332088e0ae339fe9dbefcc64a36a7ccfb9441f6ba6375"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/react-dom-DZyQf-hB.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/react-dom-DZyQf-hB.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/react-dom-gf_GFoMn.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/react-dom-gf_GFoMn.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "3017a107616c21de6fe055e93da22d12130d1aef9a4608db31573d4ed357f012",
+          "sha256": "d42ec2f3e934c757c10a1eb0d877628cfffcff51c9fffd373a211ea279567c42",
           "bytes": 132879,
           "integrity": null,
           "names_hosts": [
@@ -485,15 +523,16 @@
             "www.w3.org"
           ],
           "shape": "6ccc3c9d96f6cb9c400598f3049dce76ad2ded41174dde5e0dc92d21855f4adf",
+          "shape_strict": "687679d4eac966026a010141b2f7f83f87954e7ae3f94f88b2748545a4ad1676",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/root-suc-DQAu.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/root-suc-DQAu.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/root-BQFljvdO.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/root-BQFljvdO.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "9a5aa5bffff6b6d3715be4aaddd3878ae7b71a7528fb194b93cefb788ef288a9",
-          "bytes": 69211,
+          "sha256": "e36ef53c68d6b62799d166f4859e0f17bd328768da1d17b218273b9a50e071f1",
+          "bytes": 68933,
           "integrity": null,
           "names_hosts": [
             "burrow.com",
@@ -508,26 +547,27 @@
             "www.tiktok.com",
             "www.w3.org"
           ],
-          "shape": "6174dc9d98fe41de6942312bff7ba1cabd4dcaf0207c91591b2d89fb6239dff3",
-          "builds_address": true
+          "shape": "8d0e05919dbfecd80120df02d2b80e94b0982facf19c23651f7db7422a527c84",
+          "shape_strict": "d6e69daf02b235526a752886a03b1f38d8581ab4838acd8b59387914ebcac366"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/rootCart.constants-BLEA8CWV.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/rootCart.constants-BLEA8CWV.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/rootCart.constants-Dyc3LAOi.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/rootCart.constants-Dyc3LAOi.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "143ee499e55a26a963b98f65508ab0f54effd0cbda7f6805515e7abca47e3b82",
+          "sha256": "9fdfbbfcec5aad82bc30dac7d6bd84505e12f7da7d43d12fc32db9f4b3aee946",
           "bytes": 289,
           "integrity": null,
           "names_hosts": [],
-          "shape": "b6b2001d528ee85b8932cb21a65e2078f5f62817bfb737466e68f08157bba604"
+          "shape": "b6b2001d528ee85b8932cb21a65e2078f5f62817bfb737466e68f08157bba604",
+          "shape_strict": "b6b2001d528ee85b8932cb21a65e2078f5f62817bfb737466e68f08157bba604"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/sdk-wa11be0-.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/sdk-wa11be0-.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/sdk-CzrcVdiA.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/sdk-CzrcVdiA.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "09f59f1895cea563e89558b39e8433912aa57b7859be90d0f00034e109e234fc",
+          "sha256": "90b911c701b0f8fb4b40e3e00d00ed74fa04bcf38b2287b1ec0a2b265e07f88d",
           "bytes": 111390,
           "integrity": null,
           "names_hosts": [
@@ -535,136 +575,122 @@
             "spotlightjs.com"
           ],
           "shape": "f2bd71bc625a52e5a2ac4303be7a9243efa66257ee7dd12802b6f7ce82375dd1",
+          "shape_strict": "cb412f3ad015ccc5043ec8e2c71ee3ee2e917a4730347733622bf32f5edb1e83",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/toString-CzvTeIbN.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/toString-CzvTeIbN.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/toString-Csn9qZAv.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/toString-Csn9qZAv.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "a6a2fc3533d1b1f10d762fc20f3c946623fe3bd73453d46f53479e5f1ec0863f",
+          "sha256": "beaea15a8d2b818035b7ad5c9ee28725f84dabb325857156610ae7d06bdf1948",
           "bytes": 1304,
           "integrity": null,
           "names_hosts": [],
-          "shape": "b161fea159ccaca5186d6788a989cc99a518274733b449b1f55fd4db5e293a75"
+          "shape": "b161fea159ccaca5186d6788a989cc99a518274733b449b1f55fd4db5e293a75",
+          "shape_strict": "6a3a4925eb9e0080ac23035302720d039a5e2b85cc626654cba6ff9220400368"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/trackingEvents-3ZxNYpna.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/trackingEvents-3ZxNYpna.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/trackingEvents-C34yyNYj.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/trackingEvents-C34yyNYj.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "b94fb36cedfb9558cde61d9af3d183ed675a8424c4b21f7545829bf6a768f125",
+          "sha256": "9ccf1999a2be7c6b15e94fec2fca7d3a62b0884e2eadc1f0ada5d076446f814a",
           "bytes": 288,
           "integrity": null,
           "names_hosts": [],
-          "shape": "0af0f774668f6f700e6c78b3c29fed487af93f797f969c8e6f9362c4aba2f850"
+          "shape": "0af0f774668f6f700e6c78b3c29fed487af93f797f969c8e6f9362c4aba2f850",
+          "shape_strict": "0af0f774668f6f700e6c78b3c29fed487af93f797f969c8e6f9362c4aba2f850"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/tslib.es6-C-eyPFh9.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/tslib.es6-C-eyPFh9.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/tslib.es6-BXuttclk.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/tslib.es6-BXuttclk.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "daaa28b2ad79b4e08acd218376313fb88fbd51bdf84a3e85372c76261bee7c64",
+          "sha256": "8ea2accf818ea7128cd82c312f16f863ea2fe3a1418d7255acdbdf484d638d5f",
           "bytes": 4786,
           "integrity": null,
           "names_hosts": [],
-          "shape": "2ebffb387f152a098c553facd3eb44cee97687466571407e53c08c628d52ad24"
+          "shape": "2ebffb387f152a098c553facd3eb44cee97687466571407e53c08c628d52ad24",
+          "shape_strict": "f0e292e0d8a63fa49da8c9d83a4c51b34a4883729e57302d4d42d891f37fafdc"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/types-D5TQU1xO.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/types-D5TQU1xO.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/types-LOmQIaFR.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/types-LOmQIaFR.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "c9c9892281daa911e091b2f0ed79593104cba88c1be1161a8ce87bf97853fd5a",
+          "sha256": "76b9bc68764f054e4d414b6be7a1daef204151bda29efc3ec50ef81522f5eed7",
           "bytes": 1527,
           "integrity": null,
           "names_hosts": [],
-          "shape": "0c8babc6bf940b2db88bfa918baeff91a04163ea6ca2786bfe0ca9847750436f"
+          "shape": "0c8babc6bf940b2db88bfa918baeff91a04163ea6ca2786bfe0ca9847750436f",
+          "shape_strict": "21d8237b02fb2c0bf101f1f630db7272befb84eae3a74b935401522d74ff4414"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/useRootSettings-DASUhjbt.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/useRootSettings-DASUhjbt.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/useRootSettings-DdlVOGrr.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/useRootSettings-DdlVOGrr.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "cde71f2d687e59771b3cb070276851a3804f75ba24ccca5737e89c8a2e4f853c",
+          "sha256": "6a8e2eacaf20b5a0652569bb9c27a4dd75fd9f2ab96e99084d981a89bfefd80a",
           "bytes": 1181,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c1e22ffd8e98699b7a98d6207223610e7b70b075b18622e0198788871ec82176"
+          "shape": "c1e22ffd8e98699b7a98d6207223610e7b70b075b18622e0198788871ec82176",
+          "shape_strict": "0233cc0317cfb72c8956d74ca25ef4bafd90cb8771385f1ef9ec0f908c7a8bdd"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/useSegmentCartAttributes-BH4rPn7A.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/useSegmentCartAttributes-BH4rPn7A.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/useSegmentCartAttributes-C7ZITeGM.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/useSegmentCartAttributes-C7ZITeGM.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "b9875986f74581763f3354a5cdb74731539a6385980fc012d177680b5b84d556",
+          "sha256": "93933531f8305ca0896e6a2ddff575da34bc3c0dfe9fe3b9d3d41eb6610fc384",
           "bytes": 84908,
           "integrity": null,
           "names_hosts": [
             "cdn.segment.com"
           ],
-          "shape": "4bf9d1987a052b6589d5b5ee7957e6a9b4c4c61d2e77641041077f5cf1ed9638",
+          "shape": "b117dc1fbc2c5f84b8b7bb9d3acfee14def999b44f0b8a652c62be92e1087cbe",
+          "shape_strict": "27ef60b5469bbc023b04d3e813090ca7db95334e5a8334801e263763177c4a10",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/useSwatchContext-C4pJfnjR.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/useSwatchContext-C4pJfnjR.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/useSwatchContext-oCmW6y-i.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/useSwatchContext-oCmW6y-i.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "65e2f4b06d6739cff4dc739a97070327a2de8073e009680086002cb9eb818795",
+          "sha256": "89e302c336ec30ff23d5e28a4bf131b426b2f2ff1f0e2356111d369ac724b5c3",
           "bytes": 424,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4c0f1b9c24164e6aaa0fdac8822831e6a47cb7328aec0e68caff1d73b1742be2"
+          "shape": "a2e11a3ca92b96570baa662c78a83ab1925b4d3c9a95c63ad3fd735fa56e9a8c",
+          "shape_strict": "a2e11a3ca92b96570baa662c78a83ab1925b4d3c9a95c63ad3fd735fa56e9a8c"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/utils-BCDcKWPA.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/utils-BCDcKWPA.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/utils-C2GhsrlY.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/utils-C2GhsrlY.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "883e8e82d9ad62a8c11462c5e3f40d9adb7eea41fbaf197ef34c47e2f16980f7",
+          "sha256": "2e275f699537649b0f9a53eada54a93549c7dc301afa7e65e63dc9084fa2437a",
           "bytes": 1390,
           "integrity": null,
           "names_hosts": [],
-          "shape": "acea365cb9e4fd5a9b9a1b81daedca4001d59f2127c6e02d2765b8007f4610cd"
+          "shape": "785d589b996b7989e8599a299e326600a696f4b8e9a108811e9430dccd5117e2",
+          "shape_strict": "da9857bfde319ff31a80177f376ee48ac883377d322caad03647a1ddea20516b"
         },
         {
-          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/visual-editing-ZCgNL9YA.js",
-          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5472749/assets/visual-editing-ZCgNL9YA.js",
+          "key": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/visual-editing-DYHthmZn.js",
+          "src": "https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/visual-editing-DYHthmZn.js",
           "host": "cdn.shopify.com",
           "kind": "preload",
-          "sha256": "3e0b49400f45d566183461ff8bc955085ff1f0072c8dd812db2a0ea67c0984f1",
+          "sha256": "7673aa3461649022ab50c4f1cdda314331ee032dae1bbff03c96582ccfff2b77",
           "bytes": 1888,
           "integrity": null,
           "names_hosts": [],
-          "shape": "264428e318bcb0bb7893b3bc9b3356fd2de24ebde1c1ab8a4b42c1f4433dc9a0"
+          "shape": "bba2dd5275c59b52f4a4c06349844c39f2dd5a60dbf11ab6fe7401d7bad94d8a",
+          "shape_strict": "2a66521ae0bc1d702a82f98e1e1880a1292f39d58d249bf12e6191e800e08443"
         }
       ],
       "inline": [
-        {
-          "sha256": "0eb10b62685be6ce84a943b438d8955374ffb0cfba081310c8b22a5a044f3bdb",
-          "shape": "35d5dcd5a9fa48438b39759450d1044af0a2161b087ba7d0f1aa269db1faaeff",
-          "bytes": 436,
-          "kind": "classic"
-        },
-        {
-          "sha256": "0fd4b9297b1249a8ca29517725ff81db610718a80558c99a2df7f9ad8e853597",
-          "shape": "8f1a66bb3132bd59867f5baedeb2e755bfbe69ce10d24878f5514897051fe90d",
-          "bytes": 16,
-          "kind": "classic"
-        },
-        {
-          "sha256": "22e7ad077032eb51daeae35671ed471a2d3877ff4ccdc12e073f63477ae3620b",
-          "shape": "8f1a66bb3132bd59867f5baedeb2e755bfbe69ce10d24878f5514897051fe90d",
-          "bytes": 16,
-          "kind": "classic"
-        },
-        {
-          "sha256": "2b23a0cef07624de1cb14dc8b22b3381040113e5eb5de2846eb678f2e8ea1670",
-          "shape": "af7f555578dcb32742c87705e5702d60821b137cd289f6c0867cec3e7486a0c1",
-          "bytes": 8854,
-          "kind": "module"
-        },
         {
           "sha256": "44164d886dd9b5bdba5e2ffaf7e55179c53804f86b7f172fb292d7311aeb08d1",
           "shape": "44164d886dd9b5bdba5e2ffaf7e55179c53804f86b7f172fb292d7311aeb08d1",
@@ -672,27 +698,21 @@
           "kind": "classic"
         },
         {
-          "sha256": "714169df8993bfe7a802727316d1c8ea871fea0d0c544bf487f0a9b99f1e43e4",
+          "sha256": "679dd1a67837eb9a50d6dd8a4ffffc774625caea0996fc08ad603bad2642d5dd",
           "shape": "e05e94b3358124b7e8af07d2fa25b4b1dc6a83b098d67ae896666ae3a3a88635",
-          "bytes": 107529,
+          "bytes": 107563,
           "kind": "classic"
         },
         {
-          "sha256": "7e4d21abcbd5084aff9b115fab65013ac5ffd20f8dc98677334fdbd25021d20b",
-          "shape": "8f1a66bb3132bd59867f5baedeb2e755bfbe69ce10d24878f5514897051fe90d",
-          "bytes": 16,
-          "kind": "classic"
+          "sha256": "79597cafc676329e22918eb7eaceace53ddd96c94894cb4d5f8901a062423b77",
+          "shape": "2bee7c3ae14f72cc3720387a7bd4966d7f41069c02e348c45591ad44a06feb58",
+          "bytes": 8854,
+          "kind": "module"
         },
         {
           "sha256": "806a1fb4bb9a88c8a611ea46bf4ed6939dff2074c947a44565f7629c0dc3bec7",
           "shape": "e0c5d0cd9546d98645d4b2d87b17b0e6ec4372c8553ed318e1e0b682156a637c",
           "bytes": 198,
-          "kind": "classic"
-        },
-        {
-          "sha256": "8f1a66bb3132bd59867f5baedeb2e755bfbe69ce10d24878f5514897051fe90d",
-          "shape": "8f1a66bb3132bd59867f5baedeb2e755bfbe69ce10d24878f5514897051fe90d",
-          "bytes": 16,
           "kind": "classic"
         },
         {
@@ -702,27 +722,33 @@
           "kind": "classic"
         },
         {
-          "sha256": "a2de2e58c50b3a040444955e5bed514b82e241acde87d5586be2336f0097e375",
+          "sha256": "9d4f08ac4e1894b25277f6ee0534978abd346373f56d8cf2bfb1ba30db9879cb",
+          "shape": "e05e94b3358124b7e8af07d2fa25b4b1dc6a83b098d67ae896666ae3a3a88635",
+          "bytes": 5262,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a43d48bf1ae05e02ab02134999d330b699424750590b2f5e91fecbc8a963ad62",
+          "shape": "35d5dcd5a9fa48438b39759450d1044af0a2161b087ba7d0f1aa269db1faaeff",
+          "bytes": 436,
+          "kind": "classic"
+        },
+        {
+          "sha256": "a7b184efc6db3070eb138216ce988c4adb40b13a54bbbc308b9ff0be71f9e0eb",
           "shape": "8f1a66bb3132bd59867f5baedeb2e755bfbe69ce10d24878f5514897051fe90d",
           "bytes": 16,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b8d520dcceb1521f75518aeba86ad24aa682ffd4d19389362c106e7648c5970f",
+          "shape": "e05e94b3358124b7e8af07d2fa25b4b1dc6a83b098d67ae896666ae3a3a88635",
+          "bytes": 135147,
           "kind": "classic"
         },
         {
           "sha256": "bea20a36d783513df0864aecd53d531c8c18bc74e7fcf5d968cabd12f7cac31d",
           "shape": "6b36d40e3ebb54930a39fc4a69fc23deea5381338c3335533c61e503282290f5",
           "bytes": 547,
-          "kind": "classic"
-        },
-        {
-          "sha256": "cf280d731f419e54483672cfc24f8fde370f7e9ecf6552be4aa16ff4f61b434b",
-          "shape": "e05e94b3358124b7e8af07d2fa25b4b1dc6a83b098d67ae896666ae3a3a88635",
-          "bytes": 135147,
-          "kind": "classic"
-        },
-        {
-          "sha256": "e4d4fd2ae78400e9f08b796c9a54d8ec74d0cc8649ac58c5e0fba640d53591f8",
-          "shape": "e05e94b3358124b7e8af07d2fa25b4b1dc6a83b098d67ae896666ae3a3a88635",
-          "bytes": 5262,
           "kind": "classic"
         },
         {
@@ -798,6 +824,12 @@
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 47 script files"
+    },
+    {
+      "at": "2026-12-21T19:18:35.665Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "47 high:script_added, 1 high:inline_changed; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:12:37.988Z",
+  "taken_at": "2026-12-21T19:17:04.708Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -32,7 +32,8 @@
           "bytes": 218,
           "integrity": null,
           "names_hosts": [],
-          "shape": "1d662559680a3d2fca25a9421d1977c0e756867f1de933fcfe3f9ef9a6141971"
+          "shape": "1d662559680a3d2fca25a9421d1977c0e756867f1de933fcfe3f9ef9a6141971",
+          "shape_strict": "1d662559680a3d2fca25a9421d1977c0e756867f1de933fcfe3f9ef9a6141971"
         },
         {
           "key": "https://asset.fwcdn3.com/js/module/integrations/shopify.js",
@@ -46,7 +47,8 @@
             "docs.firework.com",
             "www.w3.org"
           ],
-          "shape": "6edd7ba3bc06a45589bcee198e9f34a9e67d005865ca39bacc07748691a98292"
+          "shape": "6edd7ba3bc06a45589bcee198e9f34a9e67d005865ca39bacc07748691a98292",
+          "shape_strict": "acfafcf2df64b277716fd39898dd8fca89c188a3c251da619845a15d57e6068f"
         },
         {
           "key": "https://cdn-widgetsrepository.yotpo.com/v1/loader/k9U3ir6NipYghgdtZL7sTQ",
@@ -65,7 +67,8 @@
             "kyliecosmetics.com",
             "rwrd.io"
           ],
-          "shape": "b62ef98b9ed4c7de53ae869727b48e7e62341eba110bfc25969c29737d4fb278"
+          "shape": "b62ef98b9ed4c7de53ae869727b48e7e62341eba110bfc25969c29737d4fb278",
+          "shape_strict": "361ebddba6da36f44923a8222572c3bc998cf3dee1d9077c4b33060f0f507e7b"
         },
         {
           "key": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
@@ -76,7 +79,8 @@
           "bytes": 26819,
           "integrity": null,
           "names_hosts": [],
-          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78"
+          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78",
+          "shape_strict": "4e8b9396b099b163177e95a075c4de7bac30ad47df0df1626165cba448e6714d"
         },
         {
           "key": "https://cdn.shopify.com/extensions/01a27d89-049c-734a-8d87-3dca585b176b/onetrust-consent-management-68/assets/storefront-consent.js",
@@ -87,18 +91,20 @@
           "bytes": 19504,
           "integrity": null,
           "names_hosts": [],
-          "shape": "0e3130f545ffc5f7db0731e191b0e3402e6cf164044e547e015790ad946a4000"
+          "shape": "0e3130f545ffc5f7db0731e191b0e3402e6cf164044e547e015790ad946a4000",
+          "shape_strict": "cee6d9f45331a834dac06dc93113c1c7ff063d07302f8ed333b7d59a8b8f67bc"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
           "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
           "host": "cdn.shopify.com",
           "kind": "module",
-          "sha256": "6b3bc6ce762bce6291925240aec618e1dd482d04e5c2dcaa66c15b8bdb13c2f7",
-          "bytes": 751,
+          "sha256": "6fa689b5e2f2e7b4e8281f9f2d5f2415333ee90a182bf09709d75b5a8aa93b97",
+          "bytes": 778,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4438bf6c5accc34011f815d130a7438fbcbd0079bb06633ee146d48a973c0785"
+          "shape": "ed4250edd009fd7787bba9e0cec8ff5f4484aab874bf104296280908df3306ac",
+          "shape_strict": "d059b9abe5f341852f455c0af8242ba9824c3d144185a2d26c39133501ff657f"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
@@ -109,7 +115,8 @@
           "bytes": 1406,
           "integrity": "sha256-mv1VUnQosplAqPGqcW2WeI5E1cJCxTOCtBzoWjoMnhg=",
           "names_hosts": [],
-          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43"
+          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43",
+          "shape_strict": "ea860c6a41a4e5f3c8454b02a5c1b9a3a6fd14be465aec732273be6f594afdfa"
         },
         {
           "key": "https://cdn.shopify.com/storefront/standard-actions.js",
@@ -120,7 +127,8 @@
           "bytes": 11389,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29"
+          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29",
+          "shape_strict": "7b7e71c439c8c6bc21afa3bd568f55aa421868025c0d105a69d946a58c2d83db"
         },
         {
           "key": "https://foursixty.com/media/scripts/fs.embed.v2.5.js",
@@ -145,6 +153,7 @@
             "www.x.com"
           ],
           "shape": "f98cceb5f169c18a46f56acf863a038e53d01eee3ed52f72c9b4b11115eb0d9f",
+          "shape_strict": "0146fa653d8ea063367293fc1dd9b89e75577ec561c4cefac0c4292ce165a35d",
           "builds_address": true
         },
         {
@@ -160,6 +169,7 @@
             "events.attentivemobile.com"
           ],
           "shape": "d0bc1f302f26bb505c3f8c180684e17a9ab3ef06b172d306b2de5b83def9e667",
+          "shape_strict": "b634b95fa8048b09e42677507a83e1b48d63464f4c48334df203e8590442f9fa",
           "builds_address": true
         },
         {
@@ -173,7 +183,8 @@
           "names_hosts": [
             "instant.page"
           ],
-          "shape": "5923ce945976c5426356d632ba03e9c32c1f4b309e624cada07700b397174fc1"
+          "shape": "5923ce945976c5426356d632ba03e9c32c1f4b309e624cada07700b397174fc1",
+          "shape_strict": "d5f4d377fcc159b78539ab0b16e82aa4dcf8de07b72cd73062e723296eb89b6a"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/1643.js",
@@ -184,7 +195,8 @@
           "bytes": 12698,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3734cc78b2b96f0c90975fc9f6a0609ac4cb173e35b97350b76d5547fdc58005"
+          "shape": "3734cc78b2b96f0c90975fc9f6a0609ac4cb173e35b97350b76d5547fdc58005",
+          "shape_strict": "20837a136556bbf04cfb7e48479ca30f6b231d9dc38a287c85d1c11a5f68f503"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/1794.js",
@@ -198,7 +210,8 @@
             "cdn.shopify.com",
             "www.w3.org"
           ],
-          "shape": "99d94d4dd2d538e50d2d80c0c69325ac2e325009eb57aa7169ebf2770bd902d8"
+          "shape": "99d94d4dd2d538e50d2d80c0c69325ac2e325009eb57aa7169ebf2770bd902d8",
+          "shape_strict": "6f1ac5b3f6db94816793a58321c04c75dabb81dd1f2813d0a98d2f124f6cc51b"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/2513.js",
@@ -209,7 +222,8 @@
           "bytes": 2057,
           "integrity": null,
           "names_hosts": [],
-          "shape": "06c204c52e73da2dc442ad8b96083ae8a3a44c691176f256f846822bafdcfd83"
+          "shape": "06c204c52e73da2dc442ad8b96083ae8a3a44c691176f256f846822bafdcfd83",
+          "shape_strict": "92aceaaaa6884cf8bfb0a7270f8892eb8411ddc41f5585a617504695ff93137e"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/2973.js",
@@ -220,7 +234,8 @@
           "bytes": 51875,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a585861f0a4a7c92fa5c56a458d19e09c60c967cb91ef3b1457616d422c5213a"
+          "shape": "a585861f0a4a7c92fa5c56a458d19e09c60c967cb91ef3b1457616d422c5213a",
+          "shape_strict": "303bb5fd9886f36f2c0b47f694240b57863d23423e65f087a2806be6d902ec19"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/324.js",
@@ -232,6 +247,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "4fc56c6509b922271834456b2d16dff06bd4e9b0930b9f9a3748dc200b91bca9",
+          "shape_strict": "03e002991d83fc3f3f9f1247e4f8cc28a9350d9177b48f6fb9da44b7ebd0c54e",
           "builds_address": true
         },
         {
@@ -246,7 +262,8 @@
             "cdn.shopify.com",
             "www.w3.org"
           ],
-          "shape": "3ad10ee656a749fa74c77b98c0ed6834cce4ae522bc65c9493d8fe0509b11973"
+          "shape": "3ad10ee656a749fa74c77b98c0ed6834cce4ae522bc65c9493d8fe0509b11973",
+          "shape_strict": "78d71b32ddcf798f7c061ede4b3182fe2698fa0dbd46156f79206c86026ac765"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/3922.js",
@@ -257,7 +274,8 @@
           "bytes": 6099,
           "integrity": null,
           "names_hosts": [],
-          "shape": "1d60d8100751972211f73cbe8f71d3460aa12cccfca7b336dd12b9946878faf0"
+          "shape": "1d60d8100751972211f73cbe8f71d3460aa12cccfca7b336dd12b9946878faf0",
+          "shape_strict": "b328ef35cb39344cbd4d5c0d2656fd5ffe086c15181a04f30160a16d926e7eaf"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/4294.js",
@@ -268,7 +286,8 @@
           "bytes": 2222,
           "integrity": null,
           "names_hosts": [],
-          "shape": "501373b5ee459fa62e7deae0b6a08831cbb1382f5fd68a2b9805b190971ddd6f"
+          "shape": "501373b5ee459fa62e7deae0b6a08831cbb1382f5fd68a2b9805b190971ddd6f",
+          "shape_strict": "c5ded1d38fa1efcf6b7315c205dd443c2d5daaa9b5c6dddb869cedc4710b81f6"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/4455.js",
@@ -280,6 +299,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "aa0e559ae801652b81b2e85492ad04f48a5f30cd303f0b2a6e35b726df5da1fd",
+          "shape_strict": "9e54ea61a18e1ced9f15b29ad538e48140f39bb7dcb6e926d01fd893b3d8c7a3",
           "builds_address": true
         },
         {
@@ -291,7 +311,8 @@
           "bytes": 13901,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a8ccebe23f5ac976548e2bd8fa46288c95c78dc299202c1fa67541314b270df5"
+          "shape": "a8ccebe23f5ac976548e2bd8fa46288c95c78dc299202c1fa67541314b270df5",
+          "shape_strict": "61c726221386a0d3722dd5d07d5ac5ce7cc2f1e93b06d37f2b0e155e7b6202d0"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/5156.js",
@@ -302,7 +323,8 @@
           "bytes": 130,
           "integrity": null,
           "names_hosts": [],
-          "shape": "88ce3a7da7c621ac5b091aab6a61c0dc0da4a2aafd52800f91b5ae734c00f9d5"
+          "shape": "88ce3a7da7c621ac5b091aab6a61c0dc0da4a2aafd52800f91b5ae734c00f9d5",
+          "shape_strict": "01191c46fc6483ac00c4f70b0d8d69393913ce3fb29e3d91c7792224181dc6a3"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/6298.js",
@@ -313,7 +335,8 @@
           "bytes": 2080,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8d4724f980716f44923d4385179e8878b3ca93a23b25495add5cad4e441f73a8"
+          "shape": "8d4724f980716f44923d4385179e8878b3ca93a23b25495add5cad4e441f73a8",
+          "shape_strict": "082f79353cb59d3287fb37b76a451d9d8c84eafb183ad18f496dedcc7394e112"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/6749.js",
@@ -324,7 +347,8 @@
           "bytes": 27420,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e3f26dd0c5dcbcaeb86ebdef15dbb722565993d02b7ee5f7223ea7bbd9bb83d4"
+          "shape": "e3f26dd0c5dcbcaeb86ebdef15dbb722565993d02b7ee5f7223ea7bbd9bb83d4",
+          "shape_strict": "961464b40196ca41712df33b922d793b15d3f96e41d2fd2cd13c35e844db9fcc"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/7529.js",
@@ -335,7 +359,8 @@
           "bytes": 4089,
           "integrity": null,
           "names_hosts": [],
-          "shape": "524c7df547ea322dae2dea58de0b1db47e7f4e291afd52a1d7d9356660228da2"
+          "shape": "524c7df547ea322dae2dea58de0b1db47e7f4e291afd52a1d7d9356660228da2",
+          "shape_strict": "bd027e44e1ad42a4f92e85f1c972222632f229ea5a1b4a1556d9467bc8e16e47"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/9841.js",
@@ -349,7 +374,8 @@
             "js.afterpay.com",
             "www.w3.org"
           ],
-          "shape": "0b23c51ca0136f266cd4c020a0b79b710a52a994f03fc6a36da7213552f67a0f"
+          "shape": "0b23c51ca0136f266cd4c020a0b79b710a52a994f03fc6a36da7213552f67a0f",
+          "shape_strict": "f0fad557d452a7cc0972c266d759fecd51bdc043a8cb39179037e77cfc1663a5"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/ipmodal.js",
@@ -362,7 +388,8 @@
           "names_hosts": [
             "pro.ip-api.com"
           ],
-          "shape": "0111577a48f87a7fc6a92c9d32868424d8f8614ed967b8b9e9cbcbd962817830"
+          "shape": "0111577a48f87a7fc6a92c9d32868424d8f8614ed967b8b9e9cbcbd962817830",
+          "shape_strict": "6391244250474d9cf94e93797df51830ff5716fe2b46979f241f71d45482ff54"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/layout.theme.js",
@@ -380,7 +407,8 @@
             "stg.api.bazaarvoice.com",
             "www.w3.org"
           ],
-          "shape": "984ceb11302ab4e63a4508aebd560b1daab6266a9d684ee162c7fb03e726fef8"
+          "shape": "984ceb11302ab4e63a4508aebd560b1daab6266a9d684ee162c7fb03e726fef8",
+          "shape_strict": "021dd8a6b961df22c22a33845aa64cc44712272e2297b8c5131fed4cd9e6f731"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/runtime.js",
@@ -392,6 +420,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "bcc350f8aca485b2e6b3b40e27de015849638faf442f764d38a12de317d89e58",
+          "shape_strict": "6bcc933496885d2bf706695aca873e27f8ac7791ce4e16964320a6e787e8c7f7",
           "builds_address": true
         },
         {
@@ -403,7 +432,8 @@
           "bytes": 6411,
           "integrity": null,
           "names_hosts": [],
-          "shape": "0a6a3b770345a6326f685eb7c867e689f469866aaad658cd9f6219f5bc6cf04d"
+          "shape": "0a6a3b770345a6326f685eb7c867e689f469866aaad658cd9f6219f5bc6cf04d",
+          "shape_strict": "071d048470576b7a06dd279614d932423be8441be761c43854029521c181f2c8"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shop/t/2888/assets/vendors-vue.js",
@@ -425,6 +455,7 @@
             "www.w3.org"
           ],
           "shape": "664b71c35bae4548851c5729b756c142c9d1bb7175eb1b742ec5167e522f5487",
+          "shape_strict": "972284f67ec722c301fadac6ff8b35b746cc3afaee2b623c7be7732c7075ac6e",
           "builds_address": true
         },
         {
@@ -441,6 +472,7 @@
             "vue-i18n.intlify.dev"
           ],
           "shape": "18c18a210ff16bcf5ec77f9da963de2d23541b9c7cca107787838662665a9700",
+          "shape_strict": "40c8bbdaea9031b770778e93817da1b7c3a57aa5bfb54a2b25f229b3644c1165",
           "builds_address": true
         },
         {
@@ -452,7 +484,8 @@
           "bytes": 3438,
           "integrity": null,
           "names_hosts": [],
-          "shape": "95d9d6646828d30a49a5c0c412e7a720e9886527a3e70e8aa15bc4a51928ad55"
+          "shape": "95d9d6646828d30a49a5c0c412e7a720e9886527a3e70e8aa15bc4a51928ad55",
+          "shape_strict": "fa3fd52ed69b9889a3ce39e3611a1a9b8065039c48b76f462910ce9361a48a9f"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
@@ -471,6 +504,7 @@
             "otlp-http-production.shopifysvc.com"
           ],
           "shape": "f1da8258f19845311ddc4cff91ee5c71924f2d98c620fb686ec19d2fae1b9410",
+          "shape_strict": "2ed48ece943071b6b680a7122de0b995f6ffd7172866fc5bf608d7e65ea76084",
           "builds_address": true
         },
         {
@@ -482,7 +516,8 @@
           "bytes": 44312,
           "integrity": null,
           "names_hosts": [],
-          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d"
+          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d",
+          "shape_strict": "e8a2abcc4458a08f92bcb77e664b22b53147b80aa0dc62e35f2a2c5f7c68c565"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
@@ -493,7 +528,8 @@
           "bytes": 14007,
           "integrity": "sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=",
           "names_hosts": [],
-          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe"
+          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe",
+          "shape_strict": "7a207bf73008cd6aa8034b66a07cfc218310d24411389cb327c47d08a5f7ccc6"
         },
         {
           "key": "https://kyliecosmetics.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
@@ -505,6 +541,7 @@
           "integrity": "sha256-q06R2qqzcI85U2jIYyTrMzhRaD05kBj66X3Qk1FYuF0=",
           "names_hosts": [],
           "shape": "5126154c39f097acbd1e9ee8af56debe85b7f14b3e9758d399694267effdba8f",
+          "shape_strict": "3401f4fd7261ae1e9e298b7e1e3d91f55367c37d7ee3614054bcac4aa22e50b4",
           "builds_address": true
         },
         {
@@ -515,14 +552,15 @@
           "masked": {
             "default_configuration_id": "2085355762"
           },
-          "sha256": "68da3d27516ca8cc4afa28d8d568c48f5450c1e728e5888df253e357a8560080",
-          "bytes": 16850,
+          "sha256": "b68aebbaa0e3bf19891c49d6c9dfed84e5061f4db880d297da3c471ccbbab6bc",
+          "bytes": 16722,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
             "extensions.shopifycdn.com"
           ],
-          "shape": "f0d4b6b6cf87ad38914e34ff7d14c52d1dabed7ca3b6a625135ef376508b0e6a"
+          "shape": "d5a62d0bd1c689e5f24b0930e0a3f2ed5b0abe213200c7cf0f1b84cbb997bbb3",
+          "shape_strict": "4492f8237a236b6a8ff73620ff02eaee4e8e53f44a2ddcca489e15c4834427e1"
         },
         {
           "key": "https://shop.app/checkouts/internal/preloads.js?locale=en-US",
@@ -537,21 +575,27 @@
           "bytes": 0,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "shape_strict": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/XqQ9Vp/klaviyo.js?company_id=XqQ9Vp",
           "src": "https://static.klaviyo.com/onsite/js/XqQ9Vp/klaviyo.js?company_id=XqQ9Vp",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "bc0e20abb9d0f3ab8924b4f8f823b1a04ae1d971c7749c4dc41146edaa23d657",
-          "bytes": 14716,
+          "sha256": "5eb63e413616c6769535318b7101047830d4663ecfaf6dbbd57524b6c747ede2",
+          "bytes": 15073,
           "integrity": null,
           "names_hosts": [
             "a.klaviyo.com",
+            "static-tracking.klaviyo.com",
             "static.klaviyo.com"
           ],
-          "shape": "6191a2801e9894269b5d69064f9c5781f1578709a1fe32c7e3a7cb422cac3c47"
+          "hides_address": [
+            "static-tracking.klaviyo.com"
+          ],
+          "shape": "6191a2801e9894269b5d69064f9c5781f1578709a1fe32c7e3a7cb422cac3c47",
+          "shape_strict": "fa8951a0cea019b7d3db33156d52aafbdebe4d572db97122ef53a7a665ac0506"
         },
         {
           "key": "https://try.abtasty.com/7d655db3779c4ddeb8db201448618389.js",
@@ -564,10 +608,17 @@
           "names_hosts": [
             "try.abtasty.com"
           ],
-          "shape": "87f600184bb167837507845fd1a167ca54c402b1086ca2b1ddaa848a6dc00947"
+          "shape": "87f600184bb167837507845fd1a167ca54c402b1086ca2b1ddaa848a6dc00947",
+          "shape_strict": "30d26a1a3d44ee820762ae18e567ada3f943688cfb39904337c7dcabcee7c274"
         }
       ],
       "inline": [
+        {
+          "sha256": "08954a2745067ac187f2c145f31209da505818f392da60848b10d64c229cff52",
+          "shape": "895b6fe52c0d710f68753ced4a01a3baf9f8ba16bc967233896048ead26454b7",
+          "bytes": 4055,
+          "kind": "classic"
+        },
         {
           "sha256": "0a11883567c99bf9226008f287f03aef83974996de9c307791cae0f8b324b914",
           "shape": "0a11883567c99bf9226008f287f03aef83974996de9c307791cae0f8b324b914",
@@ -584,6 +635,12 @@
           "sha256": "0d7719dc58f264f57679985d69d4ac908a355f810221a20a5af237ac9d908581",
           "shape": "b0192e5fea89e62dcc2444ab0aa6e10afd24d838f980c514fe47e1cc11bb3946",
           "bytes": 2670,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0eed3d6da37f02832741b2ea168a03791d78245b9eef5b96de93bab19d6d1fb9",
+          "shape": "fc8b6ebae6980c892374c1ef25b0934f503a6ae5fbd8a745ee45d9013e8eb2e2",
+          "bytes": 125308,
           "kind": "classic"
         },
         {
@@ -611,12 +668,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "216f17a264c3a3e2686c0dd1773a42925c7ba4a540c1dd445f6dfd635ed52200",
-          "shape": "1d4ea10f375c2dee7df1dd3f9ce08930062d9a04d268a6e4f255510b94fb2020",
-          "bytes": 2592,
-          "kind": "classic"
-        },
-        {
           "sha256": "270904fd7fbb2d4f7737bea70aa74950bb4746a24e45983a63303d8a495d01f6",
           "shape": "df5b9b33eb0a6196dcdbfd09cbca6d719294bccce2722248694d71bd86f06f68",
           "bytes": 2334,
@@ -641,15 +692,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "2fddfdea946772acf72a2559ebd88b2181f9be27abf969be5b9845d0b4339a5f",
-          "shape": "97457f924ba81cfd4048f296e3d246c4f9c347e8113c015b0c4f9fa4cdab0d36",
-          "bytes": 892,
+          "sha256": "2f0481c212a4ae130c33341b2abe395d5902ea4d757609a466075105896fcae5",
+          "shape": "f21bcc4ecf608c1c4f5c1bb229e02aa1a5344d6788c4fa1da71e007232dc95b6",
+          "bytes": 710,
           "kind": "classic"
         },
         {
-          "sha256": "30027653d417266e958489ebc670bc11700ba42e2078d5302390e83f011e44c2",
-          "shape": "f055241472cfe30821d8b91f6149b0934e9a3f2b27850e03fea5ef8fe154ee60",
-          "bytes": 18610,
+          "sha256": "2fddfdea946772acf72a2559ebd88b2181f9be27abf969be5b9845d0b4339a5f",
+          "shape": "97457f924ba81cfd4048f296e3d246c4f9c347e8113c015b0c4f9fa4cdab0d36",
+          "bytes": 892,
           "kind": "classic"
         },
         {
@@ -662,6 +713,12 @@
           "sha256": "333cf97c0ab6f2780490949fd8bfd9113ce18cd5b3328f1e24145b80473bef99",
           "shape": "69ce48dc7708bd95d0b4fbd401092578a2eb88bf399b767b0a07c08952411b47",
           "bytes": 10910,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3cabb1c2fca344abdba5b8a9924521a2ee0720fd64417864dd6bc515b867dd4b",
+          "shape": "5e680bb10c02c00cd82e3d6ed1041f66fb50b653b0ab1a416f1b3d34b65ca733",
+          "bytes": 164,
           "kind": "classic"
         },
         {
@@ -683,9 +740,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "4860af58e5de557f8e8ca3039583767e383f5848671a8cb4ce357de3e57c7982",
-          "shape": "fc8b6ebae6980c892374c1ef25b0934f503a6ae5fbd8a745ee45d9013e8eb2e2",
-          "bytes": 126207,
+          "sha256": "4dad8bd08a5e7b23c22a862eed6346bbee41a98c712bbeebf84c31286dcbe532",
+          "shape": "18f372b5737a56f7d0699bb57767d02560f1554c47f4671a554db8b568eb9fd8",
+          "bytes": 1143,
           "kind": "classic"
         },
         {
@@ -731,12 +788,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "6539b0d217fe3209ab618221abfc5cd68f47aca1ea0b26b2dfc9068bb2fc025c",
-          "shape": "5e680bb10c02c00cd82e3d6ed1041f66fb50b653b0ab1a416f1b3d34b65ca733",
-          "bytes": 164,
-          "kind": "classic"
-        },
-        {
           "sha256": "657c58dacaef353ae7a2692981e85998fdd8c898c99653650ae7202f3b249a21",
           "shape": "b190133f0c59087e014fc078a5abceb9ce46438f85fbb3979d696265ede37b85",
           "bytes": 577,
@@ -767,12 +818,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "7aa38f8ece67aad18d5c1f9a3db4acc23af66b8a21a56f869058e113bf6b1ad3",
-          "shape": "3bc88359675c916ec600328a3c55e28e6bb7648d4ab783b6085d941cb77eadf0",
-          "bytes": 1142,
-          "kind": "classic"
-        },
-        {
           "sha256": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
           "shape": "7c616227c2a4ee1f821a24d1c3d87b8bcc8d209f85c39214c63512995d41d993",
           "bytes": 39,
@@ -788,6 +833,12 @@
           "sha256": "7ed06b21ea889e42ddf89d495ceb95a4c37530ee7fe57f18bdc7c00979683ce5",
           "shape": "0b5dd5b99e230a9f2fc341051977c2655756c3d215dcf96ff3030efc30e7a788",
           "bytes": 1279,
+          "kind": "classic"
+        },
+        {
+          "sha256": "803e39def2588a405ec30c1548e886f4b238e755eb76bb6cd5c1a196afb564c0",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
           "kind": "classic"
         },
         {
@@ -971,12 +1022,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "c0fd06f3236248abf81563ec1798505a8a12dbb9d9ba723bc7e2667c5caa9036",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
-          "kind": "classic"
-        },
-        {
           "sha256": "c20c7dcb6b524fb7c1923dd1769947888e1ffc1c7d8a98388c7bc835ed80f4a8",
           "shape": "c20c7dcb6b524fb7c1923dd1769947888e1ffc1c7d8a98388c7bc835ed80f4a8",
           "bytes": 172,
@@ -1013,12 +1058,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "cc352784c3ba869310a01528506d391dac3beecdcc6fa1d662bc25487008348b",
-          "shape": "895b6fe52c0d710f68753ced4a01a3baf9f8ba16bc967233896048ead26454b7",
-          "bytes": 4055,
-          "kind": "classic"
-        },
-        {
           "sha256": "cd1401adf286301978f9e845df45db92cf507d06aa1b935e2b3fc2be49926c32",
           "shape": "0b1553241119de3bdfe8fbed0edd7af0da38545ec65fb026394c6968d2afb41a",
           "bytes": 140,
@@ -1043,6 +1082,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "e3132bbc196aca667c9a50be24545c688756ab1f2000d2216199b4deb6a6542b",
+          "shape": "f055241472cfe30821d8b91f6149b0934e9a3f2b27850e03fea5ef8fe154ee60",
+          "bytes": 18610,
+          "kind": "classic"
+        },
+        {
           "sha256": "e601f433e7b1848150a3f6d1374c195f597a373330e2b92d9abb6280cafde100",
           "shape": "850fa872b1b6b746bc90404566685679447e1a01e0ce68f415c6c3c7100e3579",
           "bytes": 37287,
@@ -1064,6 +1109,12 @@
           "sha256": "eba4fa32500eb4fa8353e5ed86bdaf62a6a07d08f9425f7fbf9d60f217805523",
           "shape": "c0266daae8e2f3642ea9da8a81ebf10362c09d9687e95b3bdf05f41cc7bf0205",
           "bytes": 22487,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f1d2726ec66f918fdd5796a6c5a8635e9cd947358c2b777ee3d0673cb8d26c2f",
+          "shape": "1cc3fc3e7c9998a9e9aaa20475b3e9e204d5116263836e7889adffec6f25c6bd",
+          "bytes": 3523,
           "kind": "classic"
         },
         {
@@ -1116,11 +1167,25 @@
         "stage-us.kyliecosmetics.com",
         "staging.kyliejennercosmetics.co.uk",
         "staging.kyliejennercosmetics.eu",
+        "twitter.com",
         "utils.global-e.com",
         "web.global-e.com",
         "webservices.global-e.com",
         "www.coty.com",
+        "www.facebook.com",
         "www.googletagmanager.com",
+        "www.instagram.com",
+        "www.tiktok.com",
+        "www.w3.org"
+      ],
+      "inline_hides_address": [
+        "kylie-jenner-us.myshopify.com",
+        "kyliecosmetics.com",
+        "schema.org",
+        "twitter.com",
+        "www.facebook.com",
+        "www.instagram.com",
+        "www.tiktok.com",
         "www.w3.org"
       ],
       "header_seen": {
@@ -1154,7 +1219,10 @@
         "csp:report_only": [
           null
         ]
-      }
+      },
+      "inline_alt": [
+        "9aa2e35ebf9b0fad4cac74488cd0d8bc89e435d937938c1e54ac34013e0ce8b3"
+      ]
     }
   },
   "concurrency": 3,
@@ -1164,6 +1232,12 @@
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 41 script files"
+    },
+    {
+      "at": "2026-12-21T19:17:04.720Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 critical:inline_names_new_host, 2 high:script_changed, 1 high:script_hides_address, 1 high:inline_hides_address, 1 high:inline_changed; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T05:46:12.545Z",
+  "taken_at": "2026-12-21T19:18:15.018Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -19,7 +19,13 @@
         "x-content-type-options": "nosniff"
       },
       "read_twice": true,
-      "phone_only_inline": [],
+      "phone_only_inline": [
+        {
+          "sha256": "2db7910f54a6e66dfbe102896862f7bf97c724ba60faa4de722afc69c2d48b38",
+          "shape": "f2f43cf9818c82b1e7bc7ccd73f2d516e54970471fae69df720dc23de0492af8",
+          "bytes": 161
+        }
+      ],
       "varying_params": [],
       "targets": [
         {
@@ -43,7 +49,8 @@
             "okendo.reviews",
             "reviews.okendo.io"
           ],
-          "shape": "bdc7b686cf36abc7f56a9c36778fe089557fad38e7c020bdf0f9d710f0f288bc"
+          "shape": "bdc7b686cf36abc7f56a9c36778fe089557fad38e7c020bdf0f9d710f0f288bc",
+          "shape_strict": "d5e6871f9998325473ab4aa23a71da7b162b4d8170e7da47739d23d49fecda92"
         },
         {
           "key": "https://cdn-widgetsrepository.yotpo.com/v1/loader/0K5vzQvg3rM11zHZMv8gsA",
@@ -63,7 +70,8 @@
             "rwrd.io",
             "www.olivela.com"
           ],
-          "shape": "fe163c5915caf76faeacafcb98c8265004c4a12aab7f17fce4317624b1241a6a"
+          "shape": "fe163c5915caf76faeacafcb98c8265004c4a12aab7f17fce4317624b1241a6a",
+          "shape_strict": "dec43e1e8ecd9c48ac01d868c864ebe1acd000fb7d8b18751d47a37980cdb1f3"
         },
         {
           "key": "https://cdn.builder.io/js/shopify/track?apiKey=655d43c54a664f2f9ac79059dcaa4426",
@@ -86,6 +94,7 @@
             "www.apache.org"
           ],
           "shape": "802d99ea761c3665f2fe98ecae0cbd319428ca0645b5e9dc41eadb26a41eff7b",
+          "shape_strict": "4cff67b1d3ebe4158022fd5a7b770f46a2afd1cc12c2032651a49ea6db3fc878",
           "builds_address": true
         },
         {
@@ -100,15 +109,16 @@
             "cdn.builder.io",
             "git.io"
           ],
-          "shape": "ffc44d181255e3ff8df95383b717f2c668e8a302ab6eb1edaa447979bd55f123"
+          "shape": "ffc44d181255e3ff8df95383b717f2c668e8a302ab6eb1edaa447979bd55f123",
+          "shape_strict": "d29a037719d7686f4f885d7b2a8889710221e90496434d911fba021b3135a278"
         },
         {
           "key": "https://cdn.intelligems.io/esm/10bcf7d8ec7b/bundle.js",
           "src": "https://cdn.intelligems.io/esm/10bcf7d8ec7b/bundle.js",
           "host": "cdn.intelligems.io",
           "kind": "module",
-          "sha256": "07090dad9a28f7659e534c53e477186db3e9e4b2d523f80f49ecb6babd8b3697",
-          "bytes": 269872,
+          "sha256": "8fcb0c72cb8e8dd83711ee57a4a14770b4ab0800bc861907bf11a9dca184092f",
+          "bytes": 269866,
           "integrity": null,
           "names_hosts": [
             "ai.intelligems.io",
@@ -118,9 +128,15 @@
             "github.com",
             "inference.intelligems.io",
             "intelligems.invalid",
+            "o940103.ingest.sentry.io",
             "ws.intelligems.io"
           ],
+          "hides_address": [
+            "o940103.ingest.sentry.io"
+          ],
           "shape": "4db5a6c7513bfad6f2ff9f4522c60f5ed017b440e331973cded67b89c2f92b66",
+          "shape_strict": "5526a2c0bdb33b7e38df1df266c56d53b1e368bfcdc4f6b93918bb6b57cfed8a",
+          "words": "000bb2001608002c7c0065380067c200699f008177009ce2009ef900b68900d89c00d8d3017e82018fa90191f401a90c01be3001d6ef021af1021aff02797602ac6402b9f502bb1302bd17030184030d08031a8f031e8f03423e03494a034a8403520303643703723403b47d03e47303e71c03e73c03fdb00409c90473640475060486b504a89204d3af04d57604eb9304f899050a98050f990510ea0519e905232b05341c054c9b054d95054f4205546405857405882c05917f05a06b05b2cc05b51c05cb9f05cc6c05f0fa05f5a305f6c105fd5406271b06313f06377b0650230682c5068f960690b50695b506b29b06b3b506bc5306c60406cb7506e55b071667071d7c07239d07397d073c160755dd075f4a0795ec080baa08153b0816540842ac08434b08891108c07008c50e08fddb090a15091dfe093452094811094cde09513d09542d0984a509913709915309a4a309e50e0a03690a039b0a14980a2da40a30a80a3e270a41650a473e0a971d0ab42e0aef590af5600afea00b0f220b27c10b43840b5eea0b8e9e0bb09d0bb2fb0bb6be0bd8b10bddaa0be1fd0c27db0c28f30c4fc70c643a0c64cc0c69620c91ec0c9faa0ca0c50cab1c0cbf9a0ce3260ce3810cf57c0cf67f0cf6850d3f510d46b40d474f0d4d720d6e190d6e400d95a60dbe270dc6dd0dc82d0e1b010e51d50e701a0e753c0e76960e76d00e9f590efed20f41670f44ff0f79930f82ac0fde3e0feae10ffd43101e0c102cf1102e39102f70103a36104f91106a5810910010aca110b30e10e6d910ed7210fd87110e1b112398113af4115dc311659111680e116857116d2c11804111a62c11d40411eba211f36c120d2412423e1242ab1249f01257ce126cfb127b7212886f128c001297a212a24f12a43512b14112dd9712ddcb12e3f412ea1212f4061303c013a0a513c73713ed0713ee73140710140bed142a66143dd31453ef145a2114654d146f0914a5e914bfc914c0a714e67514ebe514f215150166151188153b2a153cda154928157cba15e25315e46915eaa71605dc16145216269f1647ac164ad2165d6116a0ee16c69e16e138170322171183171a10173f89175364175ab017695917780917a5b917b3bc17b8e417c0ea17ded217eb3c180a26181fdd1824e618339e1839741873601878971885fe18a7e618b1a418ddd519021d191050193360193c45194b52194e9f19559f198b7f19a05719a23a19d5b819e0c619ea3619ed4019fba01a03671a03bd1a06dc1a50871a6b1f1a7b301a97e51a9f411aca801ad53f1aefe41b05301b28d11b72dc1b9f9e1ba7571bb6fc1bbd171bc04b1bca1f1bcc9a1bd1ac1bdfbc1c02e41c21281c31621c42dd1c60241c66a51c919a1c94dd1cc10a1cd82d1ce8981d06441d564c1d589a1d5e6a1d62d71d89f41d8fa91dba1d1dc5ae1de48a1e01251e05841e2ac31e2ea61e5b571e63901e6ed61e89721e93891e947f1eb7961eccae1eea521eec971ef9c21f24c81f363d1f516a1f57431f58b91f5bb91f62be1f717f1f73141f8cea1f94441f96751fa3181fb5781fb6911fe2891fe4e61ffc0d2006512006632025332047cb2053db205c3e2067c220a63420b86b20cd9320cda720f65c211d07213a62213bd7214794214db621795c219e2221a02721af6f21b11121b2ee21dc0d2200a02207af221617222f93223442225be32269c022769022a83f22e85f2305e0230d83232b3b232dab2339a22348f9236e922374d92383ac239c68239f5923a13023c62d23cbcf23cc5223e6e023fd602419322476102491f124a2bb24bafb24e66524f3532525eb25280d252813254506258a53259aa825a63e25bf8e25e2b626030b260c0a26137e2619d4261b15262121263a4d2652352686af268ad726ad5426b6d927042f2724e827386b27597627708927956627a88827c14f27ce1d27e92e27eb5e27ec2327edef2811a728239e282bcb2831282835c7283c62284d1e28afe828cd4a28fad7293701293e4a2948162958d4297e6129e95d29ee0829f2bd2a25d02a57012a58e62a6b382a6e4d2a82e52a898b2aa5a12aaaab2aaef32b05d72b284b2b32752b47b12b85202b9c5d2ba9ed2bb8bf2bcb432bd1fe2bd8062bed202bff882c33bc2c633f2c69752c9aaf2cab952cbf412cca012d02392d1bf92d1edf2d400d2d4a632d5cc32ddceb2e09d52e10942e15c32e183f2e1cfa2e32002ea1102ea88c2eb3162eb4472ebb922ecbbe2ed5302f1b742f1caa2f23e82f26232fa0182fa4c52fa5982fb3f22fb8803001ed3009be3066d03092a530a9ed30adb730adc630c47130cd4a30e2a330e2af30e7e4312838314724317b3231e06f3204c332374832381532407f324b133283e3329cd232a17532babf32ce2332d7e832f11e33055633056c331634331f893331783357b7335b63337b383399d333bf6f342edb34740434a04034a66a34a98934b17a34b29134db7b34e10834e39f35095a3514cf35213f352bb53544323547cb35759b357e503597e2359a0f359a1135acf535b8a135d86235feb7360f843630c9363cd2364de736603136883f3690423693e736b3ab36b5f636ecb4374d5a37813b378981378ce5378cfd378f3737909137a00237a68037a8ee37b32237c84f37d15b382132382635383cb2383d35383ef3385cfd38616138a03d38a5be38a92238a9c138c86338e60a38fdf5390a743918f83920c1392d4939529f395b4b395ee5396e2239815c398b6c39a33239d06539e0f539f2d939f3ee39fc9a3a1cd93a31273a328a3a36fd3a41bb3a42783a53db3a584e3a6eb03a79c53a7e4f3a956e3aa6823ace603ad29b3aeb973b1cc13b58983b70643b71103b9c433bca9c3bd96b3bf97f3c05943c469e3c70373c712d3c77023c77f23c8b543c8ea73cb8203cf7453d327c3d59f73dab433dc2603e19433e5d193e6d4b3e6f3e3e860f3e96143edbd63eeb7e3f00ca3f19fe3f239a3f267c3f3af13f569d3f8f093fad263fb4563fcc783fdb5b3fe1403fe20f3fe9a23ff5854027f5403282404743404a3e405988406eff4085114113c74125df4137b041383f41436041a01f41b58941ba9641cf6741d31141fc7441ffd8425a8e4261434280ee42845742d58242d5bd42e93b42f22d42fecf430298432c00432e87433aa6433b5b43409243551643717b4389c243bc0f43cc2343e64a43fbae4430e64431e344337344574c44575c445929445be5447e7644a67644d28644e01e44ec2144ff7b44fff545001d4518b64532c6453a0745823e45978e459b3f45d22745d56345fc05460ee646298b463215464600466e5b468bd14692d24697ef46ec83470ebe472a734732874740ae4760dd47bb9947bd2947d61147e22748047b4813494828e6482aeb4841ca4844e8487fc248803c489ebe48a53f48eb8b48f24a4906e149385f4938b24945a7496aca497e2249960d49a25f49ba4749bf5a49c26649ccfc4a08054a11144a18984a33ea4a45644a50284a739b4ad2594aed794af32f4b0b3c4b0bcd4b168d4b17ec4b18824b1e0d4b3d4a4b6ae54b6ca34b91dc4ba5cc4ba6c64bc3d64bd9354be3634bf7704c26924c33814c51704c618c4c7ba94c7e984ce8234d040d4d0e504d21114d27f24d4c7e4d671f4da14e4da4964dd7204ddb3e4dee084e08084e08164e1f494e2e2d4e3fe84e5b544eb41a4ed3794ef2014ef97b4f0da94f1a554f23b74f361b4f42814f42d64f4ac04f57574f807e4f935a4f9d184fa2d64fea0550009c50227e502366502ad850349a505aa4507784508cda50b7b450c86950ddf5510a8951233f51280d512be9513644517c1d5188bb51a56651a89451c40751fa6252040d521837522d62525eca528cea528ed052945a52d076532e70533cbf53486f537f7b53e5e753e901541737542ae35433eb54574f545c02545ea554794754a0e854aa7f54b51454e60254f3e255036d5519a8552889553dd35568a1556eb455ba5355ea0955ec0d55f9bd55faf5562a77562f91563879565224567cf05694d05699d256ccd056e82f5709115721405730a7574b3357647357cf2657d66f57e8a457f8ef57fff65815b3581c215822fa5839325879f15886c4588d2c588fd25897205902c05903315975cf59a56059f03d5a18925a45245a6df95a7e275a88f45a95db5ad1d65ad3835ad65d5b0b695b29f65b5e9c5b76f65b7e6b5b7f835b8eeb5b90075beeaf5c55665c5f955c6ef45c7ee25ca4f35cbe405ccee55cde0f5cfa895d1dab5d1f975d28a95d29465d42e15d64675d9a175dc27a5de2125df7d05e04045e1ece5e3daa5e7ede5e875b5e8c035ea5bf5ec9c25ede565edfea5ee0235f03305f04155f14f95f3c4f5f40935f54225f63c05f72005fb6a45ff99e6012b3602874602c766030ce606f12608169608af360e21b60f5776105d6611496613224615879615d056169b0616d85618d3e61975961a48561ab9461d36a61d4fd61dc9761f2586201eb6220036236166269a062840962a2fe62a3b462a6da62abce62d7a662e91262f5d563063b630ba0630ef063135e6321c563466c6361fc6387ed639036639dd463dceb63f16b6411386465a864696464a5ac64d68364f913650b96651baf6531f3657c9765834065847f65b2f965d50365daf565f9816600bc665bee6680296694ea66a42466b49066b9a866cd9667460667476e676b82677fe26784d6678980678b1f678d9d6792fd67b19267bc4867c53e67d4636832e2683b536842ca68693d6897ff68bd9d68d1ed68df5a6924d36931d56940186950736985ca69adbd69af0569c78e69d88f69e36569ebe869f81669f93a6a07bd6a780b6a88816a89196a934b6a9a106aa0886ab03c6ac0126ae6286aef766b16f46b52906b547d6b69036b7b356b847a6ba9236bd1456bdb266c11dc6c1aa56c1e656c29ed6c621d6c83126c83e06cb2a86ccb216cd4886cdfd26d2d596d38466d388d6d55106d612a6d73a36d99846da0636daa556db7d86db9906dbe796dd9596dee666e00e56e17ea6e1ad56e63386e9cc36eb7f26ebc5a6ebd0a6eceae6ee08e6ee2476ee4a46ee9436ef4f86f0efe6f158b6f216e6f41216f6f246f719c6f780a6f897b6fdae47063de70716570e241710922713a14713b5571522f71691e7187f071959c71aa6d71ed3071fda0720879721c9572231072442b726eb1728b8a728c677299ae72ac9472bf6e72eece7352f373730a738371739123739f0973b34e73d1b173dd4d740062740fb4741e3374228d74234e74284d742ed674359874724b747c1974954d74a57c74b01174de4b74e89274f06474fce375170f75348d753b3475666675857a7590b375b80d75d01275d1a27612407620ad765da576678e767ae07684a47696ff76bdcf76cc9576d40e76f43676f8c0770ece7717d77732d77743ce77647a778194779fd877bc0677d9bc77fe7a78018e780bcb78377b78adc878b49f78bcad78dcdd78ecb678f2a578f9ac78f9e17907a3790d1f79172e794e327955c87957b4795ea379b7a079faab7a0a537a29e27a3b357a4c3d7a55787a93cd7ab3777ab8b97aba097ae4497af0b37af3397b04567b12be7b2d577b44967b60b87b76b77b83897be5e77bf37e7c0e6c7c10d17c89cc7ca1667cc3157ced9a7d2f2c7d2fb37d3a787d67cb7d68837d6f917d7d0d7da8e87dc4057dd0c87dd5307ddbcd7de7457e02c67e030e7e14817e1ddf7e40c47e56087e5dbe7e62927e8bbf7ea4717ec55b7ec9b27ecf557ed2197edb367ef7c57f0f707f1fcd7f3fa47f49467f9cd47ff3ac7ff87f7ffdd48001c280352b8051c08097d9809e6480cfa380e68f80f18980f61f81267a812b928138848139268160878172978178ec818cd88196f3819b6081a70d81bf8681d44881e1c781ea2b81eaa982064482169a822444824d80824da782945482a35382bd5f82cd3b82e2bd82e6d182f2d583154a831ce4831f8083339d8358558367cd83762a83a9fa83c99683e0f383f31183fcb584308b84448f846d4084b12a84b1c984bd2084ea1f84ff00853916855d04856087857181858c648595b5859e8985a3a285c6ca85ddf785e18f85ecec85ed9686160086201d863f9d86411c866c29867464868d6386aa5e86ae3586b29986d2dd86d6ad86dcc386e1de8702ec871ce187780f878a528799fc879d8f87afb387d05c87ebd6880ec58810ad882d048845b68848af887240887270887c7c8881fc8889768898ed88ab7f88ec4c893eb489445e89713b8975c9897d91899a4f89ae6789b08989b8cb89b91d89c2a989c69689f41e8a39178a539d8a614e8a62e98a631c8a72268a8d3f8a8dec8a9adb8aa2cb8ab9cf8abd718ac1408ada248ae2478af6f18b0e388b3a668b54148b88188b9ca38c0b0f8c1d528c1f728c29c08c6fb18c7ed28cbccb8ce7eb8ce8a58d02a98d2ac88d43188d45998d56a98d5cb48d90018de0698df1068e07328e74308e7ce78e7d0a8eab0f8ed6e48ee1258ee2ce8ee6ed8ef7e68f04008f10688f72ca8fa9478fad268fb3a58fb3c08fb4a28fc40e8fcfcc8fd8b59003af90159f903c3d905232906138909ef090a75790d5ff910adf912260912447913a4c9163bd91744d918ad29196e591a8ce91b95291cb839205e7920ef4923fe592474492516e925733925a399263d79284de928914928c1a92a5dc92ab3692c33692ec8392eedf92f91392fe269300b4931eb6932c82933f15934e7f9359f393a95693b0a393c5a793c91c93d88793d9fc93f42193fe7c943bd5943c3e944f199472f2948fe694ae6b94c11694ee3894f10694fa3e95332e9556e79569f3956b9d95713e957f739580fb9589e6958a26958e1e95a6ac95d3ce95d78a95f17995f2759606c59612a1961eb49623269628f4965b90965ea5967291967dd4968796969ccb96adb996b9de96c1d896c34a96d87096fbd39725d297356b97519f9759d697823897830a978354978c2f97940a9798f4979f4a97a5e497b05697d1fa98197998270e982d9e98312e9837f398474f987897988180988244989f9e98a80298cd3898eef598f38f98f676990775990d0e992a93993df7994161996d5699710b99a70299ae0099c40a9a00199a0bd49a11749a26ed9a42d49a6daa9a94a59ae28e9aee6b9af4899b42b09b47099b55e69b86bb9bd75a9c02119c0aa39c14319c66419c8ae69cb2c39cc44d9ce6cb9ce9549cfe489d0b2e9de6e39de71b9df8d19dff509e39369e50dc9e69549e99d49eb4299ec3cd9ed1519ede799edf969ee9849ef8229f14d59f2c599f2e6d9f43369f451e9f59839f86d09f87349f8d2b9f925c9fa9199fb6389fceff9fcff99fe3b19ff4c39ff6669ff94ca00019a019d4a02d58a0522ca05b45a066ffa0af9fa0b102a0b949a0bd76a0d20aa0de62a0f0eda1032fa1088ca10e15a11a75a15820a18b86a1b7c6a1c558a1c79fa1da07a20b52a22d84a231b4a27693a2c567a2d912a310ada31342a3183aa32057a3468ba3691fa36aa3a3932ba3b50ca3ca38a3cacba3e1f4a3f15da405a1a4262ea42d51a441b1a44ba1a4895ea490efa4a294a4c3eda4d451a4ee29a4ef30a511aea51ad0a530c5a54084a56b21a57fdfa5be0fa5d47aa5de3aa5f6dea5fe4fa602eda614d1a622b1a68ee4a6a32da6af6aa6b46da6b8c6a6b98aa6bf1ba6c000a6c41aa70078a7292ca757b3a76d07a772a9a77d31a7937ba793aba7a4dea81f99a860b8a875f9a87921a8825da885aaa89151a8b771a90018a92426a94e7ba95e10a97b09a97d4ea985d5a9a6d0a9eb0ba9f4b3aa0613aa12a0aa3db8aa6392aab461aac9dbaada78aadadaaaf232aafdd0ab0476ab1d85ab530aab6fd6ab83fbab8934ab8a28ab8e18ab9462ab9636ab9700aba4ccabb9dcac1b5cac1b8eac1b98ac2a3eac3ba1ac5349ac5a02ac7d75ac8797ac8a83aca4f0acd849ace56aad1a64ad29aaad45f7ad8410ad894cad936fad95d5ad9a0badb8beadbb72adcecaaddc29adf0e0ae230dae524bae9ea3aeb7b0aec496aed31caee408aeeef0aefa8caf2099af20d3af3bcbaf4de6afabd4afb74bafd8daafdc96afe773aff64eaff6cab024dab02949b04e5eb07958b08c9eb09d75b0acbdb0b178b10d5eb11a85b11b93b12134b126b4b14b65b16830b16efab19201b196d7b19e91b1a36db1a412b1a9e5b1b1bdb1bc56b1eae2b20059b22c31b23401b23a6ab24d6db26474b277fdb2a0ffb2a539b2b312b2d3a5b2d7f2b2e4b0b2ef23b311f3b31402b323acb332a3b341b1b34563b355b9b35b37b35c74b3647eb38b2bb39869b3a198b3b5b3b3d87fb42135b42405b42e82b47535b485d7b4a070b4bd92b4c467b4c9e1b4dd7ab511e0b542dab54b47b54e65b58e0fb5a8a0b5b68fb5bea4b5c5f1b5c755b5d61db5d6a2b5e3cbb5f90ab60559b60d0ab67d2db69adbb6abf0b6b542b6bf7bb6c458b6d77fb72289b73f72b74f83b753f6b764cdb76a7cb77cf7b791c7b79606b7a751b7bdb8b7c419b7d18eb80012b806bcb8431fb8974eb8bc0eb8e1f8b8fafeb905acb95f01b96da4b9a211b9d62cba0e4aba3d0fba4070ba691bba6f00ba87c9ba978bba97f2ba9cf3baaddfbac13bbad235bad57ebae8bcbafd7abb0198bb30cbbb5406bb55fabb56cebb5b2abbb522bbbc32bbdefabbfcd4bc04f0bc16f5bc22efbc27a0bc4a71bc5b68bca368bca684bcbaeebcbd17bcc649bccb97bccea3bccfedbcd0bcbcd18ebce887bd11bebd26eebd2735bd82cfbd84a4bd938cbdac29bdb20ebdb327bdb9eebde140bdf49cbe3a19be4bd5be629bbe8dffbe943cbe9b76bee69dbeeb20bef1fdbf0a10bf1a38bf1f1ebf2555bf5faabf84d3bfaa47bfba70bfdd03bfe5d6c01071c033dcc08245c09914c0acb9c0b010c0bb7cc0c9e8c0cbffc0d03cc0d187c0d285c0e255c1182ec1234bc13416c14b66c17844c1c213c1ca2dc1cc65c1e641c1f427c1fd6bc20e4ac21660c21ff6c22a6dc23312c24255c2792bc28c6dc2a116c2bee3c2d4b4c2e3acc3011ac36579c39d64c3a1e0c3adadc3b0a9c426d4c44c72c47964c48f27c4b3f4c4c55cc4c9f9c4ef2ec4ef3ec5061ac51089c54977c55904c57891c5879bc58cc9c5b25dc5bbb9c5df50c60880c60cdfc620abc62537c63eb6c671ebc697d2c6ccd2c71908c72deec73533c7567cc7761ec77a49c7827ec786e5c7a145c7abfac7ce66c7dd43c7fbdcc80371c84034c86144c898cec8a39dc8ae07c8b8c8c8c73bc8e3c8c90154c94ab5c94d4ec96c6dc96eb4c974e1c98f54c9969bc9a678c9c69fc9ce43c9e79bc9f666c9fbd9ca00fcca1f8aca3c21ca3dc6ca3eafca67bdca6c7fca99b7caa79acab2fdcae016cae662caf269cb031acb1862cb440ccb555acb7bf5cb86ebcba222cbb221cbc627cbd393cbf36acc075dcc1a72cc2441cc46b6cc5803cc5d56cc7b31ccaaacccc866cccd10ccdcbecced28ccef87ccfa8bcd0ab0cd100acd4240cd7614cd7d61cd94eccdb593cdc02fcdebb5cdf458cdf4d3cdffb4ce7706ce7a7cce8853ce9368cea23dceb6d7ceb8beceb9f1cf0702cf14ffcf1598cf38d9cf3a27cfa5adcfada7cfd2f2cfda17cff495d04192d04b98d06a9cd07706d08784d0b1a8d0c92cd0ca8cd0cee3d0da94d0fb96d10226d107ead11ceed1318fd14a9dd153e3d16fb4d16fc4d17a98d1a7b0d1b2a5d1bbb0d2089bd21e50d23d16d24ea5d27c2fd28bdbd28e58d294fcd2a116d2b0a9d30eecd329b8d329f1d3336ad342edd36be6d3a184d3a2d8d402b8d41f5bd4221cd427d1d42ef1d454d1d46aeed47e04d48500d49c0cd4bde7d4c04cd4c3e8d4c8b5d4ee8bd4f0bcd524c1d534bed554f7d56f63d57295d59802d59825d5e7e2d60f2ad61aa2d63c5ed65702d65a43d6709cd67e2ed689e3d68d38d69d44d6b6eed6bd8cd7017ed70e03d71f09d71f8ed73fa6d7cbbbd7d16fd7e83ed7f753d7ff6dd84471d88a7ad8a13ed8cad4d8d09dd8d0d9d8dfb7d90e31d92c6ad942f6d948e5d95bc9d95d5dd978a5d978e0d9fce6da2f07da7241da796adab2aedad569dadf06db0b9adb1a21db291bdb57e4db5c59db7554db8191db9052db92e9dbe42cdc083ddc16cadc1e0cdc2433dc43c2dc5420dc5e9edc71fedc726ddc9f28dc9f5adca77ddd066edd09d6dd1679dd18dbdd2213dd5a4edd5bc0dd68aadd7b09dd84d2dd9245ddaa53ddac5cddc9e6ddd981de126bde20cdde48d6de4bf7de4f40de573fde689ede7a82de98e5dea711dec0f0ded321ded3e2def53edf0e13df2690df46b2df497fdf6b07df6c2ddf7a2adf7d91dfa4aedfa7a0dfbaf7dfbb88dfbf85dfc337dfcfb5dfdfacdff850e0048ce00f7ee05fffe0603ce076f7e093fae0aff9e0ba89e0cc54e0e6c2e0f8bae0fd47e0ff52e1071fe13001e172a8e17ba9e18dffe1a6e7e1ac12e1aed2e1b238e1edffe21525e2198ae21c92e22bc9e255ece256eee26ef1e271fce2a530e2c00de2dca4e2f1dce31a85e325f8e32ac3e34aeee36506e375fbe37810e3a1b6e3c170e3d221e3db3be3dc06e3ebf8e401e1e40bf2e41f1de428a0e43eb0e45fafe47125e47978e4833ee48984e4968fe4cfb7e4d693e4fde8e55b75e564b4e5a1f7e5c6fde5c7ffe5e239e5f7ace5ff8de617fee61e32e61ec4e620f0e62e03e62e80e642b1e647a6e6617ee6640de684dee6af20e6ea03e6eaeae70185e70837e71231e72404e7725de77b1fe78506e7b15ae7cd9ce7d379e7f98fe80142e82eade835d0e85f70e89ecee8b6e5e8d248e8f69fe8f780e904c9e909dee9209ee93372e93b3ae93cb4e9555be955f0e967a3e981dde99278e996bbe998d6e9bfcae9da0bea08a6ea0945ea0b48ea1888ea2103ea2d7aea3bd7ea3f12ea4f96ea5339ea7792eaae99eabc01eacba6ead209eaf25ceaf541eafe89eb045deb0b9ceb0f20eb2609eb2886eb3962eb3a61eb60d5eb6f09eb7046eb92cceb940ceba593ebc259ebc2edebf49dec0a93ec413eec5ba0ec654fec8202eccc9cecd38fecd3faecd8aeeceb10ed0a39ed3f55ed447ded5259ed7002ed7c49eda717edb2cdedb465edc7c4edda8bedfb66ee35f3ee494fee4c58ee7042eea4baeebbf6eefd1cef1024ef429def42ccef4417ef69c6ef7d00ef8dcfefa1f3efadc5efc9a6f009d2f01f35f02dfbf06a5bf081aaf08dd8f09567f0cf39f0e68af1234df1273df139a9f16281f179a5f18cd9f18e48f1af43f1b4dbf1b750f1c7baf1ec1cf1ec87f1f5f8f22740f229b1f24125f2494bf2579df271a1f28008f29a44f29bc7f2b674f2cf53f2e91df2ed59f2ff83f304eef323a6f3326ff36235f36a4ef370d9f39592f3ab9af3e479f3f068f40fd5f45e7df45f59f48587f48ec5f4ae2df4bd46f4bec2f4e08ff4fd7ff50f9ef526dbf52821f52e75f55622f56175f571b3f575ebf57bf7f57bfbf591ccf59753f59eb0f5cccff5d148f5d4e4f5ecf0f603d6f69d56f6c160f6e87df70a86f719b9f71f76f72f0af75c65f75e2bf77294f77d1bf790d4f790e0f79926f79ccff7d11ef7dcc2f7e81bf80105f806dcf81bddf83011f83916f86b1ff885d4f8a665f8c4fcf8d1e4f8fddaf905b1f93464f94c30f974a0f97e9df9b89af9ba1ef9c64ff9ed2bfa012bfa0935fa1e26fa1e4bfa2c8cfa38b0fa3b6bfa512cfa64eafa7496fa8847fabcfbfac154fae76ffb12a0fb2f7dfb55c9fb5f27fb7e2dfb7e7efb81b9fb91c5fb9851fb9cf7fb9ef8fbaba0fbb3fdfbc63afbcbfdfbd103fbe569fbf705fc0e1bfc29f1fc39b3fc5e71fc765efc7b76fc9184fc99c1fcab46fcb78efcbc97fcbcf1fcc3a4fcc4a5fce6eefcea22fcf3e7fcf523fd31c0fd3380fd4257fd9363fdaff1fde1a7fdf09cfe34bffe674bfe6877fe6d34fea1bffea45fff02c3ff24aaff31c9ff67e0ff6f0eff71cfff8897ff95d4ffa635ffb30fffba49",
           "builds_address": true
         },
         {
@@ -137,6 +153,7 @@
             "www.apache.org"
           ],
           "shape": "ec1b53e16087addca2d6136906ae2a72abac29880e0c9c21e3e51f30c838915f",
+          "shape_strict": "ba419ad596fbdb851686570cbca9a331b73c3d3d05ae78517f3c7abef7ec405f",
           "builds_address": true
         },
         {
@@ -162,6 +179,7 @@
             "www.w3.org"
           ],
           "shape": "f9f49ca080e7d7fcc7dbefeb81f618d4767b25e746bca5fa43f64f842b456b54",
+          "shape_strict": "df66f6d2cf828ce86c9136b63628f3a02cb63f7099b20cbdbfa58b1ba86bb859",
           "builds_address": true
         },
         {
@@ -173,17 +191,8 @@
           "bytes": 408,
           "integrity": null,
           "names_hosts": [],
-          "shape": "dbcc23fc01cb0a427f0e53dcc30113345ba699542bdb96e76be7e85c2adb8f47"
-        },
-        {
-          "key": "https://cdn.shopify.com/extensions/01a257c3-f16e-7791-bc3a-19fbbd1832bf/the-floorr-29/assets/attribution.js",
-          "src": "https://cdn.shopify.com/extensions/01a257c3-f16e-7791-bc3a-19fbbd1832bf/the-floorr-29/assets/attribution.js",
-          "host": "cdn.shopify.com",
-          "kind": "classic",
-          "missing": 404,
-          "sha256": null,
-          "bytes": 0,
-          "names_hosts": []
+          "shape": "dbcc23fc01cb0a427f0e53dcc30113345ba699542bdb96e76be7e85c2adb8f47",
+          "shape_strict": "dbcc23fc01cb0a427f0e53dcc30113345ba699542bdb96e76be7e85c2adb8f47"
         },
         {
           "key": "https://cdn.shopify.com/extensions/01a281e6-f30e-7646-bb09-048f194b6e25/freegifts-255/assets/glider.min.js",
@@ -194,7 +203,8 @@
           "bytes": 8121,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e0c42a70623afed81d7f5950a15b966ac23faee0609d2d1b2d82578854471690"
+          "shape": "e0c42a70623afed81d7f5950a15b966ac23faee0609d2d1b2d82578854471690",
+          "shape_strict": "3149d0eb080c14d865143896f40b9d214c05d98824084df21e9a1bbbb3d300ce"
         },
         {
           "key": "https://cdn.shopify.com/extensions/01a28437-3ff8-7636-ae99-5ed2ef4a725d/timesact-pre-order-54/assets/timesactV2.js",
@@ -210,6 +220,7 @@
             "www.w3.org"
           ],
           "shape": "8998d49197143988f079f8399e79d7f14efb742d03774c6d584efa1474be3826",
+          "shape_strict": "05218b1b00620db605decdb95b6d135a75142a0ecafd37ee16bf74371cb7de5a",
           "builds_address": true
         },
         {
@@ -231,14 +242,110 @@
             "www.w3.org"
           ],
           "shape": "4843570a5235a01b7f4e5aeff87487dd7b2bfe112583629ba496293d54a191f7",
+          "shape_strict": "a0e357cc2873b539dad94888ad3e86cbf4bda15f13c2afbbadd903dd30e3047b",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/extensions/01a2893c-04e5-708b-a3ad-696a8862de9e/littledata-179-b9b8aae16cd4b760f9db78d28e5ffdbb594711278b4e157d182efd2e42be410e/assets/colibrius-aw.js",
-          "src": "https://cdn.shopify.com/extensions/01a2893c-04e5-708b-a3ad-696a8862de9e/littledata-179-b9b8aae16cd4b760f9db78d28e5ffdbb594711278b4e157d182efd2e42be410e/assets/colibrius-aw.js",
+          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.common.min.js",
+          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.common.min.js",
+          "host": "cdn.shopify.com",
+          "kind": "preload",
+          "sha256": "500d843d0566e2c17c5a007aa0435dc237177a2ea6c79ff8b4b8c9a5a6c606c8",
+          "bytes": 16737,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "6c676da69a190347355d1e5483d3c2f77aa164070b1d70822efb17fe1e22c6b0",
+          "shape_strict": "23ba19db465b74e61d33204e48b8974e4fc4822d134e9c7d57745e7c3c54f7f1"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.index.js",
+          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.index.js",
+          "host": "cdn.shopify.com",
+          "kind": "preload",
+          "sha256": "283f1b8c0189e589f7b5d53f60df04d59d11283ba0bc56c8fc68d6d2c67f067d",
+          "bytes": 13750,
+          "integrity": null,
+          "names_hosts": [
+            "apps.shopify.com"
+          ],
+          "shape": "13437bc1e365d40c5fd9f0a1b90e961cb94ff1e68447420f4cc7933568ebc772",
+          "shape_strict": "3a2424f9d3b59eca7c5b51b50dfc3e2913fb11139631ead4f657b8bfd7e62592"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.main.min.js",
+          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.main.min.js",
+          "host": "cdn.shopify.com",
+          "kind": "preload",
+          "sha256": "36c584c3324cf7ab5d014381b9b9ccc35cb54905cc2591f9805209734a265273",
+          "bytes": 80117,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "bd397eb74b1289f8f464bbd4c5c676afed7ec02ac10cc015a45b39b25c65e2ec",
+          "shape_strict": "0b4fcc5266e4f1e641cabaf8ff7d42ecf13240bb5573a2a002b819befb054f88",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.replace.js",
+          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.replace.js",
+          "host": "cdn.shopify.com",
+          "kind": "preload",
+          "sha256": "4d737a3a111eb84f4d18aa3765d920e1b432bba656958605a87688607b4d659b",
+          "bytes": 15090,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "b5075594ca22accb254138ff80009d85448e5d0a078fd503dfabf8859802e7c4",
+          "shape_strict": "a6a59566436a2851acd8e6fa5b78a4b1a97d5fac85ee5206e4ade1c6e297ca89"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.vendor.min.js",
+          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.vendor.min.js",
+          "host": "cdn.shopify.com",
+          "kind": "preload",
+          "sha256": "87f4f02e328a0b7ba2f3a9f20a2dcc0be30deac41e176524d6695de4779e08f4",
+          "bytes": 84130,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "3125e18273c21636b101b99f386313b4cbb39b8b9dc5b8204a2538a7f89120ce",
+          "shape_strict": "8194c21d2a17ccec78d01d984eda378a12cfa215e43128ef979d66e87f69483f",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a28da9-6fc8-79e6-a3d8-ad43ddf39813/powerful-form-builder-382-d55ab078b32c4941a5eca6dc5b348bc2ab46e8006ee731809185946b66ead213/assets/globo.formbuilder.index.js",
+          "src": "https://cdn.shopify.com/extensions/01a28da9-6fc8-79e6-a3d8-ad43ddf39813/powerful-form-builder-382-d55ab078b32c4941a5eca6dc5b348bc2ab46e8006ee731809185946b66ead213/assets/globo.formbuilder.index.js",
           "host": "cdn.shopify.com",
           "kind": "classic",
-          "sha256": "5bc695cf9292a1e3dfb99db8d4b1d9ec2352a1f7f434f935215a08b0d4eb9bb5",
+          "sha256": "dbdb8f40c324a53e0b2bf14b0fc8ae821fd24e2d6aa51d8a7f662760d52ae39c",
+          "bytes": 30993,
+          "integrity": null,
+          "names_hosts": [
+            "apps.shopify.com",
+            "form.globo.io",
+            "form.globosoftware.net"
+          ],
+          "shape": "a6bd3ae4373fccfbf2ecec7c7287d34b3249323bb14722698bbbbc042f1f52c1",
+          "shape_strict": "bd067549cc5e06bba65bc1c487bc6266f357c3b9be1bff87a916c6cb6a3b5ccd",
+          "builds_address": true
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2974a-a967-7478-bca0-9b37f1a2d5fb/the-floorr-30-cc3758e6518b8ea3a9f64e4d8dd3f4d00cca01f9a807522c34e288e6e81faef9/assets/attribution.js",
+          "src": "https://cdn.shopify.com/extensions/01a2974a-a967-7478-bca0-9b37f1a2d5fb/the-floorr-30-cc3758e6518b8ea3a9f64e4d8dd3f4d00cca01f9a807522c34e288e6e81faef9/assets/attribution.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "ef7295a887364e7e6a8e38c8236ef37d722e5cd3fef6072f0ededa5e3662f07d",
+          "bytes": 23371,
+          "integrity": null,
+          "names_hosts": [
+            "shopify.dev"
+          ],
+          "shape": "a244584ef0ed641ff528e1bc76cb9bdb1fbcfe26a9c265bf256c3f2756086d1f",
+          "shape_strict": "59b10650e5f2dbd6c497314c3a2212ff4ddd8a0175323fc7bb782a46f34c7a0e"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a29822-4a1f-70b9-aa35-e16c6691ad97/littledata-180-2ea72881ce08203e1fa6b43717e4666779a39f0bd73e4d38ee823314bd1c8246/assets/colibrius-aw.js",
+          "src": "https://cdn.shopify.com/extensions/01a29822-4a1f-70b9-aa35-e16c6691ad97/littledata-180-2ea72881ce08203e1fa6b43717e4666779a39f0bd73e4d38ee823314bd1c8246/assets/colibrius-aw.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "243f28ac9a79a88225916b9278c1fa98730e8609c07186c8575abb31299a3e88",
           "bytes": 109333,
           "integrity": null,
           "names_hosts": [
@@ -286,14 +393,15 @@
             "www.googletagmanager.com"
           ],
           "shape": "f1f41d703021a2d21f6f96fae4c3fa1021b2591f0f0e856d5a569567d2a09d53",
+          "shape_strict": "da9ad3a4159fc504256cd1a99a5d9e7b1af829b2b88d775af319a28c4fbffbe6",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/extensions/01a2893c-04e5-708b-a3ad-696a8862de9e/littledata-179-b9b8aae16cd4b760f9db78d28e5ffdbb594711278b4e157d182efd2e42be410e/assets/colibrius-g.js",
-          "src": "https://cdn.shopify.com/extensions/01a2893c-04e5-708b-a3ad-696a8862de9e/littledata-179-b9b8aae16cd4b760f9db78d28e5ffdbb594711278b4e157d182efd2e42be410e/assets/colibrius-g.js",
+          "key": "https://cdn.shopify.com/extensions/01a29822-4a1f-70b9-aa35-e16c6691ad97/littledata-180-2ea72881ce08203e1fa6b43717e4666779a39f0bd73e4d38ee823314bd1c8246/assets/colibrius-g.js",
+          "src": "https://cdn.shopify.com/extensions/01a29822-4a1f-70b9-aa35-e16c6691ad97/littledata-180-2ea72881ce08203e1fa6b43717e4666779a39f0bd73e4d38ee823314bd1c8246/assets/colibrius-g.js",
           "host": "cdn.shopify.com",
           "kind": "classic",
-          "sha256": "3c0813fa615c72ae2bac368627b0762c80cf52b4077b232b107c4a887cc91983",
+          "sha256": "1a3563481cf6415f80288e8eae41a5c6255ef6e31bf3089a0c1d07636b10d562",
           "bytes": 130352,
           "integrity": null,
           "names_hosts": [
@@ -342,81 +450,7 @@
             "www.googletagmanager.com"
           ],
           "shape": "24919a0fdd9c7bc28df0b4e3b988f8d306b89d041c3205c3b5f1748563701b37",
-          "builds_address": true
-        },
-        {
-          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.common.min.js",
-          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.common.min.js",
-          "host": "cdn.shopify.com",
-          "kind": "preload",
-          "sha256": "500d843d0566e2c17c5a007aa0435dc237177a2ea6c79ff8b4b8c9a5a6c606c8",
-          "bytes": 16737,
-          "integrity": null,
-          "names_hosts": [],
-          "shape": "6c676da69a190347355d1e5483d3c2f77aa164070b1d70822efb17fe1e22c6b0"
-        },
-        {
-          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.index.js",
-          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.index.js",
-          "host": "cdn.shopify.com",
-          "kind": "preload",
-          "sha256": "283f1b8c0189e589f7b5d53f60df04d59d11283ba0bc56c8fc68d6d2c67f067d",
-          "bytes": 13750,
-          "integrity": null,
-          "names_hosts": [
-            "apps.shopify.com"
-          ],
-          "shape": "13437bc1e365d40c5fd9f0a1b90e961cb94ff1e68447420f4cc7933568ebc772"
-        },
-        {
-          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.main.min.js",
-          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.main.min.js",
-          "host": "cdn.shopify.com",
-          "kind": "preload",
-          "sha256": "36c584c3324cf7ab5d014381b9b9ccc35cb54905cc2591f9805209734a265273",
-          "bytes": 80117,
-          "integrity": null,
-          "names_hosts": [],
-          "shape": "bd397eb74b1289f8f464bbd4c5c676afed7ec02ac10cc015a45b39b25c65e2ec",
-          "builds_address": true
-        },
-        {
-          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.replace.js",
-          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.replace.js",
-          "host": "cdn.shopify.com",
-          "kind": "preload",
-          "sha256": "4d737a3a111eb84f4d18aa3765d920e1b432bba656958605a87688607b4d659b",
-          "bytes": 15090,
-          "integrity": null,
-          "names_hosts": [],
-          "shape": "b5075594ca22accb254138ff80009d85448e5d0a078fd503dfabf8859802e7c4"
-        },
-        {
-          "key": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.vendor.min.js",
-          "src": "https://cdn.shopify.com/extensions/01a2896b-32a0-7c80-8e75-2f96c59d7ef4/mega-menu-builder-434-e0c0162762791615294ccd0b2517982c1ab5eb4bd0baef581b7697cf8cd79b7c/assets/globo.menu.vendor.min.js",
-          "host": "cdn.shopify.com",
-          "kind": "preload",
-          "sha256": "87f4f02e328a0b7ba2f3a9f20a2dcc0be30deac41e176524d6695de4779e08f4",
-          "bytes": 84130,
-          "integrity": null,
-          "names_hosts": [],
-          "shape": "3125e18273c21636b101b99f386313b4cbb39b8b9dc5b8204a2538a7f89120ce",
-          "builds_address": true
-        },
-        {
-          "key": "https://cdn.shopify.com/extensions/01a28da9-6fc8-79e6-a3d8-ad43ddf39813/powerful-form-builder-382-d55ab078b32c4941a5eca6dc5b348bc2ab46e8006ee731809185946b66ead213/assets/globo.formbuilder.index.js",
-          "src": "https://cdn.shopify.com/extensions/01a28da9-6fc8-79e6-a3d8-ad43ddf39813/powerful-form-builder-382-d55ab078b32c4941a5eca6dc5b348bc2ab46e8006ee731809185946b66ead213/assets/globo.formbuilder.index.js",
-          "host": "cdn.shopify.com",
-          "kind": "classic",
-          "sha256": "dbdb8f40c324a53e0b2bf14b0fc8ae821fd24e2d6aa51d8a7f662760d52ae39c",
-          "bytes": 30993,
-          "integrity": null,
-          "names_hosts": [
-            "apps.shopify.com",
-            "form.globo.io",
-            "form.globosoftware.net"
-          ],
-          "shape": "a6bd3ae4373fccfbf2ecec7c7287d34b3249323bb14722698bbbbc042f1f52c1",
+          "shape_strict": "da12caf6c2e39804a919228006651ebb9a86705c532c435fdb8c91c4c64d774c",
           "builds_address": true
         },
         {
@@ -424,11 +458,12 @@
           "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
           "host": "cdn.shopify.com",
           "kind": "module",
-          "sha256": "6b3bc6ce762bce6291925240aec618e1dd482d04e5c2dcaa66c15b8bdb13c2f7",
-          "bytes": 751,
+          "sha256": "6fa689b5e2f2e7b4e8281f9f2d5f2415333ee90a182bf09709d75b5a8aa93b97",
+          "bytes": 778,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4438bf6c5accc34011f815d130a7438fbcbd0079bb06633ee146d48a973c0785"
+          "shape": "ed4250edd009fd7787bba9e0cec8ff5f4484aab874bf104296280908df3306ac",
+          "shape_strict": "d059b9abe5f341852f455c0af8242ba9824c3d144185a2d26c39133501ff657f"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
@@ -439,7 +474,8 @@
           "bytes": 1406,
           "integrity": "sha256-mv1VUnQosplAqPGqcW2WeI5E1cJCxTOCtBzoWjoMnhg=",
           "names_hosts": [],
-          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43"
+          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43",
+          "shape_strict": "ea860c6a41a4e5f3c8454b02a5c1b9a3a6fd14be465aec732273be6f594afdfa"
         },
         {
           "key": "https://cdn.shopify.com/storefront/standard-actions.js",
@@ -450,7 +486,8 @@
           "bytes": 11389,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29"
+          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29",
+          "shape_strict": "7b7e71c439c8c6bc21afa3bd568f55aa421868025c0d105a69d946a58c2d83db"
         },
         {
           "key": "https://damcd.olivela.com/olivela/load",
@@ -465,6 +502,7 @@
             "events.attentivemobile.com"
           ],
           "shape": "d0bc1f302f26bb505c3f8c180684e17a9ab3ef06b172d306b2de5b83def9e667",
+          "shape_strict": "3234344895e44e5f47918cee98d9f7062606ab22431f668d455bf524e742d4b6",
           "builds_address": true
         },
         {
@@ -480,7 +518,8 @@
           "bytes": 0,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "shape_strict": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
           "key": "https://static.bogos.io/b2xpdmVsYS1wcm9kdWN0aW9uLm15c2hvcGlmeS5jb20=/freegifts_data_1797577406.min.js",
@@ -495,6 +534,7 @@
             "www.w3.org"
           ],
           "shape": "0d71dca9466432d65824915b6369da7af11b923afa6e8d8f356eea4c74d397f2",
+          "shape_strict": "680e85cab709786f63cbd8867ca81b149b6afb5c684edb1d3987c338dfbf5403",
           "builds_address": true
         },
         {
@@ -502,28 +542,38 @@
           "src": "https://static.klaviyo.com/onsite/js/RfL9z2/klaviyo.js?company_id=RfL9z2",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "1a5d568462d60195b09a776eaf7e95c2c445a4fa8da210711920ff9bd19d98ef",
-          "bytes": 14795,
+          "sha256": "0e5ec7e8a23bc464c1e49aca92ed204574ba3b1ece41d5bbd75e7b1404b46103",
+          "bytes": 15152,
           "integrity": null,
           "names_hosts": [
             "a.klaviyo.com",
+            "static-tracking.klaviyo.com",
             "static.klaviyo.com"
           ],
-          "shape": "d591da886793af0b8e162d828fc133cc2263c73b358eed6567f6fdd6fcd8c552"
+          "hides_address": [
+            "static-tracking.klaviyo.com"
+          ],
+          "shape": "d591da886793af0b8e162d828fc133cc2263c73b358eed6567f6fdd6fcd8c552",
+          "shape_strict": "1dd1017c32d51df699296234cc18554ec33e92d2e9b87ff1ecc47fddc0414815"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=RfL9z2",
           "src": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=RfL9z2",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "cee1f5f26641ec77e67acff86ae63f5e3742dba03f48e5c92aff683b42bbb6a0",
-          "bytes": 14796,
+          "sha256": "7c57425e97276e16a9b31f2174a79f7b09c30e7f43c82bf62ebf3d789bd4ff2f",
+          "bytes": 15153,
           "integrity": null,
           "names_hosts": [
             "a.klaviyo.com",
+            "static-tracking.klaviyo.com",
             "static.klaviyo.com"
           ],
-          "shape": "ea62684346984ba92603257cec336e64b164a166efad60b4df0e3451c23cb526"
+          "hides_address": [
+            "static-tracking.klaviyo.com"
+          ],
+          "shape": "ea62684346984ba92603257cec336e64b164a166efad60b4df0e3451c23cb526",
+          "shape_strict": "146d730c1ee31230951dfddae5f6c1a89cc8e4f28621da12acd7f7d7226fa509"
         },
         {
           "key": "https://static.shopmy.us/Affiliates/sms_aff_clicktrack.js?domain=olivela.com&expires=30",
@@ -536,7 +586,8 @@
           "names_hosts": [
             "api.shopmy.us"
           ],
-          "shape": "7e4df30349e301a469a6a3dd7319b29ec1ac4a99e9002f8603436c476bfa7842"
+          "shape": "7e4df30349e301a469a6a3dd7319b29ec1ac4a99e9002f8603436c476bfa7842",
+          "shape_strict": "ccaf9bbbde00a80233651ef2127207ff280f733004d2afb0caf96912013669aa"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/accordion-custom.js",
@@ -547,7 +598,8 @@
           "bytes": 3479,
           "integrity": null,
           "names_hosts": [],
-          "shape": "0da5f26de1117838c0348d0ace9ab4a5f3ab2798a1380e8d1df6260a45b53168"
+          "shape": "0da5f26de1117838c0348d0ace9ab4a5f3ab2798a1380e8d1df6260a45b53168",
+          "shape_strict": "999c1c665efbbc2072f32589e5c9c0ade7d8dc121f99f10970d716f8757259a6"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/anchored-popover.js",
@@ -558,7 +610,8 @@
           "bytes": 2700,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7efad6d258353ada364c5fdc842871bf41066f99f8e0fccf7f1b61d3f00fde82"
+          "shape": "7efad6d258353ada364c5fdc842871bf41066f99f8e0fccf7f1b61d3f00fde82",
+          "shape_strict": "7103976b4ebb5cf7d990ad85662e926fc5b7ed865dad6da7fc6ac411ef9bb417"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/auto-close-details.js",
@@ -569,7 +622,8 @@
           "bytes": 564,
           "integrity": null,
           "names_hosts": [],
-          "shape": "d6538d6422c4b99b934ee6de9d6aeca0857b615acd96f83f33e474724fa243cc"
+          "shape": "d6538d6422c4b99b934ee6de9d6aeca0857b615acd96f83f33e474724fa243cc",
+          "shape_strict": "d6538d6422c4b99b934ee6de9d6aeca0857b615acd96f83f33e474724fa243cc"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/builder-quick-add.js",
@@ -580,7 +634,8 @@
           "bytes": 4774,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a12d5d9ef774f44ac1831626bec523bc9db532c15ad00568e79971b35fe9f331"
+          "shape": "a12d5d9ef774f44ac1831626bec523bc9db532c15ad00568e79971b35fe9f331",
+          "shape_strict": "3bfea5c3e742a4080e43d06c07965dce92497dc001d09329ab2c4fe66b29c848"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/builder-vendor-badge.js",
@@ -591,7 +646,8 @@
           "bytes": 3637,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c7e8c883685323be7ec3b78ecda66a8171da5d8cd957d021c50acd08467d1f88"
+          "shape": "c7e8c883685323be7ec3b78ecda66a8171da5d8cd957d021c50acd08467d1f88",
+          "shape_strict": "41edc01df783bc4f48c0ba791195e4af7da86123d947b0a1d70e0b46cf440c1f"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/card-star-rating.js",
@@ -602,7 +658,8 @@
           "bytes": 4595,
           "integrity": null,
           "names_hosts": [],
-          "shape": "fb4b143896181c11c2aa8d374f740fc2d61eae4ece797fed3cbd6a76f720e80f"
+          "shape": "fb4b143896181c11c2aa8d374f740fc2d61eae4ece797fed3cbd6a76f720e80f",
+          "shape_strict": "8531269600b3ba6a23656302502c497e0a6871187d6c19b3075d22db26dbe93d"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/cart-drawer.js",
@@ -613,7 +670,8 @@
           "bytes": 6145,
           "integrity": null,
           "names_hosts": [],
-          "shape": "cad2f518590b76cc381357417c76bd61d0ed927fd4de3106faa0d30da7f408d1"
+          "shape": "cad2f518590b76cc381357417c76bd61d0ed927fd4de3106faa0d30da7f408d1",
+          "shape_strict": "75e5b501b6d4735d7fd1ca61d8f226db0f354e57133235cddcbc77b63d2198bb"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/cart-icon.js",
@@ -624,7 +682,8 @@
           "bytes": 2394,
           "integrity": null,
           "names_hosts": [],
-          "shape": "1f44af93548d061f0307db0f79b0bf13909b5508b25c1ce263ab8105f2d0929f"
+          "shape": "1f44af93548d061f0307db0f79b0bf13909b5508b25c1ce263ab8105f2d0929f",
+          "shape_strict": "d39ab6f9c5d84f2f258118838fa05ea8cd29d6b298df9c982361f75e856ff168"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/cause.js",
@@ -635,7 +694,8 @@
           "bytes": 20948,
           "integrity": null,
           "names_hosts": [],
-          "shape": "26847fc69ec95ce50a624b3e4bfe9933a5d1a108d1b52fa44ec5d3ac53aa0b19"
+          "shape": "26847fc69ec95ce50a624b3e4bfe9933a5d1a108d1b52fa44ec5d3ac53aa0b19",
+          "shape_strict": "5964cf3b0bc9ed59d7975aa446fcd5131c00f41d6406cb3b4e4ddbbcce993a36"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/component-cart-items.js",
@@ -646,7 +706,8 @@
           "bytes": 10500,
           "integrity": null,
           "names_hosts": [],
-          "shape": "dc08e44f84a95f2a8a0754850b462036bdf14dee5c995ad40600a00f6e27a3ec"
+          "shape": "dc08e44f84a95f2a8a0754850b462036bdf14dee5c995ad40600a00f6e27a3ec",
+          "shape_strict": "f296f1439d66464ffc4aadd3235f39fba9f5ea53c78bd3b027a7551551a182eb"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/component-cart-quantity-selector.js",
@@ -657,7 +718,8 @@
           "bytes": 1091,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8c57aba050cfc90d6c016210b06c314955633864f3a0a4dd2f9f279d0656c024"
+          "shape": "8c57aba050cfc90d6c016210b06c314955633864f3a0a4dd2f9f279d0656c024",
+          "shape_strict": "b8be88258d111d9b3c8e148cd4d464053046b8fe6067073c3e04acad97112cc7"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/component-quantity-selector.js",
@@ -668,7 +730,8 @@
           "bytes": 4569,
           "integrity": null,
           "names_hosts": [],
-          "shape": "25d74feb6ff0c4452ec2461277a34a20ac8244325dbf34d8ad21e40fa15fb619"
+          "shape": "25d74feb6ff0c4452ec2461277a34a20ac8244325dbf34d8ad21e40fa15fb619",
+          "shape_strict": "e98e7125c5842ca880a2d4d051c430d78345a964e5bf10a694c3cffc5b3764c7"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/component.js",
@@ -679,7 +742,8 @@
           "bytes": 4387,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e4afb42e85648b1e87fa164e2a6678de5ed7c11f6e99214fff98b9273a77ca91"
+          "shape": "e4afb42e85648b1e87fa164e2a6678de5ed7c11f6e99214fff98b9273a77ca91",
+          "shape_strict": "849ac032dcb4e88f4264d42510ecf2a4e1e400496878b9ea0fee43df66cc722a"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/dialog.js",
@@ -690,7 +754,8 @@
           "bytes": 3914,
           "integrity": null,
           "names_hosts": [],
-          "shape": "14fbd4ff0c51d39d6a7eb571c1e3943ad6caac16ea20bd083bb944d4b9ec28c0"
+          "shape": "14fbd4ff0c51d39d6a7eb571c1e3943ad6caac16ea20bd083bb944d4b9ec28c0",
+          "shape_strict": "11d04619f0a4f1c64299636c4cce6b0507ddf39d313d7c268e8426d03336527b"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/estimated-dates.js",
@@ -701,7 +766,8 @@
           "bytes": 12595,
           "integrity": null,
           "names_hosts": [],
-          "shape": "25622a88d9482a5a22dfe894846b633900527880c5d9b6a6925ff5fb4658fa1a"
+          "shape": "25622a88d9482a5a22dfe894846b633900527880c5d9b6a6925ff5fb4658fa1a",
+          "shape_strict": "cf21d7772a23ad0e054ec34923e88f758005f137d7ad8b8c80ff29774a474fbf"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/events.js",
@@ -712,7 +778,8 @@
           "bytes": 2824,
           "integrity": null,
           "names_hosts": [],
-          "shape": "fabbd11639185933e9e8a4aa83e3478a2d5236137f477e527cfcdea6c424f377"
+          "shape": "fabbd11639185933e9e8a4aa83e3478a2d5236137f477e527cfcdea6c424f377",
+          "shape_strict": "f5b3d950830483218d7bda2386d86a07d1b3556c442a86d8853ed7dfb02f227a"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/floating-panel.js",
@@ -723,7 +790,8 @@
           "bytes": 1503,
           "integrity": null,
           "names_hosts": [],
-          "shape": "9fac82a92ee20ca2fce98e8e8c8f34c3f7a8222a2cbf72a0cfe655d33acfde6f"
+          "shape": "9fac82a92ee20ca2fce98e8e8c8f34c3f7a8222a2cbf72a0cfe655d33acfde6f",
+          "shape_strict": "9baf6bab3ddfe8071f65341a3153fa90d1917a0fbbb16ae4b44a2e35b45507cd"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/fly-to-cart.js",
@@ -734,7 +802,8 @@
           "bytes": 1584,
           "integrity": null,
           "names_hosts": [],
-          "shape": "24bc7889e5e3f3005fa3cadd23b5c58a26e463bb5cde02cfd80b1fde3fe51a22"
+          "shape": "24bc7889e5e3f3005fa3cadd23b5c58a26e463bb5cde02cfd80b1fde3fe51a22",
+          "shape_strict": "57b60ba6a86c9965c345942eaa521af13c817bc5bb93d547e7e6d308c791917e"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/focus.js",
@@ -745,7 +814,8 @@
           "bytes": 1622,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e03271c8e3456b463a0e09f6931bfa2dcd9610b7261fe21c56d78eb20216e3f6"
+          "shape": "e03271c8e3456b463a0e09f6931bfa2dcd9610b7261fe21c56d78eb20216e3f6",
+          "shape_strict": "cbc7b22f808476a0788828f200ce2c7942dcf409f532a4d5de0b781a2a02083d"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/forter.js",
@@ -757,6 +827,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "b48d67f59c439db86d50791cfcdd35431eba00e55059d655e698b3a456a153e0",
+          "shape_strict": "6cc54f3059412fa1cbdafcbd5fbda329cd1ad8b8157338b35193b67713e07b45",
           "builds_address": true
         },
         {
@@ -768,7 +839,8 @@
           "bytes": 8116,
           "integrity": null,
           "names_hosts": [],
-          "shape": "bb0323709c5cc394a845b2b0bd049b0ed7e147e1842b17e2ccdb382238ed2d55"
+          "shape": "bb0323709c5cc394a845b2b0bd049b0ed7e147e1842b17e2ccdb382238ed2d55",
+          "shape_strict": "5993f04507971b7a63c1f08c7db4dd4fe03bcc586fc6ecfa717cccf3eb2dd3a8"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/gift-card-recipient-form.js",
@@ -779,7 +851,8 @@
           "bytes": 6755,
           "integrity": null,
           "names_hosts": [],
-          "shape": "418c34d74ab682ed50615c07dbb6f9aade03e0b3520b5fbada0abdd0596fa6a9"
+          "shape": "418c34d74ab682ed50615c07dbb6f9aade03e0b3520b5fbada0abdd0596fa6a9",
+          "shape_strict": "92164ec3252c6058e44388f4b8a3c69ba39acbe3d1276894d8d3f7837a269f5e"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/header-actions.js",
@@ -790,7 +863,8 @@
           "bytes": 753,
           "integrity": null,
           "names_hosts": [],
-          "shape": "dc8dd49c786ec1e4f248916635373bd84095682ea4a215b2a39d2fd0658da612"
+          "shape": "dc8dd49c786ec1e4f248916635373bd84095682ea4a215b2a39d2fd0658da612",
+          "shape_strict": "d1525ecc208ad1ea6a04fbf70c85242388911b5e955fb37b45c524f2a58abbdb"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/header-drawer.js",
@@ -801,7 +875,8 @@
           "bytes": 3611,
           "integrity": null,
           "names_hosts": [],
-          "shape": "bcac2f47958e9a1034bb5449a760f46db756b4db1963e5a86ccf7db53ab92a77"
+          "shape": "bcac2f47958e9a1034bb5449a760f46db756b4db1963e5a86ccf7db53ab92a77",
+          "shape_strict": "aa361e28fcbaff737d74185ec0196d35228340be49505705bf39c4521d3dc559"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/header-menu.js",
@@ -812,7 +887,8 @@
           "bytes": 7302,
           "integrity": null,
           "names_hosts": [],
-          "shape": "463deff2c6dcdcf1e1000ce1e3cc27c186966b32dff00ff5029c2d878436df01"
+          "shape": "463deff2c6dcdcf1e1000ce1e3cc27c186966b32dff00ff5029c2d878436df01",
+          "shape_strict": "3da5efc49d8653ae73425bc29f19a86da6830d5c80a88f012c6470d685c654df"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/header.js",
@@ -823,7 +899,8 @@
           "bytes": 4923,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6e75eb4917c03c3ed0162d4abd3afb4ac391e682c2d844a97d8220b8012c96a1"
+          "shape": "6e75eb4917c03c3ed0162d4abd3afb4ac391e682c2d844a97d8220b8012c96a1",
+          "shape_strict": "03f80e6dc65db9e1ded565302d86dd0f6e18ad7e591faf3f7f43a9bcfc15eac4"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/homepage-scroll-effect.js",
@@ -834,7 +911,8 @@
           "bytes": 2267,
           "integrity": null,
           "names_hosts": [],
-          "shape": "2fe8f2db83a6436b49ab757c2e3e1a5e87962b0eaa7fb5143bbf3e6bd47cfa98"
+          "shape": "2fe8f2db83a6436b49ab757c2e3e1a5e87962b0eaa7fb5143bbf3e6bd47cfa98",
+          "shape_strict": "ad17a8803d0ca516f800be2f4df58f2962bdb36cca74ba746b7ebf4a9ec4dc40"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/impact-banner-ticker.js",
@@ -845,7 +923,8 @@
           "bytes": 2841,
           "integrity": null,
           "names_hosts": [],
-          "shape": "cc15d49918ccb4ad8580b47d6cc35ee5bdda9045d14233f664c7250f1d8191c2"
+          "shape": "cc15d49918ccb4ad8580b47d6cc35ee5bdda9045d14233f664c7250f1d8191c2",
+          "shape_strict": "fd2f74b1c003dda661c0a643eee20d1de5a06eeb89e7de319e01f2f54ecf36f8"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/impact-drawer.js",
@@ -858,7 +937,8 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "50888ab4abb988f6373845e3099986bf796d00cc341d4d889502bf58588286b0"
+          "shape": "50888ab4abb988f6373845e3099986bf796d00cc341d4d889502bf58588286b0",
+          "shape_strict": "200ef1370a425cd44b0270c4d858ff8afdf5b2eb0eea506b5454f78f0ba3552c"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/impact-message.js",
@@ -869,7 +949,8 @@
           "bytes": 5875,
           "integrity": null,
           "names_hosts": [],
-          "shape": "266a8afc057572e92374094751fba6c322c794d4996c76f014f8d54837c96d3b"
+          "shape": "266a8afc057572e92374094751fba6c322c794d4996c76f014f8d54837c96d3b",
+          "shape_strict": "2f92faa26031661c87a0e588d7c51a3dc0ad1e1194aac58bbfdec1d8a53485cc"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/impact-stats.js",
@@ -880,7 +961,8 @@
           "bytes": 1943,
           "integrity": null,
           "names_hosts": [],
-          "shape": "565a7179a0af31b6426272b8a17d4b657e61fc69b057b5eaa4a80779df7b823c"
+          "shape": "565a7179a0af31b6426272b8a17d4b657e61fc69b057b5eaa4a80779df7b823c",
+          "shape_strict": "446023318c08941386f685acdb9627212c36a266225a8361b21a80d85e62302d"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/layered-slideshow.js",
@@ -891,7 +973,8 @@
           "bytes": 11401,
           "integrity": null,
           "names_hosts": [],
-          "shape": "54410767243732d1d37c83a663768919af375036bb05129478c7fceeaf8a1da7"
+          "shape": "54410767243732d1d37c83a663768919af375036bb05129478c7fceeaf8a1da7",
+          "shape_strict": "8b454984e485f43bb226db9b07d13f63378415e985b2dc873842a0fa4bc04bd9"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/localization.js",
@@ -902,7 +985,8 @@
           "bytes": 9461,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a4f4077076b86bf09720c2af40fb7988383d1adfcf77f0e4430189f9884cd4ed"
+          "shape": "a4f4077076b86bf09720c2af40fb7988383d1adfcf77f0e4430189f9884cd4ed",
+          "shape_strict": "98fb45df486977bcdcc56b61812b05a4731e1c8b35a841ae4897e47e3c414dda"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/media-gallery.js",
@@ -913,7 +997,8 @@
           "bytes": 1411,
           "integrity": null,
           "names_hosts": [],
-          "shape": "dba2134c95235d0c99f516c43c520953c9cd09b1c7319e259d0aedd8a5ff042b"
+          "shape": "dba2134c95235d0c99f516c43c520953c9cd09b1c7319e259d0aedd8a5ff042b",
+          "shape_strict": "391566bb65afbf3b46cfe45cf895eb371b06e291f8d5acc0db50b6eb9a9cbf9a"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/media.js",
@@ -924,7 +1009,8 @@
           "bytes": 6333,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6a8fa7912146d0daf40b86b807603d360f32a5d4075a53e42b647183e18f9705"
+          "shape": "6a8fa7912146d0daf40b86b807603d360f32a5d4075a53e42b647183e18f9705",
+          "shape_strict": "2ce25c65611766ec7fbb81d0c0545720f6f1db8d28542af66a01ee480c28dbe3"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/morph.js",
@@ -935,7 +1021,8 @@
           "bytes": 9658,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4627aa019d77afd063d42b6c4103573e62360c3ae2c7d85bc4399f450bf7353d"
+          "shape": "4627aa019d77afd063d42b6c4103573e62360c3ae2c7d85bc4399f450bf7353d",
+          "shape_strict": "f817437fceff6f3009d499b6d0bffcd497f16a5d615dafc436f68c3742699998"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/nosto-link-fix.js",
@@ -946,7 +1033,8 @@
           "bytes": 3821,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a64588f0de957420a520728951e331e32418e6dec8ea6046384542f499e4fc5f"
+          "shape": "a64588f0de957420a520728951e331e32418e6dec8ea6046384542f499e4fc5f",
+          "shape_strict": "8c315747b8dbb4cea71056016ed644b75e9909b635d158380114bd0670fd5bd8"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/oli.js",
@@ -960,7 +1048,8 @@
             "help.olivela.com",
             "www.w3.org"
           ],
-          "shape": "7fcf15f626bf0d07dd651635cde3db0fe489293a7811e11cac1d52327dd21cb6"
+          "shape": "7fcf15f626bf0d07dd651635cde3db0fe489293a7811e11cac1d52327dd21cb6",
+          "shape_strict": "1d9552500a907ac2d4a1823b400e351663ecaedaeab4819babad0cc80b0d470e"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/olivela-quick-add.js",
@@ -971,7 +1060,8 @@
           "bytes": 16290,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e032732437f1b31b9c14cf4d9ce8d1ca242b108dadc2f95b15cd64e74088eead"
+          "shape": "e032732437f1b31b9c14cf4d9ce8d1ca242b108dadc2f95b15cd64e74088eead",
+          "shape_strict": "b23ddae128972e7a54b7cc4044847cd0e2eab81a66bddd3acba7d2a7e43ae93f"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/overflow-list.js",
@@ -982,7 +1072,8 @@
           "bytes": 6095,
           "integrity": null,
           "names_hosts": [],
-          "shape": "21e342a505a660c7dac74a0666e381543bdfa72814719bd0f5454f2e6f948d48"
+          "shape": "21e342a505a660c7dac74a0666e381543bdfa72814719bd0f5454f2e6f948d48",
+          "shape_strict": "724f539d0cfe3a1a11f5e11c78e986c65a39033b82f67f111bb8f8a57556f0bf"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/plp-sticky-filter.js",
@@ -993,7 +1084,8 @@
           "bytes": 3613,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ffc282184bacb5b1a41e669893bb143c894637f0af6bc7c7fb4698af41a62cfa"
+          "shape": "ffc282184bacb5b1a41e669893bb143c894637f0af6bc7c7fb4698af41a62cfa",
+          "shape_strict": "a6b0e68b850f9332a0639fcbf0126cfc2de09cc873a7069d21714a2229510bf7"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/popover-polyfill.js",
@@ -1004,7 +1096,8 @@
           "bytes": 19322,
           "integrity": null,
           "names_hosts": [],
-          "shape": "d5a3a1073e0cdaf3f79a367126e45d160c257c6eae056602f57cbbb6788cf2cc"
+          "shape": "d5a3a1073e0cdaf3f79a367126e45d160c257c6eae056602f57cbbb6788cf2cc",
+          "shape_strict": "adafbd685a77ecfb85e7a774fbd8a0a5f70b7486c5af79f2ce8c8a5936937772"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/predictive-search.js",
@@ -1015,7 +1108,8 @@
           "bytes": 8350,
           "integrity": null,
           "names_hosts": [],
-          "shape": "abac7be9cdb04b0875fb733ea194db36e52cd5890ae86322b98bb0c1436e9fe1"
+          "shape": "abac7be9cdb04b0875fb733ea194db36e52cd5890ae86322b98bb0c1436e9fe1",
+          "shape_strict": "42e52d06ecd5e1c33e6843d6961ecf0173f94082e2f89b598ce5a3a3bf575220"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/price-per-item.js",
@@ -1026,7 +1120,8 @@
           "bytes": 2203,
           "integrity": null,
           "names_hosts": [],
-          "shape": "9d7e9508fdac6690326c48d4e9b88d9e823dfc52a3fa19d48a600fbbe0893153"
+          "shape": "9d7e9508fdac6690326c48d4e9b88d9e823dfc52a3fa19d48a600fbbe0893153",
+          "shape_strict": "62ea4c756287dc76fc6af64ced9205459a7914aa29fe16fc72200defb0241e72"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-card.js",
@@ -1037,7 +1132,8 @@
           "bytes": 10502,
           "integrity": null,
           "names_hosts": [],
-          "shape": "f71e016032546bffaa7e1edda58f9e7453d2b82b3e3ee101f899d68c0e09a8ea"
+          "shape": "f71e016032546bffaa7e1edda58f9e7453d2b82b3e3ee101f899d68c0e09a8ea",
+          "shape_strict": "932161ddebae409f6ed1c0e2ff0276286cf7447806cfd134c2e30f2c2885231f"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-form.js",
@@ -1048,7 +1144,8 @@
           "bytes": 21820,
           "integrity": null,
           "names_hosts": [],
-          "shape": "fed15e15b0b29c86f798d0ac2fd52999d4cad0ca2e0db102fc844297d7594d95"
+          "shape": "fed15e15b0b29c86f798d0ac2fd52999d4cad0ca2e0db102fc844297d7594d95",
+          "shape_strict": "dd8512710cf108b439b3919d236ec649a5a3b6263b2fa2d88d561eeca7991ed2"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-inventory.js",
@@ -1059,7 +1156,8 @@
           "bytes": 1024,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6c572f733fa93494a2e94e06bda77ce1ca217312e9d8b172b22acf080b3dd2b6"
+          "shape": "6c572f733fa93494a2e94e06bda77ce1ca217312e9d8b172b22acf080b3dd2b6",
+          "shape_strict": "a7a693b39690107a874281be03cf695215fe19abcfa2f4f2d0146f6f4dbddb1d"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-price.js",
@@ -1070,7 +1168,8 @@
           "bytes": 1766,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6ee5ac93b4950a6741b5bd1127d56a032aab6f23d04f94ab7f0030499ace5c94"
+          "shape": "6ee5ac93b4950a6741b5bd1127d56a032aab6f23d04f94ab7f0030499ace5c94",
+          "shape_strict": "f0a2567b8ac4b31228dee76630985a065bcdcc2afc47661d6eeb6b46ac329b00"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-sku.js",
@@ -1081,7 +1180,8 @@
           "bytes": 1208,
           "integrity": null,
           "names_hosts": [],
-          "shape": "1081b3d027048d3bbe5966c403c69c3d7c72ee73002355e15f48e0d372395795"
+          "shape": "1081b3d027048d3bbe5966c403c69c3d7c72ee73002355e15f48e0d372395795",
+          "shape_strict": "aeb796fe7f6c8e3b4c2c844271038d10b0343a588979d9962ecd0fad465ddb95"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/product-title-truncation.js",
@@ -1092,7 +1192,8 @@
           "bytes": 1586,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ab57f0be1b5fe63269dc5a8bb5eb93b7865c0db66eb39408b01a5b54b49ec870"
+          "shape": "ab57f0be1b5fe63269dc5a8bb5eb93b7865c0db66eb39408b01a5b54b49ec870",
+          "shape_strict": "01fccfc13fee99bae52f8b3cab585ae31b9406adcad8310ffb399d75d54f6bdf"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/psykhe-tracking.js",
@@ -1103,7 +1204,8 @@
           "bytes": 15044,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e8fd24352555f7f2a9c645af3f86d44476f1dbc983cbae3ef607b581dc3c4cdd"
+          "shape": "e8fd24352555f7f2a9c645af3f86d44476f1dbc983cbae3ef607b581dc3c4cdd",
+          "shape_strict": "4b2a7ebfce67d3a667ddf4c4f76ff3db7444b417518d8290e5be2dd6cd50d15c"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/psykhe.js",
@@ -1116,7 +1218,8 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "98ed6b6154cdb96d2d7d8c3288868301e26f3df494e90ffdeed26aeac5722afb"
+          "shape": "98ed6b6154cdb96d2d7d8c3288868301e26f3df494e90ffdeed26aeac5722afb",
+          "shape_strict": "5dc9435c6760e78869e8c846b6ce10e5066b2586bc6baafb49750cca6cc2a2ce"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/quick-add.js",
@@ -1127,7 +1230,8 @@
           "bytes": 11182,
           "integrity": null,
           "names_hosts": [],
-          "shape": "865aa4ea25f7ffb3d37605b13a5cbf847e5a25aaa75fb583c27e35e365c903c9"
+          "shape": "865aa4ea25f7ffb3d37605b13a5cbf847e5a25aaa75fb583c27e35e365c903c9",
+          "shape_strict": "08d812e5f2c73bfda5cee0224b583968d93c70a8db0ae27863a5b5ba0a26c53a"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/recently-viewed-products.js",
@@ -1138,7 +1242,8 @@
           "bytes": 635,
           "integrity": null,
           "names_hosts": [],
-          "shape": "0a13d22a5278c358a881a12b82afcf3f22bbe0daa53061cfc0d6a58a5e5d0699"
+          "shape": "0a13d22a5278c358a881a12b82afcf3f22bbe0daa53061cfc0d6a58a5e5d0699",
+          "shape_strict": "6bdaeed81e79a85e69fa1cd3d05e7c0a7f8faf82bb8cbc1593b2732db5f0b3cc"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/rte-formatter.js",
@@ -1149,7 +1254,8 @@
           "bytes": 578,
           "integrity": null,
           "names_hosts": [],
-          "shape": "5a678c06fda542ffbe0edde87feddfbb17152f7d218cdcd431b4a4aec287e2e8"
+          "shape": "5a678c06fda542ffbe0edde87feddfbb17152f7d218cdcd431b4a4aec287e2e8",
+          "shape_strict": "5a678c06fda542ffbe0edde87feddfbb17152f7d218cdcd431b4a4aec287e2e8"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/scrolling.js",
@@ -1160,7 +1266,8 @@
           "bytes": 5200,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a8d09b0eff247e0f7eb90fb4ccb3c2c11812de186deee79b4dff5190744e89ac"
+          "shape": "a8d09b0eff247e0f7eb90fb4ccb3c2c11812de186deee79b4dff5190744e89ac",
+          "shape_strict": "ffeaefa406af59d50d375dc28ed316c32f30f743d07c252805a0a11ba32185e9"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/section-hydration.js",
@@ -1171,7 +1278,8 @@
           "bytes": 708,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a178bfa179c4e7284fdde41366fbb288ebe3827acf1fbf9067bd4fb13d5aa2c9"
+          "shape": "a178bfa179c4e7284fdde41366fbb288ebe3827acf1fbf9067bd4fb13d5aa2c9",
+          "shape_strict": "1fd06db099e1bc83221fd249d25e9760bb2af0e0ec8744d70ed0978ac72a8e5c"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/section-renderer.js",
@@ -1182,7 +1290,8 @@
           "bytes": 3374,
           "integrity": null,
           "names_hosts": [],
-          "shape": "68f7fbc08007317e299050c07061927502522ea26d675b2c9fee0e3c6f3fe242"
+          "shape": "68f7fbc08007317e299050c07061927502522ea26d675b2c9fee0e3c6f3fe242",
+          "shape_strict": "250e3b8af2ebae151f0a7791aaa16610925e3bfbd15d52de8024d5871f7200d3"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/show-more.js",
@@ -1193,7 +1302,8 @@
           "bytes": 2237,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c47baaadecd867ba044a31801c08bbefe7867eb1ff14b00056082aed4cdb1403"
+          "shape": "c47baaadecd867ba044a31801c08bbefe7867eb1ff14b00056082aed4cdb1403",
+          "shape_strict": "6cd6c6ff4bc72d51b222748d9492a1cc197148cb11d31b5e32b196cae0b4eef3"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/slideshow.js",
@@ -1204,7 +1314,8 @@
           "bytes": 14736,
           "integrity": null,
           "names_hosts": [],
-          "shape": "14b9d3d37a859924f93a7bc852c4e7e0f244f534f21800cf6299a798bfa0eb0a"
+          "shape": "14b9d3d37a859924f93a7bc852c4e7e0f244f534f21800cf6299a798bfa0eb0a",
+          "shape_strict": "ac16310a9d6a35c74bde7970ceae42172fcd5be5914794a42e24f65230af4631"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/utilities.js",
@@ -1215,7 +1326,8 @@
           "bytes": 18688,
           "integrity": null,
           "names_hosts": [],
-          "shape": "00573028136e6e6a70b44e984f278fc7015239d17adaa30cad0e58bb9ac21af9"
+          "shape": "00573028136e6e6a70b44e984f278fc7015239d17adaa30cad0e58bb9ac21af9",
+          "shape_strict": "ee6bc8d9928625c7df53fb58d2d5ef3c59113f22ed54230ec3c86c9f16671b56"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/variant-label-keyboard.js",
@@ -1226,7 +1338,8 @@
           "bytes": 900,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ea2520ccc8183c09f0b49d252195ada2852133e36d96475fcaf89fcb7839235b"
+          "shape": "ea2520ccc8183c09f0b49d252195ada2852133e36d96475fcaf89fcb7839235b",
+          "shape_strict": "d83328f78f717c19ad4f0946a2cd0700456a4ee4364db4e8a77df5e75e68a0cd"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/variant-picker.js",
@@ -1237,7 +1350,8 @@
           "bytes": 9895,
           "integrity": null,
           "names_hosts": [],
-          "shape": "b7c541c185ab7c4bed7799e35ae3ed0abacf29e02c595db9641006cf6772469e"
+          "shape": "b7c541c185ab7c4bed7799e35ae3ed0abacf29e02c595db9641006cf6772469e",
+          "shape_strict": "d642d9ded19516f3aa50f74c39ede97243cd355b305cc3968684f5cee032f633"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/video-background.js",
@@ -1248,7 +1362,8 @@
           "bytes": 599,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3d79ea6dc9050b8656f1be5ca67ee6a0a8285b6871ea464f6c0e6cfd5cbca533"
+          "shape": "3d79ea6dc9050b8656f1be5ca67ee6a0a8285b6871ea464f6c0e6cfd5cbca533",
+          "shape_strict": "3d79ea6dc9050b8656f1be5ca67ee6a0a8285b6871ea464f6c0e6cfd5cbca533"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/view-transitions.js",
@@ -1259,7 +1374,8 @@
           "bytes": 2393,
           "integrity": null,
           "names_hosts": [],
-          "shape": "b8b0b3c93629c001ee10175f3a28b6e68741ef0490da2c65322c671e1180adb7"
+          "shape": "b8b0b3c93629c001ee10175f3a28b6e68741ef0490da2c65322c671e1180adb7",
+          "shape_strict": "9ae2861c2afbc125d90a3127645254bc683642f50bdb87343a9382461b28b5db"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/volume-pricing-info.js",
@@ -1270,7 +1386,8 @@
           "bytes": 1324,
           "integrity": null,
           "names_hosts": [],
-          "shape": "232e4b499091e4ec0a5cd14ad09fd9ed264a551f81aa52d030ad6b6f9ec3aa4f"
+          "shape": "232e4b499091e4ec0a5cd14ad09fd9ed264a551f81aa52d030ad6b6f9ec3aa4f",
+          "shape_strict": "8724fc9a91fb98e3a1f9e748df50c684fd1a2d408fac0108bed946cfb340d4ae"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/volume-pricing.js",
@@ -1281,7 +1398,8 @@
           "bytes": 355,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7f006b313b449a6c79810351a2cab7a3b3d418a6cdea6f74913729298e3154d6"
+          "shape": "7f006b313b449a6c79810351a2cab7a3b3d418a6cdea6f74913729298e3154d6",
+          "shape_strict": "7f006b313b449a6c79810351a2cab7a3b3d418a6cdea6f74913729298e3154d6"
         },
         {
           "key": "https://www.olivela.com/cdn/shop/t/144/assets/wishlist-hero-custom.js",
@@ -1293,6 +1411,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "c2d17412db353b942788e44e2b3c4b8a8395dcb09059c4c1348717e586f29833",
+          "shape_strict": "f93397172b2c93d082cc7fcbd60f31ac80c6516ada45fcfea96ed3b2d9294c8b",
           "builds_address": true
         },
         {
@@ -1304,7 +1423,8 @@
           "bytes": 1553,
           "integrity": null,
           "names_hosts": [],
-          "shape": "fce63fe23c1a2b92de829dc908903ae4cc06e65126d8513fed98b052723d817c"
+          "shape": "fce63fe23c1a2b92de829dc908903ae4cc06e65126d8513fed98b052723d817c",
+          "shape_strict": "2b6f7dff890b9026f5b3c8b0e44090e2e5c897f78df7b6f27b52b6ed4efbff9f"
         },
         {
           "key": "https://www.olivela.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
@@ -1323,6 +1443,7 @@
             "otlp-http-production.shopifysvc.com"
           ],
           "shape": "f1da8258f19845311ddc4cff91ee5c71924f2d98c620fb686ec19d2fae1b9410",
+          "shape_strict": "2ed48ece943071b6b680a7122de0b995f6ffd7172866fc5bf608d7e65ea76084",
           "builds_address": true
         },
         {
@@ -1334,7 +1455,8 @@
           "bytes": 44312,
           "integrity": null,
           "names_hosts": [],
-          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d"
+          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d",
+          "shape_strict": "e8a2abcc4458a08f92bcb77e664b22b53147b80aa0dc62e35f2a2c5f7c68c565"
         },
         {
           "key": "https://www.olivela.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
@@ -1345,7 +1467,8 @@
           "bytes": 14007,
           "integrity": "sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=",
           "names_hosts": [],
-          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe"
+          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe",
+          "shape_strict": "7a207bf73008cd6aa8034b66a07cfc218310d24411389cb327c47d08a5f7ccc6"
         },
         {
           "key": "https://www.olivela.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
@@ -1357,6 +1480,7 @@
           "integrity": "sha256-q06R2qqzcI85U2jIYyTrMzhRaD05kBj66X3Qk1FYuF0=",
           "names_hosts": [],
           "shape": "5126154c39f097acbd1e9ee8af56debe85b7f14b3e9758d399694267effdba8f",
+          "shape_strict": "3401f4fd7261ae1e9e298b7e1e3d91f55367c37d7ee3614054bcac4aa22e50b4",
           "builds_address": true
         },
         {
@@ -1367,14 +1491,15 @@
           "masked": {
             "default_configuration_id": "2449342600"
           },
-          "sha256": "7e7e028e28a2604abafa72fe831b22b59af6420b72c2d4d99843228ad2402300",
-          "bytes": 16925,
+          "sha256": "a74b0bb46a174ecb8d3afd4974672c31c2d7f1eb11c12e7ee9f34feb6b79a036",
+          "bytes": 16797,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
             "extensions.shopifycdn.com"
           ],
-          "shape": "01a1c028c73bc8859fbebe8384818c0b108f86b73be83f93a4c9039825cfc39e"
+          "shape": "dcf9344054602f59797b002a4bb81868d2e418442ef26d61533a99cc0c4d9880",
+          "shape_strict": "7bee9abacdbe5eb74c2c310561c9486bd151988c5b636fc63cf9b81dc1491b17"
         }
       ],
       "inline": [
@@ -1403,6 +1528,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "0b21517e2fca38f3d80a4569120fe18b53e012d85967330ab3aafbacd3c7a4e4",
+          "shape": "e6fb0606bd757e3acaa8d6a6d1de6f251836afaa69b3cab65fcc1b679770f821",
+          "bytes": 4052,
+          "kind": "classic"
+        },
+        {
           "sha256": "0b6efa5ec40646a973fc59a3ca65b2c6ed245462644b36159bc85132a97d2669",
           "shape": "fdad3e6c9befb69bea4319292f3061aeb44ed4ec51ec1d5fb2635a4b42bb91f6",
           "bytes": 2545,
@@ -1419,18 +1550,6 @@
           "shape": "104264e0887dc96d33b9d2d3dae3842a269d5b1dc678305b8a5c9c88f2b1ca0a",
           "bytes": 59,
           "kind": "module"
-        },
-        {
-          "sha256": "11b3728408fd77689680447b7cf142acbb18042de1b2ad5caefab40de8cee5e5",
-          "shape": "c4ef2a6612661476f54d6169f09abfb44cb79932fb7c4f073048d0fd2a40ea36",
-          "bytes": 4666,
-          "kind": "classic"
-        },
-        {
-          "sha256": "13896ad8a706c26a366bc967538240983e21b4eeec89f339c2ea6cf7e3ae1266",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
-          "kind": "classic"
         },
         {
           "sha256": "14495bb062e9cf127d5643c95578f9b51e9076ef0a6b32bd8bdc748f2bed0191",
@@ -1461,6 +1580,12 @@
           "shape": "18290217c204a9505d48b6568650182fd12b7ca2d8bd8670f70efef8a9de176c",
           "bytes": 28,
           "kind": "handler"
+        },
+        {
+          "sha256": "192b1f46daafefcde156a9e2233c2057c8dd3acbc9d1269a1189f6d73a1d31aa",
+          "shape": "8a098dbef1fe1e607766b82c8ce8c8fedce4e4e74c45159aed4b990450ec5818",
+          "bytes": 3238,
+          "kind": "classic"
         },
         {
           "sha256": "1c9a29cd2c546e7097438b4fda72f415ece28ba196655d377e8ebdb05e673bc8",
@@ -1547,6 +1672,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "2f0481c212a4ae130c33341b2abe395d5902ea4d757609a466075105896fcae5",
+          "shape": "f21bcc4ecf608c1c4f5c1bb229e02aa1a5344d6788c4fa1da71e007232dc95b6",
+          "bytes": 710,
+          "kind": "classic"
+        },
+        {
           "sha256": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
           "shape": "321b4f657afbf8ba49518e6ab4cbad07ea967d0b4c68f71c7deed05ed09c1187",
           "bytes": 16,
@@ -1589,27 +1720,27 @@
           "kind": "classic"
         },
         {
-          "sha256": "355c65e4773dca42055687f3b589a21f4b83d140dd08d099ee437f0240439d70",
-          "shape": "752cc1e479a23d303e0a47ad548c24cd443d870211296ce80d59742c4830c328",
-          "bytes": 24316,
-          "kind": "classic"
-        },
-        {
           "sha256": "38fce4ea7fc924180608fef1166ffaf1a292c12e0a440a49edd31adec7252e39",
           "shape": "5d85b7d642f1278dc1a50424b9c89bfd01c1971bf6deaf0e3fff5a973171a29f",
           "bytes": 273,
           "kind": "module"
         },
         {
-          "sha256": "3bf5eb1d0c056bb63ed2366bdaa18eaaa62208dfc1d9c65595d65c1e298e098c",
-          "shape": "37a3ab47ef3d5ef6607c8a49ad3adece781525f00f68c2275bdcff4c18ae2d88",
-          "bytes": 161,
-          "kind": "classic"
-        },
-        {
           "sha256": "3caa5de4ce5f40b0ed8b2ac585a797f44035c85327e7c2bfb6835bbd2593d1f5",
           "shape": "d35c583feb35335ca57a41c6cd2dcf744111e4dd2b2bd1654314b8e75949127d",
           "bytes": 27074,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3d29859234337584b4989518caecb805b610742ed3084ffec211c0052016a5ab",
+          "shape": "fb3d5c742a710d0429b3e33029794797ed202542eca18fee4656f20f8c173d88",
+          "bytes": 24341,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3d890b25012dbb68adbe6b55b2fc61a6162b0287d46130883d39e091038b77b7",
+          "shape": "c1a6c9479b24590948326c69433fabcb2967240a15c65434d182ce11b2e2bb1d",
+          "bytes": 2698,
           "kind": "classic"
         },
         {
@@ -1625,9 +1756,21 @@
           "kind": "classic"
         },
         {
+          "sha256": "44d529a9611bbfcc8be2460a9ad701e305157f797780732e36e3665dc0f4bcc7",
+          "shape": "709d79dc8a9de239c0e42738e2fada478c53b89eccb0e7f6b7e437e260b60b08",
+          "bytes": 3237,
+          "kind": "classic"
+        },
+        {
           "sha256": "473dc2eef9a593ba9553bd4cd0522506ec0370343fcb132ecdb38cec9cd60cd3",
           "shape": "64b57754de2f4ff160ab9f576461fd02d1c1f0351e74676ee463003d962518e5",
           "bytes": 42,
+          "kind": "classic"
+        },
+        {
+          "sha256": "5554ae5c99d9f461c937a9208ccbcda6588996c07a97fcedbee490f163cbc9ec",
+          "shape": "c4ef2a6612661476f54d6169f09abfb44cb79932fb7c4f073048d0fd2a40ea36",
+          "bytes": 4666,
           "kind": "classic"
         },
         {
@@ -1643,9 +1786,21 @@
           "kind": "classic"
         },
         {
+          "sha256": "5a6765bcad5e662032fd93a9b2acdcf2e05dfc0516368c3052750a3391edbd44",
+          "shape": "37a3ab47ef3d5ef6607c8a49ad3adece781525f00f68c2275bdcff4c18ae2d88",
+          "bytes": 161,
+          "kind": "classic"
+        },
+        {
           "sha256": "5d91be19647e19dc27771213c3b2dc965fb45f3510c412f6db3fc063e12020ea",
           "shape": "2179d0d96a02f540a0706bae243157e2f49d376a6851a3f007c06caf116f638f",
           "bytes": 2734,
+          "kind": "classic"
+        },
+        {
+          "sha256": "5d9c5a2dfa3b40ad56e4d71e41afec69a66cad6f0c99a96b52ae2b2321673476",
+          "shape": "709d79dc8a9de239c0e42738e2fada478c53b89eccb0e7f6b7e437e260b60b08",
+          "bytes": 3237,
           "kind": "classic"
         },
         {
@@ -1718,12 +1873,6 @@
           "sha256": "7add7ce9f3e228eb13f016b4dd15000a3f1706cc5084943337d1ff6ce0cab1fc",
           "shape": "be53e697fbb39ca3265dc0af25b6256422cf6eabaa940f73c02946a9c88a33ca",
           "bytes": 241711,
-          "kind": "classic"
-        },
-        {
-          "sha256": "7b5be555bd66509505fa96832c20e4324b8565c80bcf6cf90f884aee24ba1990",
-          "shape": "e6fb0606bd757e3acaa8d6a6d1de6f251836afaa69b3cab65fcc1b679770f821",
-          "bytes": 4052,
           "kind": "classic"
         },
         {
@@ -1835,6 +1984,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "a81a8c5df94b3f938c2de9bf6f16b25d8651bfb440a957443bcea005848ef181",
+          "shape": "3e3914d9dcb50b71dd96037c352f03373abf3d98aa7196ca14544fd14f1013d9",
+          "bytes": 1140,
+          "kind": "classic"
+        },
+        {
           "sha256": "ace60d57e53d981de146ddb68c69eeb101241f81795afa2c7e4ce6b505f1b430",
           "shape": "ace60d57e53d981de146ddb68c69eeb101241f81795afa2c7e4ce6b505f1b430",
           "bytes": 158,
@@ -1859,15 +2014,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "b5af7d37945cba131bd55862897b9a2b644d8f50b5a5e9aa88b6d5391f4388cf",
-          "shape": "76b1a1ca360ab5baba70232468b00a489971978153d3500686713c0a3506ee4a",
-          "bytes": 1139,
-          "kind": "classic"
-        },
-        {
           "sha256": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
           "shape": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
           "bytes": 75,
+          "kind": "classic"
+        },
+        {
+          "sha256": "b71618eb260121f4aa2f21e53fd4abe2da6f2c768d3924a81882981df3c0029a",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
           "kind": "classic"
         },
         {
@@ -1931,12 +2086,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "c1f1ca68d9f525846a0671e383e0e41d4614a4bc339542ae726a351f53cf573b",
-          "shape": "c1a6c9479b24590948326c69433fabcb2967240a15c65434d182ce11b2e2bb1d",
-          "bytes": 2698,
-          "kind": "classic"
-        },
-        {
           "sha256": "c26915b0aa473e8479d98fda64a0558649264c70c87196a5cb6a483842b2fab1",
           "shape": "c26915b0aa473e8479d98fda64a0558649264c70c87196a5cb6a483842b2fab1",
           "bytes": 34,
@@ -1995,6 +2144,12 @@
           "shape": "cd7fced2ce0ab1856b5e4fdbd60617b7dd96275c07ad59779b8c50f236f0b1be",
           "bytes": 17,
           "kind": "handler"
+        },
+        {
+          "sha256": "ceb120106bf8703ceceb556b29b0f6fa9e82f0bccc6226df281989c496d2b721",
+          "shape": "1cc3fc3e7c9998a9e9aaa20475b3e9e204d5116263836e7889adffec6f25c6bd",
+          "bytes": 3520,
+          "kind": "classic"
         },
         {
           "sha256": "cfbc21abc6e5ffac28f8389a8a2344cd6e1149a59ea0b0ca5a0f3a81b2dce70e",
@@ -2087,22 +2242,10 @@
           "kind": "classic"
         },
         {
-          "sha256": "e7111dee204293c6338c55c23f0fe3e9d7a848c98032d2cebd62453436198080",
-          "shape": "1d4ea10f375c2dee7df1dd3f9ce08930062d9a04d268a6e4f255510b94fb2020",
-          "bytes": 2589,
-          "kind": "classic"
-        },
-        {
           "sha256": "e7a748450f816c3efffe57b1fd516439f02e93b807f53d9166cdc3f3ab822021",
           "shape": "e7a748450f816c3efffe57b1fd516439f02e93b807f53d9166cdc3f3ab822021",
           "bytes": 42,
           "kind": "handler"
-        },
-        {
-          "sha256": "e8ace232d652f138d3738589a0377e60c3415fb41f066dc322b11b3f3bc91c2a",
-          "shape": "8a098dbef1fe1e607766b82c8ce8c8fedce4e4e74c45159aed4b990450ec5818",
-          "bytes": 3238,
-          "kind": "classic"
         },
         {
           "sha256": "ea97cb27fb1696e67cdda9426e42200dfa5afdb73e13464bdd033ddea9d9185f",
@@ -2132,12 +2275,6 @@
           "sha256": "fdb9d34b62b522fa88da396f59c5ced6e33e382b3cf4d9051ce18d9127ecb0e3",
           "shape": "b0e809be646012178a7fe44066237cdd6e226bfde1f95a6645d126397c069df0",
           "bytes": 8800,
-          "kind": "classic"
-        },
-        {
-          "sha256": "fe3f1156ab8fc0e312b47862655ad7e81bada726f2d00e8e9997583ce544336f",
-          "shape": "709d79dc8a9de239c0e42738e2fada478c53b89eccb0e7f6b7e437e260b60b08",
-          "bytes": 3237,
           "kind": "classic"
         }
       ],
@@ -2171,6 +2308,14 @@
         "www.googletagmanager.com",
         "www.olivela.com",
         "www.w3.org"
+      ],
+      "inline_hides_address": [
+        "bat.bing.com",
+        "collect.bogos.io",
+        "connect.nosto.com",
+        "ecom-sh-app.thefloorr.com",
+        "extensions.shopifycdn.com",
+        "www.olivela.com"
       ],
       "header_seen": {
         "strict-transport-security": [
@@ -2219,6 +2364,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:script_changed; reason: benchmark 2026-12-21: daily re-record"
+    },
+    {
+      "at": "2026-12-21T19:18:15.033Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 critical:script_changed_names_new_host, 3 high:script_added, 2 high:script_changed, 2 high:script_hides_address, 1 high:inline_hides_address, 1 high:inline_changed; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

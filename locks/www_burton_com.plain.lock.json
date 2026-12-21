@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T05:46:01.669Z",
+  "taken_at": "2026-12-21T19:17:59.807Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -33,7 +33,7 @@
           "src": "https://cdn-loyalty.yotpo.com/loader/8Xak2lAthmSbCqUFHfEcNA.js?shop=www.burton.com",
           "host": "cdn-loyalty.yotpo.com",
           "kind": "classic",
-          "sha256": "d0087067514a8a00fee53fb22bc2e536d90104aa7260b151564ddcbff06447ba",
+          "sha256": "19ed60816e4b812f48b640ffb26128d7a63a43018a11573b3d147feec8c9e941",
           "bytes": 46364,
           "integrity": null,
           "names_hosts": [
@@ -44,7 +44,8 @@
             "www.tiktok.com",
             "youtube.com"
           ],
-          "shape": "3cfc67ab7268866a12525fef87ca9010015fc98bd605ff4a9ed899e61f317464"
+          "shape": "3cfc67ab7268866a12525fef87ca9010015fc98bd605ff4a9ed899e61f317464",
+          "shape_strict": "b0abde60e2dfc720b35026bdfd2203391b663b3dba9877255108c7843fb93987"
         },
         {
           "key": "https://cdn-widgetsrepository.yotpo.com/v1/loader/8Xak2lAthmSbCqUFHfEcNA",
@@ -63,7 +64,8 @@
             "rwrd.io",
             "www.burton.com"
           ],
-          "shape": "714282c17b65c7a811699fc23604d442e4b818142a48323f25bcd1aa28c90144"
+          "shape": "714282c17b65c7a811699fc23604d442e4b818142a48323f25bcd1aa28c90144",
+          "shape_strict": "c7021de43414a1c17429bdc566c990286474b21242af63b509a6a4a7e0cf50c6"
         },
         {
           "key": "https://cdn-widgetsrepository.yotpo.com/v1/loader/bvtBsZIO72nL0aBglzQnDt18cWTh5sHBRHMezEZ7?languageCode=en",
@@ -78,7 +80,8 @@
             "cdn-widgetsrepository.yotpo.com",
             "www.w3.org"
           ],
-          "shape": "b66cd8f082efae0c4ac92ce04f141684d19b943846f8d5514b5b3a033abfda93"
+          "shape": "b66cd8f082efae0c4ac92ce04f141684d19b943846f8d5514b5b3a033abfda93",
+          "shape_strict": "a9da1bbdb1abcddad851374f72c1a979987384955da594269d41ffcacc52868d"
         },
         {
           "key": "https://cdn.shopify.com/extensions/01a1ea3c-bd1a-74bd-82be-be47f164f6e8/v1.2.1/assets/performer-cart-toggle.js",
@@ -89,7 +92,8 @@
           "bytes": 5594,
           "integrity": null,
           "names_hosts": [],
-          "shape": "56dd3e2b0ee531a250e67741e11ed7509767d9c83272595bcf68cf2516537fd7"
+          "shape": "56dd3e2b0ee531a250e67741e11ed7509767d9c83272595bcf68cf2516537fd7",
+          "shape_strict": "297efb547c9ffb42fa8b5b696695fd1bd3eb280b399692a48504ea1f290d1e3a"
         },
         {
           "key": "https://cdn.shopify.com/extensions/01a283bd-c8cf-7c96-bae5-29495fbaefbe/gdpr-cookie-consent-445/assets/pandectes-core-latest.js",
@@ -109,6 +113,7 @@
             "www.w3.org"
           ],
           "shape": "0a95a665b8a147b3026d4617c4e0120abe2b275ef4174f23639a464dbb27108f",
+          "shape_strict": "7e2d23883b96fd16a1569308c7546cf584a8208669eee4c8cd67bb37eeb5db27",
           "builds_address": true
         },
         {
@@ -120,18 +125,20 @@
           "bytes": 2483,
           "integrity": null,
           "names_hosts": [],
-          "shape": "25c353649c4b9582bcacf35210efff5767dcc84c897c24ca440252f7725833af"
+          "shape": "25c353649c4b9582bcacf35210efff5767dcc84c897c24ca440252f7725833af",
+          "shape_strict": "1badcf3490ebe887899023e1f598d670ae8b6d1a536ceb34ea16eba0e4416eaf"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
           "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
           "host": "cdn.shopify.com",
           "kind": "module",
-          "sha256": "6b3bc6ce762bce6291925240aec618e1dd482d04e5c2dcaa66c15b8bdb13c2f7",
-          "bytes": 751,
+          "sha256": "6fa689b5e2f2e7b4e8281f9f2d5f2415333ee90a182bf09709d75b5a8aa93b97",
+          "bytes": 778,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4438bf6c5accc34011f815d130a7438fbcbd0079bb06633ee146d48a973c0785"
+          "shape": "ed4250edd009fd7787bba9e0cec8ff5f4484aab874bf104296280908df3306ac",
+          "shape_strict": "d059b9abe5f341852f455c0af8242ba9824c3d144185a2d26c39133501ff657f"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
@@ -142,7 +149,8 @@
           "bytes": 1406,
           "integrity": "sha256-mv1VUnQosplAqPGqcW2WeI5E1cJCxTOCtBzoWjoMnhg=",
           "names_hosts": [],
-          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43"
+          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43",
+          "shape_strict": "ea860c6a41a4e5f3c8454b02a5c1b9a3a6fd14be465aec732273be6f594afdfa"
         },
         {
           "key": "https://cdn.shopify.com/storefront/standard-actions.js",
@@ -153,21 +161,23 @@
           "bytes": 11389,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29"
+          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29",
+          "shape_strict": "7b7e71c439c8c6bc21afa3bd568f55aa421868025c0d105a69d946a58c2d83db"
         },
         {
           "key": "https://config.gorgias.chat/bundle-loader/shopify/burton-na-production.myshopify.com",
           "src": "https://config.gorgias.chat/bundle-loader/shopify/burton-na-production.myshopify.com",
           "host": "config.gorgias.chat",
           "kind": "classic",
-          "sha256": "669aead06537f1901eb98b57aa9f45618e7c2d35b4915f6789d6017f43cf55d2",
+          "sha256": "952d7930c6547d9c987363550f5b0f4165fce6ecce33cb96135cee073c8ce118",
           "bytes": 1869,
           "integrity": null,
           "names_hosts": [
             "config.gorgias.chat",
             "docs.gorgias.com"
           ],
-          "shape": "16650ec9e90f6210d653181cb8489797e3bdf3ba2eea4ef225f2327332dfe21a"
+          "shape": "16650ec9e90f6210d653181cb8489797e3bdf3ba2eea4ef225f2327332dfe21a",
+          "shape_strict": "076149474f62398883c3e7749cac8adea0df433b9e8e9414bd8d7cb6f412a7df"
         },
         {
           "key": "https://config.gorgias.help/api/contact-forms/replace-mailto-script.js?shopName=burton-na-production",
@@ -178,7 +188,8 @@
           "bytes": 0,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "shape_strict": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
           "key": "https://content.9gtb.com/loader.js",
@@ -192,7 +203,8 @@
             "files.9gtb.com",
             "gorgias-convert.com"
           ],
-          "shape": "41baa688fa35ae4c7673492ba8f74d850ed047a26c13fbb64a081d9a94a82c82"
+          "shape": "41baa688fa35ae4c7673492ba8f74d850ed047a26c13fbb64a081d9a94a82c82",
+          "shape_strict": "1b2f5426cc5b51ca7cea2999e1e24c575bbef0b1c609f1068d2a6c37d36b8438"
         },
         {
           "key": "https://shop.app/checkouts/internal/preloads.js?locale=en-US",
@@ -207,28 +219,34 @@
           "bytes": 0,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "shape_strict": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/VBxQ9i/klaviyo.js?company_id=VBxQ9i",
           "src": "https://static.klaviyo.com/onsite/js/VBxQ9i/klaviyo.js?company_id=VBxQ9i",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "faf41ab3613b57908051ed39b323a30f08be4fcf9c5146bc41b74709272c00ed",
-          "bytes": 13337,
+          "sha256": "9a3fd1895a80f92248952c22726176d0dc873e76f8ef8203292bb1baba332cf7",
+          "bytes": 13694,
           "integrity": null,
           "names_hosts": [
             "a.klaviyo.com",
+            "static-tracking.klaviyo.com",
             "static.klaviyo.com"
           ],
-          "shape": "3ef7c094fbb4ce2c0eb152b730c7dc962b18a5cdebd7d5cc2119a5363cd74a46"
+          "hides_address": [
+            "static-tracking.klaviyo.com"
+          ],
+          "shape": "3ef7c094fbb4ce2c0eb152b730c7dc962b18a5cdebd7d5cc2119a5363cd74a46",
+          "shape_strict": "a90ebd31b04b80e7c5d7cfe6eaf33ba3421f9b8627186ce022d99c0a929b61b9"
         },
         {
           "key": "https://static.runconverge.com/pixels/zkBsBF.js",
           "src": "https://static.runconverge.com/pixels/zkBsBF.js",
           "host": "static.runconverge.com",
           "kind": "classic",
-          "sha256": "3fc12d1d03e22a697dc22b72419c7559b85d67bc6d62afc296dfdbc52ca3aae9",
+          "sha256": "5a22cc274e22e359c9353fc3ce17334a7ff1ca9a64f961ae503d9fa4016f5456",
           "bytes": 234703,
           "integrity": null,
           "names_hosts": [
@@ -259,6 +277,8 @@
             "www.redditstatic.com"
           ],
           "shape": "d63151f875a48d80736f79be48f086166b7e6fd9ea5b6dd9fdbda68fd73c4dd1",
+          "shape_strict": "df367692dc3b21107e765865ca54ef8390c7782d27818640552304618926a2d3",
+          "words": "00495800699f008177008637008f9400b10900b84100d7a700e351011b5b016bc901be3001be3701d6ef01f744020835024eee02b27a02b9f5031a33031a8f031e8f032778033a12034c2d0399d503dcf303e71c03fdb00426ce044680048a0504910804a9fb04c64d04de4504f899051f0105416f05c43905d2800621ce06271b0695b506c60406c8aa06e55b07312b07397d073c16075ef307879a0804350809680816170825150842ac084e9908891108e95209056c090ed409158509671109724009a0690a01970a0bd20a14980a18c30a30a80a3e270a3f6b0a76d90a8c920ae5dc0af6c60b0ce10b0d420b236a0b27880b27c10b45c70b58d40b75320b8e9e0ba5240bb4420bddfe0bf4740c0cbe0c49700c7ad30c913c0c91660c9faa0cab1c0cf67f0d05460d0c150d45f50d6e400db2110db79e0deeb80dfbf80e031e0e2e5f0e37290e40070e4bd50e89ff0f41670f780b0f82ac0fbe130fc2a80fc5610fde3e1000d710808810809b10b00a10ed72114eda115034115c40116df31185f31198bf11a62c123ea712419312423e127b7212886f12a24f12bd0212ea121303c013196d13534a13a30314000e14002a14074e140bed142a66147cee1480fb149ecc14e84914ebe514f21515016615eaa715fa5516269f16555716583c168edd1703221718511778c21794b317992917999f17b80e17f3bc17f576181293181b7b181fdd1852d818681a18c9e518d63b191c1c191dcc193c4519459a19559f19af5319d75919ed4019f69d1a0a6a1a48041a48941a6d491a7b301aa4cb1aca801ad3391ade601b28d11b5d311bb6fc1bbca41bcf501beb681c040f1c168a1c42dd1ce8981dc7be1ddedc1de7b81dfaa31dfd361e25731e34df1e38d61e5d541e5fac1e6ed61e9e261ea50a1eb7961ebb571ec8b81ed0e01eec971f0d581f51501f58b91f90ad1fb5b120065120202220475d2053db20570e205c3e206c7c2090b02092ba20bccd20cd93210380211d07215305217c3221819721a02721af6f21b2ee21bb222216172242d8227b1c22932a2298c222a03d22a5e422e0a922e5a922f1ad230d8323156b2326b82348f923605b2364b92375b6239f5923cbcf23cc5223d2d323d5d723ef2823efe5241932241f8524252c242d1c243cdf24597124930224ac5424c45824f5972505fc2514cc254ebc256cf52572d1257c3d2587e825c47925c96a25d93925f9ae26030b26137e26859c2686af269a3f26bfa926e97226e99c2706c6273020274f2e27582327ab5227ce1d27dd4527eb5e27ed1927f522286b9828a32f28b91228d79d28fc80292a6a293701293d0f2958d42978f2299e2129a51429a7f829bb0829cad529d17f29ee0829f7af2a055b2a23cf2a64f42a72552b13972b32752b5c3d2b98fd2b9c5d2bb7272bb8bf2bd5c52c20722c4e352cab952ccdfe2d4a632dba242e183f2e1cfa2e633b2e66b02e6b8d2e9d642ea88c2eb4472f183a2fa6d22fdccf30468b308cac3092a530b0ba30c47130e2af310de7310ff2312838313463317acd318c6d319ed031ac1731baf032575b3279da3298dc32ae5332d08532de3b32df7d33163433171f333c04333cf7333f47336074336836339cdd33b93433d34333e711340ef4344f7134a04034a1d834a9b934bc1534bffa350e1a351a2135cca035d197360f84363e6636546d36603136730136b6ca36de7a36fc5f371f7e378f37379cbc37a8ee3822f9382e83387215387ed838a03d38fdf5392b4c3934da3957b939a04439c53339dee939e0f53a09333a13d13a25723a31273a53db3a6eb03a80df3a848e3a956e3ac1a93ac6d03b283e3b5e2c3b63783b701d3b7d5f3b951e3bb42a3bdae53be5b43bed2c3c3b573c46233c469e3c48233c70953c77f23c8ea73ce7543d54ff3d59f73d80693dc35c3dd7ba3e104b3e111e3e19433e1d683e336e3e57623e5d193e64cc3eeb7e3efcd53f25003f2f093f364f3f38673f3af13f55da3f74a63f779d3f8d733f92323fbb033fe140405abc4118fb4137b0414f3541852741cf6741e56441e57841ed52420b73420dcc424b604255a742882142d5bd43551643732043739f438a30439c3643cc23445929445be54461ec44b1b144d26e44ff7b45569d4564cf457e9045aaac45c46146632d466e5b46c478470ebe4724f34732874740a94740ae4745094745fd47a26147a4cc47bd2947c55647cdfe47e227481349481da3484e714859704878fd48818d48a53f48d36448f24a491cd04945a7494ca74970c14973a6498d0c4999c649a25f49c26649d48449f19b4a18984a21014a33ea4adfcb4b481c4b60d14ba6974bbd394c14284c5cf54c7dcd4c7e984c96b24cb8b54cd6c24cde774cf1464cfdde4d16944d20534d27f24d4c7e4d5dea4d671f4d71204dd7204dee084e1b7b4e1f494e5b544e77034ea1404ea5ee4eb2ce4ed6924ef5894f0d624f24f84f361b4f3a9b4f57574f627c4fb6824fbfc34fcad0502bfc50456150af8150c15850c71f50d7f650e85d51034551061451528f51936f51a48f51a5665278f652ba7b52d07653076553263253832d5392af53db185443ad546f0a547ea55488d454a0e854c9e854caaf5521f25568a155b5c555ea09562a77566147568cb15694d056c8a8570aa1570acc571f58573b3d574b7457777d57c7c857fd7a57fff6581728583932583ded5846ab5879f1587bcf58cbe658dd2459521e59803059850159943a59c32d59e2235a45245a638a5a6e785a95db5ad60e5b2bf15b5e9c5b62c55b7e6b5ba4035beeaf5bfa365c20275c2ef85c3a095c7ee25ca4f35ccee55cd4255cde0f5d1f975d28a95d4af75d65f75d677a5d6e495d73145daac85dacc65e0e635e1e2b5e2b0f5e3daa5e43145e875b5e8c035ece315ede565ee1ed5f161c5f3c4f5f5c755f6b2a5fc6886008c26030ce6040e86105d661093c6192f161975961aad261e91d61effc6201806210c062876c628dd7629de762a6da62a77f62d6c2630ba063466c6356ca639036639a4063b1bf63b24363b5bc63c4c863c88163ef4a6434296437fd64458964597864696464879f64900464942264bf2664e88b6523af6528f8656a9d657c976595a065dcab65ea0f65f9816600bc66741d667a6e66932466a34e66a42466e1106704cf6720e5674606674ac4682489682fba683259683b53683d9b688c8c68b80b691440693b056959b46973dd69adbd69c66669cd0869e36569ea9a69f57069f7266a07bd6a1a3b6a7e1b6ac7d56b02e06b309c6b37bd6b76346ba0f16be0906be36c6bfda46c003d6c06926c35496c76436c7f846ca6096cac906cbf836cdfd26d079a6d0ea16d2d596d612a6d668d6da0636daa556db7d86dbe796de0106e293a6e8ca56ea9c96ebd0a6ede806ee08e6f45116f59446f61f46f76bf6f93f76fa7996fd897700acc701bee7048dc7048f3704ccf7060ed7063de70835170961770a20870ba8870ce877104da713a14715dc871691e7176987187f071c6f27221bb722310722bbe72309c7258bd72a2be72bf6e72ff1b7304617352f373837173886d739b0973a6a473c76d73c96173d1b173e467740062740cc674234e742ed6745ad374735574783c7498ff74fc6875348d75490b7554f2756a8b75857a7590e475c35075c75e7684a476868276a06176a5ec76b2ab76e7f376f385770460774fb3777ac477888777ccdb77d15278098e783ae1784c2a784c97784d3c787650788f937895a7789d5a78b49f78dfd478f0cb78f9ac78fa5879437f7955c87966da797b2d79881179b3a479c52d79c6f179e6ff7a3b0c7a86f87ab3777aba667af3397afbb37b04567b184e7b47367b62497b77dd7b79077bcb547bd5237c200a7c228d7c24a17c4fe17c6a077c87187ced9a7d31947d35557d3a787d50f27d66427d71337d8f2d7da8e87dabac7dd5307dfe2d7e1c737e31617e38997e56087e71067e78b87e7b3a7e7f527eaf8d7ec9b27edb367ee5c07f0f707f17767f38f87f64397f81607fea6a8001c2806c3980b6ec8112ee813884813aa38159c38185c8818e1e81dc07822444822bab823412824d8082a35382d050830ef183558a8368ec836acb83fcb584308b84350a84de5384e41584ed7e85010a852d9a853916856e8b857ee8858c6485a0c385a6c485c6ca85c88185cd5c85d06e85ea4f85fe6d860334861df786241786474a864e57868c1b86b01686c44486d07e86eb1f872063873102876d738771c487780f879678879c7587d05c8849f7884f95885924885deb88727088a93488e97588f7d3891d008923fe89253f89445e896c5f89b08989dbf78a1c008a3b2d8a56b88a631c8a72268a85f58a8dec8a95f68aa0868b21bc8b2d098b2df88b7d1a8bcf908be8818c45848c5ffa8c75968c7ed28c90cb8cc4f78cc9638cf65c8d09208d09508d3c668d428d8d499d8d5cb48d639a8d8a1e8d90018defbb8dfc778e0b5d8e12ca8e17ae8e2c7a8e4dff8e7ce78e8fc98e9fa68ea9d78ee31d8ee3d88f27078f3e2d8f5a2f8f81828fb6d58fb7e18fbadb8fc96e8fcfcc8fd84b8fff739012709017409038c09077ce90980290c155913a4c9146139170169185d791893391b411920ef4927330927bf792926092a23492c18b9300b493176f932c129377f793863693b0a393b13093c5a793c91c93ce2493d887941ee5942a8e9440cb9472f2948fe694d20f94f10694f4d19569f3957f73959b4c961eb4962d9f9653999687969691f196adb996c34a96d87096f654974c719764869780eb97830a978c2f97a5e497b056982068982d9e9835ac989559989e0498c6ea98ca7998e5719920209926c2994161995bcd997b8499a2ac99c40a99e36199e71f9a42349a43b69a584c9a6daa9a7d759a81509a87b09a8c379aa5b99aed0a9aee6b9af2119afdb79b1cfb9b7b149b895b9bc5999bd75a9bdf409be90d9bfa0b9c02119c42319c4d529c67259c80d79cf22f9d1b899daba39dc08e9dc6439dff509e08e99e2c319e69549e6e369e786c9e89939e9e799ea7829eb4299f13359f2e6d9f6fb79f7dd39f82f79f86d09f925c9fa9199fc7f1a00caca066ffa07623a0845fa08b43a0af9fa0bac6a116c9a11a75a1613ba170d2a18b86a1d44ba1f401a1f8c8a1fbbfa21884a21a1ba29ffba2f9fba310ada341d0a341e6a3a46ea3e1f4a40d32a40ee6a415faa42d51a441b1a4577fa460d9a476f2a4a2f9a4bc21a4c3eda4ef30a52fa3a54037a54084a56bb3a57a44a58ad3a5f4eba5f65aa6216ea621c2a622b1a63079a6375ea64577a68051a6a97ea6b46da6bf1ba6e67fa71273a7369ca7937ba793aba7a9dca7abc6a83107a84ea9a87921a8b34da8b771a8c270a8e706a8f091a92de0a935cba94a26a9607ba97b09a9d3bfa9f428a9f4b3aa0613aa6392aacfbaaadadaaaf232ab10c4ab1d85ab530aab7a42ab8a28ab9689aba4ccabac3eabee77ac45feac6abaacd849ad1034ad1a64ad29aaad4af9ad5751ad5aabad7ccead8fe9ad936fadb8beadba76adcb25adcecaae0137ae2beaae524bae6746ae72f0ae9a93ae9ea3aeb240aee408aef46daf0b39af3358afa6e9afafb1afd6bbafdce1afe8b7aff64eb01faab024dab04e7cb0538db0a302b0b048b0b178b0cd91b0d8dcb0ee31b1404bb19201b1b1bdb1da2db20059b24305b24d6db252d4b26480b26e4bb27d9eb28371b28b1eb2a539b2b162b2d7f2b2e4f6b2ef23b30b6bb34563b38d9db39869b39e8ab3da70b3eacdb485d7b4a070b4b295b4d8bab4f617b4f8c6b4fb48b531b2b54030b56d76b58251b5a2c9b5a4edb5aff7b5bea4b5d6a2b6bf7bb6c458b72bc9b74f83b763acb764cdb76a7cb79053b79606b7ad56b7d18eb7d64ab81659b8b09cb8bc0eb8d59eb8e1f8b8edb7b9014eb901bab96da4b9e5b2ba0e4aba16a5ba2f73ba3d0fba7b54ba873dba99c9ba9f1fbaaddfbab08ababdd7baf378bafd7abb10cabb5406bb55fabbb522bbdefabbfcd4bbfd7ebc16f5bc3143bc33f9bc9778bca684bcae04bcbd8cbcc649bcd18ebcdb41bd038bbd1391bd26eebd378abd82cfbd84a4bd8b4bbd938cbdc2bbbdcaa7be02cfbe6bdfbe6f7cbeeb20bef32dbf0363bf340dbf3763bf5752bf84d3bf9029bff353c0090fc01071c02cafc03cccc046dac071cfc07a76c0b010c0be97c0c06ec0cfa9c13da5c15f9ac18002c1c1d2c1e19ec271f2c27204c28c6dc2a116c2d5cdc2f160c329aac34645c348d4c34e12c35a8fc36579c3adadc41402c42507c42a59c42a84c47579c4c55cc4d057c51e45c52cbdc54977c55e61c5879bc5d7c2c60a78c60cdfc6146fc626ffc63eb6c65353c66e57c671ebc674d2c69327c697d2c69b3fc6a9b0c6c094c6c1c9c6deddc6ea42c6fde5c70ea2c745b3c77401c7761ec7ce66c80371c85211c86bd9c8a5a4c8b3c1c8dc93c9046fc91e9bc91ee0c920ddc95ef7c9a678ca00fcca0ba3ca13a6ca6cbfca99b7caa42bcaa79acb0575cb2461cb4a56cb7420cb7bf5cb86ebcbaad3cbb12bcbfcc2cc0e38cc1071cc1d3bccb874ccd479ccdcbecce1f5cced28cd2940cd4240cdeec2cdf4d7ce3214ce4683ce7706cea23dcf1d4fcf38d9cf7531cfa70dcfc764d01de3d03a31d04b98d0633ed0db8bd0f4c5d107ead14402d15db9d1a7b0d1b2a5d1b92dd2607ad27759d27a4ad2d826d2eb8fd3086fd353a9d386add3a72fd3eb00d3f420d41f5bd4536fd47712d47967d47e04d48500d48e4ed4947ad4c3e8d4ee8bd51324d51357d534bed57bf4d5c00fd5da72d5e7e2d60101d6100ed614aad65f9fd67e2ed6ba98d6bc12d6db8bd6f158d70b9ed79938d7ad1cd7e83ed80a28d80c9bd83eacd887dbd89697d9298ad92c6ad9c997d9fb5cda2f07da66bfda719fda7edadaac5fdad569daf67ddb1946db1a21db43ccdb8d1bdbe42cdc3a26dc43c2dc5420dc54ecdc88cbdc8ffddc9581dcab2fdcb244dcd1d5dcd54ddd515ddd68aadd8054ddab95ddb368ddd981de5803de9387dea257dec0f0ded321df25c0df2690df2ee2df42eedf8eb0dfbb88dfc337dfc45edffcabe00b06e041c8e05f52e06db7e09116e0a8d3e10039e109f1e13001e1442ee14db4e15bdfe19acae1e0cde1e7d7e1e97ce21525e2198ae2220ee23d3ae256eee2a530e2a8ace2b75de2cfdbe2ef85e318f0e325f8e3456be350d9e37689e3965be3a2f5e3a9e9e3bab4e3bfdce3c170e3c9cfe41e46e428a0e42e7ae45456e45621e47125e493fae4b783e4cd30e4da27e500ffe57e99e595f1e5a1f7e5c6fde5c7ffe5ca81e5e239e61931e6640de6b59ce6bf96e6c9a7e6eaeae6f14be6f2ade70d1ae721fee75715e7d379e835d0e83f1fe87ba7e88b5de8a116e8bf4fe8d661e8f096e8f926e904c9e90d87e93cb4e93cfde967d1e9a9c4e9db5fe9e8d4ea19bbea3bd7ea5339ea7792eb0050eb045deb51e0eb6f09ebb76bebde3bebf49dec0bd4ec21b3ec26beec72b9ecbc89ecbeedecd3faecd8aeece62beceb10ecf794ed580fed5f34ed7002eda717edb2cdedc279ee2f4aee46beee67f9ee7da9ee915eeeb2e4eefd1cef881def9baeefbe41efea26f01895f01e03f03da6f044ddf08dd8f09267f09b8af0a289f0cf39f0d9e8f10637f10f61f12be3f16689f198c5f1aa6cf1b3fcf1b4dbf1ff0cf21c4bf2579df26283f270f7f28008f29bc7f2ff83f302dcf33b76f37a02f3a34ff3c4cbf3d0a4f40fd5f46f59f4830af4acaef4bd46f4bec2f4ec25f4f026f4fa16f527b2f53717f56175f5a663f5c724f5cccff603d6f61a27f62f9af63989f6574cf675bbf6972df6a214f6bf26f6c80ff71433f72f0af77d1bf790d4f79ccff7b867f7b8ddf7d04ff7d76ef7df0cf7e170f8465bf84ca2f86b1ff89d6bf8ce97f8e79bf905b1f9194ef93f97f9495af974a0f98dd9f9a00ef9a84ff9ae70f9d716f9f78efa1e26fa2c8cfa512cfa7496fa76d9fa8847fb12a0fb29e5fb3ce7fb6f26fb8e7afb9ef8fbaba0fbb7b5fc5e71fc9184fca1d6fcb0effcbcf1fcd9bdfd1449fd2e8afd3085fd5291fdb180fdf09cfe0af8fe2701fe2a53fe6d34fea45ffeac07feb7cafec6c4ff1bccff2086ff3f8dff7056ff7089ff7772ff7893ffa635ffbc2d",
           "builds_address": true
         },
         {
@@ -271,6 +291,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "9272f86601d10cc82326b853ecb42e827862315a57369f2fd46482948f873eb9",
+          "shape_strict": "85bc8de0ba7176b22cbe98d1a6b157ee62d72c3241810f0b25cf6919c6f5b6e0",
           "builds_address": true
         },
         {
@@ -284,7 +305,8 @@
           "names_hosts": [
             "swish.app"
           ],
-          "shape": "9c8b43a91344ef2c94359b254bf7d3b47ecca36f5622c5f9fd1739d44784dad3"
+          "shape": "9c8b43a91344ef2c94359b254bf7d3b47ecca36f5622c5f9fd1739d44784dad3",
+          "shape_strict": "455a9555eef9c452d1251efc2c6b30689ee8847eeee79f018b9be19ac4cf8477"
         },
         {
           "key": "https://unpkg.com/@ungap/custom-elements@1.0.0/min.js",
@@ -295,7 +317,8 @@
           "bytes": 6373,
           "integrity": null,
           "names_hosts": [],
-          "shape": "12942aea2632c2949fa89d49a3535e8e9cadb25c0401a573553ec892db60505e"
+          "shape": "12942aea2632c2949fa89d49a3535e8e9cadb25c0401a573553ec892db60505e",
+          "shape_strict": "fa8ced74f47edcc1ee2d37bf1607a966181ff343347a897dad7ccca4725f0d3b"
         },
         {
           "key": "https://www.burton.com/cdn/shop/files/pandectes-rules.js",
@@ -314,6 +337,7 @@
             "www.googletagmanager.com"
           ],
           "shape": "c5c5d8f43d9c31840a3d2b8c5c66fff0381c391ec3d69b0cd3810deec03e251e",
+          "shape_strict": "e65aa5c5253ea318ecc2be91f213dbc87f61ba380b7ee2c5ec20ec65e77cbd51",
           "builds_address": true
         },
         {
@@ -325,7 +349,8 @@
           "bytes": 2205,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c3fecba0aa2f437b8149c36197613f33a37449912319480b3b9e8bee60a9ed7c"
+          "shape": "c3fecba0aa2f437b8149c36197613f33a37449912319480b3b9e8bee60a9ed7c",
+          "shape_strict": "c3fecba0aa2f437b8149c36197613f33a37449912319480b3b9e8bee60a9ed7c"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-carousel.js",
@@ -336,7 +361,8 @@
           "bytes": 3573,
           "integrity": null,
           "names_hosts": [],
-          "shape": "b5b309c18b529e563cb49f7f3b9de8e98e3014e1befa7bb11c3a875be474096a"
+          "shape": "b5b309c18b529e563cb49f7f3b9de8e98e3014e1befa7bb11c3a875be474096a",
+          "shape_strict": "9f982b5a089a08c6803ba58b53b4a45ddf0cc9a6aeb5a76f9f1e6bcd9a92a6fd"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-cart.js",
@@ -347,7 +373,8 @@
           "bytes": 8835,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a8cc32d3ecb3f03be90a784919ff2534444fd5a02a7ed769acf60f498c175ba6"
+          "shape": "a8cc32d3ecb3f03be90a784919ff2534444fd5a02a7ed769acf60f498c175ba6",
+          "shape_strict": "c0b23b58150a5fa00b26d543c84ab448be8a02ea6b073bce42ac81a68d6a245f"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-custom-element.js",
@@ -358,7 +385,8 @@
           "bytes": 5648,
           "integrity": null,
           "names_hosts": [],
-          "shape": "979fe6cc796d90b392e48e87552a3d3e8d1cbe299b64354c680b46642a97403c"
+          "shape": "979fe6cc796d90b392e48e87552a3d3e8d1cbe299b64354c680b46642a97403c",
+          "shape_strict": "523463976c7e28cb47cfd97724d9cd6ba4f1de74f2fd38871e68dffb7e8271e8"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-cycler.js",
@@ -369,7 +397,8 @@
           "bytes": 496,
           "integrity": null,
           "names_hosts": [],
-          "shape": "02e215ae069f6b846be61d453ed73e89dac4233e2e6cc4353882d4c7c8ead7c8"
+          "shape": "02e215ae069f6b846be61d453ed73e89dac4233e2e6cc4353882d4c7c8ead7c8",
+          "shape_strict": "02e215ae069f6b846be61d453ed73e89dac4233e2e6cc4353882d4c7c8ead7c8"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-details-disclosure.js",
@@ -380,7 +409,8 @@
           "bytes": 724,
           "integrity": null,
           "names_hosts": [],
-          "shape": "13fefe81305268dbfc860ea59ce81256638f3fc925497f58aa2eeeca0c0ad518"
+          "shape": "13fefe81305268dbfc860ea59ce81256638f3fc925497f58aa2eeeca0c0ad518",
+          "shape_strict": "13fefe81305268dbfc860ea59ce81256638f3fc925497f58aa2eeeca0c0ad518"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-event-bus.js",
@@ -391,7 +421,8 @@
           "bytes": 426,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7aadb30f8d5ff11c9384c61b9742b04f2a7a15722f25b9e831435c7f56f5c32c"
+          "shape": "7aadb30f8d5ff11c9384c61b9742b04f2a7a15722f25b9e831435c7f56f5c32c",
+          "shape_strict": "1c8e480a7d63cb4c30aa8f16f362fb9c617cabcb6f8e0d21416f05b70af6999d"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-events.js",
@@ -402,7 +433,8 @@
           "bytes": 1343,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4b5107c87d955cbee52c600d5c57c7133832e24f5a6d0a26246d3e087f13a603"
+          "shape": "4b5107c87d955cbee52c600d5c57c7133832e24f5a6d0a26246d3e087f13a603",
+          "shape_strict": "ce994e323b118c166be15cd578f122759395e75a7e81bc58957a419b8d1751df"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-listeners.js",
@@ -413,7 +445,8 @@
           "bytes": 706,
           "integrity": null,
           "names_hosts": [],
-          "shape": "b80e86dc37c816cac3ee46e86586c0cb800faa2bf4a673404f8fa806f23ff4a0"
+          "shape": "b80e86dc37c816cac3ee46e86586c0cb800faa2bf4a673404f8fa806f23ff4a0",
+          "shape_strict": "b80e86dc37c816cac3ee46e86586c0cb800faa2bf4a673404f8fa806f23ff4a0"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-media.js",
@@ -424,7 +457,8 @@
           "bytes": 1139,
           "integrity": null,
           "names_hosts": [],
-          "shape": "874895c576850728af872808c590b57f509cdd24e65c57c0e3c197a67142dc72"
+          "shape": "874895c576850728af872808c590b57f509cdd24e65c57c0e3c197a67142dc72",
+          "shape_strict": "874895c576850728af872808c590b57f509cdd24e65c57c0e3c197a67142dc72"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-reactive-state.js",
@@ -435,7 +469,8 @@
           "bytes": 1631,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6e847a330ac87566894d852aeb5532196db1a639bdf81ac476ef3c5d030a1a77"
+          "shape": "6e847a330ac87566894d852aeb5532196db1a639bdf81ac476ef3c5d030a1a77",
+          "shape_strict": "a35883b0a4a341ac21ddc42400babfdfb4b802e12fde57fc4d4e68fb67035878"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-section-rendering.js",
@@ -446,7 +481,8 @@
           "bytes": 2451,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3cb6d0d21ed2ec94fc446287947fdd30d5a716025663b632aad2d0b6a17c0ccd"
+          "shape": "3cb6d0d21ed2ec94fc446287947fdd30d5a716025663b632aad2d0b6a17c0ccd",
+          "shape_strict": "c227df7028b4e8568e3026de87dc0bf36a23e7d477e69cc56eef422e00fc36e9"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/bao-utils.js",
@@ -457,7 +493,8 @@
           "bytes": 5582,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6165e517e917ba77ab2abd916e7b36127d81b5b80bf43b91d74fb79584300473"
+          "shape": "6165e517e917ba77ab2abd916e7b36127d81b5b80bf43b91d74fb79584300473",
+          "shape_strict": "4501400b3cd0680673a317af4167138aa9b5c540693ccf5823c3de5d765b1bf2"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/blurred-title.js",
@@ -468,7 +505,8 @@
           "bytes": 1237,
           "integrity": null,
           "names_hosts": [],
-          "shape": "99d137b79687536513ebdcaac833d739624a5c843f87ac930dc114c31ce3c6df"
+          "shape": "99d137b79687536513ebdcaac833d739624a5c843f87ac930dc114c31ce3c6df",
+          "shape_strict": "ace2f83db63a67fb1e8f2262bec9cb296ed8c913520f1d7ca257755adf9007a3"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-address.js",
@@ -479,7 +517,8 @@
           "bytes": 2726,
           "integrity": null,
           "names_hosts": [],
-          "shape": "f9da9a0c5d39dfb6737fc46eca53c2d1a83062c06b5a698bc78b71b3acd291f5"
+          "shape": "f9da9a0c5d39dfb6737fc46eca53c2d1a83062c06b5a698bc78b71b3acd291f5",
+          "shape_strict": "f9da9a0c5d39dfb6737fc46eca53c2d1a83062c06b5a698bc78b71b3acd291f5"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-core.js",
@@ -490,7 +529,8 @@
           "bytes": 1049,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8dbf2969cc033db4e8f59bb4c5ab07bc8d17d22fe59fc1831015629e9e66c3e3"
+          "shape": "8dbf2969cc033db4e8f59bb4c5ab07bc8d17d22fe59fc1831015629e9e66c3e3",
+          "shape_strict": "883d6fc08a31cf6d84f57d7bacf1e2dbb134a836ae286ad552ae9cb1746496c1"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-subdivision-options.js",
@@ -501,7 +541,8 @@
           "bytes": 3875,
           "integrity": null,
           "names_hosts": [],
-          "shape": "923c912fc4d9bb649eb10f26b8b17b0882516c7147de96fd69d5e88099a182cb"
+          "shape": "923c912fc4d9bb649eb10f26b8b17b0882516c7147de96fd69d5e88099a182cb",
+          "shape_strict": "468f1f8ad7f92e6f1ec837e7bea4215d466d16c5ef3ffdc8c53e73febef66c55"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-validate.js",
@@ -512,7 +553,8 @@
           "bytes": 6424,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a2cb65e572c3f9184138f0f8a5788f4b10b6c1c6d9a02d01667ffd63ac1d9a20"
+          "shape": "a2cb65e572c3f9184138f0f8a5788f4b10b6c1c6d9a02d01667ffd63ac1d9a20",
+          "shape_strict": "e9b07c88dcb33ca21430251c1e30cb0ef670fbf2985af4615e543e699c6d8746"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-validators.js",
@@ -523,7 +565,8 @@
           "bytes": 4805,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3807104eb1f811b06b2c61126a29445f78d85f552f4f68c09d9e5271719728a1"
+          "shape": "3807104eb1f811b06b2c61126a29445f78d85f552f4f68c09d9e5271719728a1",
+          "shape_strict": "9f904417b9ddbfde8e5e9794c9a11777eac7fbbe014f911a65d976394e48f760"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/burton-forms-wrapper.js",
@@ -534,7 +577,8 @@
           "bytes": 4030,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a7478fc74558ea3eb621f3bb9778855a10d57a4aa2677ee16317f1326b322f41"
+          "shape": "a7478fc74558ea3eb621f3bb9778855a10d57a4aa2677ee16317f1326b322f41",
+          "shape_strict": "97cd93f90dc11128a3ddd4dae1878ecc2b6421fd7b8b7155a211ac8d7131d15a"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/cart-carousel.js",
@@ -545,7 +589,8 @@
           "bytes": 871,
           "integrity": null,
           "names_hosts": [],
-          "shape": "37ffec6e11452413beea093e7e5fd8b41f30e8f30ba94bbb1160c5ff643f228f"
+          "shape": "37ffec6e11452413beea093e7e5fd8b41f30e8f30ba94bbb1160c5ff643f228f",
+          "shape_strict": "37ffec6e11452413beea093e7e5fd8b41f30e8f30ba94bbb1160c5ff643f228f"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/cart-count.js",
@@ -556,7 +601,8 @@
           "bytes": 829,
           "integrity": null,
           "names_hosts": [],
-          "shape": "fcf4eb5c4f56ff9ac7594a8d26bd1082cbb62d00d9377fc0d5a71499f7bf3f92"
+          "shape": "fcf4eb5c4f56ff9ac7594a8d26bd1082cbb62d00d9377fc0d5a71499f7bf3f92",
+          "shape_strict": "fcf4eb5c4f56ff9ac7594a8d26bd1082cbb62d00d9377fc0d5a71499f7bf3f92"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/cart-item.js",
@@ -567,7 +613,8 @@
           "bytes": 1823,
           "integrity": null,
           "names_hosts": [],
-          "shape": "1121b06e8d7ac6fd73973774b905bf5c6fa8bdfe1b392548108c0211f15ef8e8"
+          "shape": "1121b06e8d7ac6fd73973774b905bf5c6fa8bdfe1b392548108c0211f15ef8e8",
+          "shape_strict": "b4a8d8c675a86ebaacec2e915eca66cc594a9a6601b545d8dd2f6fe1ac589a66"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/cart-upsells.js",
@@ -578,7 +625,8 @@
           "bytes": 2146,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8b7e8550e623911c421a86d8826b5e05d9970ee345c2b4e5cef503632a738dec"
+          "shape": "8b7e8550e623911c421a86d8826b5e05d9970ee345c2b4e5cef503632a738dec",
+          "shape_strict": "d7537a3489e0a47402005e5b5af186991a1533a4b515175489774f7ac2e290d2"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/circle-cta.js",
@@ -589,7 +637,8 @@
           "bytes": 811,
           "integrity": null,
           "names_hosts": [],
-          "shape": "f3aeaf3c5d02f4eccea4ce0dc432f62c918c0e60687990b0538bcad831435e46"
+          "shape": "f3aeaf3c5d02f4eccea4ce0dc432f62c918c0e60687990b0538bcad831435e46",
+          "shape_strict": "f3aeaf3c5d02f4eccea4ce0dc432f62c918c0e60687990b0538bcad831435e46"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/collection-scroll-position.js",
@@ -600,7 +649,8 @@
           "bytes": 3452,
           "integrity": null,
           "names_hosts": [],
-          "shape": "5044f167727c70e32fb5fd870e97cc788bf209a7acbd1ced81aff75f723765d7"
+          "shape": "5044f167727c70e32fb5fd870e97cc788bf209a7acbd1ced81aff75f723765d7",
+          "shape_strict": "aba6cb1c10e652e706132a0c2d0a60534be3e50dfd860957413a45c78a7da7f9"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/discount-code.js",
@@ -611,7 +661,8 @@
           "bytes": 3826,
           "integrity": null,
           "names_hosts": [],
-          "shape": "9ab4025dde8b83231fee0abdd1f2b4be715b73af508e83b8ebf437bfd3f80f9d"
+          "shape": "9ab4025dde8b83231fee0abdd1f2b4be715b73af508e83b8ebf437bfd3f80f9d",
+          "shape_strict": "0b8b0bff475886fc4e6c0272bb808d5a606f57fa62ccd531fea41e40e2de20ca"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/gift-with-purchase.js",
@@ -622,7 +673,8 @@
           "bytes": 6933,
           "integrity": null,
           "names_hosts": [],
-          "shape": "603a12cff3c13bf2593df685146a3728a6a92cde3bde656ec9fc5282806f501e"
+          "shape": "603a12cff3c13bf2593df685146a3728a6a92cde3bde656ec9fc5282806f501e",
+          "shape_strict": "b1e98bcd765272e86f2d05aca54a5ee6b6474fa79a0cc99dfe3cc04704eabec2"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/global.js",
@@ -637,7 +689,8 @@
             "www.facebook.com",
             "www.linkedin.com"
           ],
-          "shape": "b6451ef9ea47d37a4a57bef29c21b1fdc64faec71ebc4705db41b8054abc5a4d"
+          "shape": "b6451ef9ea47d37a4a57bef29c21b1fdc64faec71ebc4705db41b8054abc5a4d",
+          "shape_strict": "c419e2f44129ccee777d98cb9867779f3359907c01828742ed26bf34d46da46f"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/header-dropdown.js",
@@ -648,7 +701,8 @@
           "bytes": 3964,
           "integrity": null,
           "names_hosts": [],
-          "shape": "b817eff3b00b299ac7e059c578a2e3f5bf279b4f1735aac9e55f6d199464897f"
+          "shape": "b817eff3b00b299ac7e059c578a2e3f5bf279b4f1735aac9e55f6d199464897f",
+          "shape_strict": "5ebad417cc22dc48c7b1e35310451a78bf2098280ec0e09f6b8e045bacd5d0ff"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/header-ticker.js",
@@ -659,7 +713,8 @@
           "bytes": 733,
           "integrity": null,
           "names_hosts": [],
-          "shape": "dd177932792d584a257cfe679a981b7b2d2d36415becd8a0bb6c5c5279a5156c"
+          "shape": "dd177932792d584a257cfe679a981b7b2d2d36415becd8a0bb6c5c5279a5156c",
+          "shape_strict": "1e058f0901c257f36d5924edc3ed505ea0ac51b3ec87d2755e1652112b723619"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/lazy-video.js",
@@ -672,7 +727,8 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "d726aa01ade58668fcbfd836f108b3de022bf635cecdbed85e655e05db945fbe"
+          "shape": "d726aa01ade58668fcbfd836f108b3de022bf635cecdbed85e655e05db945fbe",
+          "shape_strict": "d9cc996289f92f4707c4bb68e5047a9626153d5e1efe404ab442cb5ff88e5452"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/message-ticker-scroller.js",
@@ -683,7 +739,8 @@
           "bytes": 553,
           "integrity": null,
           "names_hosts": [],
-          "shape": "b54a258180e04678775573251501f837045fb136d2bc632d07fe8a9c7d2486d1"
+          "shape": "b54a258180e04678775573251501f837045fb136d2bc632d07fe8a9c7d2486d1",
+          "shape_strict": "b54a258180e04678775573251501f837045fb136d2bc632d07fe8a9c7d2486d1"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/mobile-menu.js",
@@ -694,7 +751,8 @@
           "bytes": 1815,
           "integrity": null,
           "names_hosts": [],
-          "shape": "dc6709d1700d8133ea5c1996c3ee5458a074d6634c88b5417609b8ba58085d95"
+          "shape": "dc6709d1700d8133ea5c1996c3ee5458a074d6634c88b5417609b8ba58085d95",
+          "shape_strict": "e5d4016a250b6378b177ad57cbf3719ab5fd036d9ae2c09db8dab0cf50ba8e66"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/mobile-promo-carousel.js",
@@ -705,7 +763,8 @@
           "bytes": 693,
           "integrity": null,
           "names_hosts": [],
-          "shape": "521805fe249e4523af0711b4d719a7027a529b740071d740fa3812f07b43e274"
+          "shape": "521805fe249e4523af0711b4d719a7027a529b740071d740fa3812f07b43e274",
+          "shape_strict": "521805fe249e4523af0711b4d719a7027a529b740071d740fa3812f07b43e274"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/parallax-image.js",
@@ -716,7 +775,8 @@
           "bytes": 2741,
           "integrity": null,
           "names_hosts": [],
-          "shape": "54ebf3efb216c85e62b5010eb0f81fee5a542e089a121d04da6747209fa783a8"
+          "shape": "54ebf3efb216c85e62b5010eb0f81fee5a542e089a121d04da6747209fa783a8",
+          "shape_strict": "49523cdfd35d232d9c995d54f1d57301dc1bc520be9b82abf1bf710c6fe49fef"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/product-card.js",
@@ -727,7 +787,8 @@
           "bytes": 2515,
           "integrity": null,
           "names_hosts": [],
-          "shape": "1dc0609a652437b413dfe448ad4a03f14a9e00423c3eb60e521dd8e1ae4d625a"
+          "shape": "1dc0609a652437b413dfe448ad4a03f14a9e00423c3eb60e521dd8e1ae4d625a",
+          "shape_strict": "ced5d722bc8d1df7f106c2c6b9366affb308c2eb16357cad0513d6fff2f5cf63"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/product-feed.js",
@@ -738,7 +799,8 @@
           "bytes": 724,
           "integrity": null,
           "names_hosts": [],
-          "shape": "461c8200c4fafb0e3230d7ee8cbebd50a0663ccd309a6cfe63cf64317d86f9e7"
+          "shape": "461c8200c4fafb0e3230d7ee8cbebd50a0663ccd309a6cfe63cf64317d86f9e7",
+          "shape_strict": "461c8200c4fafb0e3230d7ee8cbebd50a0663ccd309a6cfe63cf64317d86f9e7"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/product-form.js",
@@ -749,7 +811,8 @@
           "bytes": 668,
           "integrity": null,
           "names_hosts": [],
-          "shape": "42efda8397290ea6b452f95e7d62604baf538a275f3658a4c4713541d8f16c49"
+          "shape": "42efda8397290ea6b452f95e7d62604baf538a275f3658a4c4713541d8f16c49",
+          "shape_strict": "e0d1714015170916a5669db6a29d6f345b8c404fad9b981079ad0b0818802cf8"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/product-info.js",
@@ -760,7 +823,8 @@
           "bytes": 10453,
           "integrity": null,
           "names_hosts": [],
-          "shape": "28ee7178715398c0140cee1c1dd0a95f4b645d966aa49dcba0bff6348624b72a"
+          "shape": "28ee7178715398c0140cee1c1dd0a95f4b645d966aa49dcba0bff6348624b72a",
+          "shape_strict": "4dffc7bc9fc09c77b063f244a8c6adeebaebb70118625ac967c0f31d243fe82b"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/product-labels.js",
@@ -771,7 +835,8 @@
           "bytes": 806,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4bffe5899fd09a28ea43d4827a0ac9cc39d9c618cb3e65cf36b18876476ed1dc"
+          "shape": "4bffe5899fd09a28ea43d4827a0ac9cc39d9c618cb3e65cf36b18876476ed1dc",
+          "shape_strict": "44e48901ca09088964f12973dbfdb49cd0ee5c4686ba6605f9f1a37985e715cc"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/product-options.js",
@@ -782,7 +847,8 @@
           "bytes": 3281,
           "integrity": null,
           "names_hosts": [],
-          "shape": "189efb9099f3ae987dfd9dde05f1c4459bc214f323b5a325ee498a9baf2bbc8e"
+          "shape": "189efb9099f3ae987dfd9dde05f1c4459bc214f323b5a325ee498a9baf2bbc8e",
+          "shape_strict": "70c9a0dc1f4002eb342d9e9fc418d30360927624ae3f4555873dd09a6a58883a"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/promo-carousel.js",
@@ -793,7 +859,8 @@
           "bytes": 749,
           "integrity": null,
           "names_hosts": [],
-          "shape": "f08b6853aee125a00d26581fa1cf64c397adb99db77c9314a692fac8d417fa79"
+          "shape": "f08b6853aee125a00d26581fa1cf64c397adb99db77c9314a692fac8d417fa79",
+          "shape_strict": "f08b6853aee125a00d26581fa1cf64c397adb99db77c9314a692fac8d417fa79"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/push-cart-error.js",
@@ -804,7 +871,8 @@
           "bytes": 501,
           "integrity": null,
           "names_hosts": [],
-          "shape": "f31144679b48112f6086b51ed428a3160f23dcb258677c4c1b098c02c955eec7"
+          "shape": "f31144679b48112f6086b51ed428a3160f23dcb258677c4c1b098c02c955eec7",
+          "shape_strict": "f31144679b48112f6086b51ed428a3160f23dcb258677c4c1b098c02c955eec7"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/push-cart.js",
@@ -815,7 +883,8 @@
           "bytes": 4360,
           "integrity": null,
           "names_hosts": [],
-          "shape": "17ba5d9fd5b25ee3223a476774f18ca5a698b5287aa4404b327afa9c8199d0ea"
+          "shape": "17ba5d9fd5b25ee3223a476774f18ca5a698b5287aa4404b327afa9c8199d0ea",
+          "shape_strict": "6253f90937d6a3a63640b73c8deb67bee3f2a1eac22348cb34d044830749177c"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/quantity-adjuster.js",
@@ -826,7 +895,8 @@
           "bytes": 3086,
           "integrity": null,
           "names_hosts": [],
-          "shape": "f76c9d21491e387db67c2cc57ad9aabf85c01498011f82c261e8e6ac9355a681"
+          "shape": "f76c9d21491e387db67c2cc57ad9aabf85c01498011f82c261e8e6ac9355a681",
+          "shape_strict": "7eae7a39fd630702bb48dfe18f3b084370d960a06b645cc08b7e9b614c41c4f7"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/quick-view.js",
@@ -837,7 +907,8 @@
           "bytes": 1038,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7608a84f7e0fc12d44e2afd565135418ffac044e563aa431361b870bf798ab8f"
+          "shape": "7608a84f7e0fc12d44e2afd565135418ffac044e563aa431361b870bf798ab8f",
+          "shape_strict": "e0f2916db05862d0f5e654c9f935b0a500c86bf48da1e4b44e66c4f7bc7eb54a"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/site-drawer.js",
@@ -848,7 +919,8 @@
           "bytes": 1866,
           "integrity": null,
           "names_hosts": [],
-          "shape": "2aac16b2330b9bf080098c34828a97bc357447b335ffe2aafd5fa65a623ebcf8"
+          "shape": "2aac16b2330b9bf080098c34828a97bc357447b335ffe2aafd5fa65a623ebcf8",
+          "shape_strict": "35b0afbd4b930f54347e3d83ae74834660411392e06f7ae1a461aed49f1ce53f"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/site-drawers.js",
@@ -859,7 +931,8 @@
           "bytes": 4511,
           "integrity": null,
           "names_hosts": [],
-          "shape": "560c6551935f9673a259c5cc5f42561c0d300f6cd3a6270d08d6cf80701bc818"
+          "shape": "560c6551935f9673a259c5cc5f42561c0d300f6cd3a6270d08d6cf80701bc818",
+          "shape_strict": "fe1f2e0bfda542437c96515a53849b1d1eb05d86ed47bd11ff66a3ad2a4066ff"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/site-modal.js",
@@ -870,7 +943,8 @@
           "bytes": 1260,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6006c325630241659c20cdf229c2f2bb2b93cdc010c250b1e8b54a6c66560133"
+          "shape": "6006c325630241659c20cdf229c2f2bb2b93cdc010c250b1e8b54a6c66560133",
+          "shape_strict": "6fd74359ba980dfe7b56b1ea1cd7c0c25128da8ff1edaf181043cebc6a0b4cb9"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/sticky-header.js",
@@ -881,7 +955,8 @@
           "bytes": 2058,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a9d592ad56db0543db5cd21f543143bb057ad3d44dfecb32701587273f3ef865"
+          "shape": "a9d592ad56db0543db5cd21f543143bb057ad3d44dfecb32701587273f3ef865",
+          "shape_strict": "010943c0c98a66e6dc8c01dffe004c123adc428e87e84a3318faa978ef53fbc2"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/store-switcher.js",
@@ -898,7 +973,8 @@
             "cdn.shopify.com",
             "www.w3.org"
           ],
-          "shape": "038e28e53221cc6fe520044d83cee1296a6b6314698db2454566780f8561a5da"
+          "shape": "038e28e53221cc6fe520044d83cee1296a6b6314698db2454566780f8561a5da",
+          "shape_strict": "b0a9ea8fdcc89d741f205aad71b2918091330756e2cbb25575b657c7e115d7d5"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/styled-select.js",
@@ -909,7 +985,8 @@
           "bytes": 576,
           "integrity": null,
           "names_hosts": [],
-          "shape": "1024825c3086bb5f3c0bd73553075ee57ee79e44dc169679211d93f39c75d21b"
+          "shape": "1024825c3086bb5f3c0bd73553075ee57ee79e44dc169679211d93f39c75d21b",
+          "shape_strict": "cb1357eb30c77d43df2bac7695495f5e387c6ec7b57ab9e99f01b9e4ae6df843"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/tabs-list.js",
@@ -920,7 +997,8 @@
           "bytes": 1392,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4d93581b23a7f6848fbe73ded61fef355c675445a3a4feef9efa7809b0289e66"
+          "shape": "4d93581b23a7f6848fbe73ded61fef355c675445a3a4feef9efa7809b0289e66",
+          "shape_strict": "4d93581b23a7f6848fbe73ded61fef355c675445a3a4feef9efa7809b0289e66"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/tagalys-quick-search.js",
@@ -931,7 +1009,8 @@
           "bytes": 8768,
           "integrity": null,
           "names_hosts": [],
-          "shape": "2c9d3f12a2b191064dbce3b53e99d67ff0b9380604a92eff2a4d50e87cd096e6"
+          "shape": "2c9d3f12a2b191064dbce3b53e99d67ff0b9380604a92eff2a4d50e87cd096e6",
+          "shape_strict": "5b677e73dcb523a81df8f85b896b6321dc2d59410f5406659a56f3a991146a9c"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/team-carousel.js",
@@ -942,7 +1021,8 @@
           "bytes": 2582,
           "integrity": null,
           "names_hosts": [],
-          "shape": "bd334faa9f5506c763f5053c4efaf3fdbc19b15df257064fc19ab9b1cd11bcb5"
+          "shape": "bd334faa9f5506c763f5053c4efaf3fdbc19b15df257064fc19ab9b1cd11bcb5",
+          "shape_strict": "5d54219bbf73c8d6967f2b6d2e4bfae03fa1018d5c26f1d023f5b13a75da1199"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/three-cta.js",
@@ -953,7 +1033,8 @@
           "bytes": 848,
           "integrity": null,
           "names_hosts": [],
-          "shape": "1c94609c8345a4fc15e41df2407824b503d7dc9502ada42702646f32eac99d5f"
+          "shape": "1c94609c8345a4fc15e41df2407824b503d7dc9502ada42702646f32eac99d5f",
+          "shape_strict": "8bbbb7112a9b48d64a5209e98b15f3a51daac305c7c0d159c679111e26b18e11"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/vendor-date-fns.js",
@@ -966,7 +1047,8 @@
           "names_hosts": [
             "github.com"
           ],
-          "shape": "4f94a90d7751db7231cdc69bd5293183234e1462cec1f70807522a25d5c68f67"
+          "shape": "4f94a90d7751db7231cdc69bd5293183234e1462cec1f70807522a25d5c68f67",
+          "shape_strict": "2a7ad7e250f0fcbaa1a66885637c515fced3384fc9e4bc0c914c042c4c273aad"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/vendor-keen-slider.js",
@@ -977,7 +1059,8 @@
           "bytes": 16319,
           "integrity": null,
           "names_hosts": [],
-          "shape": "01f70466b00eac61286c2d5b472af8904198357a4cba970faeb79e3cc0303e87"
+          "shape": "01f70466b00eac61286c2d5b472af8904198357a4cba970faeb79e3cc0303e87",
+          "shape_strict": "9b6709a87d9240ef171c810e6c133c032299c412408fbb662497389a5d2e9dce"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/wishlist-button.js",
@@ -988,7 +1071,8 @@
           "bytes": 2575,
           "integrity": null,
           "names_hosts": [],
-          "shape": "47732942483625f230b8e7971bb4cc1989559b0c6453e58cd632174dbf3b30fb"
+          "shape": "47732942483625f230b8e7971bb4cc1989559b0c6453e58cd632174dbf3b30fb",
+          "shape_strict": "82ad47ca2289fccdabec5d904dac25f1526e490451a5251f966cdb598485f244"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/wishlist-modal.js",
@@ -999,7 +1083,8 @@
           "bytes": 5772,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c160c02185287651a8bad70ad693479a31b9b0c6f287381aa0814de279a55407"
+          "shape": "c160c02185287651a8bad70ad693479a31b9b0c6f287381aa0814de279a55407",
+          "shape_strict": "a18eca63b3a6f5fed537edf519abd451f9b6d06d444f1b0bc1e385962b994dc4"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/wishlist.js",
@@ -1010,7 +1095,8 @@
           "bytes": 2788,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6a642ad27c4aa9414e64246698d54a24ce0066e38ba884f904933af3f03e30ef"
+          "shape": "6a642ad27c4aa9414e64246698d54a24ce0066e38ba884f904933af3f03e30ef",
+          "shape_strict": "2f248f26172b98697dd75b7989881786cd07c01560357299c6a5558db129c5ba"
         },
         {
           "key": "https://www.burton.com/cdn/shop/t/97/assets/youtube-video.js",
@@ -1025,7 +1111,8 @@
             "www.w3.org",
             "www.youtube.com"
           ],
-          "shape": "48c3d819741440e223f8a6229f1ed9e42a0f074a6829bd2c68a80a837615d24a"
+          "shape": "48c3d819741440e223f8a6229f1ed9e42a0f074a6829bd2c68a80a837615d24a",
+          "shape_strict": "f40d5bc329cca620130f68e30a3d7614ecd67e149a0420669181304da816e666"
         },
         {
           "key": "https://www.burton.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
@@ -1044,6 +1131,7 @@
             "otlp-http-production.shopifysvc.com"
           ],
           "shape": "f1da8258f19845311ddc4cff91ee5c71924f2d98c620fb686ec19d2fae1b9410",
+          "shape_strict": "2ed48ece943071b6b680a7122de0b995f6ffd7172866fc5bf608d7e65ea76084",
           "builds_address": true
         },
         {
@@ -1055,7 +1143,8 @@
           "bytes": 44312,
           "integrity": null,
           "names_hosts": [],
-          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d"
+          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d",
+          "shape_strict": "e8a2abcc4458a08f92bcb77e664b22b53147b80aa0dc62e35f2a2c5f7c68c565"
         },
         {
           "key": "https://www.burton.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
@@ -1066,7 +1155,8 @@
           "bytes": 14007,
           "integrity": "sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=",
           "names_hosts": [],
-          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe"
+          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe",
+          "shape_strict": "7a207bf73008cd6aa8034b66a07cfc218310d24411389cb327c47d08a5f7ccc6"
         },
         {
           "key": "https://www.burton.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
@@ -1078,6 +1168,7 @@
           "integrity": "sha256-q06R2qqzcI85U2jIYyTrMzhRaD05kBj66X3Qk1FYuF0=",
           "names_hosts": [],
           "shape": "5126154c39f097acbd1e9ee8af56debe85b7f14b3e9758d399694267effdba8f",
+          "shape_strict": "3401f4fd7261ae1e9e298b7e1e3d91f55367c37d7ee3614054bcac4aa22e50b4",
           "builds_address": true
         },
         {
@@ -1088,14 +1179,15 @@
           "masked": {
             "default_configuration_id": "3821863169"
           },
-          "sha256": "b1f4e375500a77e43ec5b2b2d21d6131bbc2d07c25478b689828e5f89c7c034a",
-          "bytes": 16788,
+          "sha256": "02238cedbb53246e832b6077c4b9c711cf03a5cdcb47ef44081e4d37b2e51da5",
+          "bytes": 16660,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
             "extensions.shopifycdn.com"
           ],
-          "shape": "cd94e936b8d064d1cce8be21571452d8006fdfe68b451794240cd83ad96621ec"
+          "shape": "d93c22893219c1f57952ee16900da989c6ab1f10dcfa8f4fe6ecadb5acda5694",
+          "shape_strict": "d2318f7defb7be66a680629850a2ca153391ef8641572eecc04ecc9b384953de"
         },
         {
           "key": "https://www.zeropartyforms.com/w37htfhcq2/vendor/c5c5bcb8-e4bb-4fb9-af4d-61c92f51d347/lightbox_speed.js",
@@ -1108,20 +1200,21 @@
           "names_hosts": [
             "www.zeropartyforms.com"
           ],
-          "shape": "a9393054f694f5c15a274f1077d8b21c16e6d674441e51f4c0ea9711bae77a58"
+          "shape": "a9393054f694f5c15a274f1077d8b21c16e6d674441e51f4c0ea9711bae77a58",
+          "shape_strict": "4aff05e8e4277ea6d0431271468ed10052edda1122aef63c25a7d01bfc25e65e"
         }
       ],
       "inline": [
         {
-          "sha256": "04d6a0d24fcf2c368734093d557b701091b60338d2b5258ff28ad0857eb9ba9c",
-          "shape": "8007ccbeda542e195fad01cba329becd6a684a4de0fa2258412ddc48187de85a",
-          "bytes": 23203,
-          "kind": "classic"
-        },
-        {
           "sha256": "06ce9cf3fe370dd008cd0c08c98b2656e6a04e087d3ccbc3d29543e4e5550eb2",
           "shape": "06ce9cf3fe370dd008cd0c08c98b2656e6a04e087d3ccbc3d29543e4e5550eb2",
           "bytes": 346,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0c59435fd8049e76f7518a9637e1146acf4d3b5d4ae0d435cdbb3de5172cc2ec",
+          "shape": "66134fec6cc79416bfd0b40d3cca8f086e7ebf24e4375f7a0fb2f76872eda9c5",
+          "bytes": 165,
           "kind": "classic"
         },
         {
@@ -1149,12 +1242,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "185af4db12f429f64efcfa8a36dbaa08844a8a67625078fc52c89338b1c1aa89",
-          "shape": "221f58bab58ceb998ca077001728713685ded9ad8c6de0745f72aa77278279ae",
-          "bytes": 4050,
-          "kind": "classic"
-        },
-        {
           "sha256": "1929aa5d1e0cb3bc556fc290df55a7fd34e95c5960f704d2e054ba4cd2d41ca2",
           "shape": "1929aa5d1e0cb3bc556fc290df55a7fd34e95c5960f704d2e054ba4cd2d41ca2",
           "bytes": 177,
@@ -1164,6 +1251,12 @@
           "sha256": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
           "shape": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
           "bytes": 352,
+          "kind": "classic"
+        },
+        {
+          "sha256": "2f0481c212a4ae130c33341b2abe395d5902ea4d757609a466075105896fcae5",
+          "shape": "f21bcc4ecf608c1c4f5c1bb229e02aa1a5344d6788c4fa1da71e007232dc95b6",
+          "bytes": 710,
           "kind": "classic"
         },
         {
@@ -1215,12 +1308,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "681714a0cdc7f577577d0beeace2abd42edee7718b9f6ec98970c3bf2ebc67bd",
-          "shape": "1d4ea10f375c2dee7df1dd3f9ce08930062d9a04d268a6e4f255510b94fb2020",
-          "bytes": 2588,
-          "kind": "classic"
-        },
-        {
           "sha256": "6e0d486c41b05f8a5f985a37394a2e6fda801bea9fcbf69870142932ff42a8c3",
           "shape": "16890a3156df728cbe439cd86729fccfb7b4d8ce75c1374bd5f0a64655519948",
           "bytes": 732,
@@ -1269,15 +1356,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "91f00c51e0baf724bd524b3563e68d1150b111e5dc714c8ed15d8ad198a62341",
-          "shape": "66134fec6cc79416bfd0b40d3cca8f086e7ebf24e4375f7a0fb2f76872eda9c5",
-          "bytes": 165,
-          "kind": "classic"
-        },
-        {
           "sha256": "9231fdb227cc4f46781998671767516348a4f289d526b8cc1c629413766f7f7a",
           "shape": "188991920f6a3ac211e839f4605fd7c99894de10f91b211d05469cb570166a00",
           "bytes": 773,
+          "kind": "classic"
+        },
+        {
+          "sha256": "95f8cd053d42bb6ffb01334547f8f90f3ca76a4b0dd7cee8f6cedd0ef7bfffc7",
+          "shape": "221f58bab58ceb998ca077001728713685ded9ad8c6de0745f72aa77278279ae",
+          "bytes": 4050,
           "kind": "classic"
         },
         {
@@ -1299,21 +1386,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "ac6b3af00cc9347081ebf0e4bc99d500955de0f528130dc0f9515fbe6025e256",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
-          "kind": "classic"
-        },
-        {
           "sha256": "b2976b2a133fa0d9c0521bc54280bf728dd9de5f358dc0d2d9ea3df3a24d3cfa",
           "shape": "5d85b7d642f1278dc1a50424b9c89bfd01c1971bf6deaf0e3fff5a973171a29f",
           "bytes": 273,
           "kind": "module"
         },
         {
-          "sha256": "b51dfde4c5e26f18dfa2eb38138a10d1a9ec6327c4e4acc0e2b0f4c0f5c77e16",
-          "shape": "49e22c032611ac1e994264cfbcb284bc5652995057a0b0206893ab8b9a96d681",
-          "bytes": 1138,
+          "sha256": "b2c6d16aeecaa6591ce09ef4a7b3e087993871c5ecb1cd4d945da4058069db67",
+          "shape": "0434fc658a98d0a8a7f1c1f305ac2ed31036ab4ad59abab47a2c2d0dd951e960",
+          "bytes": 23228,
           "kind": "classic"
         },
         {
@@ -1359,16 +1440,21 @@
           "kind": "classic"
         },
         {
-          "sha256": "c78ab863eb342e482e493f8cea5aa877fd0edd5897d0a6019155165459d6adf1",
-          "shape": "cfb7e615011c20a5d97263add26506d36cbcf1bcca3c4216f815dd1ae1d80184",
-          "bytes": 170732,
-          "kind": "classic",
-          "builds_address": true
-        },
-        {
           "sha256": "c8212bd0f4c25320c068f043b49ae28413ad951892cf596f4f950f25119e95a4",
           "shape": "c8212bd0f4c25320c068f043b49ae28413ad951892cf596f4f950f25119e95a4",
           "bytes": 137,
+          "kind": "classic"
+        },
+        {
+          "sha256": "c86accaaf0aae89e4c5fdba6d227456eaaf772bc798595c70ab0c2e0464709b4",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e0c86224268fccdc1b554895956a13d5ebe4177d903e098329f36fd93c786fbd",
+          "shape": "721ed07f1b403a13a30b3e33b8455876cca5ac312087d1fa39a95b27907acec9",
+          "bytes": 1139,
           "kind": "classic"
         },
         {
@@ -1378,6 +1464,19 @@
           "kind": "classic"
         },
         {
+          "sha256": "e8df87fffcd23f3b95c968d90defae4cc7b0a6e95303de646a8c06432d5f147d",
+          "shape": "cfb7e615011c20a5d97263add26506d36cbcf1bcca3c4216f815dd1ae1d80184",
+          "bytes": 170732,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
+          "sha256": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
+          "shape": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
+          "bytes": 234,
+          "kind": "classic"
+        },
+        {
           "sha256": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
           "shape": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
           "bytes": 234,
@@ -1390,9 +1489,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
-          "shape": "e9789ddcc2324fb347dc22fa0f00a0f7729b6bbc12cf7a2f64c01b704e4a5219",
-          "bytes": 234,
+          "sha256": "f96e4b2ff47df46a3d6aa17fd0a4e6eae06d49f06d4d86297910d7aaa2c2492c",
+          "shape": "1cc3fc3e7c9998a9e9aaa20475b3e9e204d5116263836e7889adffec6f25c6bd",
+          "bytes": 3519,
           "kind": "classic"
         },
         {
@@ -1418,8 +1517,10 @@
         "events.shoplift.ai",
         "extensions.shopifycdn.com",
         "nngaq3.burton.com",
+        "server.telemetry.services.yofi.ai",
         "services.nofraud.com",
         "shop.app",
+        "shpfy-app.contentsquare.com",
         "static-resources.botnot.io",
         "swish.app",
         "www.burton.co.kr",
@@ -1431,6 +1532,15 @@
         "www.paypal.com",
         "www.w3.org",
         "www.zeropartyforms.com"
+      ],
+      "inline_hides_address": [
+        "api-r3.tagalys.com",
+        "events.shoplift.ai",
+        "extensions.shopifycdn.com",
+        "server.telemetry.services.yofi.ai",
+        "services.nofraud.com",
+        "shpfy-app.contentsquare.com",
+        "www.burton.com"
       ],
       "header_seen": {
         "strict-transport-security": [
@@ -1479,6 +1589,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:script_changed; reason: benchmark 2026-12-21: daily re-record"
+    },
+    {
+      "at": "2026-12-21T19:17:59.819Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 critical:inline_names_new_host, 2 high:script_changed, 1 high:script_hides_address, 1 high:inline_hides_address, 1 high:inline_changed; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

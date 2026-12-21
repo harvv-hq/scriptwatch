@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T05:49:02.914Z",
+  "taken_at": "2026-12-21T19:20:56.652Z",
   "user_agent": null,
   "strict": true,
   "compare_agents": true,
@@ -39,6 +39,7 @@
             "www.parsely.com"
           ],
           "shape": "50ec39de7e6f92dc0892f412d1e1b37240298d489d47168f7f5a75367c562c74",
+          "shape_strict": "e19d4d19444ba6784e81393024295e281273ff6af005ea060ee08c10dbe39875",
           "builds_address": true
         },
         {
@@ -56,6 +57,7 @@
             "www.opensource.org"
           ],
           "shape": "3822f70a354fff6dbab5aaad93d257713129a48d994641c7da76b10b59399e84",
+          "shape_strict": "a9616f70fd9bee384baaeef080349ddf45e2fff606087774cf9f590227090a65",
           "builds_address": true
         },
         {
@@ -82,6 +84,7 @@
             "dashboard.stripe.com",
             "docs.stripe.com",
             "donate.stripe.com",
+            "errors.stripe.com",
             "hooks.stripe.com",
             "js.klarna.com",
             "js.playground.klarna.com",
@@ -105,7 +108,11 @@
             "verify.stripe.com",
             "www.w3.org"
           ],
+          "hides_address": [
+            "errors.stripe.com"
+          ],
           "shape": "5b85e6521611f69ee25fcb13405311de6cd6cdf75bc1f5e42d52d575214f013b",
+          "shape_strict": "63ec2261d9030a3dc8edf62dc19b39127f4c31e16998513ebc4990b140598f61",
           "builds_address": true
         },
         {
@@ -119,7 +126,8 @@
           "names_hosts": [
             "m.stripe.network"
           ],
-          "shape": "c5b5acdb7ec164255f0caf84f3bd26e7e042b11abb061f511a93593103dee257"
+          "shape": "c5b5acdb7ec164255f0caf84f3bd26e7e042b11abb061f511a93593103dee257",
+          "shape_strict": "c25f91eab1facf6fc9c659f04aab8cc2cd26f7ff24e46a6e1e97c2e823a24e2d"
         },
         {
           "key": "https://m.stripe.network/out-4.5.45.js",
@@ -137,6 +145,7 @@
             "stripe.com"
           ],
           "shape": "2f87f199853b135ebd80352a7df20c3f66161f0e0185a0731e162e9f456192dc",
+          "shape_strict": "3219bf177b01a9b240f6a70023774ea23182dd980b3882702abf9e53ed54cae7",
           "builds_address": true
         },
         {
@@ -150,7 +159,8 @@
           "names_hosts": [
             "refer.wordpress.com"
           ],
-          "shape": "907504e1a785af3588e9e5a75e0d5764f0d37ad54c3502d96a5cf9e0b5457b7e"
+          "shape": "907504e1a785af3588e9e5a75e0d5764f0d37ad54c3502d96a5cf9e0b5457b7e",
+          "shape_strict": "4f1715c14b787cfcdac6a6d24e9515f3666ac6f5de427b1677b454afc484d62b"
         },
         {
           "key": "https://s0.wp.com/wp-content/js/bilmur.min.js?m=202652",
@@ -164,6 +174,7 @@
             "pixel.wp.com"
           ],
           "shape": "5af19187a7f8afb755e40ac4206982d6dc413c6aba2685aaec677c425b7e86cc",
+          "shape_strict": "fa15cad8f5bec1fe9148c6666d933b05923a1e861b6094cc13a26c136cde021b",
           "builds_address": true
         },
         {
@@ -175,9 +186,14 @@
           "bytes": 44122,
           "integrity": null,
           "names_hosts": [
+            "o19233.ingest.sentry.io",
             "static.klaviyo.com"
           ],
+          "hides_address": [
+            "o19233.ingest.sentry.io"
+          ],
           "shape": "8012dd5f871129dfd83fe4732ee4f3af0e5703b3cb2e67a499760b3708dd7efe",
+          "shape_strict": "1821a49dd5e197207201e45d76cbc59bfb7efda67df6151e411ae12eb3a7ab20",
           "builds_address": true
         },
         {
@@ -190,9 +206,14 @@
           "integrity": null,
           "names_hosts": [
             "a.klaviyo.com",
+            "o19233.ingest.sentry.io",
             "static.klaviyo.com"
           ],
-          "shape": "f760e22d5f1da87abed2b319d4050f573baa4c48318b6526bfd085eaed6a5a7f"
+          "hides_address": [
+            "o19233.ingest.sentry.io"
+          ],
+          "shape": "f760e22d5f1da87abed2b319d4050f573baa4c48318b6526bfd085eaed6a5a7f",
+          "shape_strict": "6116d2e1faf3ab12e38ce4516fe066d77fd5435db5280e5d8a393aef2099c830"
         },
         {
           "key": "https://static-tracking.klaviyo.com/onsite/js/static.9ccd7583a0f34.js",
@@ -203,9 +224,14 @@
           "bytes": 907,
           "integrity": null,
           "names_hosts": [
+            "o19233.ingest.sentry.io",
             "static.klaviyo.com"
           ],
-          "shape": "f760e22d5f1da87abed2b319d4050f573baa4c48318b6526bfd085eaed6a5a7f"
+          "hides_address": [
+            "o19233.ingest.sentry.io"
+          ],
+          "shape": "f760e22d5f1da87abed2b319d4050f573baa4c48318b6526bfd085eaed6a5a7f",
+          "shape_strict": "ac0c3e1aa5c7b4e17421872df4f9642b46272a94a77eac198b8a35184957f7a9"
         },
         {
           "key": "https://static-tracking.klaviyo.com/onsite/js/telemetry.88988bde99978.js",
@@ -217,9 +243,14 @@
           "integrity": null,
           "names_hosts": [
             "a.klaviyo.com",
+            "o19233.ingest.sentry.io",
             "static.klaviyo.com"
           ],
-          "shape": "c85df5ccf4dc712142620fd0ae6e6bc92b76867377417da8a69dbfd012380710"
+          "hides_address": [
+            "o19233.ingest.sentry.io"
+          ],
+          "shape": "c85df5ccf4dc712142620fd0ae6e6bc92b76867377417da8a69dbfd012380710",
+          "shape_strict": "a1975a4690174fda0f7a49b657aa2acc90888a33f56cdb8d047561cfdd6a77f4"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/8293.ccca65734454e.js",
@@ -229,8 +260,14 @@
           "sha256": "ccca65734454e04f1b03c33c57a94387eadfd6e80588a1c49323231a4e89eb68",
           "bytes": 28709,
           "integrity": null,
-          "names_hosts": [],
-          "shape": "04b17f36ec3935fbac3ddb63886efe9742cb8f906c3bf850e2072894ebd3f9b9"
+          "names_hosts": [
+            "o19233.ingest.sentry.io"
+          ],
+          "hides_address": [
+            "o19233.ingest.sentry.io"
+          ],
+          "shape": "04b17f36ec3935fbac3ddb63886efe9742cb8f906c3bf850e2072894ebd3f9b9",
+          "shape_strict": "114d1af4eb2cb6a41bc306c2e0a8078f6072bb630ac8711fd49007b4a803fffd"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/ClientStore.b2b6ed5441545.js",
@@ -245,7 +282,8 @@
             "e.tc",
             "e.uk"
           ],
-          "shape": "b0d9e595c06de4dc44d890e27a7502a655d06b7be24c88c38d794ab3ab6d3a31"
+          "shape": "b0d9e595c06de4dc44d890e27a7502a655d06b7be24c88c38d794ab3ab6d3a31",
+          "shape_strict": "f5569d7ada283cc7ca7b8dbe74f52c44f77f44616102f48f7da79ef49703a516"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/default~Render~ClientStore~~onsite-back-in-stock.1d64fed3696b5.js",
@@ -256,7 +294,8 @@
           "bytes": 14373,
           "integrity": null,
           "names_hosts": [],
-          "shape": "adb037ddba51a64ddb3e7abc20da5ca44e1b3203b137da847c0b5ed3ca53ccbb"
+          "shape": "adb037ddba51a64ddb3e7abc20da5ca44e1b3203b137da847c0b5ed3ca53ccbb",
+          "shape_strict": "3ed2fac400463c2865de7f4df6ed0370d49f88c7fc07ddfa41385b79c5e1a2d8"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/default~Render~ClientStore~~onsite-triggering-v2.23d15cfecf9df.js",
@@ -267,7 +306,8 @@
           "bytes": 10238,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7f3bbabc422a1fbaddbb17c2d41c93b06f0e1177f90bca4c2c8f79b5e198a5c7"
+          "shape": "7f3bbabc422a1fbaddbb17c2d41c93b06f0e1177f90bca4c2c8f79b5e198a5c7",
+          "shape_strict": "3acbaa5b991a961105712cd613e4756b120c6a4f359b8c4d4c7f683a49828b44"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/default~Render~back-in-stock-dynamic-button-handler~ClientStore~.51480d388004f.js",
@@ -278,7 +318,8 @@
           "bytes": 12062,
           "integrity": null,
           "names_hosts": [],
-          "shape": "081a5b98f3903af873dc0f58f169cc1b60258ceef44ff7c8e05ee733b182817e"
+          "shape": "081a5b98f3903af873dc0f58f169cc1b60258ceef44ff7c8e05ee733b182817e",
+          "shape_strict": "af670542d160d4e2e9c635cc9b8e8c13c498b404c08a7184b01930281d27bcbc"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/default~Render~~ClientStore.db64604462baa.js",
@@ -294,7 +335,8 @@
             "cdn.shopify.com",
             "static.klaviyo.com"
           ],
-          "shape": "e834af46abe08871e993b2d2818fe2765bbf06cc1f5d13d320081b2b8ac913a7"
+          "shape": "e834af46abe08871e993b2d2818fe2765bbf06cc1f5d13d320081b2b8ac913a7",
+          "shape_strict": "00102b4d22925b1c56f4afdac747cb555b66855589d5a3d86929aa3c0bc1d172"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/default~in_app_forms~onsite-triggering-v2.acd6eba25b78d.js",
@@ -305,24 +347,44 @@
           "bytes": 8836,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c94473bdeb7dd75ca1b5464aa1d70de2cb1466f90c780a0caf1283a36d95376e"
+          "shape": "c94473bdeb7dd75ca1b5464aa1d70de2cb1466f90c780a0caf1283a36d95376e",
+          "shape_strict": "7676ade30a61ed7fb34f30ad40c39b52ca7a3c4a8c516b7786536db7b9475263"
         },
         {
-          "key": "https://static.klaviyo.com/onsite/js/default~in_app_forms~signup_forms.928efb0688bff.js",
-          "src": "https://static.klaviyo.com/onsite/js/default~in_app_forms~signup_forms.928efb0688bff.js?cb=2",
+          "key": "https://static.klaviyo.com/onsite/js/default~in_app_forms~signup_forms.1f35d3b89f8c2.js",
+          "src": "https://static.klaviyo.com/onsite/js/default~in_app_forms~signup_forms.1f35d3b89f8c2.js?cb=2",
           "host": "static.klaviyo.com",
           "kind": "runtime",
-          "sha256": "928efb0688bffd196884b4428d4f7f69b5d28c54b3494353274773fdf0222a3c",
-          "bytes": 59409,
+          "sha256": "1f35d3b89f8c2abded1fd7eed0cd5b5c060c49c97996cac40c51bca64a8c28a5",
+          "bytes": 55150,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
             "fast.a.klaviyo.com",
+            "static-forms.klaviyo.com"
+          ],
+          "shape": "c365c63c6d72adb72b9ee88870a51266d1d4fec24d66b8514e71f3efa37681ee",
+          "shape_strict": "608d98165487e47b16b07c710e259cc75b5accf9a4c66bff570ca98701093bde"
+        },
+        {
+          "key": "https://static.klaviyo.com/onsite/js/default~in_app_forms~signup_forms~reviews.77c812a8e01e8.js",
+          "src": "https://static.klaviyo.com/onsite/js/default~in_app_forms~signup_forms~reviews.77c812a8e01e8.js?cb=2",
+          "host": "static.klaviyo.com",
+          "kind": "runtime",
+          "sha256": "77c812a8e01e8e362bb45f4abb11b2d1da49a3c6c4ed67305b99fe9f9bf79784",
+          "bytes": 5800,
+          "integrity": null,
+          "names_hosts": [
+            "fast.a.klaviyo.com",
             "fonts.googleapis.com",
-            "static-forms.klaviyo.com",
+            "o19233.ingest.sentry.io",
             "static.klaviyo.com"
           ],
-          "shape": "9d5effb16d3200ffaf8df4181d7a2b048e97f3dbb5801dab55c5441d29681ae4"
+          "hides_address": [
+            "o19233.ingest.sentry.io"
+          ],
+          "shape": "73552b800fba8d8b072fa2ebeaa9d44241273a6126f7ed917e529a431d9cdc03",
+          "shape_strict": "14ce337eaf10e409039d1bfdb8892f291fb1bbd2c830446f32c2d67f9e88d894"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/event_adapter.0d429ea74df0e.js",
@@ -335,21 +397,27 @@
           "names_hosts": [
             "static.klaviyo.com"
           ],
-          "shape": "28bd292b580f81e0ad159dd920fc6bb14b5045fc497a9722af817feddfa4d3b2"
+          "shape": "28bd292b580f81e0ad159dd920fc6bb14b5045fc497a9722af817feddfa4d3b2",
+          "shape_strict": "d61e46c339fea9adad34c1fa6421b98728d75f7c9b7b54ddf28d26dc644142d5"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VrfsGg",
           "src": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VrfsGg",
           "host": "static.klaviyo.com",
           "kind": "runtime",
-          "sha256": "9f3235e3f3108787cdfb9e2fe7cc32e3a7fdca42df21798bf9cbf4c7a9d707b1",
-          "bytes": 13338,
+          "sha256": "1486269f5540a5e17035694d71f3c74c9405ebfa66648b061c3e101f026903b4",
+          "bytes": 13695,
           "integrity": null,
           "names_hosts": [
             "a.klaviyo.com",
+            "static-tracking.klaviyo.com",
             "static.klaviyo.com"
           ],
-          "shape": "1be340586057f0f9a81302f26ac882e29553de5f8d29b3a8f713af67ea7f6193"
+          "hides_address": [
+            "static-tracking.klaviyo.com"
+          ],
+          "shape": "1be340586057f0f9a81302f26ac882e29553de5f8d29b3a8f713af67ea7f6193",
+          "shape_strict": "b42cacb6857b9baa366198d5bd690b09db4b77fc19f6b4dd2be9100ea68fade9"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/onsite-triggering-v2.ba38a956cb7e3.js",
@@ -360,20 +428,22 @@
           "bytes": 16674,
           "integrity": null,
           "names_hosts": [],
-          "shape": "24d6b73f393567b0e20795526efbe849f3eb1d26a7df20a9d4c6e5eb1b2548b3"
+          "shape": "24d6b73f393567b0e20795526efbe849f3eb1d26a7df20a9d4c6e5eb1b2548b3",
+          "shape_strict": "0f0b303126999f1e4559abcd121853b3ac820fb43b4ea959d66f66d1260dd2e1"
         },
         {
-          "key": "https://static.klaviyo.com/onsite/js/runtime.6a0b21db62929.js",
-          "src": "https://static.klaviyo.com/onsite/js/runtime.6a0b21db62929.js?cb=2",
+          "key": "https://static.klaviyo.com/onsite/js/runtime.f50b83fdb8933.js",
+          "src": "https://static.klaviyo.com/onsite/js/runtime.f50b83fdb8933.js?cb=2",
           "host": "static.klaviyo.com",
           "kind": "runtime",
-          "sha256": "6a0b21db62929d9ea6d2bbf64d798b590a859b9860b551dbe2b36794430e4596",
-          "bytes": 20978,
+          "sha256": "f50b83fdb89333f93d286e34a96a8992dbb5fb7f0b3d1f52ece2438f1b35643c",
+          "bytes": 21012,
           "integrity": null,
           "names_hosts": [
             "static.klaviyo.com"
           ],
-          "shape": "ee2234a3abaa8bb7a7352e267700097de235dcb39792c370515abdb8cda080a8"
+          "shape": "b01939ee573d72a468d813f4e322cb477015a073160041e99321cff4cff2f48e",
+          "shape_strict": "b18d36784d760b5f6fefd01db1510873708f81fd4c15f529d57169b85681c983"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/sharedUtils.c2e1fb42157ea.js",
@@ -393,20 +463,22 @@
             "www.icloud.com"
           ],
           "shape": "aa249947699267b9ac5c560b0c6bb25372b7f01a1a7f6561bd43dc15fbbd7b97",
+          "shape_strict": "240af13c1f3f2c67e9b0539ef339becb2f6a30272ac471a578c60e4d296c7de7",
           "builds_address": true
         },
         {
-          "key": "https://static.klaviyo.com/onsite/js/signup_forms.57f5da1e288fe.js",
-          "src": "https://static.klaviyo.com/onsite/js/signup_forms.57f5da1e288fe.js?cb=2",
+          "key": "https://static.klaviyo.com/onsite/js/signup_forms.6031a7f284e1f.js",
+          "src": "https://static.klaviyo.com/onsite/js/signup_forms.6031a7f284e1f.js?cb=2",
           "host": "static.klaviyo.com",
           "kind": "runtime",
-          "sha256": "57f5da1e288feb08369e72a0ba9cd07f25101644dfee5bfe2a8f63d9d7166e80",
-          "bytes": 1806,
+          "sha256": "6031a7f284e1f14d3bcb3423f841a157a63c7b0e29b8ab7e77424d654140beb8",
+          "bytes": 1812,
           "integrity": null,
           "names_hosts": [
             "static.klaviyo-dev.com"
           ],
-          "shape": "a1ead2c2065ae96ccf3e7bd7a3ad8ff6e513b6c5d53f9241f0585d3068b25a9c"
+          "shape": "a1ead2c2065ae96ccf3e7bd7a3ad8ff6e513b6c5d53f9241f0585d3068b25a9c",
+          "shape_strict": "4744bbb0593987101fa4beb98de3f03c33eb2ce7055df01b4086a2741101050b"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/vendors~Render~ClientStore~~~onsite-back-in-stock.7f4f70ae133ea.js",
@@ -417,7 +489,8 @@
           "bytes": 5003,
           "integrity": null,
           "names_hosts": [],
-          "shape": "505456944cd4961eec02e5c9f80faf403960788557a873fabb72ecaef3a57a17"
+          "shape": "505456944cd4961eec02e5c9f80faf403960788557a873fabb72ecaef3a57a17",
+          "shape_strict": "5cbf1866cc0b1d4a33d20799bf82d8b72e0db03b020bd844c9ba02f6f2afe996"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/vendors~Render~~ClientStore.98c6fe210357a.js",
@@ -428,7 +501,8 @@
           "bytes": 37088,
           "integrity": null,
           "names_hosts": [],
-          "shape": "d635daf2d2b3a4fad1b7a8095f5fd81517925f76a48ef7334ad8131b3375b708"
+          "shape": "d635daf2d2b3a4fad1b7a8095f5fd81517925f76a48ef7334ad8131b3375b708",
+          "shape_strict": "8f535c28494513b57bebbc65a2c86680cf2fd27170010c35e48fa07874b07158"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/vendors~atlas~reviews~telemetry~static~in_app_forms~signup_forms~fender_analytics~post_identification_sync~web_personalization~~client_identity~server_side_cookies.92bcc7431d7fe.js",
@@ -439,7 +513,8 @@
           "bytes": 12028,
           "integrity": null,
           "names_hosts": [],
-          "shape": "72376ff72086ac2e76fe19100187a5cc46212d45752b03f022a95bef3466c694"
+          "shape": "72376ff72086ac2e76fe19100187a5cc46212d45752b03f022a95bef3466c694",
+          "shape_strict": "671fda30da689612916ce35d5a8089f7aa4d0c0bee5276b94f33075c746d1fcb"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/vendors~in_app_forms~signup_forms.b7c0bc7f31ca6.js",
@@ -450,7 +525,8 @@
           "bytes": 12358,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c4e4f4ff0d995f50aeb6e21adaf24550cf1faf25c63f85d9490601eb882fe259"
+          "shape": "c4e4f4ff0d995f50aeb6e21adaf24550cf1faf25c63f85d9490601eb882fe259",
+          "shape_strict": "aa2ec7c9e8265d394dfb68f66995b06ca97aa45ef78629f3e97f270950e13366"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/vendors~in_app_forms~signup_forms~atlas~product_recommendations~reviews.40bfedaf34038.js",
@@ -463,7 +539,8 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "2163e4139c024997512c533ccb6a3611b6797fdaecd9ab1684f28ede0a57174f"
+          "shape": "2163e4139c024997512c533ccb6a3611b6797fdaecd9ab1684f28ede0a57174f",
+          "shape_strict": "51ad3dcbc03de4c1222f6fc5418011794082a9c6a388bc5884053b98448293e1"
         },
         {
           "key": "https://static.klaviyo.com/onsite/js/vendors~in_app_forms~signup_forms~onsite-triggering-v2~telemetry~~client_identity~onsite-personalization.6fa5ced814782.js",
@@ -474,7 +551,8 @@
           "bytes": 7603,
           "integrity": null,
           "names_hosts": [],
-          "shape": "fbe24ab336ef7cd996ad1a425fe4fa0bf5ac30771e40240464e683e64e32a610"
+          "shape": "fbe24ab336ef7cd996ad1a425fe4fa0bf5ac30771e40240464e683e64e32a610",
+          "shape_strict": "d0159341f8c65e06f23d26ca64499befe787a0cb8ee2d0bfc8119077f5e84540"
         },
         {
           "key": "https://stats.wp.com/e-202652.js",
@@ -487,7 +565,8 @@
           "names_hosts": [
             "pixel.wp.com"
           ],
-          "shape": "1c3666ac122bc55d0b8f5de52179a3dce85e6b2a8779f24b0d4ca9efd5bd1a07"
+          "shape": "1c3666ac122bc55d0b8f5de52179a3dce85e6b2a8779f24b0d4ca9efd5bd1a07",
+          "shape_strict": "5bb5099741d7d02b08f24c819e1bfa72229982482fc0cf63a737b617781d33b7"
         },
         {
           "key": "https://stats.wp.com/s-202652.js",
@@ -501,6 +580,7 @@
             "pixel.wp.com"
           ],
           "shape": "527833d2999adffae9c24304bb759a3bff0a9e1ecb83cefc00a6c2b3ce5fd959",
+          "shape_strict": "cbb7b273ea941c0c7aaec56e8704b56c27152c6869638b610e664ed75f847662",
           "builds_address": true
         },
         {
@@ -514,7 +594,8 @@
           "names_hosts": [
             "public-api.wordpress.com"
           ],
-          "shape": "1660a9db0c670581321fcabe2d15ed9924a68f67319a9f58ae56ab1ccf3b5d27"
+          "shape": "1660a9db0c670581321fcabe2d15ed9924a68f67319a9f58ae56ab1ccf3b5d27",
+          "shape_strict": "4e1fa6148180adca61812e2087424bf8f95d19b6d932f25cc2ab24e94041807d"
         },
         {
           "key": "https://woocommerce.com/_static/?%3F%2Fwp-includes%2Fjs%2Fdist%2Fprivate-apis.min.js%2C%2Fwp-includes%2Fjs%2Fdist%2Furl.min.js%3Fm=5b4439edf729j",
@@ -528,6 +609,7 @@
             "example.com"
           ],
           "shape": "ebb2a4410cc80632e2b8120ef4f553e5c3fd1839a009ea32b31135f41b617ca7",
+          "shape_strict": "4eb7e2c0e49d337543045f844760cd8f9b24faaed9ee11ac45906b1bb932ba0b",
           "builds_address": true
         },
         {
@@ -539,7 +621,8 @@
           "bytes": 73248,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e3165fca4a20c1d8f371e79da8431331bee821a0b228173208b4bd6e84b81ce6"
+          "shape": "e3165fca4a20c1d8f371e79da8431331bee821a0b228173208b4bd6e84b81ce6",
+          "shape_strict": "b87ca10c1f3c30632431b15cd414a056f8e970c66eb6179a103cae1dbfd534ad"
         },
         {
           "key": "https://woocommerce.com/_static/?%3F-eJx1zDsKgDAMANALWbMouIhniU2GFPuxaS3eXhEnwf3xoCUjwW6VWMEpkGiBQ7ilmEvvJfROO%2FggTGIy75X1lzwPRX87pPNVi58HO61kR0Ik6y5v8C30=",
@@ -550,7 +633,8 @@
           "bytes": 4295,
           "integrity": null,
           "names_hosts": [],
-          "shape": "720619deb75f4f1b651e521d64b9cf4d97ab1b1e32637e4d4b6960a6cbfad0e3"
+          "shape": "720619deb75f4f1b651e521d64b9cf4d97ab1b1e32637e4d4b6960a6cbfad0e3",
+          "shape_strict": "cb58ea9a29dbdc0c929ddaa145f0b99f11e182eef139a59e085eaae440b44aa4"
         },
         {
           "key": "https://woocommerce.com/_static/?%3F-eJx1zUEOwjAMBMAPkZpDQeKAeEtw3OLgxFXsqurvCSCO3Fba0S5sS0CtTtVhkXXmarCpopZCDQmiGbkBCr%2FFXRSfHWD4ptBoZvO2D9kO0Ke4oqyJDLJB6g2k6PFz0FRsKFz%2FyocXCf2Eneknb%20V6OY8nPE7TmFLML6xdQOw=",
@@ -563,7 +647,8 @@
           "names_hosts": [
             "github.com"
           ],
-          "shape": "91cefbe2108895ba436e0b9d7c6f74ab0eb2601a05b6599b23ba4d1a0923c9db"
+          "shape": "91cefbe2108895ba436e0b9d7c6f74ab0eb2601a05b6599b23ba4d1a0923c9db",
+          "shape_strict": "0b36d7be466b904670bce8f3705f956f73e87b7e258df1da36e649237e8b85be"
         },
         {
           "key": "https://woocommerce.com/_static/?%3F-eJx9z7EOwjAMhOEXws1SkBgQz2Lik5ooTkLsUh6fqRvKfN8Nfzg6pRrLLrCQLUgyD7DIHbS5lkVTXbJdwl9XoKg%20NR9UaSMMcHTK9qWxV0%20K6UnQByI7ZM6aTvdkZBuX0g7Ce%20cz5qmPVV58E1mvd475BxQ2X4I=",
@@ -576,7 +661,8 @@
           "names_hosts": [
             "github.com"
           ],
-          "shape": "6b206db04f5149c5bd942e7ced12c31f15ecdb16a921de052241c2b0e0e98a73"
+          "shape": "6b206db04f5149c5bd942e7ced12c31f15ecdb16a921de052241c2b0e0e98a73",
+          "shape_strict": "f76baa16a77be660aad6b63fbdb0c58f8fe77d9d038df5197d571426c012d62f"
         },
         {
           "key": "https://woocommerce.com/_static/?%3F-eJx9zMEKwjAMANAfsguIrniQfcu6ZpJik5o0TP%2Fe025j98eDrQXi5e0ZDYpBJuvQlESp%2F8LH0XGoxEOxCxxR5yyhzjy%2FUE%2FhIrWJnWeK2b9BxTvxLqf6TCmu6X67PmIcyx%2F3b0DK=",
@@ -590,6 +676,7 @@
             "github.com"
           ],
           "shape": "d526c9f2ef7713bc6f1974753838224b7ccb212b4bf9da7e6aef3b5dd598d950",
+          "shape_strict": "274bfb3a2bf80e8020ef46a2329ff88c35cfe127f87c0e0931f7b3583214195d",
           "builds_address": true
         },
         {
@@ -601,7 +688,8 @@
           "bytes": 19043,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6b8946fbfab48a0a91f89aed72f5f8ec3aff26b35dd7cf72abd63a13ceaea613"
+          "shape": "6b8946fbfab48a0a91f89aed72f5f8ec3aff26b35dd7cf72abd63a13ceaea613",
+          "shape_strict": "f1ca288ce7d551af898db801b8e538e242b06c747a8c654b0210072bc3a50b36"
         },
         {
           "key": "https://woocommerce.com/_static/?%3F-eJxdzdEKwjAMheEXsgvCmHghPktNW2ltk9Fk9PXNZIJ4ezh8P4zVIZNGUljr9swkELIoDERu7juh77rvyJt9g%20uR4vDVEWvGCKl%2FiDC1TFORE5iaCesWokA5xMP6%2FfyXB7NVW%20xmepGoVq55fzwq40tg7ZZziXvzasi93dI1pHmZL3hOS3kD2yFNiA=%3D",
@@ -614,7 +702,8 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "93b27534a3a8514118c53602f77def66170838561f527c5e80b59399c7eaf3c2"
+          "shape": "93b27534a3a8514118c53602f77def66170838561f527c5e80b59399c7eaf3c2",
+          "shape_strict": "a9008126259821690c1f2147bfe51fcc69fcccec04cb14a04fb5a5e2e872ee09"
         },
         {
           "key": "https://woocommerce.com/_static/?%3F-eJydj0sOwjAMRC9EaqASnwXiLCExwaW2S5xQcXsiypIVkqWZxcyTB%20bJkYSxRjQY2j0q5tdXHFPKvmDHJN1gK2jhoFJQCpQbcqvMqhDJCkRlx15oqqMvpAIZBWc%2FOs0Rs7v4mP7jmH%20SJFsI7VcXfC6%2FSNNYE8kHFZQZc0DwZliWYdaCeidsrlvcF3LmU7%2FdH%2FrrcbPGHQ5vGAdmWQ=%3D",
@@ -625,7 +714,8 @@
           "bytes": 22301,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e97162227f4f51dc68f72a32effcd1bc315330b88a35830c5ef5bb0e5135699f"
+          "shape": "e97162227f4f51dc68f72a32effcd1bc315330b88a35830c5ef5bb0e5135699f",
+          "shape_strict": "0f2ea93cb8fb42d605721c07176db0f16aba78974606be160afb148df1ebd977"
         },
         {
           "key": "https://woocommerce.com/_static/?%3F-eJydz1FqwzAMBuALTRVhJbCHsbM4shacxpaRZEJvPy8do2OlK3uyLaRP%2FnGrQFKci2Nd25yK4SZCkjMrMQYzdsPF0KT1wtTMWX88DjmVw2JP%20DD1rntbRNHICsFd09Q8SblrUafghgy%2FGHANdEplvlp6GU%2FdnDXsu%2F7%20M1SV2MhBeS%20VuE%2FarSwb9e4Vckj3U1zr4VzD%20nl02r%2FVWqlCD%20I9yGJftwe9CxSTOVJQ%2F98UTKvQqc%20%205dfj%20DyMw8Avx5GXD%2FCF1mM=",
@@ -642,6 +732,7 @@
             "www.sandbox.paypal.com"
           ],
           "shape": "dc4cc56fa36c015e56011b999aafb8c8737634847dc871d3ba6392e9d155bf6e",
+          "shape_strict": "a1e1722c45d5ced01c51d2af035a7df5e568dcc6005deac1b97c3cccb67f8918",
           "builds_address": true
         },
         {
@@ -659,7 +750,8 @@
             "www.gnu.org",
             "www.opensource.org"
           ],
-          "shape": "f90bfb528c9803d0ab7438bfacd3812ba8e736e4a0e10c121d55bb3fbc358780"
+          "shape": "f90bfb528c9803d0ab7438bfacd3812ba8e736e4a0e10c121d55bb3fbc358780",
+          "shape_strict": "7e1065cbf25729bbe99722c374ca6c6b1018f01715d4f8e52b20012f8b36f2b4"
         },
         {
           "key": "https://woocommerce.com/_static/?%3F-eJzF080KwjAMAOAXslam7iY%20S9oF7exPWDK3vb2dIIKeNadAmuSDhNqJjC9ZMIulOF5CZjuV4ktKOHg0BAtBXEOqJWyBGWsg8mRi8fUJouCQQcIdX2UmoVxLx6ZnQ5P%2FSG973thfsw7yOh%208qOgx3DRcJNZgQ4fv%2Fn%2FCaal3Vtk0NQcNVoaRJS4qux6jhOe30tDLPKu4NIZv9pxODvf75tg62LWufwCohwlt=",
@@ -670,7 +762,8 @@
           "bytes": 11975,
           "integrity": null,
           "names_hosts": [],
-          "shape": "24626508de2980682f622bc98820efc5a2d97d7c74375633b9538483d1654236"
+          "shape": "24626508de2980682f622bc98820efc5a2d97d7c74375633b9538483d1654236",
+          "shape_strict": "7e78adf42a7694bb6be8b619ac1588f6ad5bae21585bdb84107ae36fa481fe9c"
         },
         {
           "key": "https://woocommerce.com/wp-content/mu-plugins/jetpack-16.5/jetpack_vendor/automattic/woocommerce-analytics/build/811.js",
@@ -682,6 +775,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "6c3d2c6f8d6d90ef700c174f652745ca12df815777c960babe66bf6c9622260f",
+          "shape_strict": "ca4231e752836034b191050b196308a772ac11d9b487958fc121ebcbba159477",
           "builds_address": true
         },
         {
@@ -694,6 +788,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "f695bb2b572ec2d6eb211e23fa5d8a1d480c7dc5d4f0c06a9f5b5f6ddf69b4a2",
+          "shape_strict": "aaed8a3545b730ec1ef199cd53b91637aa31ddceb0b9f6e72327b2eb1df7ed8a",
           "builds_address": true
         },
         {
@@ -705,18 +800,20 @@
           "bytes": 771,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7910f1dc9d2fd6f595f515ecbe9bfaede95a013545b1dc1233bdff8e762ccb92"
+          "shape": "7910f1dc9d2fd6f595f515ecbe9bfaede95a013545b1dc1233bdff8e762ccb92",
+          "shape_strict": "7910f1dc9d2fd6f595f515ecbe9bfaede95a013545b1dc1233bdff8e762ccb92"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/dist/wccom-plugins/cart/cart-ui.min.js",
-          "src": "https://woocommerce.com/wp-content/plugins/dist/wccom-plugins/cart/cart-ui.min.js?ver=af223a5970a3f79965f800260b70ca454232d777",
+          "src": "https://woocommerce.com/wp-content/plugins/dist/wccom-plugins/cart/cart-ui.min.js?ver=0e7b864da1839f7521ba5879711a53af72e2d594",
           "host": "woocommerce.com",
           "kind": "classic",
           "sha256": "7e39eed2e9ded94733531c2022c2e48079ba7675dbb843a14767572361de5937",
           "bytes": 8597,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4189b5ab1ea4dc2539e4169f006cb1d08a3771fb650b91e2c141fde98a8ae380"
+          "shape": "4189b5ab1ea4dc2539e4169f006cb1d08a3771fb650b91e2c141fde98a8ae380",
+          "shape_strict": "93447b71f9643db929da330b5cb554d9f3b1b533886e0fa6b4826037d1da553f"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/transact-gateway/dist/blocks-checkout.js",
@@ -734,6 +831,7 @@
             "www.verygoodsecurity.com"
           ],
           "shape": "44a9025c85a28743b1899b7e43ac57851c32d198f3a46ac9a45f251f90020b7c",
+          "shape_strict": "3d253b1ef2139aae38a3b2d30dd1871e04a6ad7c495e0aa29b9ddcae7ef8cc20",
           "builds_address": true
         },
         {
@@ -754,6 +852,7 @@
             "www.w3.org"
           ],
           "shape": "deb53fbd4836be37c22129bb877ca92f97b4f7a9379e7559a5ffa4763a3403e0",
+          "shape_strict": "701f1489d5ef35dc462cff38e0bf34e38b157490b63206c705bc2eb2a4dc9fe8",
           "builds_address": true
         },
         {
@@ -765,7 +864,8 @@
           "bytes": 1577,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6e574870b5dbc42c348fc087712ac840de42e673ab70bf40e13e575d6b7541bc"
+          "shape": "6e574870b5dbc42c348fc087712ac840de42e673ab70bf40e13e575d6b7541bc",
+          "shape_strict": "0a91478363aaaa26e15abc18de5f9e7399d741aff8f6e05b67d3e2386f7dd08a"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce-paypal-payments/assets/ppcp-blocks-js-advanced-card-checkout-block.js",
@@ -781,6 +881,7 @@
             "www.sandbox.paypal.com"
           ],
           "shape": "832cba79442e3730e0d30509c6cf64d497205027f5084f9a83b451fed8e19f5f",
+          "shape_strict": "5585aa984ddb7a676d754cedf86a7400e5185fd8ed2442eecdb5f08086815c58",
           "builds_address": true
         },
         {
@@ -797,6 +898,7 @@
             "www.sandbox.paypal.com"
           ],
           "shape": "043bc1b3c2b4e8ad0530da852febf64db244e467ba7cdff8c50e5e1077f6b8d3",
+          "shape_strict": "3c87fba0ae3617705975893b22d290eb63b04b6044d8c54295c30b548641faa3",
           "builds_address": true
         },
         {
@@ -808,7 +910,8 @@
           "bytes": 2406,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e2334d4be8a32f988f1bff44fdf158cf71ab29111f5cc6a4652136cc7e2cd8ba"
+          "shape": "e2334d4be8a32f988f1bff44fdf158cf71ab29111f5cc6a4652136cc7e2cd8ba",
+          "shape_strict": "e2334d4be8a32f988f1bff44fdf158cf71ab29111f5cc6a4652136cc7e2cd8ba"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce-subscriptions/assets/js/frontend/wcs-cart.js?m=f51060cbd8d7g",
@@ -819,7 +922,8 @@
           "bytes": 1873,
           "integrity": null,
           "names_hosts": [],
-          "shape": "9264be389851ed7db7db6563b9e437dc43031ec7a6fa4b4f03d8883f2b0f58bd"
+          "shape": "9264be389851ed7db7db6563b9e437dc43031ec7a6fa4b4f03d8883f2b0f58bd",
+          "shape_strict": "1a0bbc9ef2cf7ea16cefd90d70416ea7437c0528a9bfafea21c46b5a07a873c3"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce-subscriptions/build/index.js",
@@ -830,20 +934,22 @@
           "bytes": 18507,
           "integrity": null,
           "names_hosts": [],
-          "shape": "78305b0bd6bbc0b9c6897ff528ef23cd20c89e78c3d5428970109cbbdd6bd47f"
+          "shape": "78305b0bd6bbc0b9c6897ff528ef23cd20c89e78c3d5428970109cbbdd6bd47f",
+          "shape_strict": "46fec330262eae40f2236084c929562f8e65bec3ecb166dbe8521951101b5595"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
-          "src": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js?ver=433e13e947a4392c4f0c",
+          "src": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js?ver=305bd7f2d0e506d115ef",
           "host": "woocommerce.com",
           "kind": "classic",
-          "sha256": "173253691fa5b93563629d406901e781a2fff4ff9cd3b6e4a727a411f0a4a594",
-          "bytes": 32343,
+          "sha256": "79bf339b2f8b9f940cc335e49675f8266dada195cb991fe714fc1a34097b9664",
+          "bytes": 33873,
           "integrity": null,
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "057d61139aaefc2c548b269b14555320c0b0a5b1098b245ca77dbbe4c4ce37ef"
+          "shape": "61fee4cc9de66ec0631481470ad1d40a2997b30cbcb698d9a8b42fe18270168e",
+          "shape_strict": "4ecfd83f9c1f4145e8e87ecb320a73be022479ebfcfac627512c6378354178ed"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
@@ -854,7 +960,8 @@
           "bytes": 1599,
           "integrity": null,
           "names_hosts": [],
-          "shape": "913f484c10e66b755c61963a7ba54840bb7df1285cb1f3b7619bd1127d6e7476"
+          "shape": "913f484c10e66b755c61963a7ba54840bb7df1285cb1f3b7619bd1127d6e7476",
+          "shape_strict": "cefc6fbb2c5335f08bc6529cbd4e661bd8abb7a7dc8c5526acb49d2aae2d6771"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
@@ -865,7 +972,8 @@
           "bytes": 4504,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a383e3253118e37490c9d813f0a9cb34b0bd9d80372c026e1933e5fcfc2810d5"
+          "shape": "a383e3253118e37490c9d813f0a9cb34b0bd9d80372c026e1933e5fcfc2810d5",
+          "shape_strict": "9b91bf1861ea28f9474b55f9d3a537e8e50ff7436dcbca98874212e5c90e76b8"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
@@ -876,7 +984,8 @@
           "bytes": 4279,
           "integrity": null,
           "names_hosts": [],
-          "shape": "09bfe10fd72b91cde3d2f200811a2bda0befde1695aa14b56adcf273e159c65d"
+          "shape": "09bfe10fd72b91cde3d2f200811a2bda0befde1695aa14b56adcf273e159c65d",
+          "shape_strict": "78e5587db8f5c3dc7fab72d388a5bf2ca420a40f709db7eb592ffb44190b5da2"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/blocks/cart-frontend.js",
@@ -889,7 +998,8 @@
           "names_hosts": [
             "schemas.wp.org"
           ],
-          "shape": "68cc7e86aa22cb7f67b4fdb7e8698fbb175294038e9d486860d8964591c079d7"
+          "shape": "68cc7e86aa22cb7f67b4fdb7e8698fbb175294038e9d486860d8964591c079d7",
+          "shape_strict": "3cf1c4e69d779466d140ebe44d21bbbfcf16febf16b152a5b4dde8889601c402"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
@@ -903,7 +1013,8 @@
             "example.org",
             "github.com"
           ],
-          "shape": "1b58d620572f29ccf5f93f604347ab1d47148487afbc71e5d22889c095180c0f"
+          "shape": "1b58d620572f29ccf5f93f604347ab1d47148487afbc71e5d22889c095180c0f",
+          "shape_strict": "32f5ce0f16903ae14ee843c792ca770a3fbd463e8ddc650a02950a3585a287b9"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
@@ -914,7 +1025,8 @@
           "bytes": 1545,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ee6f92a19949f61b6e515c6009697e688031d8b3440caadbfd20a289602fca46"
+          "shape": "ee6f92a19949f61b6e515c6009697e688031d8b3440caadbfd20a289602fca46",
+          "shape_strict": "836b9640d14232b6b1b9a744091d1eb776737852d464c67d0a6c451e3a25c3cc"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
@@ -925,7 +1037,8 @@
           "bytes": 2355,
           "integrity": null,
           "names_hosts": [],
-          "shape": "1cb33c85a58fd3c64f9642ee62073aa22297211485408c3b0efae9b2f099d63b"
+          "shape": "1cb33c85a58fd3c64f9642ee62073aa22297211485408c3b0efae9b2f099d63b",
+          "shape_strict": "ed94ab811cc3d8d384193772f97fc46db68a3a9406620cafb6015092d0dc295d"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
@@ -941,7 +1054,8 @@
             "github.com",
             "www.w3.org"
           ],
-          "shape": "4567c9f28e388da3d3de37f9b9bf4fabe4191b5ba43bd3ac499e494dfb0087a1"
+          "shape": "4567c9f28e388da3d3de37f9b9bf4fabe4191b5ba43bd3ac499e494dfb0087a1",
+          "shape_strict": "19aaa1da18093bafe1a7318e65ba346cf0ee79805e8e148286a55c18bea4c576"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
@@ -956,7 +1070,8 @@
             "github.com",
             "www.w3.org"
           ],
-          "shape": "ca0e9fc4d0e443eeff02fc268491a2eb87d9cf3496abad8a666b6315de293f04"
+          "shape": "ca0e9fc4d0e443eeff02fc268491a2eb87d9cf3496abad8a666b6315de293f04",
+          "shape_strict": "1015bc0e5cb88d01acd6635f5ff2f1bcce19308ef6fe27e66a22c2e3c452dc9a"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
@@ -967,7 +1082,8 @@
           "bytes": 6467,
           "integrity": null,
           "names_hosts": [],
-          "shape": "55cff4e875ebcc74aa04545de25735d0ca4c17dbe74fc0d25f54376f8472ed28"
+          "shape": "55cff4e875ebcc74aa04545de25735d0ca4c17dbe74fc0d25f54376f8472ed28",
+          "shape_strict": "e2547e602553fd83e4f58c530653ee99cf004df6bd91b63e3920ec3e97d6547f"
         },
         {
           "key": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js?m=74e9bb89f467g",
@@ -978,7 +1094,8 @@
           "bytes": 3647,
           "integrity": null,
           "names_hosts": [],
-          "shape": "9b335a5835857883f2241675783e367dbc81528d11b77ef2fe59a89efd081997"
+          "shape": "9b335a5835857883f2241675783e367dbc81528d11b77ef2fe59a89efd081997",
+          "shape_strict": "a307096394c521103c6155c61e31d8f8c5dabdc7c0e892c70bf5fe84592a3494"
         },
         {
           "key": "https://woocommerce.com/wp-content/themes/woo/dist/1580.ce28d020db451dd75378.min.js",
@@ -989,7 +1106,8 @@
           "bytes": 17155,
           "integrity": null,
           "names_hosts": [],
-          "shape": "55a87a044c32e43ad83d2d463acf6dce6d3e1c6de3c02de24a25a52f8f9d7105"
+          "shape": "55a87a044c32e43ad83d2d463acf6dce6d3e1c6de3c02de24a25a52f8f9d7105",
+          "shape_strict": "8eb66b0769ddceb9a1b2aa6ae065717f785dc718f32cae061525e827bdac0c9d"
         },
         {
           "key": "https://woocommerce.com/wp-content/themes/woo/dist/2634.6da4eae571a51b65b06c.min.js",
@@ -1002,7 +1120,8 @@
           "names_hosts": [
             "automattic.com"
           ],
-          "shape": "33928a96e954eea39d802207ac50163e149d52981406176684cb7848a7c15024"
+          "shape": "33928a96e954eea39d802207ac50163e149d52981406176684cb7848a7c15024",
+          "shape_strict": "545a229da382e4480eea77aac507a57b20bbb658ff55b859762337446139c01d"
         },
         {
           "key": "https://woocommerce.com/wp-content/themes/woo/dist/8806.27f8ff805a9939a03523.min.js",
@@ -1016,6 +1135,7 @@
             "insights.algolia.io"
           ],
           "shape": "aec61d3022cc23fd15bc5d7cdeffe7d34f153714c0b64fce86155220a1776c30",
+          "shape_strict": "e7933568586c3435b531561e1ddb8ab206a0e981a453f4e6f7e8d09ae13934a7",
           "builds_address": true
         },
         {
@@ -1027,11 +1147,12 @@
           "bytes": 3876,
           "integrity": null,
           "names_hosts": [],
-          "shape": "47e6dc76e80d78c69d5a08e42ad0803d6b7f5c19929bc7416c2dab7bb8dc9280"
+          "shape": "47e6dc76e80d78c69d5a08e42ad0803d6b7f5c19929bc7416c2dab7bb8dc9280",
+          "shape_strict": "4bc558ba27ec9a103dac5eceea165da9ec99d648d633f6476b1f80579057829c"
         },
         {
           "key": "https://woocommerce.com/wp-content/themes/woo/dist/bundle.min.js",
-          "src": "https://woocommerce.com/wp-content/themes/woo/dist/bundle.min.js?ver=af223a5970a3f79965f800260b70ca454232d777",
+          "src": "https://woocommerce.com/wp-content/themes/woo/dist/bundle.min.js?ver=0e7b864da1839f7521ba5879711a53af72e2d594",
           "host": "woocommerce.com",
           "kind": "classic",
           "sha256": "6df4da4cbd96456d9b9e6c7ed1255cdf24a3241dcf1eeee0fb30c62f1218e2fa",
@@ -1041,22 +1162,24 @@
             "player.vimeo.com",
             "www.youtube.com"
           ],
-          "shape": "248af5834c430c02d38a68a13575f6e01f07aa7fe8f9b7af2c0948b90f71351f"
+          "shape": "248af5834c430c02d38a68a13575f6e01f07aa7fe8f9b7af2c0948b90f71351f",
+          "shape_strict": "44ddbd86953cb16042c2efc32ca61d2f1b41701661fd2e232a8f1bca130ce2fe"
         },
         {
           "key": "https://woocommerce.com/wp-content/themes/woo/dist/wccom-comp-privacy-banner.min.js",
-          "src": "https://woocommerce.com/wp-content/themes/woo/dist/wccom-comp-privacy-banner.min.js?ver=af223a5970a3f79965f800260b70ca454232d777",
+          "src": "https://woocommerce.com/wp-content/themes/woo/dist/wccom-comp-privacy-banner.min.js?ver=0e7b864da1839f7521ba5879711a53af72e2d594",
           "host": "woocommerce.com",
           "kind": "classic",
           "sha256": "463bcd256e94dfe0da60ee57541f1d72f33f9c7426d2b52162be1b1da191e578",
           "bytes": 1627,
           "integrity": null,
           "names_hosts": [],
-          "shape": "fd89fd72d7a647320e0b3e29acbfa71e12fa008bd80d94a4d529551bd2c3635a"
+          "shape": "fd89fd72d7a647320e0b3e29acbfa71e12fa008bd80d94a4d529551bd2c3635a",
+          "shape_strict": "c75f66e9bfca61ab4168d21f9c8f09d5634390876ff3c0cd84e558a02ca3b27e"
         },
         {
           "key": "https://woocommerce.com/wp-content/themes/woo/dist/wccom-components.min.js",
-          "src": "https://woocommerce.com/wp-content/themes/woo/dist/wccom-components.min.js?ver=af223a5970a3f79965f800260b70ca454232d777",
+          "src": "https://woocommerce.com/wp-content/themes/woo/dist/wccom-components.min.js?ver=0e7b864da1839f7521ba5879711a53af72e2d594",
           "host": "woocommerce.com",
           "kind": "classic",
           "sha256": "2ad5dddcf82575f197a717b81fa07631d59aac157f36d8b8b73123d7edf6f8b1",
@@ -1071,6 +1194,7 @@
             "www.w3.org"
           ],
           "shape": "9888de1b91c0d846ed478f2752e11ad287eb9fc34490441b115bdb2e202dca70",
+          "shape_strict": "5d46fef2825ca95cd00896907762700b2509f983124ee2c755e0c39542ad5398",
           "builds_address": true
         },
         {
@@ -1082,7 +1206,8 @@
           "bytes": 2616,
           "integrity": null,
           "names_hosts": [],
-          "shape": "9c980cca0eaf7bd06de89cfca89bf253b67fc30bfc9cab123e7d9eab2155c3a2"
+          "shape": "9c980cca0eaf7bd06de89cfca89bf253b67fc30bfc9cab123e7d9eab2155c3a2",
+          "shape_strict": "a299c18a8198143db6a18d1ca94de2e38ba0b6948ff9f79b4874fa2bc5663df9"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/api-fetch.min.js",
@@ -1093,7 +1218,8 @@
           "bytes": 7865,
           "integrity": null,
           "names_hosts": [],
-          "shape": "d7d4bb7c37e90ed7d49c2fab2cf380b77a0aa19c90eea5be0cf2a24058e1aca4"
+          "shape": "d7d4bb7c37e90ed7d49c2fab2cf380b77a0aa19c90eea5be0cf2a24058e1aca4",
+          "shape_strict": "7eb195fdb7eb759d4aa50d6e153407619cb8c1a1823155d9b14ff8949df52acd"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/components.min.js",
@@ -1109,7 +1235,8 @@
             "github.com",
             "www.w3.org"
           ],
-          "shape": "3d40e84c28c0135d5b40567649b8c1a0fd805058ef3c1a61580adecf55c36218"
+          "shape": "3d40e84c28c0135d5b40567649b8c1a0fd805058ef3c1a61580adecf55c36218",
+          "shape_strict": "2c0d74ac5bc7610f9fcd3e18835c3a8c3128a1e995f00ca574ef8c4a388ef977"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/data.min.js",
@@ -1124,6 +1251,7 @@
             "redux.js.org"
           ],
           "shape": "34e7e6a385971fd7e85b6a5ecdeaea0a56458fd45f91049d05bb505c6c89500b",
+          "shape_strict": "ff68563d764ae0d100c575e001ac167e11cbcf3495657521b2330e7ee521d079",
           "builds_address": true
         },
         {
@@ -1137,7 +1265,8 @@
           "names_hosts": [
             "momentjs.com"
           ],
-          "shape": "282c9647c5c086d08884638295ae343fed7a7e63e580da837a38e19dbbc2febd"
+          "shape": "282c9647c5c086d08884638295ae343fed7a7e63e580da837a38e19dbbc2febd",
+          "shape_strict": "1c45120653a6875b798e8d0a92023a11e6114ccddeaf4031d1f75d9332f57507"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/hooks.min.js?m=87f2d7e598f3g",
@@ -1148,7 +1277,8 @@
           "bytes": 5107,
           "integrity": null,
           "names_hosts": [],
-          "shape": "549b6022a0bbf52fcd63a1fefffec98dfde32b4772482426c1a42c93b6affd73"
+          "shape": "549b6022a0bbf52fcd63a1fefffec98dfde32b4772482426c1a42c93b6affd73",
+          "shape_strict": "7ba8180a547e7f363f5ac69e1c02048657aa6597e26e7e1841feca363785d1ea"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/i18n.min.js",
@@ -1159,7 +1289,8 @@
           "bytes": 5791,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a4bf5a755e4470ae2eb20a685322b62e533c20320e95ae7a0c06ac2ab87c7f7f"
+          "shape": "a4bf5a755e4470ae2eb20a685322b62e533c20320e95ae7a0c06ac2ab87c7f7f",
+          "shape_strict": "a86ef4faeb3abcbc4dad85a4dff236ac77f1a0cf7606153f85b5c55735f05b0c"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/keycodes.min.js",
@@ -1171,6 +1302,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "fc1369195890bd24a8c617b56de15e6226451e2122717711196cd68dc7b62705",
+          "shape_strict": "27018e0ca957971a7a9e24126137252c01430e8529681aedc57d4b0efe952c7d",
           "builds_address": true
         },
         {
@@ -1185,7 +1317,8 @@
             "base-ui.com",
             "www.w3.org"
           ],
-          "shape": "e45bd51fc8fbbd79a3437eb05e221e8e2ca1daa8e1ddebed60d59692e998f213"
+          "shape": "e45bd51fc8fbbd79a3437eb05e221e8e2ca1daa8e1ddebed60d59692e998f213",
+          "shape_strict": "a431d3f3f50dc695a1d874702b92bed07f3bd41d8bb0525ab22d96891214666a"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/primitives.min.js?m=c3b88e3e8c77g",
@@ -1196,7 +1329,8 @@
           "bytes": 2093,
           "integrity": null,
           "names_hosts": [],
-          "shape": "f4df3c2927c8ac04738dd34805c469452c340f65f83ca99ac26f856ba9aed254"
+          "shape": "f4df3c2927c8ac04738dd34805c469452c340f65f83ca99ac26f856ba9aed254",
+          "shape_strict": "6a3f2a5afa4fdee29132cc2005340b809cb3477f671c91d03bd159c93f76b3ad"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/rich-text.min.js",
@@ -1209,7 +1343,8 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "947d02a9cd6611dba58f4649a0e013aa658f9e6b858ad963b09bd93a66a71b8c"
+          "shape": "947d02a9cd6611dba58f4649a0e013aa658f9e6b858ad963b09bd93a66a71b8c",
+          "shape_strict": "8139d4d1da0c8cec1e0ddd9c21be610c72e7b4b8c0f20d6af3deaddf7773e125"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/vendor/lodash.min.js",
@@ -1222,7 +1357,8 @@
           "names_hosts": [
             "npms.io"
           ],
-          "shape": "a5a862d55a2bb3ea99ecf72ba794ff4966d1b9a4397cccc76d936c755c537b32"
+          "shape": "a5a862d55a2bb3ea99ecf72ba794ff4966d1b9a4397cccc76d936c755c537b32",
+          "shape_strict": "377668c3feebfd42efbe1fb6618b21ce53b3a11e53324cd1de2161236a44f6e4"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/vendor/moment.min.js",
@@ -1235,7 +1371,8 @@
           "names_hosts": [
             "momentjs.com"
           ],
-          "shape": "40bd0d7621c9270626ac76ed1300d17543e221c9e9e14b5badb07ff18a82cd54"
+          "shape": "40bd0d7621c9270626ac76ed1300d17543e221c9e9e14b5badb07ff18a82cd54",
+          "shape_strict": "790e1f8aa27c9261c6218391beec3035c520f9f0c6840331cbc103aef8520510"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/vendor/react-dom.min.js",
@@ -1250,6 +1387,7 @@
             "www.w3.org"
           ],
           "shape": "739b0078f68ccee9afbe9ae133351e3947ceb237120524770753d3b67147ca6a",
+          "shape_strict": "8e02c693546895b73b47f00080a743f3b3ba71f4a8a52208491ee355ee25114f",
           "builds_address": true
         },
         {
@@ -1261,7 +1399,8 @@
           "bytes": 10751,
           "integrity": null,
           "names_hosts": [],
-          "shape": "87f94b3284e1b1e7fa1af291b4ec3aa6f6621adda34da7864851cb19b9c71dea"
+          "shape": "87f94b3284e1b1e7fa1af291b4ec3aa6f6621adda34da7864851cb19b9c71dea",
+          "shape_strict": "a228c2f1bf2409d0a37ef0c7db43ff6b4f1e5bf8549f50e8b9958904c8aaeb82"
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/dist/vendor/wp-polyfill.min.js?m=0e23dda470e1g",
@@ -1274,7 +1413,9 @@
           "names_hosts": [
             "github.com"
           ],
-          "shape": "94d9258816d14e2377c523bd6bd1c3134479376a06e9cc4deaf835f11a632ecb"
+          "shape": "94d9258816d14e2377c523bd6bd1c3134479376a06e9cc4deaf835f11a632ecb",
+          "shape_strict": "81fc15a36010563a0760bec68ce4a3acc4aaf26618aa0c531756d72e72b7fede",
+          "builds_address": true
         },
         {
           "key": "https://woocommerce.com/wp-includes/js/jquery/jquery.min.js",
@@ -1286,26 +1427,15 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "28c7e584ed5676a5d3d388a17dc0d5d3b3ecd4f5280132a4458d6d3d2166e1b4",
+          "shape_strict": "779b5862b288c500363addff7215e5943106ec7096ed6b272527cb35bbd063d3",
           "builds_address": true
         },
         {
-          "key": "https://woocommerce.com/wp-includes/js/jquery/jquery.min.js?m=b136ffc57303g",
-          "src": "https://woocommerce.com/wp-includes/js/jquery/jquery.min.js?m=b136ffc57303g",
-          "host": "woocommerce.com",
-          "kind": "mobile",
-          "sha256": "cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf",
-          "bytes": 87553,
-          "integrity": null,
-          "names_hosts": [],
-          "shape": "28c7e584ed5676a5d3d388a17dc0d5d3b3ecd4f5280132a4458d6d3d2166e1b4",
-          "builds_address": true
-        },
-        {
-          "key": "https://www.googletagmanager.com/gtag/js?cx=c&gtm=4e6cg1&id=AW-878432221",
-          "src": "https://www.googletagmanager.com/gtag/js?id=AW-878432221&cx=c&gtm=4e6cg1",
+          "key": "https://www.googletagmanager.com/gtag/js?cx=c&gtm=4e6cg1h1&id=AW-878432221",
+          "src": "https://www.googletagmanager.com/gtag/js?id=AW-878432221&cx=c&gtm=4e6cg1h1",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "5afcba8bd55fa80fa66bd65b050f51730b276382a37c324bc8bd677fcf51bffe",
+          "sha256": "f918870727547835b2ca05a0a2727746aa1533afd4791eac0543fb6e99c61435",
           "bytes": 498684,
           "integrity": null,
           "names_hosts": [
@@ -1321,15 +1451,17 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "2133b290446d0f10406884780667cab1489fe4be6c697f952a8b207ee09a5c53",
+          "shape": "dc12e0a1d406a85ff567d225738f9a57637fe2660cccbdc3635a779c3189879c",
+          "shape_strict": "977b1e3ddcf922934d99a000ca74de329ce9dbbb3455f535d80d06f9426652fd",
+          "words": "001de5008177008f0700b10900b57300b92900cf1400d8d30125880126f90136ad0147c30147ee015e87017c4601ad4901be3001c23a01d6ef020944020bc2021af1026511027d760296ad029b7d02b9f502bd1702c59202cd2f02fb880301840311c8031a8f033d1f034a0303510a036563036c3b03771003a92103fdb00482c204a9fb04b37e04d21304f19104f899050575050fc70518d105416f05788e05d8ef05f896065186066135068f960695b506b29b06c60407014f071a2e072a7d07397d073c160755dd078bbc078d88078f2f07a87507a9d707c15307da1407e02707e5f008279c082e300842ac084e99085fab0863e608756308891108ec3508ee3e090619090772093452093e7d0972400973c2097542099c1609a32309d30309f8320a083c0a51050a62e60a779f0a83b50aa8d20ab2dd0abe970ae5dc0b15340b236a0b31510b6f390b75e60b8e9e0ba17f0ba8e10bddfe0bf4740bfe930c162c0c21320c3f0b0c70580c77670c89db0c9cb20c9faa0cd8960cf67f0d0f3b0d19660d34910d6e400d9db00deeb80df9980e060b0e06170e08e30e0fbf0e41b90e537b0e543d0e7a520e89ff0eb1460eb42a0ec7940eda700efe470f3f840f540d0f82ac0f82fe0f8bb90faf980fd0a40fde3e0fdf7e0fdfea0fec420fed680fedea1000d7103d1c105d931064d210910010aca110afe110ed7210f5f710fd87110c081123981134bf11364a113b9611440d1165911180411185f311a62c11b66111da7311e15812283012423e124e6c1272dc127b72127c8c12886f129ce5129d1212bfcd12dd6f12dd9712ea121300e91303c0130cd71310ca1310f6131222133c8e13482713534a13c27713d0b513d66913fba3140ba0140bed141a5914208a1423fc14621a1480fb1498f214ebe514ec6f14ed1014fdc015016615593b15a95615cf6015eaa715f82015fb9a160ef616170d161ac8161bbe16269f166492167cf0169cc216d34b16f81617118317226b177ca717bb3317e57d17e66317f576181fdd1823e6184a2c1876af1889cf1891ac18bcf01901ed193c451940eb19459a19559f1981d0199b8719b73219dbf71a4e311a6d491a7b301a87031a9b351aa4cb1ab5ec1ab7171aba561abc681aca801ad8101ade601af0501b06681b0d621b0ec11b35261b52161b5edf1b6b181b9acd1bafe11bc04b1bd1ac1bed1f1bede01c15181c21281c31621c45741ca7b21cab671cff391d0c4c1d1ae71d28901d510e1d5f6b1d62d71d63011d75fd1d7d5b1dc0201dd1841de0311e0d0b1e26751e5e6a1eafaf1eb7961ebd701ec5431ed4f21ee7051eec971f22b11f43ad1f58b91f59f81f5bb91f7a271fbdbd1fd6df1fe2891fe50b1ff2e71ff9001ffaa920034b2015822023c12026be20433f2053db205c3e20765320af5420c9752104e5210d82210ec6211d07214041214895215128215d1921637521678421a02721af6f21c90721d42821edb821ff032215b7221617221b95221bc22242d82279bf227b0e2295ff2298c2229e64229efc22a1ba22a7aa22b07422b7d522ebdc230315230d832313642326b82345bf236473239803239f5923a13023aa0923cbcf23cde223d34723dcb723dd87241932241ffe245d032475cb24760f24938c24947124a07d24b0d324b11424dfa324e6652514cc25450625570325759e259aa825bf8e25c96a25feb4260b2726137e26264a266d90266fa726907526d7d926f1de27042f2706c62710252715b9276866276d9e27708927b09427d32227d66c27d95727e52327ec23280d44280e88282595283c1c284a0e28a32f28a78328e6f529076f292a6a2934fb2937012947af294a632954a92956752958d4297e6129867e298ba32992b22999e629c17329f9562a093a2a361e2a72262a74862acc742ae14c2afaae2b02a32b10222b32752b6dd12b9c5d2bb1182bb80d2be0a62be9c42c00c92c05c52c0c152c27542c58082c68582c7f722c805a2c89a82c9ab42cab952cb4b12cc4972cf24d2d15682d4a632d4f122d59932db15c2dba242dcd7e2de7d72e1cfa2e29d12e33222e594f2e633b2e7f8e2ea1842ea66f2ea88c2ebd182ec9a72f1b742f26232f31212f71592fcf762fd8de30096930226e30256530407b307f8d3091ee3092a530a75630c47130d90b30dc5030e2af30f0563101f83128383148403182aa318c5a319b1b31b87a31c53b31c6a931df8631e39231e69331eb6031f35f323571323748324496324c323250fd3253923279da327ea832ce9d32d16632e2fd32e31132f6ba331634331cea333c04335102336074336a603385ff33cd7333e140341e57342810344a6e346aae346ac234814234999234a04034a1d834c54934f66f3513d93514cf351a213547cb3563a2356e303571ed35cc6635d1ed360f84362e7836546d365fa83660313670ad36814836bde636fcf83710d637339737691b378035378f373795a937a8ee37b32237d17c37f23d37f67f38194038a03d38a81e38a9c138b06438bb7538da7738fdf539099b3912f6391f90394d4c3955f8396429397cfb39a8be39bcae39c82d39d06539e0f539f52d3a157a3a31273a44783a53db3a6eb03a81413a87e43a8f7b3a9f503add993ae4773b32513b49fa3b62483b93c93b9c353be1a93be5b43be6c33bed2c3bedf23c38a73c46233c48233c59e03c8ea73ca67c3d16413d1a0e3d295e3d59f73d6fa63d7de93d84033d85323d873d3db5303dbd073dc2603dc9043dcc013dfc5a3dfc613e01af3e02393e10e33e19433e30703e37043e57b13e860f3edbd63ee55c3ee5913f767d3f8d733fb5343fe1403fe9a23fea284004644019824026384027f5405abc40609e4064da40687240978840d20640d680410caa41104b411b04412f594137b0413c904173f5417dee417fb241a7bc41c2b641cf6741d5e641dbb44216b54217554219744219fd4223c34241264250274259fa425ae74261e0427ab7429ce042bc5742d5bd42efe543008f430d0443148b4321194336b0433fe543551643610b436579436fff4377c04381dc43868e43c22043c40d43cbdf43cc2343ef174406414415d0442eff44575c445929445be5445f7844930744aa7744d31c44da6444e53244ff7b45447b45468145569d457361457cf4457e904632154650144653c5465f5946632d466e5b46b18646b4ff46eb8b470ebe47133b4732874740ae47537f47a1e547aecc47ed9b47f1cd4800cf481da34824084828e64850b14862f448803c48a53f48a58c48c76148d49248da2348e4e348e61b48f24a4906e14907bf49117d4911914945a7496aca498d0c49a25f49b20749ba4749d88449e3744a048f4a10d94a18984a33ea4a3cdf4a439c4a459d4a9b374aa82a4ac2894b168d4b481c4b565f4b5af44b6d574b87da4ba6234ba6974bdc4e4be9a44bf0744c09094c1e2e4c77414c7e984ca3034cb4ea4cbbf14cc3594cd3004cd6c24cd9ca4cdfec4d040d4d202e4d4c7e4d5dea4d671f4d6ea74d82ac4d84414d88b34dcc054dd7204dee084e1f494e2f3a4e63b64e8d8d4e918f4ea1404ed3794f02664f03a04f17c84f361b4f81d54f846c4f9a8f4fa2604fa3a04fbb2e4fdd3b4fe3cd500173505b8f505d14509f1750b33050cca750d58b50df8150e57a51175b51280d5164d65182e251936f519c3b519c8751a56651b59951b8a051ec8a52044952346752362452367a523f9c524901527b0052904d52ab6f52c4f452ca2f52d07652d58452eb3d52f7885303c2530b615329b353ad6753b3a153e4d55421bc5428a9544074549e9b54a0e854b75954baae54c4c754d65254dfe054f58c55369a5568a1556bcb556eb455700255769555b7d755dc4a55ea095612d3561662561ced562a77563db5566147567fa25692f65694d056962456b0f256b62b56c78456cce656e3ee56e84b56f96e576ba7577d6257818c57ab9157c7c857d72d57f5c057fff65830d05839325855cd586ccb587b8058886758b48b58bf9c58d3f258dd2058e49858f6ff5916a85930ab593fea5941ca594cfd59521e598eb259ab0959c62d59d45259d59b59e7b659f03d5a638a5a78535a92f65a95db5a965d5ab3f65ac4d35ae8e85b08585b257f5b27235b36b35b729e5b7e6b5bd13e5bf68f5bfe675c28355c343a5c3a095c67e85c7c195c92ee5ca4f35cbc105cbe405cc0ca5ccee55cde0f5cee125ceeb65cfc695d1f975d28a95d29465d2a3c5d347f5d4af75d4df35d64675d68f45d6e495d7b775db7025dbf355de9535e08295e0c3d5e0d345e0e635e19205e1a1f5e1e585e1ece5e2b4c5e31795e5df15e638f5e71375e875b5e88485e9c025ec6435eee885ef8245f03305f161c5f16b75f220b5f24415f3c4f5f63c05f9bcc5faf885fbedb5fdab05ff44b5ff9f56008616008c2600ac8600faa6030ce6040e86045c4605185606737607fe460896e60ab4860c0b660e0336105d66112026121ce613752614bd861841c61975961cb8861cc8f61de5561ed346201eb620ca16221fe623210623230624ada62955f62a2fe62a6da62d63562d6c262df2562e1506308e5630ba06315b2631784631aad63307d63334663466c6356ca635a2b637d7b63903663beab63ef286424236461556464266469646482d064998864b86a64bb9e64bf7864cc0a64d62964ee4c64fb2a6529bc6551f3655c32657c976590426593ce65f9816600bc662d8666332f6643ba6648f2665c08666147669d5166a42466ca8266d53366da8666e8f167102e6715cc672e666752416754af67982e679f7c67ab6e67ffd9683259683715683ac4683b53684b4e68739468e12468f125693b05694fe86973dd6985ca6997c669adbd69b6c369cd0569fd1b69fe396a07bd6a0ad66a2edf6a30096a3e386a5f006a65056a6c036a7fd06a934b6a982c6a9a936a9ec26aaa506aaed86aafb76ab8b46ac7d56ae5146af40c6b309c6b341c6b52906b5e2b6bc6d66bca246be36c6bf7c06c003d6c35496c47a76c5a696c617a6c621d6c76436c83126cb3bf6ccb216cd6f46cec686cfd586d12e76d48ff6d4a896d4b5f6d58276d612a6d895a6dbe796ddc3f6de7416deb956e05c66e16db6e2e566e42616e8ca56ea56f6eb7bb6ebf226ec8b36ee08e6ee6a66f04f06f06cc6f1e4c6f202f6f216e6f303f6f4f1e6f64476f780a6f88606fa7996fbf316fc1776fca176fd81d6fe2846fe9eb702bf07048dc704d3f70517070594d7063de706f8070724870961770b83370be2f70c73470c76f712297713a147143997143a2715dc871691e716b187187f071c09571e36371e90771f3ce7202d97206bd722215722310722c6172309c7252377257b872808d72926e72eda673196b7321ea736168737522738371739ffe740062740fb474234e74470974480b745cc27460df746bd1747d8674dc4b7503ee752e1f75490b75589b756a9b75818e75857a758766759e0f75b07b75b12375c59175c75e75f33e75fc3c75fcdf762cc876498d7665b6766adc7684a476857976a26c76c4da76d83f76e25577617377647a7778da778887779c4a779e8a77a5b177bc0677bfd177f15e7801d27806387814a078263a78302878377b785e94785f16787cc378984d789b6e78b49f78d8a778f9ac78ffc67952fc7953a3797b2d797c6879941e79b14979bd2b79e21679e4d67a24197a29e27a849d7a8e977aa1897ab1a67ab3777ac4bd7ada3c7af3397afbb37b04567b04577b12be7b17a37b32557b47677b634a7b86cf7baa997bb7ae7bb8cb7bbecd7bc4da7bdedb7be2a07be7ab7beafd7bec5c7c52d77c75cd7c81077c9da37cd5887cda787ce1aa7ced9a7cef7a7cf5857d09b07d234a7d2fb37d36387d5f087d6d8a7da38e7da4a67da5047da5bd7dd5307ddcdc7de01e7e19977e21317e507d7e56087e5e387e70c47e88a57e9ce17ec1d87edb367f15ac7f17767f7b1b7f81607f8a167fdbb48001c2802518804bb680514980688f80887c80966f80b71c80cfa38118ff813884816271816cf08179d4817c8281824c819f1581a5b781b06d81b16581bae881cc2481ce4281ce9781dc0781e2dc81eb9e822444822876823412823f6a8241a6824812824d8082593082a35383286283372e8338d18367cd8377968397a283ca6883df2783fcb58426fe842b52842fc8844ba184936384991484bcd784bdac84de5384e3608510be852f3c853303853916854eac8551868562178583b2858c648598fd85b55d860334862417864008869abf872063875820875928875c5087780f878a7a87911b87a67587d05c87e67287ec4087ef3087f6aa882d3a882fcc8843cf884f7388607e88b99788cc3388da7288dbb888e97589195189201689445e894d1c8952f8898fde89b08989db0e89e38a8a143f8a236d8a31fb8a410b8a44478a4af88a631c8a7d268a85f58a8dec8ab9978adb838b16478b18338b20858b2df88b33698b4c918b63fb8b6ce28b74ce8b82e38b84418b8ea48b98bb8bbcba8bc2498bec878c279b8c39668c4b8b8c59678c63668c659f8c74008c85318c93898cd2068cd47b8d3ce98d3d948d5cb48d64e68d7edb8d84608dbcca8dd3208df7908dfc778e07b98e21678e37958e4bb28e55908e55bd8e57d88e5c098e6c428e79aa8e7d8d8e7f7b8e7fc08e84f58e8fc98e9edd8eb9968ed9078ee29b8ee3d88f0eec8f3f408f403e8f6d358f6dff8f79518f7be68fcfcc901740901a7d9091249093c990a7a590eae6910d3b9113a89123dc913a4c9177a0917ea4918823918933918ebb91937691b41191bb7291cba792018b923457923fe59280d89292609294d992ab3692b43492b4bb92ca4c92e94e92f14392f7629300b4930b699363ba9372c493732d93b01b93b0a393b44093c1ab93c5a793d88793de509428d99442339471819471e09472f294959b94afe194ee2c94f106950ece95320195538f955f819569f3956c8b956e45957288957f7395832d9586b7958dfa95a86395e16795e81a95e8da95eea595f519961572961eb496207f96371d96852c96879696adb996b0c296c34a96e7c2977e0697830a978c2f97a36d97a5e497b05697c39e97f91a982391982b41982d9e9835ac985fbf986b9598706c98818098b2be98c1eb98da3a98dba498e50f98eef599131f9941619946bc994af4994c0d994e20996850997b8499c11d99c40a99f49999fb2199feb89a00199a43b69a60c19a6daa9a70f69aee6b9af0b69af2119b01bd9b10589b42349b50e09b61d89b69099b97729beadb9c0aa39c18fc9c26539c66419c8fd69cba4a9cbdb59ce1b59cec249d35b69d706a9d74469d79a59d94059da2539ddf7c9dff509e2e9c9e30069e3eaa9e9f239ebb7e9ec5e19f2e6d9f59839f66f19f86d09f925c9fa9199fbee69fe2969fe3759ffe78a044d0a066ffa0672da067c6a070c3a0af9fa11a75a135d1a1362ea14ba6a15820a16483a18603a18b86a1954ba195f9a1da34a20b52a20e10a228c2a24094a264e6a26d77a2709da2af3ca2bbf7a2f545a310ada324a3a32542a33039a34516a364e7a365c0a398aca39a7fa3cdd2a3ce0ba3e1f4a3f052a42d51a42f1da43178a441b1a456e0a45f1ba4c3eda4c465a4ef30a501a2a5374da54084a5574da56034a5621da58a24a58ddfa5a024a5c7d1a5e9bca5fb51a621c2a6539aa67689a681c8a6b46da6bf1ba6d2dda7046fa70b44a727efa763f6a76beba79101a7933ea7937ba793aba79e8fa7b009a7d9c7a7dc3da7e01ea7ee3ea80bada82f60a83a31a8b771a8f31ca8f616a902dca91444a92515a92936a935cba94a21a9534fa97b09a9823ba98d26a9c44ba9c794a9f4b3aa1067aa3a05aa4840aa59e2aa7ef8aaa310aaac15aaaf30aad310aae66daaf0eeaaf232ab125bab1d85ab530aab7c56ab8903ab8a28abb327abd5bdabd6a5abe75cac053eac06e4ac0de2ac1b98ac572cac6abaac7062aca3bfacb794ace997ad1034ad1a64ad29aaad3b87ad3f3cad5111ad5aabad6c46ad74b4ad936fad9a0bada386ada4e2ada762ada8feadafe1adb8beadc956add980ade73fae387fae4312ae657daeb14faeb240aedbe9aee408aef7deaf2f97af7acdafa6e9afafb1afd6bbafe3d5afe3e6aff64eaff6cab012e6b01854b0225ab024dab03e8db07114b0b048b0b178b0d86ab1121ab1207cb133a0b140fbb19201b197a8b1a36db1b1bdb1d370b1fa10b1fc35b20a07b21aa1b221d9b23a6ab23dccb24d6db25619b27653b277fdb2c1c0b2ca13b2d7f2b2eeadb2ef23b31402b31478b34563b3ffdeb41f90b42469b42bb4b431aeb47535b485d7b4bf8db4c389b4d239b53100b56674b56d55b57932b57b2bb59a9db5bd86b5bea4b5c755b5d6a2b5d795b61ff3b620b7b645f7b64b50b6596eb66001b6643db67228b675bbb68c01b6a7e2b6a819b6bf7bb6c458b6f77ab7012db71121b71770b718a6b7367eb74f83b751b7b7543bb754f1b76436b764cdb76a7cb79606b7a31db7ad56b7bf4fb7c9fab7d18eb7d64ab7e94bb7f5a8b7fda3b80a37b8213eb86794b87138b8892cb8bc0eb8bf1bb8d34db8e1f8b8fd70b9014eb9595bb9a4b8ba0e4aba10a3ba128cba231eba2929ba3d0fba73e0ba75baba8312ba85f4baaddfbac13bbac1efbada02bae4a6baf790bafd60bafd7abb5406bb65f2bb826bbb8d9bbbb522bbdefabbe150bbea3bbbfcd4bc0b26bc4588bc7cf6bcc649bcd1c3bcd475bcde68bcf769bd17bebd2528bd2735bd2855bd2ac7bd42bebd43ebbd5ed4bd82cfbd84a4bd938cbd9a40bda9a1bdac24bdd51abdd993be04eebe4bd5be578abe6bdfbe7781be9b76bec421beeb20bef32dbf0363bf0448bf37c7bf50eebf5865bf6beabf6e6bbf84d3bf9351bfc1e2bfc7cdc00062c0090fc01071c011d6c032f1c04e12c071cfc0954dc095a1c0a18dc0ae7dc0b150c0b600c0b943c0cbffc0d03cc0d285c0e5dec0f69ac11649c125d0c1656fc17084c183ffc18df5c1a8b9c1e19ec1f100c1fd5bc2127ec22662c23925c24f67c25bdbc266adc27204c28c6dc28e39c2dcd9c3011ac35f80c36579c395d5c3d594c3e2d7c446a2c4907ac49890c4c05dc4c55cc4d0cfc4d0efc4e4e7c4ef2ec51769c51faac52853c57d37c58ac2c5a797c5c2f7c5df50c5e6dbc60b04c60cdfc626dbc627c0c6347fc671ebc67b66c67bf4c697d2c6a91ec6c1c9c6e02ac6ec6fc6fde5c71826c72f05c73bbbc7567cc762fcc76f1cc77d34c7ce94c7d3d9c7ff6dc80371c842cfc869e6c8791ec8a69fc8c889c8cd82c8cf48c8eee2c9046fc9054ec91819c922a9c925b6c927c9c92cebc93dcbc956a1c9584dc96c6dc96c6ec9741ec97c29c99900c9a01fc9a678ca00fcca4f42ca6ba4ca99b7caa79acab749cae662caef91cb26e6cb4a56cb68accb6bd0cb85b9cb86ebcba537cbaad3cbc3d5cbc471cbd393cbee61cc0f4fcc0f52cc124ecc1c25cc1d3bcc431acc67f4cc73c9ccaaacccdb80ccdb85ccdcbecced28cd0f9ccd4240cd6956cd7d61cdb010cdc93ccdcb41cdd155cde0fbcdebb5ce1cfdce2087ce6990ce6c89ce6d9cce7465ce7706ce7a7cce91b4ce9225ce948ccea1ebcea2ebced797cee9fccf175ecf38d9cf4583cf65accf9e4fcf9eb6d03e2ed04b98d072a5d07b4ad0a363d0cda6d0cdded107ead13503d15d17d1963fd19884d1a7b0d1b0e3d1b2ebd1c016d1cf56d1f906d23f8cd242b6d24a19d2666dd2726dd294fcd29952d2d434d2d826d2f22ed300e9d320bed34a56d363bdd3747ed3751dd37cd6d37e0cd3ac13d3f5add45df2d461a4d46b8bd47712d48500d48e4ed4abf1d4bd35d4db71d4ee8bd4f0bcd524c1d52e0ed53cd2d5621dd59802d5d035d5e168d5eb79d61a65d61aa2d63240d65c67d68942d69a22d6a65ed6b266d6b41bd6bc42d6bd8cd6d904d6e5d5d6ebb8d6ec68d70afcd70d5ad74ff0d76b61d772ebd78de9d7afa2d7dc05d7e83ed7ee6fd7f562d80c9bd82703d82fbfd853b4d8bcf1d8e3add8e9a5d90e16d92676d92c6ad93808d99ed4d9a061d9c009d9cfd0d9e9a7da0e50da20bcda2f07da7241dab69edac1d7dad804dad9a7dadb3cdb05ecdb080fdb1a21db218fdb58bbdb59c3db5ee1db6d3adb771cdb80b2dbb6b5dbc531dbcc96dbe42cdc20b3dc2c7adc45f9dc4660dc5056dc6433dca83edcc79fdcd229dcdf88dd1679dd21dadd44b3dd515ddd656cdd6bc4dda980ddc9e6ddd27fddd7c5dddf68ddf074de48d6de4bf7de53bbde7260de75a4de78a9de8e90de9feadea5f9deaa3bdec0f0ded321ded4dddede54dee250dee8acdeeeabdefb70df0ad6df2bfadf42a4df537fdf54addfbb88dfc337dfe246dff9a8e02f58e03ba2e045b9e04bf0e0603ce0690ce0856ae0880ae0d0ade0d303e0e3ede13001e13e10e17dd9e19bcae1e582e20291e20df8e213e9e24c6fe256eee26e76e26ef1e27eb1e28817e2a3f4e2dbf8e2ef85e318f0e31b65e325f8e33b62e33e53e3818ce38487e3c170e3db3be42932e43048e434e2e45d4ce46cd5e46f92e47125e4843fe4bde9e524b5e53842e538bae54154e564b4e5a1f7e5b73ae5ba7be5c4eae5c6fde5c7ffe5d3e4e5d5b9e5dfd4e5e239e61a8fe61ef3e642b1e65884e6640de6a0f3e6ae31e6bf96e6eaeae71922e73156e74a25e7553de77a4fe77b03e77f5be7a2e8e7a67ae7d379e7e6c7e8424ee8675be892bde8aa0ce8b551e8b883e8caa0e8d208e8ea57e8f57ae8f87ae904c9e90d61e91a54e92c38e93372e93cb4e94748e967d1e97412e9897ce992cce9c66be9d822e9d899e9f4bdea0f53ea19cdea1aaeea38d1ea3bd7ea51fbea5339ea761fea7792ea7bf4ea94deeaa41feabc01eae0d4eaf2e6eb0080eb045deb41c9eb430feb4571ebc12debc401ebf49debfe39ec1343ec136eec1a82ec3361ec350eec41b9ec5ba0ec654fec864fec88f4ecc487ecd3faece62beceb10ed0809ed3c7bed7002eda717edaaecedb2cdedbbbaedcac7edd766ee01b9ee06a8ee382cee4d8aee53d4ee6479ee67f9ee695cee6c1cee959deebb60eebbf6eedc44eef93eeefd1cef3d80ef5487ef647def67e7ef9baeef9d0eefbf88efcd80efd738efdc29f0218bf037d1f04baaf05442f069aff06a27f08dd8f0940ff0a538f0a9a1f0b168f0bfebf0cf39f0d66af0f68ef127f3f18623f198c5f1b3fcf1b4dbf1c8c7f1ef80f20200f23ccaf23dd4f25066f2579df28008f2ff83f304eef385baf3a4faf3deebf40fd5f420a6f42625f436c6f44723f47d48f494a7f4acaef4bd46f4c80bf4d3aef4d568f520c8f52821f52b37f52b42f52e75f5445ff54c88f55335f559c6f56175f58514f58d30f59753f5ae27f5cccff5df0bf5dfd1f5fa56f5fa78f603d6f633a2f67923f68db4f69d72f6a214f6c80ff6d0bff6eb27f72f0af74463f747e4f76ce2f776c1f77d1bf78362f790d4f79ccff7a186f7a608f7b8bbf7da04f7e996f7f91af8252ff83448f83916f83b5cf84ee9f86fa4f8860ef89d6bf8d397f902aaf904a6f946b7f95dacf96848f96c94f98dd9f992b3f99eebf9c6c7f9ccdefa2c8cfa4503fa6f42fa7444fa8847fa9da0faaeeefab56efac47cfb12a0fb2f7dfb61e6fb67fdfb7b3efb9ef8fba142fbaba0fc1a70fc1e3afc2efdfc2f67fc3ef4fc40fdfc573bfc5e71fc6672fc7f88fc9184fc99bffca9fcfcbcf1fd3ae3fd6b4afd7934fd83f8fd9a7cfdcdaefdeb33fdecc1fdecc4fdf09cfe0efdfe26ebfe405dfe6d34fe73bdfea45ffedcd1fee0c6feef39ff4859ffba99ffbc2dffca04ffde3bffe8c9",
           "builds_address": true
         },
         {
-          "key": "https://www.googletagmanager.com/gtag/js?cx=c&gtm=4e6cg1&id=G-98K30SHWB2",
-          "src": "https://www.googletagmanager.com/gtag/js?id=G-98K30SHWB2&cx=c&gtm=4e6cg1",
+          "key": "https://www.googletagmanager.com/gtag/js?cx=c&gtm=4e6cg1h1&id=G-98K30SHWB2",
+          "src": "https://www.googletagmanager.com/gtag/js?id=G-98K30SHWB2&cx=c&gtm=4e6cg1h1",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "f57d7cea30998d60e34a6d79787224add96cf6ed62a6936aa5be03a6c95b86e9",
+          "sha256": "e5818e0d3c6a29df20a24918512912f7a6ba9ee7169292c2c94355806edae8c6",
           "bytes": 601698,
           "integrity": null,
           "names_hosts": [
@@ -1346,7 +1478,9 @@
             "www.merchant-center-analytics.goog",
             "www.youtube.com"
           ],
-          "shape": "90bf4822f5b31e8adf642c05c6adfe003b70d0a8d49f8bb63a3afd3fa3fba39e",
+          "shape": "b47a24425f27e918fd04aa2ac03f7e63ef9c94634f142b89e7e0b23acc0341b0",
+          "shape_strict": "10460d69099902459e5843da0d8d549e0d8512944bba657d7a83045ee532fb1e",
+          "words": "0067c2008177008f0700b10900b92900d8d300e0f10125880126f90136ad0147c30147ee015e87017c4601ad4901be3001c23a01d6ef020944020bc2021af1026511027d760296ad029b7d02b9f502bd1702c59202cd2f02fb880301840311c80318de033d1f034a0303510a036563036c3b03771003a92103fdb00482c204a9fb04b37e04d21304f19104f899050575050fc70518d105416f05788e05d8ef05f8960651860661350686f6068f960695b506b29b06c60407014f070f240715eb07167207191d071a2e072a7d07397d073c160755dd077d56078bbc078d8807a87507a9d707c15307c61407da1407e02707e5f008279c082e3008413a0842ac084e99085fab0863e608756308891108892c08b16808ec3508ee3e090619090772093150093452093e7d0972400973c2097542099c1609a32309d30309f8320a03690a083c0a3e270a42a90a51050a62e60a779f0a83b50aa8d20ab1fb0ab2dd0abe970ae5dc0b15340b236a0b31510b45640b5b390b6f390b75e60b8e9e0ba17f0ba8e10bddfe0bf4740bfe930c15b30c162c0c21320c3f0b0c70580c77670c9cb20c9faa0cab1c0cbcc30cd8960cdf1a0cf67f0d0f3b0d19660d34910d6e400d82300d9db00da0b30db06b0db8d60deeb80e060b0e06170e0fbf0e41b90e543d0e7a520e89ff0eb1460eb42a0eda700efe470f044f0f3f840f72970f82ac0f82fe0f8bb90faf980fd0a40fde3e0fdf7e0fdfea0fec420fed680fedea1000d7101a6c103d1c105d931064d210910010a9de10aca110afe110cd8910ed7210f5f710fd871123981134bf11364a113b9611440d1165911180411185f311a62c11b66111b7d811da7311e15812283012423e124e6c127b72127c8c12886f129ce5129d1212bfcd12dd6f12dd971300e91302121303c0130cd71310ca13122213482713534a13c27713c9a613d0b513d66913fba3140ba0140bed141a5914208a1423fc14621a14719c1480fb1498f214a6b514aaa414ebe514ec6f14ed1014fdc015016615593b15a95615cf6015eaa715f82015fb9a160ef616170d161ac8161bbe16269f167cf0169cc216d34b16f78a16f81617118317226b177ca717bb3317e57d17e66317ed5a17f576181fdd1823e618267e184a2c1876af1889cf1891ac18bcf01901ed1934a51936e4193c451940eb19459a19559f1981d0199615199b8719b73219dbf719ed4019f69d1a4e311a6d491a7b301a87031a9b351aa4cb1aa74f1ab5ec1ab7171aba561abc681aca801ad8101ade601af0501b06681b0d621b0ec11b35261b52161b57141b5c0a1b5edf1b8af71b9acd1bafe11bc04b1bd1ac1bed1f1bede01c15181c21281c31621c42dd1c45741c980b1ca7b21cab671cbe651cff391d0c4c1d1ae71d28901d510e1d5f6b1d62d71d63011d6c621d75fd1d7d5b1dc0201dd1841de0311e0d0b1e26751e5b3f1e5e6a1eafaf1eb7961ebd701ec5431ed4f21ee7051ee7e11eec971f22b11f43ad1f58b91f59f81f5bb91f7a271f9c3b1fbdbd1fd6df1fe2891fe50b1ff2e71ff9001ffaa920034b2015822023c120433f2053db205c3e20765320bacf20c9752104e5210d82210ec6211d07214041215128215d1921637521678421a02721af6f21c90721d42821eb2121edb821ff032215b7221617221b95221bc2222cce2242d82279bf227b0e2298c2229e64229efc22a1ba22a7aa22a83f22b07422b7d522ebdc230315230d832326b82345bf235450236473239803239f5923a13023aa0923cbcf23cde223d34723dcb723dd87241932241ffe245d032475cb24760f24938c24947124a07d24b0d324b11424dfa324e6652514cc25430725450625570325759e259108259aa825bf8e25c96a25ce2e25feb4260b0f260b2726137e26264a266d90266fa726907526d7d926e97226f1de27042f2706c62710252715b9274473276866276d9e27708927b09427d32227d66c27d95727e52327ec23280e88282595283c1c284a0e28a32f28a78328c7b528e6f529076f29228e292a6a2934fb2937012947af294a632954a92956752958d4297e6129867e298ba32992b22999e629c17329f9562a093a2a361e2a72262a74862ab3fe2ac56a2acc742ae14c2afaae2b02a32b10222b32752b6dd12b85052b9c5d2bb1182bb80d2be0a62be9c42c00c92c05c52c0c152c58082c68582c7f722c805a2c89a82cab952cc4972cf41d2d15682d343d2d4a632d4f122d59932db15c2dba242dcd7e2de7d72e1cfa2e29d12e33222e594f2e633b2ea0d22ea1842ea3ed2ea66f2ea88c2ebd182ec9a72f1b742f26232f31212f71592f81d62fcf762fd8de2fdefd30096930226e30256530407b304ad2305542307f8d3091ee3092a530a75630c47130d90b30dc5030e2af30f0563101f83148403182aa318c5a319b1b31b87a31c53b31c6a931df8631e39231e69331e7f031eb6031f35f323571323748324496324c323250fd3253923279da327ea832ce9d32d16632de3b32de7132e2fd32e31132f6ba331634331cea333c04335102336074336a603385ff33cd7333e140341e57342810342ba1344a6e346aae346ac234814234999234a04034a1d834bffa34c54934da5634f66f3513d93514cf351a213547cb3563a23571ed35cc6635d1ed360f84362e7836546d365fa8366031366f0036814836bde636fcf83710d63733973739c4373bfc37654837691b378035378489378f373795a937a8ee37b32237d17c37dbbe37f23d37f67f381940387cd138a03d38a81e38a9c138af6838b06438bb7538da7738fdf539099b3912f6391324391f90394d4c3955f8396429397cfb39a8be39bcae39c82d39d06539e0f539f52d3a157a3a26993a31273a44783a53db3a6eb03a81413a87e43a8f7b3a9f503add993ae4773b32513b49fa3b62483b93c93b9c353be1a93be5b43bed2c3bedf23c1cd03c38a73c46233c59e03c819a3c88033c8ea73d16413d1a0e3d295e3d6fa63d7de93d84033d85323d873d3db5303dbd073dc2603dc9043dcc013dfc5a3dfc613e01af3e10e33e19433e30703e57b13e803b3e860f3edbd63ee55c3ee5913f3d3b3f767d3f8d733fb5343fe1403fe9a23fea284003554004644016864019824026384027f5405abc40609e4064da40687240978840aac840d20640d680410caa41104b411b04412f594137b0413c904173f5417dee417fb241a7bc41c2b641cf6741d5e641dbb44209504216b54217554219744219fd4223c342412642488e424eb84259fa425ae74261e0427ab7429ce042a19142bc5742d58242d5bd42f0cb43008f430d0443148b4321194336b0433fe5435516435c7e43610b436579436fff4377c043868e43c22043c40d43cbdf43cc2343ef174406414415d0442eff44575c445929445be5445f784468d044930744aa7744d31c44da6444e53244ff7b45447b45468145569d456cc4457361457cf4457e904632154650144653c5465f5946632d466e5b46b18646b4ff46d8bc46eb8b470ebe47133b4732874740ae47537f47614d47a1e547aecc47ed9b47f14347f1cd4800cf481da34824084828e64850b148803c48a53f48a58c48c76148d49248da2348e4e348e61b48f24a4906e14907bf49117d4911914915324945a7496aca497e22498d0c49973a49a25f49b20749ba4749d88449e3744a048f4a089a4a10d94a18984a33ea4a439c4a45324a459d4a91ee4a9b374aa82a4ac2894b168d4b481c4b565f4b5af44b6d574b87da4ba6234ba6974bb99b4bdc4e4be9a44bf0744c1e2e4c55d74c77414c7e984ca3034cb4ea4cbbf14cc3594cd3004cd6c24cd9ca4cdfec4d040d4d1b144d202e4d4c7e4d5dea4d671f4d6ea74d82ac4d84414d88b34dcc054dd7204dee084e1f494e2f3a4e63b64e64b14e8d8d4e918f4ea1404ed3794eda0b4edad34f02664f03a04f0da94f17c84f361b4f81d54f846c4f935a4fa2604fa3a04fb6824fbb2e4fdd3b4fe3cd505b8f505d14509ac6509f1750b33050cca750d58b50df8150e57a51175b51280d5164d65182e251936f519c3b519c8751a56651b59951b8a051ec8a52044952346752362452367a523f9c524901527b0052904d529b0052ab6f52c4f452ca2f52d07652d58452dfb952f7885303c25329b3536dc453819653ad6753b3a153e4d55421bc5428a9544074545251549e9b54a0e854b75954baae54c4c754d65254dee354dfe054f58c55369a554a9f5568a1556bcb556eb455700255769555b7d755dc4a55ea095612d3561662561ced562a77563db5566147567fa25692f65694d056962456b0f256b62b56be5e56c78456cce656e3ee56e84b56f96e570238572fea576473576ba7577d6257818c57ab9157c7c857d72d57f5c057fff65830d0583932584cb95855cd587297587b8058886758b48b58bf9c58d60258dd2058e49858f6ff5916a85930ab5936ad593fea594cfd59521e5965db5975cf597954597ee0598eb259ab0959c62d59d45259d59b59e7b659f03d5a45245a638a5a78535a92f65a95db5a965d5a9c725ab3f65ac4d35ade925ae8e85b08585b257f5b27235b36b35b729e5b7e6b5bd13e5bf68f5bfe675c28355c343a5c3a095c67e85c7c195c92ee5ca4f35cbc105cbe405cc0ca5ccee55cde0f5cee125ceeb65cfc695d1f975d28a95d2a3c5d347f5d4af75d4df35d64675d68f45d6e495d7b775d8df35db7025dbf355de9535e08295e0c3d5e0d345e0e635e19205e1a1f5e1e585e1ece5e2b4c5e31795e5df15e638f5e6f835e71375e875b5e88485e9c025ec6435eee885ef8245f03305f161c5f16b75f24415f35315f3c4f5f63c05f8a4c5f9bcc5faf885fbedb5fdab05ff44b5ff9f56008616008c2600ac8600faa6030ce6040e86045c4605185605adc606737607fe460896e60ab4860c0b660e0336112026121ce6137526138e7614bd861841c61975961be0461cb8861de5561ed346201eb620ca16210c06221fe623210623230624ada62a2fe62a6da62d63562d6c262df2562e1506308e5630ba06315b2631784631aad632603632e1c63307d63334663466c634b086356ca635a2b637d7b6390366391dc63beab63ef286424236461556464266469646482d064998864aee864b86a64bb9e64bf7864cc0a64d62964ee4c64fb2a6529bc6551f3655c32657c976590426593ce65b7c265f9816600bc662d8666332f6648f2665c086661476677bd669d5166a42466ca8266d53366da8666e8f167102e6715cc672e66673cd66752416754af67982e679f7c67ab6e67e07467ffd9683ac4683b53684b4e688f0468b49f68f12568ff63693b05694fe8696d176973dd6985ca6997c669adbd69b27369cd0569fd1b69fe396a07bd6a0ad66a103a6a2edf6a30096a3e386a5f006a65056a6c036a7fd06a934b6a982c6a9a936a9ec26aaa506aaed86aafb76ab8b46ac7d56ae5146af40c6b309c6b341c6b52906b5e2b6bc6d66bc9d66bca246be36c6bf7c06c35496c45cb6c47a76c5a696c617a6c621d6c76436c83126c8ad86cb3bf6ccb216cd2686cd6f46cfd586d0ea16d12e76d48ff6d4a896d4b5f6d58276d612a6d829e6d895a6dbe796dcf886ddc3f6de7416deb956e16db6e2e566e42616e8ca56eb7bb6ebf226ec8b36ee08e6ee6a66f04f06f06cc6f1e4c6f202f6f216e6f303f6f4f1e6f64476f780a6f861b6f88606fa7996fbf316fc1776fca176fe284702bf07048dc704d3f70517070594d7063de706f8070724870776270961770b83370be2f70c76f711850712297713a147143a2715dc871691e716b187187f071c09571e90771f3ce7202d97206bd722215722310722c6172309c7252377257b872808d72926e72d0e072eda673196b7321ea7348e0736168736cfb737522738371739ffe74006274234e74470974480b745cc27460df746bd174dc4b74de4b74e8927503ee752e1f75490b75589b756a9b75818e75857a758766759e0f75b07b75b12375c59175c75e75ecdb75f33e75fa9475fc3c75fcdf762cc87639f976498d7665b6766adc766f8b7684a476857976a26c76c4da76d83f76de0d76e25576ecf377617377647a7778da777c9e778887779c4a779e8a77a5b177bc0677bfd177f15e7801d27814a078263a782beb78302878377b784159785e94785f16787cc378984d789b6e78b49f78f9ac78ffc67937947952fc7953a3796263797b2d797c6879941e79b14979bd2b79c90679e21679e4d67a24197a29e27a372d7a849d7aa1897ab1a67ab3777ac4bd7ad0c67af3397afbb37b04567b04577b12be7b17a37b32557b47677b634a7b86cf7bb7ae7bb8cb7bc4da7bd70a7bdedb7be2a07be7ab7beafd7bec5c7c52d77c75cd7c9da37cd5887ce1aa7ced9a7cef7a7cf5857d09b07d234a7d2fb37d36387d5f087d9e517da38e7da4a67da5047da5bd7dd5307ddcdc7de01e7de0867e0a147e19977e21317e507d7e56087e5e387e70c47e88a57e9ce17eabb17ec1d87edb367f15ac7f17767f7b1b7f81607f8a167fdbb48001c2802518804bb680514980887c80966f80b71c80cfa38118ff813884816271816cf08179d4817c8281824c819f1581a5b781b06d81b16581bae881cc2481ce4281ce9781dc0781e2dc81eb9e822444822876823412823f6a8241a6824812824d80825930828feb82a3538320e58323f083286283372e8338d1833e2c8367cd8377968397a283fcb58426fe842b52842fc8844ba184936384bcd784e3608510be852f3c853303853916854eac8551868562178583b2858c648598fd85b55d860334862417864008864eeb869abf872063875820875928875c5087780f878a7a87911b87a67587d05c87e67287ec4087ef3087f6aa882d3a882fcc8843cf884f7388607e88b99788cc3388da7288dbb888e97588fa0d89195189201689445e894d1c8952f8898fde89b08989c69689db0e89e38a8a07148a143f8a1eed8a236d8a31fb8a410b8a44478a4af88a631c8a7d268a85f58a8dec8ab9978adb838b16478b18338b20858b2df88b33698b4c918b63fb8b6ce28b74ce8b82e38b84418b8ea48b98bb8bbcba8bc2498bec878c279b8c39668c4b8b8c59678c5ffa8c63668c659f8c74008c93898cd2068cd47b8d3ce98d3d948d5cb48d64e68d7edb8d84608d87b88d8c918dbcca8dd3208de5548df7908dfc778e07b98e21678e37958e4bb28e55908e55bd8e57d88e5c098e6c428e79aa8e7d8d8e7f7b8e7fc08e81da8e84f58e8fc98e9edd8eb9968ed5f18ed9078ee29b8ee3d88f3f408f403e8f6d358f6dff8f79518f7be68fcfcc90017f901740901a7d9091249093c990a7a590eae6910d3b9113a89123dc913a4c9177a0917ea4918823918933918ebb91937691b41191bb7291cba792018b923457923fe59280d89292609294d992ab3692b43492ca4c92e14592e94e92f14392f7629300b4932ffe9363ba936c979372c493732d93b01b93b0a393b44093c1ab93c5a793d88793de509428d99442339471819471e09472f2947fe094959b94afe194ee2c94f106950ece951650954fc4955f819569f3956c8b956e45957f7395832d9586b7958bad958dfa95a86395a97895e16795e81a95e8da95eea595f519961572961eb496207f96371d96852c96879696adb996b0c296c34a977e0697830a978c2f97a36d97a5e497b05697c39e97f91a982391982b41982d9e9835ac9838d1984d1c985fbf986b9598706c98b2be98c1eb98da3a98dba498e50f98eef599131f991e4f9941619946bc994af4994c0d994e20996850996a88997b8499c11d99c40a99f49999fb2199feb89a00199a43b69a60c19a6daa9a70f69aee6b9aeff09af0b69af2119b01bd9b10589b42349b4f1a9b50e09b61d89b69099b97729beadb9c07469c0aa39c18fc9c26539c4feb9c66419c8fd69cab449cba4a9cbdb59ce1b59cec249d35b69d706a9d74469d79a59d94059da2539ddf7c9dff509e2e9c9e30069e3cfb9e3eaa9e786c9e99659e9f239ebb7e9ec5e19ecc639f10629f2e6d9f50769f59839f66f19f86d09f925c9fa9199fbee69fe2969fe3759ffe78a00ec1a044d0a066ffa0672da067c6a070c3a0af9fa0cd30a11a75a135d1a1362ea14ba6a15820a16483a18603a18b86a195f9a1da34a1ec62a20b52a20e10a217cfa228c2a22cb9a24094a25cb0a264e6a26d77a2709da2af3ca2bbf7a2f545a310ada324a3a32542a33039a34516a364e7a365c0a398aca39a7fa3cdd2a3ce0ba3e1f4a3e5efa42d51a42f1da441b1a456e0a45dfda45f1ba4c3eda4c465a4ef30a501a2a5374da54084a5574da56034a5621da58a24a58ddfa5a024a5c7d1a5e9bca5fb51a621c2a6539aa67689a681c8a6b46da6bf1ba6fc82a7046fa70b44a71596a727efa763f6a76beba79101a7933ea7937ba793aba79e8fa7b009a7d9c7a7dc3da7e01ea7ee3ea80bada82c97a82f60a83a31a87fd4a8b771a8f091a8f616a902dca91444a92515a92936a935cba94a21a9534fa97b09a9823ba98d26a9c44ba9c794aa1067aa4840aa59e2aa7ef8aa9150aaa310aaac15aaaf30aad310aae66daaf0eeaaf232aaf321ab125bab1d85ab530aab7c56ab7cc4ab8363ab8903ab8a28aba979abb327abd6a5abe75cac053eac06e4ac0de2ac1b98ac572cac6abaac7062aca3bfacb794acd532ad1034ad1a64ad29aaad3b87ad3f3cad5111ad5751ad5aabad6c46ad74b4ad7e69ad9a0bada386ada4e2ada762ada8feadafe1adb8beadc956add980adde31ade73fae387fae4312ae657daeb14faeb240aedbe9aee408aef7deaf2f97af7acdafa6e9afafb1afd6bbafe3d5afe3e4afe3e6afe4d1aff64eaff6cab012e6b01854b0225ab024dab03e8db07114b0b048b0b178b0d86ab1121ab1207cb140fbb19201b197a8b1a36db1b1bdb1d370b1fa10b1fc35b20a07b2184bb21aa1b23a6ab23dccb24d6db25619b2670fb27653b277fdb2c1c0b2ca13b2d7f2b2eeadb2ef23b31402b31478b34563b34798b37ce3b41f90b42469b42bb4b45772b47535b485d7b497bcb4bf8db4c389b4d239b53100b56674b56d55b57932b57b2bb59a9db5b584b5bd86b5bea4b5c755b5d6a2b5d795b5f90ab61ff3b620b7b645f7b64b50b6596eb66001b6643db67228b675bbb68919b68c01b6a7e2b6a819b6bf7bb6c458b6f77ab7012db71121b71770b718a6b7367eb73ca7b73e0ab74ca0b74f83b751b7b754f1b75f3db76436b764cdb76a7cb79606b7a31db7ad56b7bf4fb7c9fab7d18eb7d64ab7e94bb7f5a8b7fda3b80a37b8213eb86794b87138b8892cb8bc0eb8bf1bb8e1f8b8fd70b9014eb92e1bb9595bb9a4b8ba0e4aba10a3ba1a53ba231eba3d0fba73e0ba75baba8312ba85f4baaddfbac13bbac1efbada02bae4a6baec28baeda0baf790bafd60bafd7abb5406bb65f2bb826bbb8d9bbbb522bbdefabbe150bbea3bbbfcd4bc0b26bc4588bc7cf6bcc649bcd1c3bcd475bcde68bcf769bd17bebd1e29bd2528bd2735bd2855bd2ac7bd42bebd43ebbd5679bd5ed4bd82cfbd84a4bd938cbd9a40bda9a1bdac24bdd51abdd993be04eebe06bebe4bd5be578abe5d48be6bdfbe7781be9b76bec421beeb20bef32dbf0363bf0448bf37c7bf5865bf6beabf6e6bbf84d3bf9351bfc1e2bfc7cdc00062c007dbc0090fc01071c011d6c032f1c071cfc0954dc095a1c0a18dc0ae7dc0b600c0b943c0cbffc0d03cc0d285c0e5dec0f69ac11649c125d0c13da5c1656fc17084c18df5c1a8b9c1e19ec1eeb2c1f100c1fd5bc2127ec22662c23925c24f67c25bdbc262b8c266adc27204c28c6dc28e39c2dcd9c3011ac35f80c36579c3d594c3e2d7c446a2c4907ac49890c4c05dc4c55cc4d0cfc4e4e7c4ef2ec51769c51faac52853c57d37c58ac2c5a5b9c5a797c5c176c5c2f7c5dc80c5df50c5e6dbc60b04c60cdfc626dbc627c0c6347fc671ebc67b66c67bf4c697d2c6a91ec6c1c9c6e02ac6ec6fc6fde5c71826c72f05c73bbbc7567cc762fcc76f1cc77d34c7a902c7bec5c7d3d9c7ff6dc80371c81267c82a36c842cfc8791ec8a69fc8c889c8cd82c8cf48c8eee2c9046fc9054ec91819c922a9c925b6c927c9c92cebc93dcbc956a1c9584dc96c6dc96c6ec9741ec97c29c99900c9a01fc9a678ca00fcca32f0ca4f42ca6ba4ca99b7caa79acab749cae662caef91caf9f9cb26e6cb4a56cb68accb6bd0cb7bf5cb8020cb85b9cb86ebcba537cbaad3cbc3d5cbc471cbd345cbd393cc0f4fcc0f52cc124ecc1c25cc1d3bcc431acc67f4cc73c9ccaaacccdb80ccdcbecced28cd0f9ccd4240cd7d61cdb010cdc93ccdcb41cdd155cde0fbcdebb5cdfa97ce1a23ce1cfdce2087ce6990ce6c89ce6d9cce7465ce7706ce7a7cce91b4ce948ccea1ebcea2ebced797cee9fccf175ecf1d4fcf4583cf65accf9e4fcf9eb6d0067cd03e2ed04b98d072a5d07b4ad0a363d0cda6d0cdded107ead13503d15d17d17a5bd1963fd19884d1a7b0d1b0e3d1c016d1cf56d1f906d23f8cd242b6d24a19d2552dd2666dd294fcd29952d2d434d2d826d2f22ed300e9d317eed320bed34a56d363bdd3747ed37cd6d37e0cd3ac13d3f5add3f9f8d402b8d42ef1d45df2d461a4d46b8bd47712d48500d48e4ed4abf1d4bd35d4c467d4db71d4ee8bd4f0bcd51357d524c1d52b20d52e0ed53cd2d5621dd59802d5d035d5e168d5eb79d61a65d61aa2d63240d65c67d69a22d6b266d6b41bd6bc42d6bd8cd6d198d6d904d6e5d5d6ebb8d6ec68d70afcd70d5ad74ff0d76b61d772ebd78de9d7afa2d7b7afd7e83ed7ee6fd7f562d80c9bd82703d82fbfd853b4d8a13ed8bcf1d8e3add8e9a5d90e16d92676d92c6ad93808d93cd4d99ed4d9a061d9c009d9cfd0d9e9a7da0e50da20bcda2f07da32b8da7241dab69edac1d7dad804dad9a7dadb3cdb05ecdb1a21db1f18db218fdb58bbdb59c3db5ee1db6d3adb771cdbb6b5dbc531dbcc96dbe42cdbed7fdc20b3dc2c7adc45f9dc5056dc6433dca83edca90fdcd229dcdf88dd1679dd21dadd2d02dd44b3dd515ddd656cdd6bc4dd9664dda980ddc9e6ddd27fddd7c5dddf68ddf074de48d6de4bf7de53bbde7260de75a4de78a9de8e90dea5f9deaa3bdec0f0ded321ded4dddede54dee250dee8acdeeeabdef53edefb70df094adf0ad6df1de6df2bfadf42a4df537fdf54addfbb88dfc337dfe246dff9a8e02f58e03ba2e045b9e04bf0e0603ce0690ce0856ae0880ae0d0ade0d303e0e3ede101e7e13001e13e10e16a9de17dd9e19bcae1e582e20291e20df8e213e9e23d3ae24c6fe256eee26e76e26ef1e27eb1e28817e2a3f4e2bf66e2cedee2dbf8e2ef85e318f0e31b65e325f8e33b62e33e53e3456be3818ce38487e390c6e3c170e3d57de3db3be42932e43048e434e2e45d4ce46cd5e46f92e47125e4843fe4ba21e4bde9e524b5e53842e538bae564b4e5a1f7e5b73ae5ba7be5c4eae5c6fde5c7ffe5d3e4e5d5b9e5e239e5e3dee61a8fe61ef3e63a23e63b92e642b1e65884e6640de6a0f3e6ae31e6bf96e6eaeae71922e73156e74a25e7553de77a4fe77b03e77f5be7a2e8e7a67ae7d379e7e6c7e8424ee8675be892bde8aa0ce8b883e8caa0e8d208e8ea57e8f57ae8f87ae904c9e90d61e91a54e927c5e92c38e93372e93cb4e94748e967d1e97412e9897ce992cce9c66be9d822e9d899e9f4bdea0f53ea19cdea1aaeea38d1ea3bd7ea51fbea5339ea761fea7792ea7bf4ea94deeaa41feabc01eabe6aeae0d4eaf2e6eb0080eb045deb0993eb41c9eb430feb4571ebc12debc401ebed2debf49debfe39ec1343ec136eec1a82ec3361ec350eec41b9ec5ba0ec654fec7879ec864fec88f4ec957eecc487ecd3faece005ece62beceb10ed0809ed1569ed1f00ed3c7bed7002eda717edaaecedb2cdedbbbaedcac7edd766ee01b9ee06a8ee382cee4d8aee53d4ee67f9ee695cee6c1cee959deebb60eebbf6eedc44eef93eeefd1cef000def3d80ef4c49ef5487ef647def67e7ef7359ef9baeefbf88efcd80efd738efdc29f0218bf037d1f04baaf05442f069aff06a27f08dd8f0940ff0a538f0a9a1f0b168f0bfebf0cf39f0d66af0eb2df0ec15f0f68ef11b23f127f3f12be3f179a5f18623f198c5f1b3fcf1b4dbf1c8c7f1ef80f20200f22963f23ccaf23dd4f25066f2579df28008f297aef2ff83f304eef385baf3a4faf3aff5f3c137f3deebf406a6f40fd5f420a6f42625f436c6f44723f4475bf45adff47d48f4acaef4bd46f4c80bf4d3aef4d568f520c8f52821f52b37f52b42f52e75f5445ff54c88f55335f559c6f56175f58514f58d30f59753f5ae27f5cccff5df0bf5dfd1f5fa56f5fa78f603d6f633a2f67923f68207f68db4f69d72f6a043f6a214f6c80ff6eb27f70d94f72f0af74463f747e4f75c65f76ce2f776c1f77d1bf78362f790d4f79ccff7a608f7b8bbf7da04f7e996f7f91af8252ff83448f83916f83b5cf84ee9f86688f86fa4f8860ef89d6bf8d397f8e113f902aaf904a6f946b7f95dacf96848f98dd9f992b3f99eebf9c6c7f9ccdefa2c8cfa31e9fa345bfa6f42fa7444fa8847fa9da0faaeeefab56efac47cfb12a0fb2f7dfb61e6fb67fdfb7b3efb9ef8fba142fbaba0fc1a70fc1e3afc2efdfc2f67fc3ef4fc40fdfc573bfc5944fc5e71fc6672fc7f88fc9184fc99bffca9fcfcbcf1fd283bfd3ae3fd6b4afd7934fd83f8fd9a7cfdcdaefdeb33fdecc1fdecc4fdf09cfe0efdfe26ebfe405dfe6d34fe73bdfe7405fea45ffeb7cafed5e6fedcd1fee0c6feef39ff3b0dff4859ffba99ffbc2dffbca0ffca04ffde3bffe8c9",
           "builds_address": true
         },
         {
@@ -1354,7 +1488,7 @@
           "src": "https://www.googletagmanager.com/gtm.js?id=GTM-W64W8Q",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "1f02cd2d1e8976e846f58f20f17877bf27edc47d44614ba2ce329d7978925075",
+          "sha256": "05e7d6eac3d746f965a888afb1fb8a4a6c450e783c13a3e46fcb3aec19b6d3f9",
           "bytes": 639434,
           "integrity": null,
           "names_hosts": [
@@ -1382,9 +1516,35 @@
             "www.redditstatic.com",
             "www.youtube.com"
           ],
-          "shape": "d38c352c2a57d41874e8861868c6186e453b8883f442fee3f55dc072fa717a82",
-          "builds_address": true,
-          "changes_every_load": true
+          "hides_address": [
+            "ad.doubleclick.net",
+            "ade.googlesyndication.com",
+            "adservice.google.com",
+            "analytics.tiktok.com",
+            "cct.google",
+            "cdn.parsely.com",
+            "connect.facebook.net",
+            "github.com",
+            "insight.adsrvr.org",
+            "js.adsrvr.org",
+            "js.qualified.com",
+            "m.youtube.com",
+            "pagead2.googlesyndication.com",
+            "px.ads.linkedin.com",
+            "snap.licdn.com",
+            "static.klaviyo.com",
+            "woo.kliken.com",
+            "woocommerce.com",
+            "www.google.com",
+            "www.googleadservices.com",
+            "www.googletagmanager.com",
+            "www.redditstatic.com",
+            "www.youtube.com"
+          ],
+          "shape": "3c6b648f359d10248d5945606a5c15c1313f30490939b5e3c4d5e07d672d5901",
+          "shape_strict": "f1a9a62c465681dea4dfca857c374d42d7ece691be660b19702e1d5771d2bd21",
+          "words": "005add008177008637008989008f0700b10900b92900d8d300f965010d160125880126f90136ad0147c30147ee015e87017c4601ad4901be3001c23a01d6ef020944021af1024b93026511026fdf0277320296ad029b7d02a53202b9f502bd1702c59202cd2f02fb880301840310d50311c80312ca0318de031a33032778033d1f034a0303510a036563036c3b03771003a92103c91a03ed6c03fdb00423f7044af00482c204a9fb04b37e04b6dd04d11404d21304d22704d54b04f19104f52a050575050b54050fc70518d1051b4505343e05358f05416f0543d905788e05d8ef05f8960621ce062264065186066135068f960695b506b29b06c60407014f0715eb071672071a2e07239d07397d073c160755dd078d880796d607a87507a9d707c15307c61407da1407e02707e5f008043208141908279c082b050842ac084e99085fab0863e6087563088911089dea08c2f308d06708d10b08e98f08ec3508ee3e08f0be090619090772093452093e7d0972400973230973c209754209d30309e90409eb0b09f8320a083c0a14980a30a80a3e270a51050a5f4b0a62e60a63dd0a779f0a83b50aa8d20ab2dd0abe970ae5dc0b13f10b15340b236a0b31510b35fd0b6f390b75e60b79850b8e9e0ba8e10bcd660bddfe0bf4740bfe930c162c0c21320c3f0b0c77670c9cb20c9faa0cd8960cf67f0d0f3b0d19660d34910d41680d4fc40d6e400d76080d9db00da5d80db8d60deeb80def570e060b0e06170e0fbf0e1cb30e2bb10e41b90e537b0e543d0e7a520e87670e89ff0ead1c0eb1460eb42a0efc140efe470f044f0f3f840f6f280f72970f780b0f82ac0f82fe0f8bb90f8dc20faf980fd0a40fde3e0fdf7e0fdfea0fec420fed680fedea1000d71019ed101a6c102acc103d1c105d931064d210910010aca110afe110ce1d10d54410e0eb10ed7210f5f710fc0b10fd871123981134bf11364a113b9611440d116591116dc81180411185f311907311a62c11b66111d40411da7311e1581216b21228301239a812419312423e124e6c127b72127c8c12886f129ce5129d1212bfcd12d24512da0112dd6f12dd971300e91302f51303c0130cd71310ca1310f613122213482713534a13862313c27713d0b513d669140694140ba0140bed141a591423fc1430aa1440a714621a1480fb1497f11498f214c91214df6e14ebe514ec6f14ed1014fdc015016615107f155f811572341579ac15a95615cf6015eaa715f82015fda6160ef616170d161ac8161bbe16269f167cf0167d4b169cc216b1f416d34b16f78a16f816171183171ac117226b1725ea173013177ca71783ab17a5b917e57d17e66317eb3c17f57618083e181fdd1823e618267e1845f8184a2c185f371876af1889cf1891ac18a96418bcf01901ed193c4519459a19559f1971421981d0199b8719acc219b73219d75919dbf719ed401a06df1a0a6a1a13121a4e311a58371a6d491a79661a7b301a87031a9b351aa4cb1ab5ec1ab7171aba561abc681aca801ad8101ade601af0501b06681b0d621b0ec11b35261b52161b57141b5edf1b9acd1b9ce11bafe11bb6fc1bbd171bc04b1bced11bd1ac1bed1f1bede01c0dd01c15181c21281c27321c31621c42dd1c5b8b1c83841c980b1ca26d1ca7b21cab671cc8891ce93d1cff391d0c4c1d0fea1d1ae71d28901d510e1d62d71d63011d75fd1d7d5b1dc0201dd1841ddda21de0311dfd361e05841e0d0b1e142e1e25731e26751e43161e5e6a1e614e1e75731e7aa41e96a21eafaf1eb7961ec5431ed4f21eec971efd881f22b11f44a81f58b91f59f81f5bb91f71011f7de61f89cf1f9c3b1fa7661fbdbd1fd6df1fe2891fe50b1ff2e71ff9001ffaa920034b2006512015822020222023c12053db205c3e2071ea20765320a5af20c9752104e5210ec6211d0721404121512821513621637521678421a02721af6f21c90721d42821eb2121edb82215b7221617221b95221bc22242d82279bf227b0e2298c2229ba4229e64229efc22a1ba22a7aa22b07422b7d5230315230d832313642326b82345bf2348f9234ca12364732374d9239803239f5923a13023aa0923cbcf23cc5223cde223d34723dcb723dd8723e3e723eb2823fc95241236241932241ffe245d032475cb24761024938c24947124a07d24b0d324b11424dfa324e66524e97524eafe2514cc25430725450625570325759e259aa825bf8e25c96a25e2b625feb4260b2726137e26264a266d90266fa726859c26907526b30f26c24026c35926cafb26d7d926f1de27042f2706c62710252715b927292c276866276c7a276d9e277089277c0427b09427cfbd27d32227d66c27d95727dd4527e52327ec23280e882811db282595283c1c283e46284a0e28a32f28a78328b47728e6f5292a6a2934fb2937012947af294a632954a92956752958d429723f2978f2297e61297fdf29867e298ba32992b22999e629c17329c9c329ce7429f9562a093a2a361e2a72262a74862a97512aa8852ab3fe2acc742ae14c2afaae2b02a32b10222b32752b5c3d2b6dd12b9c5d2bb1182bb80d2bb8bf2bc4a82bcb432be0a62be9c42c00c92c05c52c0c152c19522c4b072c4e352c58082c68582c7f722c89a82cab952cc4972d0de12d15682d1b182d1edf2d263b2d343d2d4a632d4f122d59932db15c2dba242dcd7e2de7d72e1cfa2e29d12e2e072e33222e594f2e633b2e922f2ea04a2ea0d22ea1842ea66f2ea88c2ebd182ec9a72f1b742f26232f31212f35502f36292f71592f7bfe2f91bb2fcf762fd8de2fd9262fdefd2fe5432fef2130096930226e30256530407b307f8d3091ee30a75630c47130d90b30dc5030e2af30f0203101f8310ff23148403182aa318c5a319b1b319f3c31ac1731b87a31c53b31c6a931df8631e39231e69331e7f031eb6031f35f323571323748324496324c323250fd3253923279da327ea83288553290a232ce9d32d16632e2fd32e31132f6ba330de3331634331cea333c04335102336074336505336a603385ff33cd7333e1403428103446ff344a6e345b03346aae346ac23481423492ad34999234a04034a1d834c54934da5634f66f3513d93514cf351a213530c2353c633547cb355b2c3563a23571ed35af1335cc6635d1ed35d64a360f84362e7836546d365fa836603136814836de7a36f2e436fcf8371f7e3733973746d537691b3778e0377d19378035378f373795a937a00237a8ee37b32237d17c37e1cf37f23d37f67f381940385165386eaf387668387ed838a03d38a5e138a81e38a9c138b05f38b06438bb7538da7738fdf539099b390e2c3912f6391f90394d4c3955f8396429397cfb39899139a8be39bcae39c82d39d06539dfc539e0f539f52d3a0aca3a10903a157a3a31273a3e103a44783a53db3a6eb03a80df3a81413a87e43a8f7b3a956e3a9f503ae4773b21d23b32513b49fa3b62483b93c93b9c353bbb903bdae53be1a93be5b43bed2c3bedf23c38a73c46233c469e3c59e03c8ea73cb8203cbf1a3d16413d1a0e3d295e3d59f73d5aef3d6fa63d7de93d84033d85323d873d3da4393db5303dbd073dc0db3dc2603dc9043dcc013ded203dfc5a3dfc613e01af3e10e33e19433e30703e57b13e64cc3e803b3e860f3edbd63ee55c3ee5913eeb7e3ef4e43efd9a3f38673f767d3f8a7e3f8d733fb4563fb5343fb8fd3fe1403fe9a23fea2840040c4004644016864019824026384027f5405abc40609e4064da406872406eff407f4540978840caeb40cb7740d20640d68040f7ad410caa41104b4110b1411b04412f594137b0413c90414fdb4173f5417dee417fb24183b741a7bc41af1341c2b641cf6741d5e641dbb441dd3f4216b54217554219744219fd4223c34241264241814259fa425ae74261e0427958427ab7429ce042bc5742d5bd43008f430d0443119043148b432119432b314336b0433c35433fe543551643610b436579436fff4377c043868e43c22043c40d43cbdf43cc2343ef174406414415d0442eff44319244575c445929445be5445f784468d044930744aa7744c6f244d31c44da6444e53244ff7b45447b45468145569d457361457cf4457e9045823e458daa4621044632154638164650144653c5465f5946632d466e5b467c9346b18646b42b46b4ff46c1ea46eb8b470ebe47133b4732874740ae47537f47614d47a1e547aecc47bd2947cd6e47cdfe47ed9b47f1cd4800cf48134948139a481da34824084828e64850b148803c48a53f48a58c48c76148d49248da2348e4e348e61b48f24a4906e14907bf49117d491191491ea94945a7494ca7496aca498d0c49a25f49a75249b20749ba4749c26649d88449e3744a048f4a10d94a18984a33ea4a439c4a459d4a91ee4a9b374aa82a4ac2894ac28c4aeba74b0a694b168d4b481c4b54e14b565f4b5af44b6d574b87da4ba3e84ba6234ba6974ba9e04bb99b4bdc4e4be9a44bf0744bf7704c033c4c1e2e4c40f24c51704c6a484c77414c7e984ca3034cb4ea4cbbf14cc3594cd3004cd6c24cd9ca4ce5bc4cf8a94d040d4d16084d1b144d202e4d21fd4d4c7e4d5dea4d671f4d6ea74d71f74d82ac4d84414d88b34dcc054dcc0d4dd7204dee084e2f3a4e5b544e63b64e7f254e8d8d4e918f4ea1404ed3794eed414ef5894f02664f03a04f17c84f1a554f361b4f51684f65d34f81d54f846c4fa2604fa3a04fbb2e4fe3cd4ff979505d14506ab7508e64509ac6509f1750cca750d58b50df8151175b51280d5157b45164d35164d65182e251936f519c3b519c8751a56651b59951b8a051ceb851d08351d23651ec8a52044952346752362452367a523f9c524901527b0052904d52ab6f52c4f452ca2f52d07652d58452dfb952f7885303c25329b35366eb536dc453819653ad6753b3a153c16e53e4d553ec5653fbec5413de5421bc5428a9542c33543e33544074549e9b54a0e854a8c954b75954baae54bae854c4c754dfe054f58c552c5d55369a5568a1556bcb556eb45570025575c955769555937755b7d755dc4a55ea09560f655612d3561662561ced562a77563db5565f03566147566b96567a8b567fa25692f65694d0569ca456b0f256b62b56c78456cce656dc4256e3ee56e84b56f37256f96e56fa8557023857269957414b574225576473576ba7577d6257818c57966c57c7c857d72d57dc5057f5c057fff65817285830d0583932584cb95855cd58580d5879f1587b8058886758ab0858aca858b48b58b5c958bf9c58dd2058e49858f6ff5916a8593fea594cfd59521e5965db597ee0598e55598eb2599f7759ab0959bda359c62d59d45259d59b59f03d59f7a35a178c5a45245a638a5a78535a90fb5a92f65a95db5a965d5a9c725ab3f65ac4d35ae8e85b08585b0ba15b257f5b27235b36b35b5e9c5b729e5b7e6b5ba0385ba6565bd13e5beeaf5bf68f5bfe675c28355c28b25c343a5c3a095c53f35c67e85c7c195c825a5c92ee5ca4f35cbc105cbe405cc0ca5ccee55cde0f5ceeb65cfc695d1f975d28a95d2a3c5d347f5d4af75d4df35d64675d68f45d6e495d7b775d8df35db7025dbf355de9535e08295e0c3d5e0d345e0e635e19205e1a1f5e1e585e1ece5e2b4c5e31795e5df15e638f5e689e5e71375e875b5e88485e8c035e9c025eb3625eb9925ec6435edefc5eee885ef8245f03305f14f95f161c5f16b75f24415f3c4f5f63c05f7a685f9bcc5fbedb5fdab05fddd65ff44b5ff9f55fff356008616008c26030ce603e7f6040e8605185605537606737607fe460896e608b9d60ab4860bb8660c0b660df1460e0336105d66112026121ce613752614bd861548e61841c61975961be0461cb8861de556201eb620ca16210f76221fe622d42623210623230624ada62570c62a2fe62a6da62b9bf62d63562d6c262df2562e15062fa5a6308e5630ba06315b2631784631aad63334663466c6356ca635a2b636485637d7b63903663bd7063beab63ef28641d8564242364249a6459786461556464266469646482d064998864b86a64b92b64bb9e64bf7864cc0a64cca364d2ef64d62964ec0464ee4c64fb2a650739650ffa6523af6529bc655c32657c976590426593ce65ea0f65ef9965f98165fbdd6600bc66312e66332f6648f2665c086661476665bc669d5166a42466c62a66ca8266d53366da8666e8f167102e6715cc672e66674ac46752416754af67982e679f7c67ab6e67ffd9682d88683259683ac4683b53684b4e68b80b68f12568ff63693b05694dd7694fe86961c4696d176973dd6985ca6997c669adbd69b27369fd1b69fe396a07bd6a0ad66a103a6a2edf6a30096a3e386a5f006a65056a6c036a78456a7fd06a934b6a982c6a9a936a9ec26aaa506aaed86aafb76ab8b46ac7d56acc996ada0a6ae5146af40c6b072e6b22286b309c6b341c6b52906b5e2b6b88956bc6d66bca246bddf26be36c6bf7c06bfbd76c35496c47a76c49366c5a696c621d6c76436c83126c97216cb3bf6cc5906ccb216cd6f46cdfd26cec686cfd586d12e76d48ff6d4a896d58276d612a6d6df06d7d3e6d895a6dbe796ddc3f6de7416deb956e16db6e1cae6e2e566e42616e8ca56ea9c96eb7bb6ebf226ec8b36ed1f06ee08e6ee6a66f04f06f06cc6f1e4c6f202f6f216e6f303f6f4f1e6f64476f710e6f780a6f88606f99506fa7996fbf316fc1776fca9b6fda2b6fe2846fe7346ff677702bf0703bd87048dc70517070594d7063de706f8070724870961770b83370be2f70c76f7104da7109fd712297713a147143997143a2715dc871691e716b187171be71799f7187f07189e971c09571d3f871e90771f3ce7202d97206bd722215722310722c6172309c7252377257b8725fed72808d72926e72b40f72eda673196b7321ea733366733ffc7348e073616873752273779d739ffe74006274234e74470974480b745cc27460df746bd174c0b174dc4b74de4b7503ee752e1f75490b75589b756a9b75818e75857a758766759608759e0f75b07b75b12375c59175c75e75d95a75ecdb75f33e75fc3c75fcdf762cc876498d7665b6766adc7684a47685797694f276d83f76ecf376f3857761737778da777ac4777c9e778887779c4a779e8a77a5b177a5ec77bc0677bfd177c31777f15e7801d27814a078263a782beb78302878377b785e94785f16787cc378984d789b6e78af7b78b49f78f9ac78ffc67952fc7953a3797b2d797c6879891e79941e799c8c79b14979bd2b79cd7e79e21679e4d67a24197a29e27a372d7a849d7aa1897aa6b47ab1a67ab3777ab4427ae4497af3397afbb37aff777b04567b04577b12be7b17a37b32557b47367b47677b5c4a7b62497b634a7b86cf7bb5f67bb7ae7bb8cb7bc4da7bdedb7be2a07be53d7be7ab7beafd7bec5c7c52d77c75cd7c9da37cae8b7cd5887ce1aa7ced9a7cef7a7cf5857d09b07d2fb37d36387d45657d5f087d68837d93237d95d37da38e7da4a67da5047da5bd7dd1ca7dd5307ddcdc7de01e7e0a147e104c7e19977e21317e507d7e56087e5e387e70c47e71067e88a57e9ce17ec1d87ecc437edb367f15ac7f17767f3fa47f64397f7b1b7f81607f8a167fdbb48001c2802518804a9a804bb680887c80966f80b71c80c30880cfa380fb428112ee8118ff812df681388481467e816271816cf08171ba817c82817fa481824c818e1e819f1581a5b781b06d81b16581bae881c17a81cc2481ce4281ce9781dc0781e2dc81eb9e822444822876823412823f6a8241a6824812824d80825930825e23828feb82a35383286283372e8338d18367cd837796837b418397a283ca6883fcb58426fe842b52842fb6842fc8842fcb84308b84393a843ced844ba1845e9184936384bcd784e3608510be85243f852f3c853303853916854eac8551868583b2858c648598fd85b55d85ba1d85bfc885cbe985cdba86033486241786400886474a869abf86e8a2872063875928875c508771c487780f878a7a87911b879d8f87a67587d05c87d86787e67287ec4087ef3087f6aa882d3a883ff78843cf884f7388592488607e88b99788c21088cc3388da7288dbb888e97589195189201689445e8945fd89496f894d1c8952f8898fde89b08989c69689c93a89db0e89e38a8a143f8a236d8a31fb8a410b8a44478a4af88a631c8a7d268a85f58a8dec8a91bb8ab4618ab9978adb838af0298b16478b18338b20858b2d068b2df88b33698b4c918b63fb8b6ce28b74ce8b82e38b84418b98bb8bbcba8bd2f88bec878c279b8c39668c458b8c4b8b8c59678c63668c659f8c69768c6ea18c74008c7ed28c8c0b8c93898cb2018ccb038cd2068cd47b8d3ce98d5cb48d64e68d7edb8d84608d8a1e8dbcca8dd3208df7908dfc778dff278e07b98e21678e37958e4bb28e55908e57d88e5c098e79aa8e7d8d8e7f7b8e84168e84f58e8fc98e9edd8eb9968ed5f18ed9078ee3d88f10688f3f408f43758f53258f6d358f6dff8f79518f7be68fa1f38fcfcc8ff959901740901a7d9091249093c990a7a590eae6910d3b9113a89123dc913a4c9177a0917ea4918823918933918ebb91937691bb7292018b920281923457923fe59280d89292609294d992ab3692b43492ca4c92cd1092e94e92f7629300b4931eb6932c12932ffe9363ba9372c493732d93b01b93b0a393b44093c1ab93c5a793cdcc93d88793de5093ef6a9428d99442339471819471e09472f2947726947f18947fe094959b94afe194d7e994ee2c94f10694f4d1950ece9544cb955f819569f3956c8b956e45957f7395832d9586b79588c9958dfa95a86395a97895ba4e95e16795e81a95eea595f519961572961881961eb496207f96354596371d967ee296852c96879696adb996b0c296c34a96d87097186b977e0697830a978c2f97998397a36d97a5e497b05697b79497c39e97f91a982391982b41982d86982d9e9835ac984d1c986a1b986b9598706c98b2be98c1eb98cc3f98da3a98dba498eef599131f991a1b99236e9941619946bc994af4994c0d994e20996850997b8499c11d99c40a99e71f99f49999fb2199feb89a00199a25929a43b69a60c19a6daa9a6ddf9a70f69ac92a9aee6b9af0b69af2119afc849b01bd9b10589b42349b50e09b587a9b61d89b69099b7b8d9b97729b9f6d9bb32b9beadb9bf5a29c02119c0aa39c26539c4feb9c66419c8fd69c96019cab449cba4a9cbdb59ce1b59ceb4b9d0d6f9d24819d35b69d69439d6ab59d706a9d79a59d94059da2539ddf7c9dff509e2e9c9e30069e3eaa9e9f239eb4299eb6149ebb7e9ec5e19ecc639f088d9f2e6d9f59839f66f19f86d09f925c9fa9199fe2969fe3759ffe78a044d0a066ffa0672da067c6a070c3a0af9fa0c500a11a75a135d1a1362ea14ba6a151cea15820a15af9a16483a18603a18b86a18fbea195f9a1da34a20b52a20e10a228c2a24094a25cb0a26cf8a26d77a2709da2af3ca2bbf7a2be1ba2f545a2f9d2a310ada324a3a32542a33039a34516a34bb6a365c0a398aca39a7fa3b2c3a3cb06a3cdd2a3ce0ba3e1f4a3e5efa4262ea4282ea42d51a441b1a44f1ba456e0a457e8a45ac1a45f1ba4c1b7a4c3eda4c465a4cc6ba4d451a4ef30a4fdbba501a2a52f8aa5374da54084a5574da56034a5621da58a24a5a024a5ba1ba5c5a1a5c7d1a5e9bca5fb51a61562a621c2a633bea6539aa67689a681c8a69c4da6a19ca6af64a6b249a6b46da6bf1ba7046fa70b44a7134fa7439da763f6a76beba79101a7933ea7937ba793aba79e8fa7a9dca7b009a7d9c7a7dc3da7e01ea7ee3ea80bada82f60a83107a8313ca83a31a878d8a87921a8b771a8ca41a8e5b7a8f616a902dca9062ba90baba91444a92515a92936a92bfda935cba94a21a9534fa956e3a96e10a97b09a9823ba98d26a9c44ba9c794aa1067aa3a05aa4840aa59e2aa7ef8aa8c7eaa9da7aaa310aaaf30aad310aadb1aaae66daaf0eeaaf232ab125bab1d85ab530aab7cc4ab8903ab8a28abb327abd3f3abd6a5abe75cabed2fabf04bac0320ac053eac06e4ac0de2ac1b98ac572cac6abaac9601aca125aca3bfacb794acd532ad1034ad1a64ad29aaad3a7dad3b87ad3f3cad5111ad5aabad6c46ad74b4ad7ccead91f5ad936fad95d5ad9a0bada386ada4e2ada762ada8feadafe1adb8beadc956adcecaadd980ade73fae0a9aae18a6ae387fae4312ae524bae657dae9ea3aeb14faeb240aeb4ecaecc05aedbe9aee408aef7deaf2f97af538eaf7acdafafb1afce74afd6bbafe3d5afe3e6afe4d1aff64eaff6caaffb17b000d4b012e6b01854b024dab03e8db05b46b06f18b07114b0883ab0b048b0b178b0c499b0d86ab0deeeb0e062b0ee31b0f9f6b0fef1b1121ab1207cb140fbb14454b19201b197a8b1a36db1af52b1b1bdb1cc23b1d370b1da2db1e993b1fa10b1fc35b20a07b21aa1b23a6ab23dccb24d6db25619b27653b277fdb29cb2b2c1c0b2ca13b2d7f2b2eeadb2ef23b31402b31478b34563b3fa2eb41f90b47535b485d7b497bcb4bf8db4c389b4d239b53100b53c46b56674b56d55b57932b57b2bb59a9db5bd86b5bea4b5c755b5d6a2b5d795b5f6c2b604c1b61ff3b620b7b645f7b64ac7b64b50b65215b6643db67228b675bbb68b34b68c01b68d35b6a7e2b6a819b6b542b6bf7bb6c458b6d4c8b6ef73b6f77ab7012db71121b71199b71770b718a6b7367eb74ca0b74f83b751b7b754f1b76436b764cdb76a7cb77f39b79606b7a31db7ad56b7bf4fb7c9fab7d18eb7d64ab7e345b7e94bb7f5a8b7fda3b80a37b8213eb86794b87138b8892cb8afe2b8bf1bb8e1f8b8f185b8fd70b9014eb901bab928bdb94a4cb9595bb96da4b97e0fb9a4b8b9e302ba0e4aba10a3ba231eba3d0fba75baba8312ba85f4ba92f5ba95fcbaaddfbac13bbac1efbad486bada02bae4a6baeda0baf790bafd60bafd7abb5406bb65f2bb6bacbb8d9bbbb522bbdefabbe150bbea3bbbed43bbfcd4bc0b26bc1449bc16f5bc4588bc4a71bc7369bc7cf6bc7f7fbcc649bccbe6bcd1c3bcd31fbcd475bcde68bcf769bd17bebd2528bd26eebd2735bd2855bd2ac7bd42bebd43ebbd5ed4bd651bbd6716bd82cfbd84a4bd938cbd9a40bda9a1bdac24bdd51abdd993bded4dbe04eebe4bd5be578abe5d48be636ebe6bdfbe7161be7781be9194be9b76bec421bedc26beeb20beeb5dbef32dbf0363bf0448bf2555bf37c7bf5865bf6beabf6e6bbf84d3bf9351bfa134bfb8f3bfc1e2bfc7cdbfe6a6c00062c006c7c0090fc01071c011d6c032f1c071cfc08245c0954dc095a1c0a18dc0ae7dc0b010c0b943c0cbffc0d03cc0f21dc0f69ac0fcf1c11092c11649c1212fc125d0c12d93c13da5c1656fc17084c17b77c18df5c19a34c1a8b9c1e19ec1eeb2c1f100c1f8a9c1fd5bc2127ec22662c23925c24f67c25bdbc266adc27204c28c6dc28e39c294f3c2b559c2dcd9c3011ac35f80c36579c38393c3bc45c3d594c3e2d7c40f11c446a2c44bb2c4907ac49890c4c05dc4c55cc4d0cfc4ef2ec51769c51faac52853c54380c57d37c58ac2c59558c5a797c5c2f7c5df50c5e6dbc60b04c60cdfc626dbc627c0c6347fc671ebc67b66c67bf4c69327c697d2c6a91ec6c1c9c6ec6fc6fde5c70e61c72f05c73bbbc7567cc762fcc76f1cc7761ec779fac77d34c7a902c7d3d9c7ff6dc80371c84034c842cfc85211c8791ec880acc8a69fc8c889c8cd82c8cf48c8d1adc8eee2c9046fc9054ec90fa3c91819c91ee0c920ddc922a9c925b6c927c9c92cebc93dcbc956a1c96c6dc96c6ec9741ec97c29c97d62c99900c9a01fc9a678c9ab9dc9e32dca00fcca01c7ca13a6ca4f42ca6ba4ca8b22ca99b7caa42bcaa79acab749cae662caef91caf9f9cb0c56cb26e6cb4a56cb68accb6bd0cb7bf5cb8020cb85b9cb86ebcb8887cba537cba662cbaad3cbc3d5cbc471cbd393cbf36acc03f4cc0e38cc0f4fcc0f52cc124ecc1c25cc1d3bcc431acc67f4cc73c9ccaaacccb102ccd165ccdb80ccdcbecced28ccef4bcd0f9ccd4240cd6956cd7d61cd94eccdb010cdc93ccdcb41cdd155cde0fbcdebb5ce1cfdce2087ce6990ce6c89ce6d9cce7465ce7706ce7a7cce91b4ce9225ce948ccea1ebcea23dcea2ebcec3a9ced797cee9fccf05e6cf175ecf1d4fcf4583cf4b4bcf65accf8970cf9e4fcf9eb6cfacfdd01de3d03e2ed04b98d072a5d073b0d07b4ad0a363d0b1a8d0cda6d0cdded107ead13503d15d17d15db8d1905cd1963fd1967cd19884d1a7b0d1b0e3d1b2a5d1b68fd1c016d1f906d23f8cd242b6d24a19d294fcd29952d2d434d2d826d2f018d2f22ed300e9d3160fd320bed32c12d34a56d363bdd3747ed37b3dd37cd6d3ac13d3ef01d402b8d41f5bd43d39d45b3fd45df2d46b8bd47712d48500d48e4ed4947ad4a9f9d4abf1d4bd35d4db71d4ee8bd4f0bcd4fe25d524c1d52e0ed531bad53cd2d56061d5621dd59802d5a08bd5d035d5e168d5e7e2d5eb79d5f6d5d61a65d61aa2d65c67d66440d69a22d6b266d6b41bd6bd8cd6d904d6eafed6ebb8d6ec68d70afcd70d5ad74ff0d76774d76b61d772ebd7843fd78de9d793cbd7afa2d7b7afd7cbbbd7cdcfd7e83ed7ee6fd7f562d80c9bd80eefd82703d82fbfd83ba6d853b4d871dcd87f46d89bcad8bcf1d8e3add8e9a5d90e16d92676d9298ad92c6ad93808d98ee0d99ed4d9a061d9c009d9c9c2d9cfd0d9e9a7da0e50da20bcda2f07dab69edac1d7dad804dadb3cdafba7db05ecdb1a21db218fdb59c3db5ee1db6d3adb7085db771cdba6efdbb6b5dbc531dbe42cdbed7fdc20b3dc2c7adc3c24dc45f9dc5056dc54ecdc6433dc8ffddca83edcc79fdcd229dcdf88dce6f6dcf4f9dd066edd1379dd1679dd21dadd44b3dd4931dd515ddd656cdd6bc4dd6d87dda980ddc9e6ddd27fddd7c5dddf68ddf074de1d51de48d6de4bf7de53bbde7260de75a4de78a9de8e90dea5f9dea711deaa3bdec0f0ded321ded4dddede54dee250dee8acdeeeabdef53edefb70df0ad6df2bfadf384adf42a4df42eedf537fdf54addfbb88dfc337dfc713dfe246dff9a8e02f58e03ba2e045b9e04bf0e04eb2e0603ce0690ce06f8ce0705ee0856ae0880ae0cb72e0d0ade0d303e0e3ede13001e13e10e16a9de17dd9e1b9d1e1e582e20291e20df8e213e9e24c6fe256eee26e76e26ef1e27eb1e28817e2a3f4e2cedee2dbf8e2ef85e318f0e31b65e325f8e33b62e33e53e3548ce38487e3b816e3c170e3c78ee3db3be428a0e42932e43048e434e2e43ba0e45d4ce46cd5e46f92e47125e4843fe49d82e4abebe4ba21e4bde9e4f347e500ffe53842e538bae564b4e5a1f7e5b73ae5ba7be5c4eae5c6fde5c7ffe5d3e4e5d5b9e5dfd4e5e239e61a3de61a8fe61ef3e642b1e65884e6640de66fa2e6a0f3e6bf96e6e467e6eaeae6eedee71922e73156e739cbe74a25e7697ce77a4fe77b03e77f5be78de1e7a2e8e7a67ae7cd9ce7d379e7e6c7e7eb42e832fbe8424ee8675be8aa0ce8b551e8b883e8bfb4e8caa0e8ea57e8f57ae8f87ae90d61e91a52e91a54e93372e93cb4e94748e967d1e96f87e97412e9897ce992cce9c079e9d822e9d899e9ec06e9f4bdea0f53ea19cdea1aaeea38d1ea3bd7ea51fbea5339ea761fea7792ea7bf4eabc01eabe6aeae0d4eaf2e6eb0080eb045deb41c9eb430feb4571eb92ccebc12debc401ebf49debfe39ec1343ec136eec1a82ec2febec3361ec350eec41b9ec5ba0ec654fec864fec994aecc487ecd3faece62bece978eceb10ed0809ed1569ed1be3ed1f00ed3c7bed574aed7002eda717edaaecedb2cdedbbbaedcac7edd766ee01b9ee06a8ee1319ee382cee4d8aee53d4ee67f9ee695cee6c1cee9fa5eebb60eebbf6eedc44eef8b9eef93eeefd1cef3d80ef5487ef647def6691ef67e7ef8ef2ef9baeef9d0eefbf88efcd80efd738efdc29f01f35f0218bf02dfbf037d1f04baaf04f1ff05442f069aff06a27f08dd8f0940ff09914f0a538f0b168f0c49bf0cf39f0d66af0eb2df0f68ef11b23f127f3f18623f198c5f1b3fcf1b4dbf1c70cf1c8c7f1e86ff1ed89f1ef80f20200f222b5f23dd4f25066f256bcf2579df26313f28008f2e3e4f2ff83f304eef329d9f3440ff37a02f385baf3bbc0f3c137f3deebf40fd5f41aa7f420a6f42625f4305cf436c6f44723f4475bf47d48f4830af4a7f0f4acaef4bd46f4c80bf4d3aef4d568f520c8f52821f52b37f52b42f52e75f5445ff54aadf54c88f55335f559c6f56175f58514f58d30f59753f5ae27f5cccff5d7dff5df0bf5dfd1f5fa56f5fa78f603d6f633a2f6725ff67923f68db4f69d72f6a214f6c80ff6eb27f6fc84f72f0af74463f747e4f76ce2f776c1f77d1bf790d4f79ccff7a1c8f7a608f7b8bbf7da04f7e996f7ec8bf7f91af80094f8252ff83b5cf84ee9f84f61f86fa4f875a4f8860ef89d6bf8a6fff8d397f902aaf904a6f9145df946b7f95dacf96848f96d06f98dd9f992b3f99b36f99eebf9b007f9c6c7f9ccdefa043ffa2c8cfa345bfa370efa6f42fa7444fa76d9fa8847fa9da0fa9f05fab56efac47cfacfc1fb12a0fb2f7dfb4afafb61e6fb6317fb67fdfb7b3efb976dfb9cf7fb9ef8fba142fbaba0fbae04fbc997fbf629fc1a70fc2f67fc3ef4fc40fdfc573bfc5e71fc613bfc6672fc66f0fc6d18fc7f88fc9184fc99bffcbcf1fd12e1fd3ae3fd61bdfd6228fd6b4afd7934fd83f8fd9a7cfdeb33fdecc1fdecc4fdf09cfe0efdfe26ebfe3fbbfe405dfe6d34fe73bdfe75a8fe7cedfe9bbdfea45ffedcd1fee0c6feeacefeef39fef5c8ff3b0dff4859ff5825ff7772ffba99ffbc2dffca04ffde3bffe8c9",
+          "builds_address": true
         },
         {
           "key": "https://www.paypal.com/sdk/js?commit=false&components=messages%2Cbuttons%2Csaved-payment-methods&currency=USD&disable-funding=bancontact%2Cblik%2Ceps%2Cideal%2Cmybank%2Cp24%2Ctrustly%2Cmultibanco%2Coxxo%2Cvenmo%2Ccard%2Csepa%2Cpaylater&integration-date=2026-11-26&intent=capture",
@@ -1410,6 +1570,7 @@
             "www.w3.org"
           ],
           "shape": "9055ad1a689d893084fce3b9fbe64a7fbd0af536775ca54187d0f40243b5956d",
+          "shape_strict": "9968e82ede7d41247469dfd9772854c4d79c1ff77d1245710994ae0048e3674f",
           "builds_address": true
         }
       ],
@@ -1424,6 +1585,12 @@
           "sha256": "071ea60349d9459add9038ab48a3159ba294744459734dc2550f712583bb212e",
           "shape": "071ea60349d9459add9038ab48a3159ba294744459734dc2550f712583bb212e",
           "bytes": 63,
+          "kind": "classic"
+        },
+        {
+          "sha256": "0be6898c0752849914d3ac3c9c5a0fb41a1e4663f0a3d0f5ebc923b1a81219a2",
+          "shape": "1f99b6b02743566765b515386636152b031a4b040e3e5f89e4bcc9c3c40f35d0",
+          "bytes": 411,
           "kind": "classic"
         },
         {
@@ -1445,9 +1612,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "15fa9655dd63aecf33a3e876eaf5bdf97067aa9742cb45214bb6b6815cb8cf48",
-          "shape": "739fc7b924cf4b7b184d0fa39287acd9269e9c0c924cf0b455946b7057742316",
-          "bytes": 66796,
+          "sha256": "14127eaea18af82e3ac7bb66daf1ba3b8bf1a32f7c5952487aed11b78dafe323",
+          "shape": "8fbf89443bf3bb52551bcb768eb99359279f8af2a1e1642a676eb053352c644c",
+          "bytes": 168,
+          "kind": "classic"
+        },
+        {
+          "sha256": "19709173f216cfdf0ef4064a062f12d86d1e61214817fb717b6cc1f63f64b227",
+          "shape": "16e070d6fb1164646f851c608e83646fc0fd00fb712432552570ccec071fc546",
+          "bytes": 140,
           "kind": "classic"
         },
         {
@@ -1457,9 +1630,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "2b0684163e9cba030cebd2331513d2af019785d8bf8cf6f5081ac201dbcd4b5a",
-          "shape": "c4aa8cc2711a303a381a701b8851e732a1f52c3f0add25c98499a23b8ac87a9e",
-          "bytes": 393,
+          "sha256": "28b3e07c85c9658e68137c04734d4962cfdac68327cfce136ddc900646891aed",
+          "shape": "3eb48aeb15582e6183d7bf1c0a04523dd092e13eb5cb14ec7066324ab7477088",
+          "bytes": 534,
+          "kind": "classic"
+        },
+        {
+          "sha256": "2ce499cff0cfd7e9a2b0315f39261445ee46eb59bb4ed56b34cbb8878ea4136f",
+          "shape": "739fc7b924cf4b7b184d0fa39287acd9269e9c0c924cf0b455946b7057742316",
+          "bytes": 66796,
           "kind": "classic"
         },
         {
@@ -1487,21 +1666,27 @@
           "kind": "classic"
         },
         {
-          "sha256": "44ddf7568a1e555d7be6dde5a5c3954b52bafc97ad54673ffe8fa9b68516a693",
-          "shape": "10322ccdd3dd3446484d74c6297e158f984721053641abf85c5dec48f27f3782",
-          "bytes": 246,
+          "sha256": "513a2c49d862db9624d781322fdbf5070e6784c9102dfe2eef022a09cb92576c",
+          "shape": "6a55a2be151646c47a13c50a4487777b3410fe9177df606d46c31c481362e4c7",
+          "bytes": 5715,
           "kind": "classic"
         },
         {
-          "sha256": "48f065c1c021e6a41da60a52525feb2d1d811aa36078bb85493bc097a833b81a",
-          "shape": "6a55a2be151646c47a13c50a4487777b3410fe9177df606d46c31c481362e4c7",
-          "bytes": 5707,
+          "sha256": "56610c7f2633eb901a5e337d18ad1c7945f5ba1feeb77c8bd10eca630547691e",
+          "shape": "10322ccdd3dd3446484d74c6297e158f984721053641abf85c5dec48f27f3782",
+          "bytes": 246,
           "kind": "classic"
         },
         {
           "sha256": "5a91db5532bea63942a28d7213878935efad84ce5b535850c14e4c754ce31049",
           "shape": "02410d4d7ec7a5a6e7900eff3806a00b3e3c67291f655d3af8eb13705be47e17",
           "bytes": 8515,
+          "kind": "classic"
+        },
+        {
+          "sha256": "5d00a3cf3643125a0d1cc06afadbc13f1db04a75a1fa5c4fd8747edd7866f416",
+          "shape": "c32659d212a48a3dce9b43c28402c1a148b985c9bd17ee70da31548298254826",
+          "bytes": 2254,
           "kind": "classic"
         },
         {
@@ -1541,9 +1726,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "78c771e2ee11edc7eb0d7fd4f5ab0221db71572cb1d589d519ad9de2c3ef27e6",
-          "shape": "76d66dc340681d3a065225b2c7174c14a779c32e70b9f8fecba6c5612be91a6a",
-          "bytes": 159537,
+          "sha256": "77d19d03a355db71caf1e5113e0ff16027f2f11c29ee94b195d251d0b53a88c0",
+          "shape": "f7ddb6878b45c5ef716d7ad67a7afcebf96d594050f6a07e7cd190f830769789",
+          "bytes": 432,
           "kind": "classic"
         },
         {
@@ -1583,6 +1768,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "9c390ecb885f2df8ab3dfa2b0b13e4faddefc1ae2ed39811a3df0a9e895284b3",
+          "shape": "02c77fb35d0b6c5abbb01b63023df87219e150847e4af1c28b81ca9a892facba",
+          "bytes": 5840,
+          "kind": "classic"
+        },
+        {
           "sha256": "9d68a138df0a9f14a0b6718f75d449be661dbffad5f0266ffc014ffbb208f081",
           "shape": "fa4f2653d1d4dcc9451ddfc1b1f2ebac2b6236d433f2a49ef86b046add9c4f19",
           "bytes": 1523,
@@ -1601,9 +1792,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "b4e33a5b0047ad58cdee21aadab1bbc997861847021a61459b27c8c315cb82b0",
-          "shape": "f7ddb6878b45c5ef716d7ad67a7afcebf96d594050f6a07e7cd190f830769789",
-          "bytes": 432,
+          "sha256": "b291bba547b299c741c100a03cb80965e767ad74ff7cf89afa614a8e92942aea",
+          "shape": "c596adbefcc275ba63bd5b4d18329a248b67e466a8259e20909afd5f28acc4b7",
+          "bytes": 150,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bd008f9e0dc2e09b97e76105b9c959370fb6eeddf094dbb71ec18aeba6b9f8b6",
+          "shape": "c4aa8cc2711a303a381a701b8851e732a1f52c3f0add25c98499a23b8ac87a9e",
+          "bytes": 393,
           "kind": "classic"
         },
         {
@@ -1619,39 +1816,21 @@
           "kind": "classic"
         },
         {
-          "sha256": "c5282834b84b6cf57586b90213b10a4b209b165eee46c320fcdb51db3ba223ea",
-          "shape": "3eb48aeb15582e6183d7bf1c0a04523dd092e13eb5cb14ec7066324ab7477088",
-          "bytes": 534,
-          "kind": "classic"
-        },
-        {
           "sha256": "c92de13d4ae3cca93b4ce0a5a7d3f1590c9a1336cb7f22095966cd0c0eab2a9d",
           "shape": "c92de13d4ae3cca93b4ce0a5a7d3f1590c9a1336cb7f22095966cd0c0eab2a9d",
           "bytes": 100,
           "kind": "classic"
         },
         {
-          "sha256": "cca09495c5885f8fe3e82e826093ab1fba78888e4933916b8e2f1d63c161f879",
-          "shape": "16e070d6fb1164646f851c608e83646fc0fd00fb712432552570ccec071fc546",
-          "bytes": 140,
-          "kind": "classic"
-        },
-        {
-          "sha256": "d19b1531dc631dd7e05ec8d8901082e958a14756680cb0bd5acfa0197e1fe176",
-          "shape": "8fbf89443bf3bb52551bcb768eb99359279f8af2a1e1642a676eb053352c644c",
-          "bytes": 168,
+          "sha256": "cc410dd214267e62b1d930da4ffd9494f9eb80d5e6b39e5d5f61a4191114a3fe",
+          "shape": "76d66dc340681d3a065225b2c7174c14a779c32e70b9f8fecba6c5612be91a6a",
+          "bytes": 159550,
           "kind": "classic"
         },
         {
           "sha256": "d22f52d40d8935a6f558f66ef24f120b1175385973c00a5936cbb929d9ac5dd3",
           "shape": "34e54691f5549e2410a8f47185fe1f4009227468dc2e46fe4936dbdee8fb6ad4",
           "bytes": 207,
-          "kind": "classic"
-        },
-        {
-          "sha256": "d3eff5c2512035bb1dcd62502e9ab98f8f4e9b8be5022266e6741815a82324ca",
-          "shape": "c596adbefcc275ba63bd5b4d18329a248b67e466a8259e20909afd5f28acc4b7",
-          "bytes": 150,
           "kind": "classic"
         },
         {
@@ -1667,39 +1846,21 @@
           "kind": "classic"
         },
         {
-          "sha256": "d91af3c102acfc204b9daf61d9df8609dcbe001d00ac7074e4deab66f885c11e",
-          "shape": "1f99b6b02743566765b515386636152b031a4b040e3e5f89e4bcc9c3c40f35d0",
-          "bytes": 411,
-          "kind": "classic"
-        },
-        {
-          "sha256": "dbdb8356aa3e8e1366a86714297cf696a1081421211fbfe3c8c75e9f1591609a",
-          "shape": "66caa51826c0e4fc2b4e81a46b7b4e8a07545f5e4138264a95e17035aa6ff9ac",
-          "bytes": 35,
-          "kind": "classic"
-        },
-        {
-          "sha256": "dd6a74ec30e58cb3555a6803794029abda2057a5b374e9aecc7b74035e38e9bc",
-          "shape": "c32659d212a48a3dce9b43c28402c1a148b985c9bd17ee70da31548298254826",
-          "bytes": 2254,
-          "kind": "classic"
-        },
-        {
           "sha256": "de9d7bf19b9cca770e788659085382a477366b549d8a90344a6e25b7b833e582",
           "shape": "de9d7bf19b9cca770e788659085382a477366b549d8a90344a6e25b7b833e582",
           "bytes": 423,
           "kind": "classic"
         },
         {
-          "sha256": "e8d18f7ff301106dbb47aa9e934499f8396acea2982b9bdf9f448757056f3cc6",
-          "shape": "35eb9df21550b68dee4624e3cece3a5beb7c32f09de4e6b3a5e51b24c77dba61",
-          "bytes": 535,
+          "sha256": "e794a9e82ba7f23c137c55059fb7300b625f803ae05e80c598d8621f221b8b76",
+          "shape": "66caa51826c0e4fc2b4e81a46b7b4e8a07545f5e4138264a95e17035aa6ff9ac",
+          "bytes": 35,
           "kind": "classic"
         },
         {
-          "sha256": "eb64d4c792dc73edd2d22ae21eca1776cb17317b8eb34a4f954a255bc5154112",
-          "shape": "02c77fb35d0b6c5abbb01b63023df87219e150847e4af1c28b81ca9a892facba",
-          "bytes": 5840,
+          "sha256": "e8d18f7ff301106dbb47aa9e934499f8396acea2982b9bdf9f448757056f3cc6",
+          "shape": "35eb9df21550b68dee4624e3cece3a5beb7c32f09de4e6b3a5e51b24c77dba61",
+          "bytes": 535,
           "kind": "classic"
         },
         {
@@ -1718,8 +1879,13 @@
       "inline_names_hosts": [
         "cdn.sift.com",
         "woocommerce.com",
+        "wordpress.org",
         "www.googletagmanager.com",
         "www.paypal.com"
+      ],
+      "inline_hides_address": [
+        "woocommerce.com",
+        "wordpress.org"
       ],
       "header_seen": {
         "strict-transport-security": [
@@ -1793,6 +1959,7 @@
         "e.tc",
         "e.uk",
         "edge-checkout.stripe.com",
+        "errors.stripe.com",
         "example.com",
         "example.org",
         "fast.a.klaviyo.com",
@@ -1827,6 +1994,7 @@
         "merchant-ui-api.stripe.com",
         "momentjs.com",
         "npms.io",
+        "o19233.ingest.sentry.io",
         "outlook.live.com",
         "p1.parsely.com",
         "pagead2.googlesyndication.com",
@@ -1899,6 +2067,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "notes only; reason: benchmark 2026-12-21: daily re-record"
+    },
+    {
+      "at": "2026-12-21T19:20:56.664Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "6 high:runtime_names_new_host, 2 high:script_hides_address, 1 high:script_changed, 1 high:inline_hides_address; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

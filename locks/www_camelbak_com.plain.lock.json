@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:13:28.583Z",
+  "taken_at": "2026-12-21T19:18:44.767Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -38,7 +38,8 @@
             "cdn-scripts.signifyd.com",
             "developer.signifyd.com"
           ],
-          "shape": "ed68187156eeb855c29e4d23fec0fd7563552e22d639f3fec3c7e71cbf5d0fc8"
+          "shape": "ed68187156eeb855c29e4d23fec0fd7563552e22d639f3fec3c7e71cbf5d0fc8",
+          "shape_strict": "46b17d9bc93689a799fceb4ddc51c2744b48c63be617e2d9bd669be5590d2f85"
         },
         {
           "key": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
@@ -49,7 +50,8 @@
           "bytes": 26819,
           "integrity": null,
           "names_hosts": [],
-          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78"
+          "shape": "2764b9c0e99aec5d456b49f6b97852214b33a3b7cbbd2a7f9178b6eb4b7fab78",
+          "shape_strict": "4e8b9396b099b163177e95a075c4de7bac30ad47df0df1626165cba448e6714d"
         },
         {
           "key": "https://cdn.cquotient.com/js/v2/gretel.min.js",
@@ -64,6 +66,7 @@
             "github.com"
           ],
           "shape": "c950df990d888810764714235695d0726abbeb4f76c25d3825639a121db48be2",
+          "shape_strict": "ad20a956cd8205275b4e7dbb78728ea38c0696b7a141d4d19c43118033b4b35a",
           "builds_address": true
         },
         {
@@ -78,6 +81,7 @@
             "cloudflareinsights.com"
           ],
           "shape": "87a08ace8f306feea3ca00279edc29b5b4b00249da79a1c5ade7745e50a21d23",
+          "shape_strict": "3f2ceacd3016f370d6850d86698ca109438266daafe94f0c3d33ab1d07e6fbb3",
           "builds_address": true
         },
         {
@@ -85,29 +89,35 @@
           "src": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VeWB6c",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "e864174da3c393fb0a6b3779b85402331bb417305c09d7c98ae542b516a38cf0",
-          "bytes": 13338,
+          "sha256": "3090832e7e91dbeb47edcbd531dabbd5efc39c7100edba4a81c21708acdde11a",
+          "bytes": 13695,
           "integrity": null,
           "names_hosts": [
             "a.klaviyo.com",
+            "static-tracking.klaviyo.com",
             "static.klaviyo.com"
           ],
-          "shape": "9ae88e28f730bb7f429d194840470b072cf50cee1575f4eeb010c25fc27602f9"
+          "hides_address": [
+            "static-tracking.klaviyo.com"
+          ],
+          "shape": "9ae88e28f730bb7f429d194840470b072cf50cee1575f4eeb010c25fc27602f9",
+          "shape_strict": "de70735166cc70fa9ae4b1755a39ebcb895c5099c84a325fa7ed0f21475a7a12"
         },
         {
           "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/internal/jscript/dwac-21.7.1.js",
-          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797755181713/internal/jscript/dwac-21.7.1.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797841568722/internal/jscript/dwac-21.7.1.js",
           "host": "www.camelbak.com",
           "kind": "classic",
           "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
           "bytes": 6652,
           "integrity": null,
           "names_hosts": [],
-          "shape": "0cf2f6f15f6e87a780b5dd83decc77d4860d78dc2655941ffc98496c5c005069"
+          "shape": "0cf2f6f15f6e87a780b5dd83decc77d4860d78dc2655941ffc98496c5c005069",
+          "shape_strict": "c0bd15c9a2460b5d38b7b34db5a8324855038895384dcd220dcaff6e23ed23cd"
         },
         {
           "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/internal/jscript/dwanalytics-22.2.js",
-          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797755181713/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797841568722/internal/jscript/dwanalytics-22.2.js",
           "host": "www.camelbak.com",
           "kind": "classic",
           "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
@@ -117,33 +127,36 @@
             "piwik.org",
             "www.gnu.org"
           ],
-          "shape": "78fa2d310908fbcb7d3c382e4242a9aec57bc16fc5d6983215f29853c8194236"
+          "shape": "78fa2d310908fbcb7d3c382e4242a9aec57bc16fc5d6983215f29853c8194236",
+          "shape_strict": "aff174f6c02d85e36427ea1ec98564b479b9d9d88f2813826c83dc94e1bd6bfb"
         },
         {
           "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/js/adaptors/sfcc/events.js",
-          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797755181713/js/adaptors/sfcc/events.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797841568722/js/adaptors/sfcc/events.js",
           "host": "www.camelbak.com",
           "kind": "classic",
           "sha256": "82761227f7fca3ecad4d0c22a07636525406b43a1193022a48cd4c0bb0c017ba",
           "bytes": 10660,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a814c996feebbde1c205bc84d46d051672828774dfb43febedcead0ffe5d3df9"
+          "shape": "a814c996feebbde1c205bc84d46d051672828774dfb43febedcead0ffe5d3df9",
+          "shape_strict": "fa3e19936ad824eda0217220d5e9b70dd49108c1482ace7f7d9b8d1605987df2"
         },
         {
           "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/js/dataLayer/push.js",
-          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797755181713/js/dataLayer/push.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797841568722/js/dataLayer/push.js",
           "host": "www.camelbak.com",
           "kind": "classic",
           "sha256": "f0918ab70eae4e729f3fb4d7bed563e644f2aeaa80a544a8e57a7483cf66481e",
           "bytes": 2093,
           "integrity": null,
           "names_hosts": [],
-          "shape": "014f857fb5a558609d6f214d1ecd190b1cb393cf83939efafc3955df065d7e62"
+          "shape": "014f857fb5a558609d6f214d1ecd190b1cb393cf83939efafc3955df065d7e62",
+          "shape_strict": "e0ce9b2fbe73a19fa77e11b36a644e2fc156ae8ad6e57971e8d06b0d75e5edf0"
         },
         {
           "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/js/main.js",
-          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797755181713/js/main.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1797841568722/js/main.js",
           "host": "www.camelbak.com",
           "kind": "classic",
           "sha256": "4601b4bb7bb6f69cde69c213e25df95a9689abe48b688cbdd84502321240bf42",
@@ -162,6 +175,7 @@
             "www.youtube.com"
           ],
           "shape": "ee673592c277e8629ba07a9b231f6921a23cd39d45a075d52806508050350df9",
+          "shape_strict": "ab4f1d6f242dc82a48b1ed6a9c9b47e37edf5a9c9cf485ff647ebb9f60ed3274",
           "builds_address": true
         }
       ],
@@ -312,9 +326,18 @@
         }
       ],
       "inline_names_hosts": [
+        "applepay.cdn-apple.com",
         "cdn-widgetsrepository.yotpo.com",
+        "pay.google.com",
         "www.camelbak.com",
-        "www.googletagmanager.com"
+        "www.googletagmanager.com",
+        "www.paypal.com"
+      ],
+      "inline_hides_address": [
+        "applepay.cdn-apple.com",
+        "pay.google.com",
+        "www.camelbak.com",
+        "www.paypal.com"
       ],
       "header_seen": {
         "strict-transport-security": [
@@ -357,6 +380,12 @@
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 10 script files"
+    },
+    {
+      "at": "2026-12-21T19:18:44.778Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 critical:inline_names_new_host, 1 high:script_hides_address, 1 high:inline_hides_address; reason: benchmark 2026-12-21: daily re-record"
     }
   ]
 }

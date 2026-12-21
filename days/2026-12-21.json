@@ -1,38 +1,123 @@
 {
  "day": "2026-12-21",
- "scriptwatch": "0.4.2",
+ "scriptwatch": "0.4.5",
  "results": [
   {
    "store": "https://allbirds.com/cart",
    "platform": "Shopify",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 2038,
+   "code": 1,
+   "ms": 2395,
    "critical": 0,
-   "high": 0,
+   "high": 4,
    "notes": 0,
-   "findings": []
+   "findings": [
+    {
+     "id": "25f0596e1079",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js changed (751 to 778 bytes)"
+    },
+    {
+     "id": "851320795e20",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://www.allbirds.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2737373264 changed (16838 to 16710 bytes)"
+    },
+    {
+     "id": "7346b83604aa",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names extensions.shopifycdn.com, shopify-server.getredo.com, www.allbirds.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text search would miss it"
+    },
+    {
+     "id": "68bfe8538fd1",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 4 new or changed, 3 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://allbirds.com/cart",
    "platform": "Shopify",
    "mode": "browser",
-   "step": "record",
-   "code": 0,
-   "ms": 19069
+   "step": "check",
+   "code": 1,
+   "ms": 10941,
+   "critical": 0,
+   "high": 6,
+   "notes": 3,
+   "findings": [
+    {
+     "id": "7a9bdff323b2",
+     "level": "high",
+     "code": "script_hides_address",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-TH8KRSBJ, added while the page ran, changed and now names ad.doubleclick.net, ade.googlesyndication.com, adservice.google.com, allbirds.com, amplify.outbrain.com, analytics.tiktok.com, api.ipify.org, bat.bing.com, c0.adalyser.com, c5.adalyser.com, cct.g"
+    },
+    {
+     "id": "25f0596e1079",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js changed (751 to 778 bytes)"
+    },
+    {
+     "id": "851320795e20",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://www.allbirds.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2737373264 changed (16838 to 16710 bytes)"
+    },
+    {
+     "id": "2c897bf619a4",
+     "level": "high",
+     "code": "phone_inline_differs",
+     "detail": "the page given to a phone has 1 script(s) a desktop browser is not given, and they put a web address together from pieces or decode one; skimmers do this to hide from scanners"
+    },
+    {
+     "id": "7346b83604aa",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names extensions.shopifycdn.com, shopify-server.getredo.com, www.allbirds.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text search would miss it"
+    },
+    {
+     "id": "68bfe8538fd1",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 4 new or changed, 10 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://gymshark.com",
    "platform": "Shopify",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 968,
+   "code": 1,
+   "ms": 1487,
    "critical": 0,
-   "high": 0,
+   "high": 3,
    "notes": 0,
-   "findings": []
+   "findings": [
+    {
+     "id": "f25bae7631d2",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js changed (751 to 778 bytes)"
+    },
+    {
+     "id": "fbdd3c986498",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://us.checkout.gymshark.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=393418 changed (16773 to 16645 bytes)"
+    },
+    {
+     "id": "34e700ff4cfe",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 4 new or changed, 3 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://gymshark.com",
@@ -40,31 +125,117 @@
    "mode": "browser",
    "step": "record",
    "code": 3,
-   "ms": 22562
+   "ms": 20530
   },
   {
    "store": "https://kyliecosmetics.com",
    "platform": "Shopify",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 3284,
-   "critical": 0,
-   "high": 0,
+   "code": 1,
+   "ms": 4009,
+   "critical": 1,
+   "high": 5,
    "notes": 0,
-   "findings": []
+   "findings": [
+    {
+     "id": "c11d4d6783fa",
+     "level": "critical",
+     "code": "inline_names_new_host",
+     "detail": "code written into the page now names twitter.com, www.instagram.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "12835df69189",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js changed (751 to 778 bytes)"
+    },
+    {
+     "id": "dfb89781b54e",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://kyliecosmetics.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2085355762 changed (16850 to 16722 bytes)"
+    },
+    {
+     "id": "92d0a5b16caa",
+     "level": "high",
+     "code": "script_hides_address",
+     "detail": "https://static.klaviyo.com/onsite/js/XqQ9Vp/klaviyo.js?company_id=XqQ9Vp changed and now names static-tracking.klaviyo.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host), which it did not before; a text search would miss it"
+    },
+    {
+     "id": "16dc1b2d2c9c",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names kylie-jenner-us.myshopify.com, kyliecosmetics.com, schema.org, twitter.com, www.facebook.com, www.instagram.com, www.tiktok.com, www.w3.org in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text search would miss it"
+    },
+    {
+     "id": "5a78bc8a87b3",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 4 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://brooklinen.com",
    "platform": "Shopify",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 3092,
-   "critical": 0,
-   "high": 0,
-   "notes": 2,
-   "findings": []
+   "code": 1,
+   "ms": 2996,
+   "critical": 2,
+   "high": 6,
+   "notes": 4,
+   "findings": [
+    {
+     "id": "92681c6c1520",
+     "level": "critical",
+     "code": "script_changed_names_new_host",
+     "detail": "https://chat.siena.cx/dist/webchat.js?appKey=6afa5786-49a6-4754-8db6-4fff55ece886 changed and now names o4504989123477504.ingest.us.sentry.io (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "fc05a4986069",
+     "level": "critical",
+     "code": "inline_names_new_host",
+     "detail": "code written into the page now names api.fomo.com, server.telemetry.services.yofi.ai, shdid.me, tvspix.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "fbc745a28b49",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js changed (751 to 778 bytes)"
+    },
+    {
+     "id": "33775e5d05b3",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.brooklinen.com/cdn/shop/t/4978/assets/brooklinen-index.js?v=171276896666626862861797873968"
+    },
+    {
+     "id": "31e3c8b7efb9",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.brooklinen.com/cdn/shop/t/4978/assets/brooklinen-theme.js?v=46274257893110089691797873968"
+    },
+    {
+     "id": "4aadc358e5b2",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://www.brooklinen.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=9122578522 changed (16760 to 16632 bytes)"
+    },
+    {
+     "id": "544f2fdb0daf",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names api.fomo.com, engine.saasler.com, extensions.shopifycdn.com, server.telemetry.services.yofi.ai, shdid.me, shopify-gtm-suite.getelevar.com, tvspix.com, www.brooklinen.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a tex"
+    },
+    {
+     "id": "beab3690ce53",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 6 new or changed, 5 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://brooklinen.com",
@@ -72,16 +243,202 @@
    "mode": "browser",
    "step": "check",
    "code": 1,
-   "ms": 11668,
-   "critical": 0,
-   "high": 1,
+   "ms": 13311,
+   "critical": 7,
+   "high": 25,
    "notes": 9,
    "findings": [
     {
-     "id": "7ae227e2d905",
+     "id": "f57148a04374",
+     "level": "critical",
+     "code": "runtime_new_host",
+     "detail": "while the page ran, it loaded a script from a host it never used: https://cdn.dynamicyield.com/api/8768435/api_dynamic.js"
+    },
+    {
+     "id": "b3526ae2695b",
+     "level": "critical",
+     "code": "runtime_new_host",
+     "detail": "while the page ran, it loaded a script from a host it never used: https://cdn.mgln.ai/pixel.min.js"
+    },
+    {
+     "id": "9d09a849eee3",
+     "level": "critical",
+     "code": "runtime_new_host",
+     "detail": "while the page ran, it loaded a script from a host it never used: https://dx.mountain.com/spx?dxver=4.0.0&shaid=41057&tdr=&plh=https%3A%2F%2Fwww.brooklinen.com%2F&cb=31329627686665372term=value"
+    },
+    {
+     "id": "9b22a2696f21",
+     "level": "critical",
+     "code": "runtime_new_host",
+     "detail": "while the page ran, it loaded a script from a host it never used: https://raof9iiu.micpn.com/p/js/1.js"
+    },
+    {
+     "id": "c9f6ad082211",
+     "level": "critical",
+     "code": "runtime_new_host",
+     "detail": "while the page ran, it loaded a script from a host it never used: https://tr.snapchat.com/config/com/15913fc5-6301-4257-a1e1-7714317d1346.js?v=3.65.2-2612161919"
+    },
+    {
+     "id": "92681c6c1520",
+     "level": "critical",
+     "code": "script_changed_names_new_host",
+     "detail": "https://chat.siena.cx/dist/webchat.js?appKey=6afa5786-49a6-4754-8db6-4fff55ece886 changed and now names o4504989123477504.ingest.us.sentry.io (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "7cef4bfb546a",
+     "level": "critical",
+     "code": "inline_names_new_host",
+     "detail": "code written into the page now names api.fomo.com, tvspix.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "e1c5d3fe7f56",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names cdn.dynamicyield.com, gw.metadata.dynamicyield.com, muse.dynamicyield.com, schema.org, shopping-muse.dynamicyield.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://cdn.dynamicyield.com/api/8768435/api_dynamic.js"
+    },
+    {
+     "id": "711a2405e57c",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names cdn.dynamicyield.com, direct-collect.dy-api.eu, gateway.dynamicyield.com, gw.metadata.dynamicyield.com, ib.adnxs.com and more (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://cdn.dynamicyield.com/api/8768435/api_st"
+    },
+    {
+     "id": "33eb228ed930",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names mgln.ai, r.mgln.ai (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://cdn.mgln.ai/pixel.min.js"
+    },
+    {
+     "id": "dfa3824c081b",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names pixels.spotify.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://cdn.pdst.fm/ping.min.js"
+    },
+    {
+     "id": "8e597579b708",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names piwik.org (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://collector-55120.us.tvsquared.com/tv2track.js"
+    },
+    {
+     "id": "3c405e549277",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names piwik.org (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://collector-58870.us.tvsquared.com/tv2track.js"
+    },
+    {
+     "id": "323ebc1ea698",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names gw.conversionsapigateway.com, schema.org, wa.me, www.instagram.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://connect.facebook.net/en_US/fbevents.js"
+    },
+    {
+     "id": "b4c520785d69",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names bot.ims.ca, schema.org (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://connect.facebook.net/signals/config/847463095293947?v=2.9.451&r=stable&domain=www.brooklinen.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69"
+    },
+    {
+     "id": "366f32f37c86",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names 18.210.229.244, c-mtag.mountain.com, e-mtag.mountain.com, pxs.mountain.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://dx.mountain.com/spx?dxver=4.0.0&shaid=41057&tdr=&plh=https%3A%2F%2Fwww.brooklinen.com%2F&c"
+    },
+    {
+     "id": "123175fbb62b",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names gs.mountain.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://px.mountain.com/st?ga_tracking_id=G-80JGCF4NMJ&ga_client_id=15123673.1797880634&shpt=Luxury%20Bedding%20Sheets%20%26%20Comforters%20Online%20%7C%20Br"
+    },
+    {
+     "id": "4c82df74aed1",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names ct.pinterest.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://s.pinimg.com/ct/core.js"
+    },
+    {
+     "id": "dbbf43077fe8",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names a6.pinterest.com, ct-staging-us.pinterest.com, ct.pinterest.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://s.pinimg.com/ct/lib/main.616d7d37.js"
+    },
+    {
+     "id": "e2caa886b795",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names cdn.dynamicyield.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://st.dynamicyield.com/st/8768435?ref=&scriptVersion=2.107.0&inHead=true&id=0&jsession=pobztlxswyhslkrg3ktq3h0yi1p8cyy9&isSesNew=true&landingUrl=ww"
+    },
+    {
+     "id": "278195c1c999",
      "level": "high",
      "code": "runtime_script_changed",
-     "detail": "https://bat.bing.com/p/action/5152131.js, added while the page ran, changed (399 to 400 bytes) and names no new host"
+     "detail": "https://t.contentsquare.net/uxa/ea6942bbd7cb0.js, added while the page ran, changed (7724 to 7783 bytes) and names no new host"
+    },
+    {
+     "id": "c2d331312ada",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names 127.0.0.1 (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://tags.srv.stackadapt.com/events.js"
+    },
+    {
+     "id": "c0150cae5727",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.brooklinen.com/apps/cm/unified.js?cb=1797880500000&source=embed, added while the page ran, changed (146533 to 149303 bytes) and names no new host"
+    },
+    {
+     "id": "9a7a8a1ee93d",
+     "level": "high",
+     "code": "script_hides_address",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-N3WBV32, added while the page ran, changed and now names ad.doubleclick.net, ade.googlesyndication.com, adservice.google.com, analytics.tiktok.com, api.yotpo.com, apis.google.com, bat.bing.com, cct.google, cdn.attn.tv, cdn.pdst.fm, cdnjs.cloudflare.com,"
+    },
+    {
+     "id": "89f0d4c3b323",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names ads.reddit.com, alb.reddit.com, pixel-config.reddit.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://www.redditstatic.com/ads/pixel.js"
+    },
+    {
+     "id": "1e959a28417d",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names aa.trkn.us, e.postpilot.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://xp2023-pix.s3.amazonaws.com/px_xq4FJ.js"
+    },
+    {
+     "id": "fbc745a28b49",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js changed (751 to 778 bytes)"
+    },
+    {
+     "id": "33775e5d05b3",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.brooklinen.com/cdn/shop/t/4978/assets/brooklinen-index.js?v=171276896666626862861797873968"
+    },
+    {
+     "id": "31e3c8b7efb9",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.brooklinen.com/cdn/shop/t/4978/assets/brooklinen-theme.js?v=46274257893110089691797873968"
+    },
+    {
+     "id": "4aadc358e5b2",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://www.brooklinen.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=9122578522 changed (16760 to 16632 bytes)"
+    },
+    {
+     "id": "544f2fdb0daf",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names api.fomo.com, engine.saasler.com, extensions.shopifycdn.com, server.telemetry.services.yofi.ai, shdid.me, shopify-gtm-suite.getelevar.com, tvspix.com, www.brooklinen.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a tex"
+    },
+    {
+     "id": "beab3690ce53",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 6 new or changed, 5 gone (often normal: tokens, prices, A/B tests)"
     }
    ]
   },
@@ -90,12 +447,49 @@
    "platform": "Shopify",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 2891,
+   "code": 1,
+   "ms": 2742,
    "critical": 0,
-   "high": 0,
+   "high": 6,
    "notes": 1,
-   "findings": []
+   "findings": [
+    {
+     "id": "de48b8f95947",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://assets.videowise.com/client.js.gz changed (103708 to 103789 bytes)"
+    },
+    {
+     "id": "d3b50f173273",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://backinstock.useamp.com/widget/90908_1792615660.js?category=bis&v=6 changed (220371 to 220403 bytes)"
+    },
+    {
+     "id": "ba66e7ad00e1",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js changed (751 to 778 bytes)"
+    },
+    {
+     "id": "ee791f187f2d",
+     "level": "high",
+     "code": "script_hides_address",
+     "detail": "https://static.klaviyo.com/onsite/js/Q58vDd/klaviyo.js?company_id=Q58vDd changed and now names static-tracking.klaviyo.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host), which it did not before; a text search would miss it"
+    },
+    {
+     "id": "80d1573afc7e",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://www.skullcandy.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=3839426617 changed (16905 to 16777 bytes)"
+    },
+    {
+     "id": "6e261b600eda",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 3 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://www.burton.com",
@@ -103,16 +497,46 @@
    "mode": "plain",
    "step": "check",
    "code": 1,
-   "ms": 3476,
-   "critical": 0,
-   "high": 1,
-   "notes": 2,
+   "ms": 3974,
+   "critical": 1,
+   "high": 5,
+   "notes": 3,
    "findings": [
     {
-     "id": "0e55b7466773",
+     "id": "48cf9f2c749b",
+     "level": "critical",
+     "code": "inline_names_new_host",
+     "detail": "code written into the page now names server.telemetry.services.yofi.ai, shpfy-app.contentsquare.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "a78c8636b41a",
      "level": "high",
      "code": "script_changed",
-     "detail": "https://static.runconverge.com/pixels/zkBsBF.js changed (234703 to 234703 bytes)"
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js changed (751 to 778 bytes)"
+    },
+    {
+     "id": "9283cf83aa95",
+     "level": "high",
+     "code": "script_hides_address",
+     "detail": "https://static.klaviyo.com/onsite/js/VBxQ9i/klaviyo.js?company_id=VBxQ9i changed and now names static-tracking.klaviyo.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host), which it did not before; a text search would miss it"
+    },
+    {
+     "id": "a05d9beb7fe4",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://www.burton.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=3821863169 changed (16788 to 16660 bytes)"
+    },
+    {
+     "id": "7b897e3e87c4",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names api-r3.tagalys.com, events.shoplift.ai, extensions.shopifycdn.com, server.telemetry.services.yofi.ai, services.nofraud.com, shpfy-app.contentsquare.com, www.burton.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text "
+    },
+    {
+     "id": "eeb87459a98a",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 4 new or changed, 3 gone (often normal: tokens, prices, A/B tests)"
     }
    ]
   },
@@ -121,12 +545,55 @@
    "platform": "Shopify",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 2191,
+   "code": 1,
+   "ms": 2923,
    "critical": 0,
-   "high": 0,
-   "notes": 0,
-   "findings": []
+   "high": 7,
+   "notes": 3,
+   "findings": [
+    {
+     "id": "c48dd88c5480",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/extensions/01a29837-de3d-7c23-99b0-5235746d5a73/regios-automatic-discounts-1703-9bccc41a4bf8bf5817c59d98fe97c5fb3c65e64828a0d9c39787e0b9a0edca20/assets/regios_add_to_cart_embed.js"
+    },
+    {
+     "id": "88e166c782b1",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/extensions/01a29837-de3d-7c23-99b0-5235746d5a73/regios-automatic-discounts-1703-9bccc41a4bf8bf5817c59d98fe97c5fb3c65e64828a0d9c39787e0b9a0edca20/assets/regios_discounts_embed.js"
+    },
+    {
+     "id": "3016818c1046",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/extensions/01a299c4-dc88-71d5-af36-c2985408860d/wrapped-3178-2370aaf9c8b959268fc82bb9b6caf496d549b8d03fdf0bb2449fd82e054053c8/assets/wrapped-app-embed.js"
+    },
+    {
+     "id": "0f2470f9a7ae",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js changed (751 to 778 bytes)"
+    },
+    {
+     "id": "8eda02df1a73",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.shopify.com/storefront/web-components/account.js changed (38030 to 38527 bytes)"
+    },
+    {
+     "id": "63e9d60f948a",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://mvmt.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=5355569400 changed (16552 to 16424 bytes)"
+    },
+    {
+     "id": "cf88e5334e6d",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 3 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://www.olivela.com",
@@ -134,16 +601,70 @@
    "mode": "plain",
    "step": "check",
    "code": 1,
-   "ms": 4489,
-   "critical": 0,
-   "high": 1,
-   "notes": 0,
+   "ms": 4881,
+   "critical": 1,
+   "high": 9,
+   "notes": 3,
    "findings": [
     {
-     "id": "1d0f07acdba7",
+     "id": "94c58d169ea8",
+     "level": "critical",
+     "code": "script_changed_names_new_host",
+     "detail": "https://cdn.intelligems.io/esm/10bcf7d8ec7b/bundle.js changed and now names o940103.ingest.sentry.io (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "75e3513663fc",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/extensions/01a2974a-a967-7478-bca0-9b37f1a2d5fb/the-floorr-30-cc3758e6518b8ea3a9f64e4d8dd3f4d00cca01f9a807522c34e288e6e81faef9/assets/attribution.js"
+    },
+    {
+     "id": "c2064cb6063c",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/extensions/01a29822-4a1f-70b9-aa35-e16c6691ad97/littledata-180-2ea72881ce08203e1fa6b43717e4666779a39f0bd73e4d38ee823314bd1c8246/assets/colibrius-aw.js"
+    },
+    {
+     "id": "86f1d23f148c",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/extensions/01a29822-4a1f-70b9-aa35-e16c6691ad97/littledata-180-2ea72881ce08203e1fa6b43717e4666779a39f0bd73e4d38ee823314bd1c8246/assets/colibrius-g.js"
+    },
+    {
+     "id": "54dca8ed4a81",
      "level": "high",
      "code": "script_changed",
-     "detail": "https://cdn.intelligems.io/esm/10bcf7d8ec7b/bundle.js changed (269866 to 269872 bytes)"
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js changed (751 to 778 bytes)"
+    },
+    {
+     "id": "f9fdcb08712e",
+     "level": "high",
+     "code": "script_hides_address",
+     "detail": "https://static.klaviyo.com/onsite/js/RfL9z2/klaviyo.js?company_id=RfL9z2 changed and now names static-tracking.klaviyo.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host), which it did not before; a text search would miss it"
+    },
+    {
+     "id": "7f4cfa93a825",
+     "level": "high",
+     "code": "script_hides_address",
+     "detail": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=RfL9z2 changed and now names static-tracking.klaviyo.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host), which it did not before; a text search would miss it"
+    },
+    {
+     "id": "e495a17f7f8d",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://www.olivela.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2449342600 changed (16925 to 16797 bytes)"
+    },
+    {
+     "id": "e09c1d94be02",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names bat.bing.com, collect.bogos.io, connect.nosto.com, ecom-sh-app.thefloorr.com, extensions.shopifycdn.com, www.olivela.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text search would miss it"
+    },
+    {
+     "id": "b6bd065a11c3",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 4 new or changed, 3 gone (often normal: tokens, prices, A/B tests)"
     }
    ]
   },
@@ -153,7 +674,7 @@
    "mode": "plain",
    "step": "check",
    "code": 0,
-   "ms": 1817,
+   "ms": 2166,
    "critical": 0,
    "high": 0,
    "notes": 1,
@@ -165,16 +686,64 @@
    "mode": "plain",
    "step": "check",
    "code": 1,
-   "ms": 3833,
-   "critical": 0,
-   "high": 1,
+   "ms": 4135,
+   "critical": 2,
+   "high": 7,
    "notes": 1,
    "findings": [
     {
-     "id": "2002a5e16cd3",
+     "id": "081e5f98f7fa",
+     "level": "critical",
+     "code": "script_changed_names_new_host",
+     "detail": "https://cdn.intelligems.io/esm/74f1b220e7d6/bundle.js changed and now names o940103.ingest.sentry.io (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "59d9a511d4b1",
+     "level": "critical",
+     "code": "inline_names_new_host",
+     "detail": "code written into the page now names shdid.me (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "3995df16be73",
      "level": "high",
      "code": "script_changed",
-     "detail": "https://cdn.intelligems.io/esm/74f1b220e7d6/bundle.js changed (277977 to 277983 bytes)"
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js changed (751 to 778 bytes)"
+    },
+    {
+     "id": "1eea46845c74",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.shop-login-button.en.esm.js changed (1821 to 1891 bytes)"
+    },
+    {
+     "id": "b839369e1255",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://dr4qe3ddw9y32.cloudfront.net/awin-shopify-app-embed.js?aid=126893&v=shopifyApp_5.11.0 changed (19088 to 17395 bytes)"
+    },
+    {
+     "id": "b381bba9b844",
+     "level": "high",
+     "code": "script_hides_address",
+     "detail": "https://static.klaviyo.com/onsite/js/JpiXrs/klaviyo.js?company_id=JpiXrs changed and now names static-tracking.klaviyo.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host), which it did not before; a text search would miss it"
+    },
+    {
+     "id": "93dacddee084",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://www.puravidabracelets.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=3930947670 changed (16780 to 16652 bytes)"
+    },
+    {
+     "id": "0fffebf067d7",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names bat.bing.com, extensions.shopifycdn.com, shdid.me, shopify-gtm-suite.getelevar.com, shopify-server.getredo.com, www.puravidabracelets.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text search would miss it"
+    },
+    {
+     "id": "73f3d5eac27f",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 4 new or changed, 3 gone (often normal: tokens, prices, A/B tests)"
     }
    ]
   },
@@ -183,24 +752,572 @@
    "platform": "Shopify",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 2231,
+   "code": 1,
+   "ms": 2568,
    "critical": 0,
-   "high": 0,
-   "notes": 0,
-   "findings": []
+   "high": 43,
+   "notes": 42,
+   "findings": [
+    {
+     "id": "5c27951e7f48",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/(_locale)._index-CYkyW8gr.js"
+    },
+    {
+     "id": "82d540f10cd9",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/BackInStockModal-SQZwX1OY.js"
+    },
+    {
+     "id": "11a3219eab20",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/CartPage-BKAJ2ZW6.js"
+    },
+    {
+     "id": "4b1bcbfc6c17",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/FloatingSamSam-C57gS3Yd.js"
+    },
+    {
+     "id": "d82ec3b1e21b",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/Image-Xdx4Y9gf.js"
+    },
+    {
+     "id": "e59d58f9d30e",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/Link-Z9OR5Hc3.js"
+    },
+    {
+     "id": "1e733cefb0e5",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/LoadingDots-GHoOJU4p.js"
+    },
+    {
+     "id": "b39677bf8738",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/Markdown-CcKeMkdX.js"
+    },
+    {
+     "id": "8d9c600aaefc",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/Money-CvEaEJmK.js"
+    },
+    {
+     "id": "695a51b2562d",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/Pagination-DCjFbANp.js"
+    },
+    {
+     "id": "c4234c83cbe6",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/PouchIcon-COB5HCje.js"
+    },
+    {
+     "id": "b8417c3eef3f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/ProductItem-BJ_pBZZE.js"
+    },
+    {
+     "id": "2110aad75fa3",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/PromotionImages-Ctlp15T-.js"
+    },
+    {
+     "id": "9873218beb5c",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/RichText-pAs4tGuq.js"
+    },
+    {
+     "id": "3598a9c5d02f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/Select-DiS4qfgA.js"
+    },
+    {
+     "id": "27fbb5e6b574",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/Spinner-dvgvH4IJ.js"
+    },
+    {
+     "id": "fec40ef793e5",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/StyledLink-B-MS5XCk.js"
+    },
+    {
+     "id": "d4d73ffffd04",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/chunk-Z7SQORRT-D4w1_js1.js"
+    },
+    {
+     "id": "6d3bc4b4a07c",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/constants-CpLrdIoX.js"
+    },
+    {
+     "id": "8aef4154d9a2",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/entry.client-BDr_UgU5.js"
+    },
+    {
+     "id": "cacbf4eeacc1",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/index-BKWK8GYl.js"
+    },
+    {
+     "id": "de0a13972ef0",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/index-CWv47J7b.js"
+    },
+    {
+     "id": "6e23bcd1e674",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/index-uBRhRUFo.js"
+    },
+    {
+     "id": "cdf667226127",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/jsx-runtime-CRwH_K52.js"
+    },
+    {
+     "id": "8ece0660784b",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/manifest-dfa7e50e.js"
+    },
+    {
+     "id": "4cb9084ffe00",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/menu-BXf3Qv0h.js"
+    },
+    {
+     "id": "f36672c323d4",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/navigation-BwI0_1NY.js"
+    },
+    {
+     "id": "b1f1cd03308d",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/pack-context-CKy6pO25.js"
+    },
+    {
+     "id": "304de82dcfe4",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/quickBuyDetails-DDCfVVkR.js"
+    },
+    {
+     "id": "314814375687",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/render-sections-BEt2lGTX.js"
+    },
+    {
+     "id": "8e8117642ae5",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/root-D2nlQXAE.js"
+    },
+    {
+     "id": "e63e9d4158f2",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/root-DUAQngEd.js"
+    },
+    {
+     "id": "551f540cc4ee",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/seo.utils-CDbYrdml.js"
+    },
+    {
+     "id": "0149b10af63e",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/storage.utils-C-YYsyL6.js"
+    },
+    {
+     "id": "df1028e55c74",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/store.utils-CBaBwVHi.js"
+    },
+    {
+     "id": "548fd6ea0d26",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/use-owner-CoFAgvKn.js"
+    },
+    {
+     "id": "5ad1b6d7b190",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/useMatchMedia-BFJqPIFm.js"
+    },
+    {
+     "id": "50b55235b2e1",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/useMoney-DkjA7C4T.js"
+    },
+    {
+     "id": "142f9dab8541",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/useProductByHandle-C9xMktLl.js"
+    },
+    {
+     "id": "96e676f44de8",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/useProductById-pCLYyWdB.js"
+    },
+    {
+     "id": "841772d3f545",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/usePromobar-D1roef2P.js"
+    },
+    {
+     "id": "3b8ea29a45d1",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/28894/19074/39401/5491574/assets/useYotpoRefreshOnMount-D2X7gKjd.js"
+    },
+    {
+     "id": "974e75c164cc",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://www.burrow.com",
    "platform": "Shopify",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 1856,
+   "code": 1,
+   "ms": 2689,
    "critical": 0,
-   "high": 0,
-   "notes": 0,
-   "findings": []
+   "high": 48,
+   "notes": 47,
+   "findings": [
+    {
+     "id": "db06dfbdef01",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/Aside-YVO_9I3d.js"
+    },
+    {
+     "id": "1c4cb4f4cb66",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/DynamicContentSection-Brrck4Pp.js"
+    },
+    {
+     "id": "4fd14853b8c7",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/Image-BK1BFZv4.js"
+    },
+    {
+     "id": "544ae465684b",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/MiniCartPromoTracker-u3iv7PBU.js"
+    },
+    {
+     "id": "95f30e9de323",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/Money-BzPaZAGy.js"
+    },
+    {
+     "id": "accfb6b30dbe",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ProductItem-Bh9VUkKG.js"
+    },
+    {
+     "id": "03f48940e69f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ShippingInfo-E4OBc4dc.js"
+    },
+    {
+     "id": "5ec0ebe4ff2f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ShippingInfo.helpers-3cA_rzu8.js"
+    },
+    {
+     "id": "5c92ccb61304",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/_index-DvxGiDXJ.js"
+    },
+    {
+     "id": "7eeae9507e11",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/analytics.utils-DYfEfFIJ.js"
+    },
+    {
+     "id": "48e0f6028b2d",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/cartActionChannel-CmZaYTYN.js"
+    },
+    {
+     "id": "a4d73d723667",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/chunk-QUQL4437-B_1Zkh_3.js"
+    },
+    {
+     "id": "ef6bcca229bc",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/client-BzM2414J.js"
+    },
+    {
+     "id": "e4435c55bf1f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/clsx-NYmZt-nN.js"
+    },
+    {
+     "id": "af57c63c3220",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/constants-B9-c8iJh.js"
+    },
+    {
+     "id": "f3f5de7f70f3",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/dist-Djlpc4Ys.js"
+    },
+    {
+     "id": "20ce3c024642",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/emotion-unitless.esm-CFmDQ4j7.js"
+    },
+    {
+     "id": "c6d20df10fcd",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/entry.client-DOgZDLZf.js"
+    },
+    {
+     "id": "6f7d7f01fd5f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/errorUtils-rjxj4GMX.js"
+    },
+    {
+     "id": "199b3d580e20",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/faqSchema-BhDovVgu.js"
+    },
+    {
+     "id": "6b6f5fc13d1e",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/filterInteraction-C7iIe3Wq.js"
+    },
+    {
+     "id": "3a10e37936ea",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/gladlyHelpCenter.constants-D0Ox36F7.js"
+    },
+    {
+     "id": "f6d2f3dae4b9",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/gutters.css-DTVL41Tv.js"
+    },
+    {
+     "id": "e16549b33878",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/hydrogen-z0-Y2DqW.js"
+    },
+    {
+     "id": "03ea101dc41a",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/index.browser-VFcHTAW2.js"
+    },
+    {
+     "id": "331a13cd4552",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/interpolateTemplate-Y0qA5b3F.js"
+    },
+    {
+     "id": "ffa24719cf89",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/jsx-runtime-GB5LtDVb.js"
+    },
+    {
+     "id": "dcdddea234f5",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/maxModuleWidths.css-DTlR9Mc_.js"
+    },
+    {
+     "id": "ef9fb74fc7c0",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/middleware-3p6SInGv.js"
+    },
+    {
+     "id": "0e6a16ae0b53",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/ogImage-Bjgl8PNn.js"
+    },
+    {
+     "id": "71a7c7f24758",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/production-CRatoei_.js"
+    },
+    {
+     "id": "63dc3b1daa9b",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/provider-BFeI77v-.js"
+    },
+    {
+     "id": "d597911ee0f3",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/quickShipTabTracking-CBEfkmba.js"
+    },
+    {
+     "id": "d33b75b412c8",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/react-BEz68c0r.js"
+    },
+    {
+     "id": "13571ce74608",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/react-dom-gf_GFoMn.js"
+    },
+    {
+     "id": "3a8be3825df5",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/root-BQFljvdO.js"
+    },
+    {
+     "id": "fc700d3c6ca5",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/rootCart.constants-Dyc3LAOi.js"
+    },
+    {
+     "id": "7ab592e2a31d",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/sdk-CzrcVdiA.js"
+    },
+    {
+     "id": "59f87acf2156",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/toString-Csn9qZAv.js"
+    },
+    {
+     "id": "70f391ed86db",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/trackingEvents-C34yyNYj.js"
+    },
+    {
+     "id": "17f066baabde",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/tslib.es6-BXuttclk.js"
+    },
+    {
+     "id": "800cb261939c",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/types-LOmQIaFR.js"
+    },
+    {
+     "id": "cfd34476bb8d",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/useRootSettings-DdlVOGrr.js"
+    },
+    {
+     "id": "306b5394b1b2",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/useSegmentCartAttributes-C7ZITeGM.js"
+    },
+    {
+     "id": "3060f94840b3",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/useSwatchContext-oCmW6y-i.js"
+    },
+    {
+     "id": "384200a55a32",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/utils-C2GhsrlY.js"
+    },
+    {
+     "id": "5262472c60e7",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/oxygen-v2/43330/38238/80404/5491046/assets/visual-editing-DYHthmZn.js"
+    },
+    {
+     "id": "0809aec0c6d3",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://store.ubi.com",
@@ -208,7 +1325,7 @@
    "mode": "plain",
    "step": "check",
    "code": 0,
-   "ms": 3802,
+   "ms": 4490,
    "critical": 0,
    "high": 0,
    "notes": 0,
@@ -219,12 +1336,31 @@
    "platform": "SFCC",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 2141,
-   "critical": 0,
-   "high": 0,
+   "code": 1,
+   "ms": 2169,
+   "critical": 1,
+   "high": 2,
    "notes": 0,
-   "findings": []
+   "findings": [
+    {
+     "id": "62f66b69adb7",
+     "level": "critical",
+     "code": "inline_names_new_host",
+     "detail": "code written into the page now names applepay.cdn-apple.com, pay.google.com, www.paypal.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "8851754b8703",
+     "level": "high",
+     "code": "script_hides_address",
+     "detail": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VeWB6c changed and now names static-tracking.klaviyo.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host), which it did not before; a text search would miss it"
+    },
+    {
+     "id": "4eb499ca4399",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names applepay.cdn-apple.com, pay.google.com, www.camelbak.com, www.paypal.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text search would miss it"
+    }
+   ]
   },
   {
    "store": "https://www.helzberg.com",
@@ -232,22 +1368,16 @@
    "mode": "plain",
    "step": "check",
    "code": 1,
-   "ms": 8522,
-   "critical": 0,
-   "high": 2,
-   "notes": 0,
+   "ms": 8153,
+   "critical": 1,
+   "high": 0,
+   "notes": 2,
    "findings": [
     {
-     "id": "c965c8226964",
-     "level": "high",
-     "code": "script_changed",
-     "detail": "https://js.squarecdn.com/square-marketplace.js changed (517980 to 518712 bytes)"
-    },
-    {
-     "id": "60bad0c2dccb",
-     "level": "high",
-     "code": "script_changed",
-     "detail": "https://pay.google.com/gp/p/js/pay.js changed (257949 to 257633 bytes)"
+     "id": "db058172701e",
+     "level": "critical",
+     "code": "script_changed_names_new_host",
+     "detail": "https://js.klarna.com/web-sdk/v1/klarna.js changed and now names o24547.ingest.sentry.io (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
     }
    ]
   },
@@ -257,19 +1387,32 @@
    "mode": "browser",
    "step": "record",
    "code": 3,
-   "ms": 25769
+   "ms": 27737
   },
   {
    "store": "https://www.loft.com",
    "platform": "SFCC",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 2557,
+   "code": 1,
+   "ms": 3021,
    "critical": 0,
-   "high": 0,
-   "notes": 0,
-   "findings": []
+   "high": 2,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "27275b4e2b09",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://assets.adobedtm.com/277be795f67a/4b1fb8bca147/launch-9a73d60ee7dc.min.js changed (753171 to 742284 bytes)"
+    },
+    {
+     "id": "017540e471fc",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://assets.eshopworld.com/public/extensions/purpur/40960d34-83df-46f1-9008-350c430d9ef1.js changed (563181 to 563162 bytes)"
+    }
+   ]
   },
   {
    "store": "https://www.paulaschoice.com",
@@ -277,7 +1420,7 @@
    "mode": "plain",
    "step": "check",
    "code": 0,
-   "ms": 1494,
+   "ms": 1832,
    "critical": 0,
    "high": 0,
    "notes": 0,
@@ -289,7 +1432,7 @@
    "mode": "plain",
    "step": "check",
    "code": 0,
-   "ms": 3293,
+   "ms": 3782,
    "critical": 0,
    "high": 0,
    "notes": 0,
@@ -301,7 +1444,7 @@
    "mode": "plain",
    "step": "check",
    "code": 0,
-   "ms": 2038,
+   "ms": 2190,
    "critical": 0,
    "high": 0,
    "notes": 0,
@@ -312,62 +1455,24 @@
    "platform": "Next.js",
    "mode": "plain",
    "step": "check",
-   "code": 1,
-   "ms": 5296,
+   "code": 0,
+   "ms": 7406,
    "critical": 0,
-   "high": 1,
+   "high": 0,
    "notes": 1,
-   "findings": [
-    {
-     "id": "7b8e1848778d",
-     "level": "high",
-     "code": "inline_changed",
-     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
-    }
-   ]
+   "findings": []
   },
   {
    "store": "https://www.nike.com",
    "platform": "Next.js",
    "mode": "browser",
    "step": "check",
-   "code": 1,
-   "ms": 16317,
+   "code": 0,
+   "ms": 18556,
    "critical": 0,
-   "high": 5,
+   "high": 0,
    "notes": 3,
-   "findings": [
-    {
-     "id": "abf158a3a80d",
-     "level": "high",
-     "code": "runtime_script_changed",
-     "detail": "https://bat.bing.com/p/action/175017889.js, added while the page ran, changed (398 to 399 bytes) and names no new host"
-    },
-    {
-     "id": "aa9e628a9ac1",
-     "level": "high",
-     "code": "runtime_script_changed",
-     "detail": "https://www.nike.com/mtrx9k/?id=GTM-NTF2X45&l=marketingClientDataLayer, added while the page ran, changed (740634 to 740634 bytes) and names no new host"
-    },
-    {
-     "id": "56b762f87476",
-     "level": "high",
-     "code": "runtime_script_changed",
-     "detail": "https://www.nike.com/mtrx9k/uFj3l8bZFSZTesEPnhaDW95r4NEfbNttbdRzH_B0-eBGqYyf1oUdBAcrgh7MWYgM3mCp0UMq1T562iyQhQ, added while the page ran, changed (466882 to 466882 bytes) and names no new host"
-    },
-    {
-     "id": "e5be6ac3f264",
-     "level": "high",
-     "code": "runtime_script_changed",
-     "detail": "https://www.nike.com/mtrx9k/uFj3l8bZFkgvGqZs53j5LalU-9BDc9F6cthpEd1_0-lBuKaK5oUlBDIviV3dB9YXxWT72wpzjTx8i34fgpCF, added while the page ran, changed (615220 to 615220 bytes) and names no new host"
-    },
-    {
-     "id": "7b8e1848778d",
-     "level": "high",
-     "code": "inline_changed",
-     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
-    }
-   ]
+   "findings": []
   },
   {
    "store": "https://www.nintendo.com/us/",
@@ -375,7 +1480,7 @@
    "mode": "plain",
    "step": "check",
    "code": 0,
-   "ms": 1470,
+   "ms": 1446,
    "critical": 0,
    "high": 0,
    "notes": 0,
@@ -386,12 +1491,31 @@
    "platform": "WooCommerce",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 6975,
+   "code": 1,
+   "ms": 5269,
    "critical": 0,
-   "high": 0,
-   "notes": 0,
-   "findings": []
+   "high": 3,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "011aa3474a08",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js?ver=305bd7f2d0e506d115ef changed (32343 to 33873 bytes)"
+    },
+    {
+     "id": "9a3e0b3bfd65",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://woocommerce.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"
+    },
+    {
+     "id": "53d0686da4c7",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names woocommerce.com, wordpress.org in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text search would miss it"
+    }
+   ]
   },
   {
    "store": "https://woocommerce.com/cart/",
@@ -399,16 +1523,70 @@
    "mode": "browser",
    "step": "check",
    "code": 1,
-   "ms": 12855,
+   "ms": 13308,
    "critical": 0,
-   "high": 1,
-   "notes": 3,
+   "high": 10,
+   "notes": 4,
    "findings": [
     {
-     "id": "735a1f4ab56e",
+     "id": "18ee393dc84c",
      "level": "high",
-     "code": "phone_inline_differs",
-     "detail": "the page given to a phone has 1 script(s) a desktop browser is not given, and they put a web address together from pieces or decode one; skimmers do this to hide from scanners"
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names o19233.ingest.sentry.io (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://static-tracking.klaviyo.com/onsite/js/fender_analytics.6d57a3f17c2ac.js?cb=2"
+    },
+    {
+     "id": "27006dc32d1d",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names o19233.ingest.sentry.io (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://static-tracking.klaviyo.com/onsite/js/post_identification_sync.060724981540b.js?cb=2"
+    },
+    {
+     "id": "3e7cc41c9186",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names o19233.ingest.sentry.io (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://static-tracking.klaviyo.com/onsite/js/static.9ccd7583a0f34.js?cb=2"
+    },
+    {
+     "id": "7272b958bead",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names o19233.ingest.sentry.io (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://static-tracking.klaviyo.com/onsite/js/telemetry.88988bde99978.js?cb=2"
+    },
+    {
+     "id": "0e1d2a639efe",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names o19233.ingest.sentry.io (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://static.klaviyo.com/onsite/js/8293.ccca65734454e.js?cb=2"
+    },
+    {
+     "id": "6ac96e497ab8",
+     "level": "high",
+     "code": "runtime_names_new_host",
+     "detail": "a script added while the page ran names o19233.ingest.sentry.io (named in the code; scriptwatch reads code, it cannot see whether data is sent there): https://static.klaviyo.com/onsite/js/default~in_app_forms~signup_forms~reviews.77c812a8e01e8.js?cb=2"
+    },
+    {
+     "id": "ccc0915cf797",
+     "level": "high",
+     "code": "script_hides_address",
+     "detail": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VrfsGg, added while the page ran, changed and now names static-tracking.klaviyo.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host), which it did not before"
+    },
+    {
+     "id": "b4186a79f4b0",
+     "level": "high",
+     "code": "script_hides_address",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-W64W8Q, added while the page ran, changed and now names ad.doubleclick.net, ade.googlesyndication.com, adservice.google.com, analytics.tiktok.com, cct.google, cdn.parsely.com, connect.facebook.net, github.com, insight.adsrvr.org, js.adsrvr.org, js.quali"
+    },
+    {
+     "id": "011aa3474a08",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://woocommerce.com/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js?ver=305bd7f2d0e506d115ef changed (32343 to 33873 bytes)"
+    },
+    {
+     "id": "53d0686da4c7",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names woocommerce.com, wordpress.org in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text search would miss it"
     }
    ]
   },
@@ -418,10 +1596,10 @@
    "mode": "plain",
    "step": "check",
    "code": 0,
-   "ms": 2444,
+   "ms": 10328,
    "critical": 0,
    "high": 0,
-   "notes": 2,
+   "notes": 3,
    "findings": []
   },
   {
@@ -429,72 +1607,103 @@
    "platform": "Magento",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 1436,
-   "critical": 0,
-   "high": 0,
+   "code": 1,
+   "ms": 1282,
+   "critical": 1,
+   "high": 2,
    "notes": 0,
-   "findings": []
+   "findings": [
+    {
+     "id": "7d07e62d8906",
+     "level": "critical",
+     "code": "inline_names_new_host",
+     "detail": "code written into the page now names maps.googleapis.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "d54b7b98c55d",
+     "level": "high",
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names maps.googleapis.com, www.coca-colastore.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text search would miss it"
+    },
+    {
+     "id": "e84d50c7de6a",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
   },
   {
    "store": "https://www.coca-colastore.com",
    "platform": "Magento",
-   "mode": "browser",
-   "step": "check",
-   "code": 0,
-   "ms": 8466,
-   "critical": 0,
-   "high": 0,
-   "notes": 2,
-   "findings": []
-  },
-  {
-   "store": "https://www.berlinpackaging.com",
-   "platform": "BigCommerce",
-   "mode": "plain",
-   "step": "check",
-   "code": 0,
-   "ms": 2946,
-   "critical": 0,
-   "high": 0,
-   "notes": 0,
-   "findings": []
-  },
-  {
-   "store": "https://www.berlinpackaging.com",
-   "platform": "BigCommerce",
    "mode": "browser",
    "step": "check",
    "code": 1,
-   "ms": 11101,
-   "critical": 0,
-   "high": 1,
-   "notes": 4,
+   "ms": 9189,
+   "critical": 1,
+   "high": 2,
+   "notes": 2,
    "findings": [
     {
-     "id": "b3a384854175",
+     "id": "7d07e62d8906",
+     "level": "critical",
+     "code": "inline_names_new_host",
+     "detail": "code written into the page now names maps.googleapis.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "d54b7b98c55d",
      "level": "high",
-     "code": "runtime_script_changed",
-     "detail": "https://consent.cookiebot.com/3753511b-377f-4ac9-a07f-46307a1ba7c6/cc.js?renew=false&referer=www.berlinpackaging.com&dnt=false&init=false, added while the page ran, changed (494032 to 494032 bytes) and names no new host"
+     "code": "inline_hides_address",
+     "detail": "code written into the page now names maps.googleapis.com, www.coca-colastore.com in a hidden form (a user@ part, string escapes, backslashes or a percent-encoded host); a text search would miss it"
+    },
+    {
+     "id": "e84d50c7de6a",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
     }
    ]
+  },
+  {
+   "store": "https://www.berlinpackaging.com",
+   "platform": "BigCommerce",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 3367,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://www.berlinpackaging.com",
+   "platform": "BigCommerce",
+   "mode": "browser",
+   "step": "check",
+   "code": 0,
+   "ms": 14016,
+   "critical": 0,
+   "high": 0,
+   "notes": 5,
+   "findings": []
   },
   {
    "store": "https://www.lacoste.com/us/",
    "platform": "Custom",
    "mode": "plain",
    "step": "check",
-   "code": 1,
-   "ms": 3344,
+   "code": 3,
+   "ms": 222,
    "critical": 0,
    "high": 1,
-   "notes": 3,
+   "notes": 0,
    "findings": [
     {
-     "id": "358ea8805578",
+     "id": "912660eba964",
      "level": "high",
-     "code": "script_added",
-     "detail": "a new script: https://www.lacoste.com/akam/13/59af23dc"
+     "code": "page_not_checked",
+     "detail": "could not read the page (status 403). Nothing on it was checked."
     }
    ]
   },
@@ -503,12 +1712,49 @@
    "platform": "Custom",
    "mode": "plain",
    "step": "check",
-   "code": 0,
-   "ms": 2092,
-   "critical": 0,
-   "high": 0,
-   "notes": 0,
-   "findings": []
+   "code": 1,
+   "ms": 1536,
+   "critical": 1,
+   "high": 5,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "f40fd6573e0e",
+     "level": "critical",
+     "code": "script_added_new_host",
+     "detail": "a new script from a host this page never used: https://fast.fonts.net/jsapi/bd16aca4-c519-460b-b3d9-01e74db801a5.js"
+    },
+    {
+     "id": "cf21ee7d4314",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.patagonia.com/media/outage/assets/js/main.js"
+    },
+    {
+     "id": "c36187fb26c0",
+     "level": "high",
+     "code": "header_changed",
+     "detail": "the strict-transport-security header was removed"
+    },
+    {
+     "id": "ddf5aacbbc41",
+     "level": "high",
+     "code": "header_changed",
+     "detail": "the x-frame-options header was removed"
+    },
+    {
+     "id": "836789638e6a",
+     "level": "high",
+     "code": "header_changed",
+     "detail": "the x-content-type-options header was removed"
+    },
+    {
+     "id": "84cc466aaffb",
+     "level": "high",
+     "code": "csp_changed",
+     "detail": "the page's Content-Security-Policy header was removed"
+    }
+   ]
   },
   {
    "store": "https://www.patagonia.com",
@@ -516,7 +1762,7 @@
    "mode": "browser",
    "step": "check",
    "code": 0,
-   "ms": 7961,
+   "ms": 7854,
    "critical": 0,
    "high": 0,
    "notes": 1,
