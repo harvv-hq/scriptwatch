@@ -15,7 +15,9 @@ what it found.
 - **Seeing the old version again no longer cancels new code.** In `--strict`, a changed file whose
   re-download matched the lock stays HIGH and says the old version was also served.
 - **Long strings are code in `--strict` files.** A string over 40 characters in a script file is
-  compared as code, so a payload swapped into one is HIGH. (Locks from before 0.4.5 have no strict
+  compared as code, so a payload swapped into one is HIGH. One generated token (letters and digits,
+  no spaces, such as a signed value a Shopify app sends on every download) is still a value: it can
+  only run if the file decodes it, and a file that starts decoding is HIGH. (Locks from before 0.4.5 have no strict
   shape: they are compared as before until the next `accept`.)
 - **Hosts the browser would reach.** Scripts are read as UTF-8 (a full-width dot was lost before),
   IPv6 addresses are read as hosts, and `fromCodePoint` and an address cut off inside its host count
