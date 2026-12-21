@@ -152,7 +152,7 @@ test('the command line refuses an incomplete baseline and uses its exit codes (A
       const good = fs.readFileSync(lockFile, 'utf8');
       st.appStatus = 503;
       assert.strictEqual((await run('check')).code, 3, 'an unreadable script is exit 3: could not check');
-      r = await run('accept', '--yes');
+      r = await run('accept', '--yes', '--reason', 'test');
       assert.strictEqual(r.code, 3, r.out);
       assert.strictEqual(fs.readFileSync(lockFile, 'utf8'), good, 'accept overwrote the good baseline');
       st.down = true;

@@ -25,14 +25,16 @@ function window(n) {
     const quiet = read.filter(r => r.code === 0);
     const alerts = read.reduce((n, r) => n + r.critical + r.high, 0);
     const found = read.flatMap(r => r.findings.map(f => ({ ...f, store: r.store, day: r.day })));
-    const labelled = found.filter(f => labels[`${f.day}|${f.store}|${f.id}`]);
-    const falseOnes = labelled.filter(f => labels[`${f.day}|${f.store}|${f.id}`] === 'false');
+    const lab = (f) => { const v = labels[`${f.day}|${f.store}|${f.id}`]; return v && typeof v === 'object' ? v : (v ? { label: v, by: 'a person' } : null); };
+    const labelled = found.filter(f => lab(f) && lab(f).label !== 'unsure');
+    const falseOnes = labelled.filter(f => lab(f).label === 'false');
+    const byPerson = labelled.filter(f => !/\bAI\b/.test(lab(f).by || '')).length;
     out[mode] = {
       days: recent.length, storeDays: m.length, read: read.length, quiet: quiet.length,
       critical: read.reduce((n, r) => n + r.critical, 0), alerts,
       perStoreDay: read.length ? (alerts / read.length).toFixed(2) : 'n/a',
       p50: q(read.map(r => r.ms), 0.5), p95: q(read.map(r => r.ms), 0.95),
-      found: found.length, labelled: labelled.length, falseAlarms: falseOnes.length,
+      found: found.length, labelled: labelled.length, byPerson, falseAlarms: falseOnes.length,
     };
   }
   return out;
@@ -45,7 +47,7 @@ L.push('# scriptwatch public benchmark');
 L.push('');
 L.push(`Written by \`bench/report.js\` from the daily runs on the \`bench-data\` branch. ${days.length} day(s), ${first} to ${last}. Stores: [bench/stores.txt](bench/stores.txt); every lock file and day is on the [bench-data branch](https://github.com/harvv-hq/scriptwatch/tree/bench-data).`);
 L.push('');
-L.push('Each day every store is checked against the day before with `--strict --compare-agents` (the strictest setting), from GitHub\'s machines, then re-recorded. Nothing is changed on any store, so every alert is a real change on the store or a false alarm. A person labels them in `bench/labels.json`; the false-alarm rate counts only labelled alerts.');
+L.push('Each day every store is checked against the day before with `--strict --compare-agents` (the strictest setting), from GitHub\'s machines, then re-recorded. Nothing is changed on any store, so every alert is a real change on the store or a false alarm. Each alert is labelled in `bench/labels.json` with who labelled it and why; the table says how many a person has checked, and the false-alarm rate counts only labelled alerts. The first day after recording is a baseline only, so its row is empty.');
 L.push('');
 for (const [title, n] of [['Last 7 days', 7], ['Last 30 days', 30]]) {
   const w = window(n);
@@ -54,7 +56,7 @@ for (const [title, n] of [['Last 7 days', 7], ['Last 30 days', 30]]) {
   L.push('| Mode | Store-days checked | Could be read | Quiet | Alerts per store per day | CRITICAL | Labelled alerts | False alarms among labelled | Check time, median | Check time, p95 |');
   L.push('|---|---|---|---|---|---|---|---|---|---|');
   for (const [mode, x] of Object.entries(w)) {
-    L.push(`| ${mode === 'plain' ? 'Plain' : 'Chrome (`--browser`)'} | ${x.storeDays} | ${x.read} (${pct(x.read, x.storeDays)}) | ${x.quiet} (${pct(x.quiet, x.read)}) | ${x.perStoreDay} | ${x.critical} | ${x.labelled} of ${x.found} | ${x.labelled ? `${x.falseAlarms} (${pct(x.falseAlarms, x.labelled)})` : 'n/a'} | ${secs(x.p50)} | ${secs(x.p95)} |`);
+    L.push(`| ${mode === 'plain' ? 'Plain' : 'Chrome (`--browser`)'} | ${x.storeDays} | ${x.read} (${pct(x.read, x.storeDays)}) | ${x.quiet} (${pct(x.quiet, x.read)}) | ${x.perStoreDay} | ${x.critical} | ${x.labelled} of ${x.found} (${x.byPerson} by a person) | ${x.labelled ? `${x.falseAlarms} (${pct(x.falseAlarms, x.labelled)})` : 'n/a'} | ${secs(x.p50)} | ${secs(x.p95)} |`);
   }
   L.push('');
 }

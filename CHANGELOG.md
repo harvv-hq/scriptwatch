@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.4.3 (2026-12-21)
+
+One rule now runs every alert: a problem is resolved only by a run that read everything.
+
+- A run that could not read something (a page, a script, the report receiver, a cut-off or damaged
+  report line) never says "all clear", and every problem open before it stays open and is listed as
+  "not re-checked". Before, a damaged report file could send "all clear" with a CRITICAL still open.
+- Not being able to read is a problem of its own: the webhook hears once, gets reminders, and then
+  "checking works again" (with what is still open) or "all clear".
+- Report reading counts lines it could not read instead of skipping them; the receiver's summary
+  says how many.
+- A lock written by setup or init needs a reason on every accept (`--no-require-reason` turns it off);
+  the workflow's accept refuses an empty reason box.
+- setup turns on the strict code checks and the phone comparison by default (`--basic` for the old
+  setting). The workflow reads the webhook, report address and token from repository settings, so
+  turning them on needs no edit.
+- From the first day of the public benchmark (27 stores, 3 hours apart): 13 of the 15 alerts were
+  noise, 2 were real payment-script updates. Quiet from 0.4.3: Akamai Bot Manager (renamed
+  /akam/ scripts and its sensor), Google Tag Manager served from the store's own address, and the
+  settings files of Bing ads, Cookiebot, Intelligems and Converge. Each still turns HIGH if it starts
+  decoding text or building an address, and CRITICAL if it names a new website. Labels, with who
+  labelled each and why, are in bench/labels.json.
+- Every command in the README, AGENTS.md and the program's own output names the release it ships in
+  (`#v0.4.3`), and a test fails the build if one names another version.
+
 ## 0.4.2 (2026-12-21)
 
 - Release tags are signed (SSH key in `.github/release-signers`); the README says how to check one.

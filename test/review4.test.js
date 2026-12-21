@@ -87,7 +87,7 @@ test('reports are read one line at a time, only from the days asked for', async 
   fs.writeFileSync(path.join(dir, 'reports-2026-12-20.ndjson'), 'not json\n' + JSON.stringify(row('https://new.example/', '2026-12-20T10:00:00Z')) + '\n');
   const seen = [];
   const n = await R.readRows(dir, Date.parse('2026-12-19T00:00:00Z'), r => seen.push(r.blocked));
-  assert.strictEqual(n, 1);
+  assert.deepStrictEqual(n, { read: 1, unreadable: 1 });
   assert.deepStrictEqual(seen, ['https://new.example/']);
   const src = fs.readFileSync(path.join(ROOT, 'src', 'reports.js'), 'utf8');
   assert.match(src, /createReadStream/);

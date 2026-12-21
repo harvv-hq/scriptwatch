@@ -1,1 +1,67 @@
-{}
+{
+ "2026-12-21|https://brooklinen.com|7ae227e2d905": {
+  "label": "false",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "Bing ad tag settings file, 399 to 400 bytes, no new host; rebuilt by Bing. Quiet from 0.4.3."
+ },
+ "2026-12-21|https://www.burton.com|0e55b7466773": {
+  "label": "false",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "A tracking pixel's settings file, same size, no new host. Quiet from 0.4.3."
+ },
+ "2026-12-21|https://www.olivela.com|1d0f07acdba7": {
+  "label": "false",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "A/B test bundle, +6 bytes, no new host. Quiet from 0.4.3."
+ },
+ "2026-12-21|https://www.puravidabracelets.com|2002a5e16cd3": {
+  "label": "false",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "A/B test bundle, +6 bytes, no new host. Quiet from 0.4.3."
+ },
+ "2026-12-21|https://www.helzberg.com|c965c8226964": {
+  "label": "real",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "Square payments SDK, +732 bytes: a real vendor update to a payment script. Kept as an alarm on purpose."
+ },
+ "2026-12-21|https://www.helzberg.com|60bad0c2dccb": {
+  "label": "real",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "Google Pay pay.js, -316 bytes: a real vendor update to a payment script. Kept as an alarm on purpose."
+ },
+ "2026-12-21|https://www.nike.com|7b8e1848778d": {
+  "label": "false",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "Inline script with per-visit values; strict mode alarms on it."
+ },
+ "2026-12-21|https://www.nike.com|abf158a3a80d": {
+  "label": "false",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "Bing ad tag settings, Akamai sensor or first-party Tag Manager, added while the page ran, no new host. Quiet from 0.4.3."
+ },
+ "2026-12-21|https://www.nike.com|aa9e628a9ac1": {
+  "label": "false",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "Bing ad tag settings, Akamai sensor or first-party Tag Manager, added while the page ran, no new host. Quiet from 0.4.3."
+ },
+ "2026-12-21|https://www.nike.com|56b762f87476": {
+  "label": "false",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "Bing ad tag settings, Akamai sensor or first-party Tag Manager, added while the page ran, no new host. Quiet from 0.4.3."
+ },
+ "2026-12-21|https://www.nike.com|e5be6ac3f264": {
+  "label": "false",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "Bing ad tag settings, Akamai sensor or first-party Tag Manager, added while the page ran, no new host. Quiet from 0.4.3."
+ },
+ "2026-12-21|https://www.berlinpackaging.com|b3a384854175": {
+  "label": "false",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "Cookiebot banner settings file, no new host. Quiet from 0.4.3."
+ },
+ "2026-12-21|https://www.lacoste.com/us/|358ea8805578": {
+  "label": "false",
+  "by": "harvv-agent (AI, from the evidence; not yet checked by a person)",
+  "why": "Akamai Bot Manager script renamed (/akam/13/<id>). Treated as one script from 0.4.3."
+ }
+}

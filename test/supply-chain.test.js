@@ -45,7 +45,8 @@ test('the workflow setup writes is pinned, split and read-only where it runs on 
   assert.match(record, /contents: write/);
   assert.match(record, /workflow_dispatch/);
   assert.match(wf, /^permissions: \{\}$/m);
-  assert.match(check, /# reports-url:/);
+  assert.match(check, /reports-url: \$\{\{ vars.SCRIPTWATCH_REPORTS_URL \}\}/);
+  assert.match(check, /webhook: \$\{\{ secrets.SCRIPTWATCH_WEBHOOK \}\}/);
   for (const [name, p] of Object.entries(PINS)) assert.match(p.sha, /^[0-9a-f]{40}$/, name);
 });
 

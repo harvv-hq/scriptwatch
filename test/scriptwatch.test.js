@@ -200,8 +200,13 @@ test('the command line: init, check, change, check fails, accept, check passes',
     assert.match(bad.out, /CRITICAL/);
     assert.match(bad.out, /collect\.evil\.example/);
     assert.strictEqual((await run('check')).code, 1, 'stays red until accepted');
-    assert.strictEqual((await run('accept')).code, 2, 'accepted a CRITICAL change without --yes');
-    assert.strictEqual((await run('accept', '--yes')).code, 0);
+    const noYes = await run('accept', '--reason', 'test');
+    assert.strictEqual(noYes.code, 2, 'accepted a CRITICAL change without --yes');
+    assert.match(noYes.out, /CRITICAL/);
+    const noWhy = await run('accept', '--yes');
+    assert.strictEqual(noWhy.code, 2, 'accepted with no reason');
+    assert.match(noWhy.out, /needs a reason/);
+    assert.strictEqual((await run('accept', '--yes', '--reason', 'our own test change')).code, 0);
     assert.strictEqual((await run('check')).code, 0);
     const j = JSON.parse((await run('check', '--json')).out);
     assert.deepStrictEqual(j.findings, []);

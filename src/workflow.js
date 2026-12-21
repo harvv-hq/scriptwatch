@@ -11,7 +11,7 @@ const WORKFLOW = (lock, o, self) => {
   return `# Written by scriptwatch setup: tells you when a script on these pages changes.
 # Docs: https://github.com/harvv-hq/scriptwatch   What a finding means: https://harvv.com/magecart?utm_source=github&utm_medium=scriptwatch&utm_campaign=workflow
 # GitHub starts scheduled jobs late (often hours apart); a failed run emails you.
-# Every 'uses:' is pinned to a commit SHA on purpose. Do not change one to a tag such as @v0 or @main,
+${self.pinned ? "# Every 'uses:' is pinned to a commit SHA on purpose." : `# scriptwatch is pinned to the release tag v${self.version}, which cannot be moved; scriptwatch setup writes its commit SHA instead.`} Never change one to @v0 or @main,
 # and do not give the 'check' job more permissions: it runs on a schedule, with no one watching.
 name: scriptwatch
 on:
@@ -25,7 +25,7 @@ on:
         options: [check, record, accept]
         default: check
       reason:
-        description: 'For accept: what changed and who approved it'
+        description: 'For accept (needed): what changed and who approved it'
         default: ''
 permissions: {}
 jobs:
@@ -55,10 +55,10 @@ ${pages ? `          pages: |\n${pages}\n` : ''}${opts}
       - uses: ${sw}
         with:
 ${opts}
-          # webhook: \${{ secrets.SLACK_WEBHOOK }}   # optional: Slack, Discord or Teams
-          # Optional: hear from real shoppers' browsers too (see the README, "Hear from real browsers").
-          # reports-url: https://reports.your-site.example/r/<path secret>/summary
-          # reports-token: \${{ secrets.SCRIPTWATCH_READ_TOKEN }}
+          # Each of these is off while it is empty. Set them in Settings > Secrets and variables > Actions.
+          webhook: \${{ secrets.SCRIPTWATCH_WEBHOOK }}                # Slack, Discord or Teams
+          reports-url: \${{ vars.SCRIPTWATCH_REPORTS_URL }}           # your reports serve receiver's /summary address
+          reports-token: \${{ secrets.SCRIPTWATCH_READ_TOKEN }}
 `;
 };
 

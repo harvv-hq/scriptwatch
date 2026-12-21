@@ -30,6 +30,10 @@ jobs:
       - run: npm test 2>&1 | tee test-output.txt; test "${PIPESTATUS[0]}" = 0
       - run: |
           if grep -q 'Puppeteer is not installed' test-output.txt; then echo "::error::browser tests were skipped"; exit 1; fi
+      - name: the tag names this package's version
+        run: |
+          v="v$(node -p 'require("./package.json").version')"
+          [ "$GITHUB_REF_NAME" = "$v" ] || { echo "::error::tag $GITHUB_REF_NAME but package.json is $v"; exit 1; }
       - name: the tag is on main
         run: |
           git fetch -q --no-tags origin main
