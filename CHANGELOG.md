@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.2 (2026-12-21)
+
+- Release tags are signed (SSH key in `.github/release-signers`); the README says how to check one.
+- The pull-request check lists lines for a maintainer to read and no longer blocks; main requires an
+  approval from someone who did not write the change, after its last push.
+
 ## 0.4.1 (2026-12-21)
 
 - The release workflow attaches the packed release to a draft and then publishes it: releases here are

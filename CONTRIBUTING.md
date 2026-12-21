@@ -31,7 +31,7 @@ The `pr-review` check reads the change as text. It never runs the contributed co
 cannot write to the repository. Tests for pull requests from forks run without secrets, and no workflow runs
 for someone outside the project until a maintainer has looked at the change and approved the run.
 
-A listed line does not mean the change is bad. It means a person, not a bot or an AI assistant, has to read
+Every pull request to `main` needs an approval from someone who did not write it, given after its last push, and the tests (Node 20, 22, 24 and Chrome) must pass. A listed line does not mean the change is bad. It means a person, not a bot or an AI assistant, has to read
 it. Maintainers do not merge on an AI assistant's review alone, and do not merge their own change to a
 guarded file without a second code owner.
 
