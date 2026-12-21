@@ -226,7 +226,7 @@ CI runs them on Node 20, 22 and 24, and in Chrome, on every push and pull reques
 
 ## Who built it
 
-[Harvv](https://harvv.com/?utm_source=github&utm_medium=scriptwatch&utm_campaign=readme_about) runs a script on its customers' pages, checkout included, which makes it the kind of trusted tag attackers ride in on. We check every 15 minutes that the script we serve is byte for byte the one we built. scriptwatch is that check, made general so you can point it at every script on your own pages.
+[Harvv](https://harvv.com/?utm_source=github&utm_medium=scriptwatch&utm_campaign=readme_about) runs a script on its customers' pages, checkout included, which makes it the kind of trusted tag attackers ride in on. scriptwatch is the check we wanted for that kind of script, made general so you can point it at every script on your own pages.
 
 ## License
 
