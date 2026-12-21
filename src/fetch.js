@@ -79,6 +79,16 @@ function checkedLookup(opts) {
   };
 }
 
+// Connections are kept open and reused for the same host, as fetch() does. A pooled connection was
+// checked when it was opened, and the two pools (private allowed or not) are never shared.
+const AGENTS = {};
+function agentFor(protocol, opts) {
+  const k = protocol + (opts.allowPrivate ? 'p' : '') + (opts._lookup ? 't' : '');
+  if (opts._lookup) return false;
+  if (!AGENTS[k]) { const m = protocol === 'https:' ? require('https') : require('http'); AGENTS[k] = new m.Agent({ keepAlive: true, maxSockets: 8, timeout: 30000 }); }
+  return AGENTS[k];
+}
+
 function pinnedFetch(href, init, opts) {
   return new Promise((resolve, reject) => {
     const u = new URL(href);
@@ -86,7 +96,7 @@ function pinnedFetch(href, init, opts) {
     const zlib = require('zlib');
     const req = mod.request({
       protocol: u.protocol, hostname: u.hostname.replace(/^\[|\]$/g, ''), port: u.port || undefined, path: u.pathname + u.search, method: 'GET',
-      headers: { ...init.headers, 'Accept-Encoding': 'gzip, deflate, br' }, lookup: checkedLookup(opts), agent: false,
+      headers: { ...init.headers, 'Accept-Encoding': 'gzip, deflate, br' }, lookup: checkedLookup(opts), agent: agentFor(u.protocol, opts),
     }, (res) => {
       const headers = new Headers();
       for (const [k, v] of Object.entries(res.headers)) headers.set(k, Array.isArray(v) ? v.join(', ') : String(v));

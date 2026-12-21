@@ -279,7 +279,7 @@ function buildsAddress(text) {
   const t = String(text).slice(0, 200000);
   return /["'`](?:https?:)?\/\/["'`]\s*\+/.test(t) || /\batob\s*\(/.test(t) || /String\.fromCharCode\s*\(/.test(t) || /\bfromCodePoint\s*\(/.test(t)
     // A quoted address cut off inside its host ('https://ev' + 'il.example'): the rest is added at run time.
-    || /["'`](?:https?:|wss?:)?\/\/[a-z0-9-]{1,63}["'`]/i.test(t)
+    || /["'`](?:https?:|wss?:)?\/\/(?!localhost["'`])[a-z0-9-]{1,63}["'`]\s*\+/i.test(t)
     || /\.join\(\s*["'`]\.["'`]\s*\)/.test(t) || /\beval\s*\(/.test(t) || /new\s+Function\s*\(/.test(t)
     || /(?:\\x[0-9a-f]{2}){6,}/i.test(t) || /(?:\\u00[0-9a-f]{2}){6,}/i.test(t) || /\.reverse\(\)\.join\(\s*["'`]{2}\s*\)/.test(t);
 }
