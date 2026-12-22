@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T19:16:36.239Z",
+  "taken_at": "2026-12-22T17:02:38.864Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -28,12 +28,12 @@
           "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
           "host": "cdn.shopify.com",
           "kind": "module",
-          "sha256": "6fa689b5e2f2e7b4e8281f9f2d5f2415333ee90a182bf09709d75b5a8aa93b97",
+          "sha256": "715af71c4129e091e20d84929bad1dea670ef3f2d077f3335f8ddf2e90757ef4",
           "bytes": 778,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ed4250edd009fd7787bba9e0cec8ff5f4484aab874bf104296280908df3306ac",
-          "shape_strict": "d059b9abe5f341852f455c0af8242ba9824c3d144185a2d26c39133501ff657f"
+          "shape": "561ef4e0185f0143d4e00ef02a64ced1b7efdf0806262c2ed3685c8de8ad348c",
+          "shape_strict": "a4549a254720044b487de88cdc16bf3a76e9d0edbf0b868957c9d426f4db7535"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
@@ -133,15 +133,15 @@
           "src": "https://us.checkout.gymshark.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=393418",
           "host": "us.checkout.gymshark.com",
           "kind": "classic",
-          "sha256": "58eab0c65f7d2bb80bc459779eeb9b6d06c27a282391fa07d2043907982dc3e9",
-          "bytes": 16645,
+          "sha256": "c3c1994746b234ed32d52515bfa82f8689c17da4ec380328a2f153e6708c0f52",
+          "bytes": 16773,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
             "extensions.shopifycdn.com"
           ],
-          "shape": "44e52affe83b6a11d181f3d4bb60b1c1627fe0918cfd8ca0971a507cf1567bf8",
-          "shape_strict": "c61c0a49abab6e6c82202a9401c920bf4d7bbaedfcc007fd66a3828a25c3ef52"
+          "shape": "7b64f17b8db6e4736fe3f5b008653e5fdaf2704724c4583c29a55a532dc3c265",
+          "shape_strict": "87467b291ba218468456d68eceba10fdfa023ecf9b42b2f26f1442a1ee4c321b"
         }
       ],
       "inline": [
@@ -164,6 +164,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "247908dfea59f3638f2b43abea0d59ec9d01ffb2e4a5ef9a053270260029786f",
+          "shape": "7a5cf980704c33584d81e0b3550c47f9d90fae0af9446bffbb9c069f6004fad2",
+          "bytes": 14072,
+          "kind": "classic"
+        },
+        {
           "sha256": "248cfc01b4eb5ed54adecf29dfd6530eeab09b50fd85fd49ac786f38adc659df",
           "shape": "4a84b6110f4e20ad484ef9a0bab891fa87cf380b925d165a1522fc7b013037ce",
           "bytes": 1511,
@@ -176,27 +182,21 @@
           "kind": "classic"
         },
         {
-          "sha256": "3fa6560edda044e13734f19ccb27798b0c5b195161573705fe1ba23778732d27",
-          "shape": "d55f00a941472d20908be36bd79d30e9b335d3a4c6de7fd655aea7671a729979",
-          "bytes": 166,
-          "kind": "classic"
-        },
-        {
-          "sha256": "52d67ba0a4b958bb32a2aa23d55b29da04b50a9c7ec4ec7bf7d97c4bfebdc2a1",
-          "shape": "0e025121e6c343f31123f26c9ec3ced45e490a3363706d8dc88bbf11dd90a353",
-          "bytes": 4057,
-          "kind": "classic"
-        },
-        {
-          "sha256": "6c25d9e04a1e411e178ea60f380e553ca740fe23d97f54e621dec91a5d9cd160",
-          "shape": "57339969fa95a6d58ae51859c29eee4aa5e6e70c36414aaff4cc234ceed43c8c",
-          "bytes": 14097,
+          "sha256": "63ca107998cf1408d8e043bbce845070e52684730425439798656b70c4d5babf",
+          "shape": "d9ae2184498e1acd1e4e18898285bff6e621195cf660982fbb7083e01d8f735d",
+          "bytes": 23809,
           "kind": "classic"
         },
         {
           "sha256": "6cfaf1e88883cbdd7ccdc8f31538d5262015d8676c0dc6e2c038b0fb9f4bc4ef",
           "shape": "5fcdda3a2de2abf14f9031958604356305c71428d1dbc2cd0fece5798d53c57a",
           "bytes": 1276,
+          "kind": "classic"
+        },
+        {
+          "sha256": "7274b16c200c2be35859aa1896794d0ef82db759b62b9376bcae74d9d06504aa",
+          "shape": "0fa9375487334883a546ff7d671d1454bdf3c360249fb7d41a0adffa31fe707e",
+          "bytes": 1148,
           "kind": "classic"
         },
         {
@@ -224,15 +224,15 @@
           "kind": "handler"
         },
         {
-          "sha256": "82091488863909741b29bbc8d68ca3a686b6cf958ae3f91e094870a0346cfea0",
-          "shape": "b314d427821d5f1d7268be2dc6a8ad04df0bc3d907480bbfe71257c15c7a8428",
-          "bytes": 1577,
+          "sha256": "7e6f151f119be00b8f57480428c68f85f5a63c5483c451b6d7c4ab948207e8f1",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
           "kind": "classic"
         },
         {
-          "sha256": "82ae2732098532eaee27f0a15920fcf415490cfd8526997b52b940ac5548f3ba",
-          "shape": "c0266daae8e2f3642ea9da8a81ebf10362c09d9687e95b3bdf05f41cc7bf0205",
-          "bytes": 22481,
+          "sha256": "82091488863909741b29bbc8d68ca3a686b6cf958ae3f91e094870a0346cfea0",
+          "shape": "b314d427821d5f1d7268be2dc6a8ad04df0bc3d907480bbfe71257c15c7a8428",
+          "bytes": 1577,
           "kind": "classic"
         },
         {
@@ -284,21 +284,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "d538ce7cc15b9f6865f236f5cd6388229441e1a48fed6ed53ac8b9c084489b2e",
-          "shape": "1bf1aaf98884fc036228e9245b6c134b5b7d35f5bd867228505700088100dc97",
-          "bytes": 1149,
-          "kind": "classic"
-        },
-        {
           "sha256": "debe6fa9411b695f8213776ea2a7e717c73bbb6318adb73a3cab610a04fc3c53",
           "shape": "5d85b7d642f1278dc1a50424b9c89bfd01c1971bf6deaf0e3fff5a973171a29f",
           "bytes": 285,
           "kind": "module"
         },
         {
-          "sha256": "f51cc910ec3ec131216bf7632f27078ad8bc77bef6d1302c7142105f525e5d2e",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
+          "sha256": "e1b06aceb3782687ab1fe112a1af2e8b628ba037392ca5227126369504a4647a",
+          "shape": "0e025121e6c343f31123f26c9ec3ced45e490a3363706d8dc88bbf11dd90a353",
+          "bytes": 4057,
           "kind": "classic"
         },
         {
@@ -311,6 +305,12 @@
           "sha256": "fa6b8c6aecb56a233f987d8483444674f0b89a55854325372e3f90ff4a7465db",
           "shape": "fa6b8c6aecb56a233f987d8483444674f0b89a55854325372e3f90ff4a7465db",
           "bytes": 309,
+          "kind": "classic"
+        },
+        {
+          "sha256": "fd501bd9ad180949e906c7e5aab693062f36cafa9296b8008599ab54ba38cbd9",
+          "shape": "d55f00a941472d20908be36bd79d30e9b335d3a4c6de7fd655aea7671a729979",
+          "bytes": 166,
           "kind": "classic"
         }
       ],
@@ -373,6 +373,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "2 high:script_changed, 1 high:inline_changed; reason: benchmark 2026-12-21: daily re-record"
+    },
+    {
+      "at": "2026-12-22T17:02:38.878Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "2 high:script_changed, 1 high:inline_changed; reason: benchmark 2026-12-22: daily re-record"
     }
   ]
 }

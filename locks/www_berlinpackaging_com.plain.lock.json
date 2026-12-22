@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:15:19.867Z",
+  "taken_at": "2026-12-22T17:07:53.424Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -37,7 +37,8 @@
           "bytes": 1060,
           "integrity": null,
           "names_hosts": [],
-          "shape": "29aa75d75184c4b9297a66e3124baa3b05322cc5ca3aa6ed1b7a5e9a0cedf6ab"
+          "shape": "29aa75d75184c4b9297a66e3124baa3b05322cc5ca3aa6ed1b7a5e9a0cedf6ab",
+          "shape_strict": "29aa75d75184c4b9297a66e3124baa3b05322cc5ca3aa6ed1b7a5e9a0cedf6ab"
         },
         {
           "key": "https://a.shgcdn2.com/js-f08d688c8a09/global-assets-08e493efc21755ce50378a09a2f7f0fe96374ee3.js",
@@ -59,6 +60,7 @@
             "www.w3.org"
           ],
           "shape": "010694b93912e326108bc4445d6d47071eb64428bd063ad02a0c9bae98c0e674",
+          "shape_strict": "f7fb06f418328823065393baea3ff50e831270b96baa54ba53172693b1019bb9",
           "builds_address": true
         },
         {
@@ -71,6 +73,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "366dde425bf8ee360fc11a8340d629a852b7ae36cf0157dc34f2ebd75b35b0c8",
+          "shape_strict": "c7ad18d753ce059ed976c6a67afa4638fa23507a0485a9d43949387b15e3a2b5",
           "builds_address": true
         },
         {
@@ -85,6 +88,7 @@
             "www.w3.org"
           ],
           "shape": "daf1bd0a1aa144040fa05a7c7b51a825811df9628ecb2f088c23ef29f24c34cc",
+          "shape_strict": "85622bd62467a83f7d8294ca39a10cf4718448a17414cd3dabd30caf8c31b260",
           "builds_address": true
         },
         {
@@ -99,11 +103,12 @@
             "github.com",
             "kenwheeler.github.io"
           ],
-          "shape": "97309cab8c1b6724a9eb2eeb484bef05f878032ffcfac7673453e91ed3470150"
+          "shape": "97309cab8c1b6724a9eb2eeb484bef05f878032ffcfac7673453e91ed3470150",
+          "shape_strict": "0262d04aea453a8510a57802d7c4f35395fbce9efea163ed8b9edbdfdfb92984"
         },
         {
-          "key": "https://cdn11.bigcommerce.com/r-33719b46756bdd0f9696fccdb81235e8963d4e9e/javascript/visitor_stencil.js",
-          "src": "https://cdn11.bigcommerce.com/r-33719b46756bdd0f9696fccdb81235e8963d4e9e/javascript/visitor_stencil.js",
+          "key": "https://cdn11.bigcommerce.com/r-9f26192e546ee1273d4f4c818b2e405005dbed97/javascript/visitor_stencil.js",
+          "src": "https://cdn11.bigcommerce.com/r-9f26192e546ee1273d4f4c818b2e405005dbed97/javascript/visitor_stencil.js",
           "host": "cdn11.bigcommerce.com",
           "kind": "classic",
           "sha256": "039bd6e8e3957d061a22d2987a26998574744e243834dc71affe60922455fa21",
@@ -111,6 +116,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "74aae716573cc612e30df6aa5f86100fd5a1cc1dccabc00ba0dd5f166422d3d5",
+          "shape_strict": "74aae716573cc612e30df6aa5f86100fd5a1cc1dccabc00ba0dd5f166422d3d5",
           "builds_address": true
         },
         {
@@ -122,7 +128,8 @@
           "bytes": 8174,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7b6fe4d97bca3b731425ab418a4057387df2b487ccbc8ca418d30bf561dc27fc"
+          "shape": "7b6fe4d97bca3b731425ab418a4057387df2b487ccbc8ca418d30bf561dc27fc",
+          "shape_strict": "1be5538620ab7a8aa34af71bd1bd8849155cd349a58a7e53600ba7f94f02733b"
         },
         {
           "key": "https://cdn11.bigcommerce.com/s-neo29sbo9q/stencil/b6b18c50-d087-013f-f668-66404f342d7f/e/b4587ae0-9df9-013e-46b0-5223db2fabfb/dist/theme-bundle.main.js",
@@ -138,6 +145,7 @@
             "jquery.org"
           ],
           "shape": "55ccf48ecc73bd535b721f88fb2019ddaa428f85dc0924e9f85557d7b8943e59",
+          "shape_strict": "8fd1074d6b585e185f9c43595209e7aae03ece43e6e97daccc50044133ff22d0",
           "builds_address": true
         },
         {
@@ -149,7 +157,8 @@
           "bytes": 2949,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c131aed129cf868308d810c2bc19d6b22b71846eb9938db593f1e4c496ee3c9e"
+          "shape": "c131aed129cf868308d810c2bc19d6b22b71846eb9938db593f1e4c496ee3c9e",
+          "shape_strict": "5e9d1f4b78f6bc4555a39601b1444d87a4391ea96fa554e2d3d1b951f6cfb244"
         },
         {
           "key": "https://cdn11.bigcommerce.com/shared/js/datatags-27c1939f6b704282b2a205ba1b929211c1f56b2a.js",
@@ -160,7 +169,8 @@
           "bytes": 4004,
           "integrity": "sha256-yDp8OFwpHTQ0wPxFqLD6Tc+0jIMrIICQWY8+dT7ACTE=",
           "names_hosts": [],
-          "shape": "493fcc58f6cc0e7b2bf3576dc9192505db88cdbe91b9921ffd1b7f6ac8e7eea0"
+          "shape": "493fcc58f6cc0e7b2bf3576dc9192505db88cdbe91b9921ffd1b7f6ac8e7eea0",
+          "shape_strict": "a35b408c4833dfa121cf7203611a4c71c45887ef153cce7f545799661869ba21"
         },
         {
           "key": "https://code.jquery.com/jquery-3.6.0.min.js",
@@ -172,6 +182,7 @@
           "integrity": "sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=",
           "names_hosts": [],
           "shape": "14ad811a8239b6519a789e14b69631b8c43c10293fd952528085e5a44aef8749",
+          "shape_strict": "33c48f43d7018b0e1fb4c56459c913397abaa119338869ea552853dbb61ea0d4",
           "builds_address": true
         },
         {
@@ -193,6 +204,8 @@
             "www.cookiebot.com"
           ],
           "shape": "90e8f6d37d9936790773742585be7935a8723b14ba772cb7910ab56afaeb1f43",
+          "shape_strict": "d3eb25d9ada53cf250b6e71a21be61b92d284b43d051eb6249b2441f39c07108",
+          "words": "0036100065f200817700b10900e13e00f29801028d0144b101699e019f2c01b79101c23a01c86b01ceb601d6ef0232550234e20265110266ca028689029b7d02bd1702dffe02f6f402fad303281c03520303656303fdb0041b0304df7c04ee8b04f8990592db059d59061909068f960695b506a0c806a61d06c60406d055071966073c160799010812810842ac084e99090772095cf3097f8009978409e8780a03690a30a80a464f0ae5dc0aee5c0b0a090b4a410b6bb10bc30d0bce620c20220c21b50c77670c89db0c91ec0c9faa0cab1c0cc0e50cf67f0d314f0d3ac40d6e400dc7af0e10610e7a660e87630eb3e30eea640f15da0f3eb00f762b0f82ac0f82fe0fde3e1000d7106a58108e5010910010a0ac10ed7210fb2d10fd87112a5b115109115a2c11892e118ec0119792120970120e2412419312423e124462127c8c12861f12886f1298be129ce51303c01319bb13c27713ccb813cef513f80e140694140710140bed140c23142a6614a23114ebe51511a91523d815567e157f0815b53115e78d16269f1653d016697f16aaeb16db3a172c9f174410175ab017992217a5b917c0f917d2ef17eb3c181fdd183b2a187897188abf1890c718a95018d6a3192eb4193f0419499a19af6719c4f719cc2519d5a019ed401a8e111a98521aa4cb1af5ac1b0ec11b75551bc04b1bced11bede01c21281c27321c39211c63331c82c51c87661cb57c1cbcf71d589a1d59061dacb81e2d201e6e821e93131eb7961ec8da1eec971f169e1f5bb91f6ee51fccd11fd4821fd4ef1fe2891ffd98200ab8205c3e2070c52091ca20cd932138e7214895215b94217a9f21a02721af6f21f9392217b1221e25224618226ec92289f722a53f22a83f22e0a9230d4e230d832326bf2335552348f9234f9a23508523549223696a239f5923a49b23c40f241932243a6924597124663d24b11424e65224e66525225025759e25823925858f2591b625bed826030b261b152623d526412626626b26669b26755c267a0b2706c6277c1b27866927ac2c27ce1d27ec23282f19289c8228f30c2909f3292a6a2937012958d429664c2987e529a4082a45c22a932f2b457b2b9c5d2bafb42bcb432bd54d2bdf482c3d372c96c82cab952ccfdf2cea272cffe72d376f2d4a632db8902e1a4c2e53bd2e6c2b2e7f902ea0d22ea88c2ec6842ec9a72f0030300815305603307e8330942e30adb730c47130d8b030fec13106d2311a8f319f5831b93531d2e13237483249d5324b13325794325b263270f7327ea83296453297eb331634333c04334fee33a94b33e9df34953a34a04034a98934cd493513d93514cf3563a2357f3635acf5363f013661b236b77636b83f36bde636ecb437001f37706937b99c37ca0d387ed838dfe3395fce396c3c39920339bd3b39c67b39c82d39e0f539e2013a1a193a31273a44483a4e8d3a6eb03a881a3b283e3b6e783b86cf3bd4743bdcf93bf5c83bf8f73c07823c5bea3c70953c77f23c8ea73d59f73dbb523dd8203e19433ede793ef5a13fb4563fe9a23feb00402f654100dd411b044137b041c7f141cf6741eb034259fa42614342b72d42d58242d5bd431af94355b4438df543a91643cc2343e3ec440b4b4431e344575c445929445be544d6a344ff7b45705c45823e45d34e463215463a244697ef469f4b473287473b574740a94740ae47537f47f14447febe48484b48803c48a53f48a58c48be2e48f24a4906e14924f64938a34945a7496aca4989e149ba4749c26649d4844a18984a33ea4a427c4a533c4a62684aa11c4aab2b4af32f4b168d4b27ab4b44d34b6f0a4ba6974baaff4baf8d4bfd774c24944c57b94c74664cab144cab444cb4ea4ce2f44d040d4d23424d31e84d671f4d8a804d900d4d99154dafda4db3cd4dbe8b4de5774e1f494ed52b4efa874f935a4fa3a04fbcec5014f550496051a56651d3c052367a5245875254dc525a6d528cea52d0765336b25341cb53cae353d905541c0e5447a4545ea55488d454a0e854a8c954d65254f21f54f58c552492552ab45568a1556bcb55bb8e5607df56469d5694d056ccc456ccd05727395750d457803d57dc5057fff6580bc558393258a4b358f6ff594cfd59521e59999f599e0759f35c5a08f05a41ac5a45245a581d5a95db5a9cf45af43e5b61475b7e6b5b857f5bacee5bbc7c5bebc05c1f365ca4f35cb79c5ccee55cde0f5d08525d1f975d28a95d29465d347f5d471c5d677e5d8eff5dc6b55de7a65de9535e331b5e578f5e82225e8baf5e8c035e9c025ece315f06d85f0af55f14f95f63c05f7d185ff7946030ce6060f06062236091b660e09b6124b96145e7614b0e61a485622d6e62a6da62d6c262f1e562fa5a63020163442f63466c6356ca639036640c2f641d85646964647b7364926e64af1064bae264c46464cce264cde364d37b657c9765b2f965d99f65f98165fbdd663841663f62665e2e66a42466f3e5671c8e6735cb67622267873d67972067b5d767ffd9681de2683259685a71687fe068909568bd5768c0c168c2406940186973dd69752f69781f69cd0869e2226a29be6a54f76a8c656a934b6aae956ac7d56ad8226b06e16bed356cb5746cdfd26dbe796ddc3f6e8ca56ed8916efbfa6f6a6d6fc243701d02705b217063de70fbcf71270d7159ab71691e7187f0718961718d6671a1fc71c09571eb36721c95722540725c5472fa8d7352f373818873adc573c76d740fb4741bc774234e74735574e12a74e89274fc68752e1f75857a758d6175c98775db2a7684a4772ba677310c774493777a6e7793c677bc0678377b78466178659978af7b78b49f78f9ac7993b07a102a7a3d937a4e677a7dc87ab3777ae6567af3397b04567bd2377c79d47cbb7e7ced9a7d42327d62ef7d77b77d9b977dd5307def9e7e56087edb367f0f707f63a28048b6808c6080ea8b80efc9816a8781fd678234128272df82795f82a35382fddd8315f783185e833def836bd083c77283fe9284308b844a1584646284bf5b84de82850626857aa3859e8985c6ca85de57865d0286784e86c19786ea7486f56f870d77870e6d87249187284087eba787fb6988c1ba88da7c88e8a38905f1890dba891c8589280389445e894a1f894d1c899a4f89bb5489ee9c89f2058a1eed8a23098a35ff8a3cbc8a42a78a631c8a85f58ac1408ad4a08b16478b47bd8b699d8b89418be62a8be62f8c2b0d8c59678c69768cfaad8d0d108d0d168d0e6b8d19568d410f8d5ebd8d62658dc86d8df1068e31308e7fc08eb1248ec1218eded68f10688f44a98f8ec98fb6d58fcfcc9000a89058879064d6906c7f907d489093c990c40d9100a09123dc913a4c913f26914613914e639173b8917d7991f9939200b892018b923fe592446992926092c3539300b4931e98934e7f937693938bdb93b0a393d0ca93d8879414e4945c419472f294eee094f10695b4f395d556960f4196396d96c34a9702f0976551978c2f97a5e4982d9e985cbc9868b398a57a98eef59916bc99198899236e9945f6995cf29965bf99c40a99c6be9a0bd59a42349a43b69a6daa9a9eb49aa0759b69099bc1379c02119c4feb9cb26a9cec989d548d9e06249e41a59e9f239eb4299ef62d9f0d539f2e6d9f80369f86d09f925c9f9fd59fa9199fe1d1a00e48a0492ba053d8a0586da066ffa067c6a0a456a0af9fa0c28fa0e68da116c9a15820a1613ba17717a18603a1b7c6a25cb0a36a2ca39f89a3b978a3d1f0a3daf2a4262ea42ee3a4c3eda4cc6ba4e992a4ef30a511a1a54437a5c7d1a607dda6136ea6216ea65685a679a6a6a94fa6b46da6bf1ba70601a72b4ca7937ba793aba7a4dea82f60a891b0a8bfaca8d973a8e297a90927a92bfda969f4a97e8da99f68a9aafcaa6392aa6768aaee5aaaef15aaf232ab1d85ab530aab8a28abf1c5ac1b5cac51d9ac598dacb748ace56aad1a64ad246fad29aaad6b68adb8beae4507aee408aef96aaf76aaafb558afba87afcfddafd06faff64eaff6cab024dab02b3fb0e92fb0fe76b11554b14454b19201b1b1bdb22483b277fdb29be5b2ef23b31402b34563b3466eb34888b3a673b402afb4573cb45de9b485d7b48eedb54b47b54caeb5969cb5bea4b5d61db5d6a2b5eb17b7068cb7143ab73239b77787b7accbb7d64ab88317b896f9b8a0a4b8c432b8d50cb8e1f8b96825ba0e4aba128bba3d0fba6165bb1c22bb5406bbb522bbd723bbdefabbf986bbfcd4bc16f5bc3ec9bc92c0bca684bcaeb4bcb3e5bccafabcf769bcfa4cbd26eebd2735bd82cfbd8f1ebd938cbdbe14bef32dbf2555bf5213bf8348bf84d3bf8f8bbfac31c01071c09914c0cafcc0cbbcc110d4c125d0c16580c19f9cc1a0f6c2055cc24e5cc26f22c27286c2934ec2a047c2a116c2c804c2cf6fc304fdc31cffc372fec37c16c39d64c3a80cc3de6dc40041c402c4c47579c4c05dc4c55cc4ef2ec502e9c53256c58c5ec5c4f1c5d59bc5df5bc60cdfc697d2c6c331c6db04c6f51ac73defc84034c87ec1c8ba95c8c8a4c9054ec9a1e5c9a678c9c5aac9e26dca00fcca035fca3f1ecaa27dcae662cafd6bcb403bcb86ebcba659cbaad3cbc627cbe177cc1a72cc3ad7cc8abbcc9c75ccaaacccfeb8cd0cc9cd0f9ccd4240cd80bccdc972cde0fbce7706ce91b4cec3a9ceee43cf876bcfede5d03d33d04192d04b98d05934d05aa2d0c75ad107ead16245d1a7b0d1c50ad278ebd2ba2cd3086fd32b63d371fdd37229d3836fd402b8d45283d4599bd47712d48500d4c3e8d4fbc9d534bed56eb4d59f83d5c654d5f428d652e9d66b5fd67e2ed6846fd73426d7d00ad7e83ed7f5a1d80c9bd83b61d8a13ed8ffead93c4bd98ee0da3101da3d19da6764da6932da7241da81f7da9382dabbd8dac1d7dad461daeb14db0b7edb1a21db2590db37a2db95f8dbb7fbdbbb45dbe42cdbe70ddbf5cedbfa26dc4364dc676bdc8ffddcb89edd1679dd515ddd5c71dd646edd6d6fddfd55de1aeade48d6de505edea662dea711dec0f0dede54def3a3df9050df95cddf97acdfbb88dfc337e046cbe0490de050a5e0603ce0afcde0ee8be13001e13c96e165aee179cee1966be1e5d4e239c6e256eee2a530e32d50e34514e387bce3c170e3ff39e43983e47125e489b1e48e3ee49a61e53045e53842e564b4e5a1f7e5b816e5b8b6e5c7ffe5d3e4e5e239e642b1e6640de69ca7e6eaeae6f391e7fec5e8033ae806a2e894dee8bfb4e8ffefe93372e97166e98bcee9d899e9fc52ea1a1eea1f22ea4176ea553cea771beaf14eeb045deb332deb4571eb5daaeb6f09ebc75cebf49dec1192ec2309ec654fec728eecd3faed7002ed9d3feda717edb2cdedbbbaee612cee69c3ee6a68ee6f35ee915eeea64eeeaa37eebbf6eede88eefd1cef2470ef3c96ef9baeefc9b6efd20ff03a72f06fc5f08dd8f0c49bf0cf39f0dfbef10637f1234df180a1f1947ff1b4dbf251c3f2579df2626ff27d1df2d9f3f2ebddf2ff83f304eef3bd43f40cf2f434faf4475bf485dbf4d960f52821f52e75f54f30f57ba6f59753f5e658f603d6f60dfdf6a214f6bf0bf6ea19f72f0af79ccff7ad86f7f14ef80105f80fe4f83322f86b1ff8e4f1f9400cf9808cfa7955fad2b3fb19b0fb84a4fb8938fb8e43fb9cf7fbaba0fbf629fc2efdfc5e71fc9184fcbcf1fd5f8cfdaa66fdaed7fdf09cfe3cbbfe4e57fea45fff479aff71cfff71ffff9ef7ffa17affa635ffbc2dfff0dbfff38e",
           "builds_address": true
         },
         {
@@ -209,7 +222,8 @@
           "names_hosts": [
             "www.berlinpackaging.com"
           ],
-          "shape": "ca609647a3a8b096f389c7aeed5928ef790cd3d34f54b227714ef7f3a9f1502a"
+          "shape": "ca609647a3a8b096f389c7aeed5928ef790cd3d34f54b227714ef7f3a9f1502a",
+          "shape_strict": "ca609647a3a8b096f389c7aeed5928ef790cd3d34f54b227714ef7f3a9f1502a"
         },
         {
           "key": "https://microapps.bigcommerce.com/bodl-events/1.9.4/index.js",
@@ -220,7 +234,8 @@
           "bytes": 10517,
           "integrity": "sha256-Y0tDj1qsyiKBRibKllwV0ZJ1aFlGYaHHGl/oUFoXJ7Y=",
           "names_hosts": [],
-          "shape": "1d0e2899abe4cf037cf787bc24c62b662ce6c4e3bb41000a22edab7152dd386c"
+          "shape": "1d0e2899abe4cf037cf787bc24c62b662ce6c4e3bb41000a22edab7152dd386c",
+          "shape_strict": "abb097b9899f9037f649c58bf0ddda76a096476cb245ff2d695fccb7e0a51af4"
         },
         {
           "key": "https://na.shgcdn3.com/collector.js",
@@ -234,6 +249,7 @@
             "na.shgcdn3.com"
           ],
           "shape": "2e1f9b19fba74ffc6e8b547d46fddc816f688bfa9434ae7d460028a40a4bb9e1",
+          "shape_strict": "00e407563da402e28db9d9d147572a687087db661abbd795256aeb439d5265bd",
           "builds_address": true
         },
         {
@@ -245,7 +261,8 @@
           "bytes": 268,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ee87421952f22bf4a1b4b38e77c63a4ab6fbbb23dcb13dcc47d0608ac1e4c24d"
+          "shape": "ee87421952f22bf4a1b4b38e77c63a4ab6fbbb23dcb13dcc47d0608ac1e4c24d",
+          "shape_strict": "ee87421952f22bf4a1b4b38e77c63a4ab6fbbb23dcb13dcc47d0608ac1e4c24d"
         },
         {
           "key": "https://secure.insightful-enterprise-247.com/js/266283.js",
@@ -256,7 +273,8 @@
           "bytes": 0,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "shape_strict": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
           "key": "https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js",
@@ -269,7 +287,8 @@
           "names_hosts": [
             "widget.trustpilot.com"
           ],
-          "shape": "5aa019badfe372839acee05b58ed7f4aaa3e3f9f5b9c13b0c45f640c135a5451"
+          "shape": "5aa019badfe372839acee05b58ed7f4aaa3e3f9f5b9c13b0c45f640c135a5451",
+          "shape_strict": "ee0c9d376520e9f2de92f08b91fdafb7a6b08c1a90d7374564b314e41b87b6cd"
         },
         {
           "key": "https://www.berlinpackaging.com/.webmcp/bridge.js",
@@ -283,6 +302,7 @@
             "www.w3.org"
           ],
           "shape": "9185d4ceadb131a60fe8ef7e5d7a3a4eee1404951013efeb6e5add410473d526",
+          "shape_strict": "79963f43bf299a288eac8ced6e6daae18a248c95f2b23257509d1fba251690a2",
           "builds_address": true
         }
       ],
@@ -321,6 +341,12 @@
           "sha256": "1ab1ea0e9bb11ed68de69aa93ce13830d43b09b63aada8c7aacd0c94568190ed",
           "shape": "805373534f43bfeda5db5be3699f96ff43ea882123bdf4abc420f8c79c394256",
           "bytes": 1024,
+          "kind": "classic"
+        },
+        {
+          "sha256": "1af1d91cdfd6ba69f16d3a01d13e1d7d0d0e1e3149f3c9be5091e93235454e9a",
+          "shape": "450e886bdcc42ebd1032f43a804af678bb95f57a95dd5be487728b6cbffd93aa",
+          "bytes": 649,
           "kind": "classic"
         },
         {
@@ -426,21 +452,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "8b318a8f0e8e68ea11dc97a2f69bf41dd5c46727cdd30a6b738222c1500bbfbf",
-          "shape": "416a6237dda09530ce3c707b23020b74b0893b0e9834f0408ebc6adcc1f626f5",
-          "bytes": 384,
-          "kind": "classic"
-        },
-        {
           "sha256": "900679013352ddcbc073f65f8ea838b03ad729083f835663492cedb03125aa8e",
           "shape": "a85fa72b0f9c29fb28c6f1010440678092d48f2980a7e6050d93ba1833cce745",
           "bytes": 4635,
-          "kind": "classic"
-        },
-        {
-          "sha256": "954e89d4a8e19154a5571e4867f01d738b9c62c7d65e3f3b0bfc20449451bf1d",
-          "shape": "450e886bdcc42ebd1032f43a804af678bb95f57a95dd5be487728b6cbffd93aa",
-          "bytes": 649,
           "kind": "classic"
         },
         {
@@ -450,9 +464,22 @@
           "kind": "classic"
         },
         {
+          "sha256": "9a158e0a7ad0fc1e717887411eacb10910505732b802b38d4f6c7120ddd581c0",
+          "shape": "7cb31baf514d0744221754e284ecda817d1605e34ebdfe074fc55b38b528953b",
+          "bytes": 896,
+          "kind": "classic",
+          "builds_address": true
+        },
+        {
           "sha256": "9cb819311574b65db47b546e8bfaaee43bc3e4dae93f786c01512b846f553668",
           "shape": "461b8365734f3701dce742feead4c71e7e2cd9bc028151aaaba55d49b830b107",
           "bytes": 12900,
+          "kind": "classic"
+        },
+        {
+          "sha256": "9f64bc0043a695223b0c7856db7a3f7b3ce6558c6e8056a328ec65b6dde21485",
+          "shape": "416a6237dda09530ce3c707b23020b74b0893b0e9834f0408ebc6adcc1f626f5",
+          "bytes": 384,
           "kind": "classic"
         },
         {
@@ -534,13 +561,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "e060360283606c13329c4ec9250ec387e795e034635d2a4d6c7b4fb1e233ddc8",
-          "shape": "7cb31baf514d0744221754e284ecda817d1605e34ebdfe074fc55b38b528953b",
-          "bytes": 896,
-          "kind": "classic",
-          "builds_address": true
-        },
-        {
           "sha256": "e94fe130f2ccb9603e2566688c078b82e05f34a6b65245c104ad80bd6c648cf5",
           "shape": "a6b06fc08b75a672f8d126c778a1f7d9970f5deb18409821584cf16380fe5a93",
           "bytes": 4887,
@@ -619,6 +639,12 @@
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 19 script files"
+    },
+    {
+      "at": "2026-12-22T17:07:53.438Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:script_added; reason: benchmark 2026-12-22: daily re-record"
     }
   ]
 }
