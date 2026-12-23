@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T05:44:49.088Z",
+  "taken_at": "2026-12-23T16:47:26.148Z",
   "user_agent": null,
   "strict": true,
   "compare_agents": true,
@@ -31,22 +31,23 @@
           "bytes": 290
         },
         {
-          "sha256": "c12c1bed2d9852121032aa013d5b1cac3bb68bcf2379d427bbbf1f3c32bb5d2e",
+          "sha256": "11ccaac26b3ee9febaec59a6681d6f10a7c16f135a9b2efd12f7b1136b01e715",
           "shape": "0b913076e380cc3e36603026305d64e325d6f78cad9d13c08ffdcebfa0fc985e",
           "bytes": 179
         },
         {
-          "sha256": "0d4d3f2c036368de66b6a83561a9aefdd456960712f1b365ac34842aa1f1cda3",
-          "shape": "1e131b18ede26a3bd83d189a5c118196fb14c7ce86208ddde7cba57c9481b788",
-          "bytes": 34529
+          "sha256": "77e89b54047ce2b9dd401110a436c2f2525d792bb6ccf66091f40540c58b498f",
+          "shape": "7b241b70e157f37af8647de7ed4afc1d2f75bcb1c290ce8bd873ef26cba13cd6",
+          "bytes": 34963,
+          "builds_address": true
         },
         {
-          "sha256": "b72a7c67184142b49189fdb497f2cf0d719c95a24e52a21927cd9f9753a45c93",
+          "sha256": "61061ebb7df7f9e2bbac18d8140d7a8d545ab35a7cee7ca4a3359bfc5b6d8695",
           "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
           "bytes": 367
         },
         {
-          "sha256": "653d1b1b22917e0d0c898621ff76954fa3ffb00f51d20c77d3d33e6da587475a",
+          "sha256": "e1a883923ed3b617914492a5c7cfe6b34d10ac9294c618e3f2dfc7e5924831d7",
           "shape": "90cc06bc8bf6d6420f94a3fe64977df81c31d79bdaff09bd4de0d56a2dfc7396",
           "bytes": 4054
         }
@@ -68,7 +69,8 @@
           "bytes": 4585,
           "integrity": null,
           "names_hosts": [],
-          "shape": "0b8358283cf1607e80294a2b16a09bbe12cf871c6461b2906974881603a711d6"
+          "shape": "0b8358283cf1607e80294a2b16a09bbe12cf871c6461b2906974881603a711d6",
+          "shape_strict": "dcd5f86d6a554c7ca6b257a645b6417b6c7cf51607ed05f7d98174c94525f89b"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-Consumer-mFPjqvy8.js",
@@ -81,7 +83,8 @@
           "names_hosts": [
             "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net"
           ],
-          "shape": "8b4c55f7bbe8b6c23846111f28d7c3e741a14c1be6ad0013d3cc02b161850f28"
+          "shape": "8b4c55f7bbe8b6c23846111f28d7c3e741a14c1be6ad0013d3cc02b161850f28",
+          "shape_strict": "8b4c55f7bbe8b6c23846111f28d7c3e741a14c1be6ad0013d3cc02b161850f28"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-api-telemetry-BiC2YfAD.js",
@@ -92,7 +95,8 @@
           "bytes": 3052,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4b398de2199181a32f7becafa78baeea32e3a3ee6aa7ce49b5ac865a2aa2fbee"
+          "shape": "4b398de2199181a32f7becafa78baeea32e3a3ee6aa7ce49b5ac865a2aa2fbee",
+          "shape_strict": "0c6776d6985cf36879ba6884bfb632bb7b4fee420b7cb0206c9f7b532c8f082a"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-cart-service-q6ztm4TO.js",
@@ -103,7 +107,8 @@
           "bytes": 33080,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3e6dee4b7e8e2f8408a93f518f9d89922f366117f545f1514d7707398962c28c"
+          "shape": "3e6dee4b7e8e2f8408a93f518f9d89922f366117f545f1514d7707398962c28c",
+          "shape_strict": "57f8271c08eb77d1ad894773693448502041a06c2e564d11151199cb6938f080"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-chat-B436HmZH.js",
@@ -118,6 +123,7 @@
             "github.com"
           ],
           "shape": "283b4c4c57336c93fcd7d6eab9b88e0218a4ba4f417b719044d41588e8e7ac1c",
+          "shape_strict": "74d57444973e1e3bda8d252e8fe31216186791257843e36618ae943eab12f1d5",
           "builds_address": true
         },
         {
@@ -130,6 +136,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "5a425ed1d7d59f1dbf9dd0e353e269790305fa0a51359aba58f48a80d27f889d",
+          "shape_strict": "332a1476a368c6e29c53a26a169e8b56906d3ec75317297d5eed5ecd2fdc6324",
           "builds_address": true
         },
         {
@@ -145,6 +152,7 @@
             "www.w3.org"
           ],
           "shape": "59e3e77668511306fd695ac4d14f5bf58c63289b37479fea2fe4ec6d6ea5a2cd",
+          "shape_strict": "05493c82d58bee7de4ee27b2d010455d1766be990aa48476e18af8331795f9d4",
           "builds_address": true
         },
         {
@@ -156,7 +164,8 @@
           "bytes": 3211,
           "integrity": null,
           "names_hosts": [],
-          "shape": "475a9d809932ce71ebeb1aae7be5d57b5fb47da1684a54c88300c9fb9b55ab4b"
+          "shape": "475a9d809932ce71ebeb1aae7be5d57b5fb47da1684a54c88300c9fb9b55ab4b",
+          "shape_strict": "e9a5e65ed652d7cee101d7e67a399b7a1699d376848ce0312feabd0f1ac5e262"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-config-storage-ibWzpJBY.js",
@@ -167,7 +176,8 @@
           "bytes": 7149,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8db17728b047070c1691bbd309391f017c24f1ba7b90ef4e69c30a28c3dfe599"
+          "shape": "8db17728b047070c1691bbd309391f017c24f1ba7b90ef4e69c30a28c3dfe599",
+          "shape_strict": "9fc80230594efbf1769574b405e39a2bb3f5b041963ab1a4127a33ddbc6b600d"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-connection-factories-BfnbT0tG.js",
@@ -178,7 +188,8 @@
           "bytes": 41300,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7e46b44ed6d5a38fa0cea21cfc37267c3a72de15d265b830a5450764ae18e8d5"
+          "shape": "7e46b44ed6d5a38fa0cea21cfc37267c3a72de15d265b830a5450764ae18e8d5",
+          "shape_strict": "c4ccf7dd9c32b2a80852d61c5a490a7fae10988d9131d4cf26012b2a97ddb9c9"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-constants-CcS1i2mz.js",
@@ -193,7 +204,8 @@
             "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
             "adsagentserverprod-ekd5fygyhpbvh9bd.b01.azurefd.net"
           ],
-          "shape": "f97053d1f16e77f4a9bbb89d40cb9adfc588268418c968b8576badc6abf269a5"
+          "shape": "f97053d1f16e77f4a9bbb89d40cb9adfc588268418c968b8576badc6abf269a5",
+          "shape_strict": "6576111dbd7d9e481aefd46a055657b8bb75efe1e5a01c54ea2e6cd46be46637"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-events-CseRqKNQ.js",
@@ -204,7 +216,8 @@
           "bytes": 3733,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e8841250442583900484fee6e8157a12373b3eb1edc4d134355a8f34307b915e"
+          "shape": "e8841250442583900484fee6e8157a12373b3eb1edc4d134355a8f34307b915e",
+          "shape_strict": "58f5c81153fc7458ee6fef58593711ab840cb6af65c59b22c587ebb5b3cc6ec4"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18n-D_uEkAWC.js",
@@ -215,7 +228,8 @@
           "bytes": 7822,
           "integrity": null,
           "names_hosts": [],
-          "shape": "60ecd6be07ae31a36efaad2f17b7bc97e2bd9ccd9d25458ae726dc79252da5ba"
+          "shape": "60ecd6be07ae31a36efaad2f17b7bc97e2bd9ccd9d25458ae726dc79252da5ba",
+          "shape_strict": "03591b89a6632f5a045bae711c6c5d6d12cb625b5ab37e7fc60da20ff218910e"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18n-diagnostics-BcHyXMfp.js",
@@ -226,7 +240,8 @@
           "bytes": 1108,
           "integrity": null,
           "names_hosts": [],
-          "shape": "07b5b1f1c0fb86999fc5541a5267a7b235c16fdb3c4b05d5fcae0e3672114def"
+          "shape": "07b5b1f1c0fb86999fc5541a5267a7b235c16fdb3c4b05d5fcae0e3672114def",
+          "shape_strict": "34c5463806939fcb607bb50bdb36ed23f8bfed95598f5296c6ca297b3ad389c1"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18nInstance-C7bBA1jU.js",
@@ -237,7 +252,8 @@
           "bytes": 681,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e9f40300d9a948e9cb1e6917834d2c47e4d65fdfdf3ef16a46c23e264a51d8ea"
+          "shape": "e9f40300d9a948e9cb1e6917834d2c47e4d65fdfdf3ef16a46c23e264a51d8ea",
+          "shape_strict": "95b40f708454a10dda4d905c3c3fc2a858d87a5073163a451fab8f493e99d0fa"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-i18next-Cb5Ptlmo.js",
@@ -251,6 +267,7 @@
             "www.i18next.com"
           ],
           "shape": "b0136f28fdd13c31b3bd754ca70c44dae267dcedad95bb432e0a67a38811cb90",
+          "shape_strict": "d3788f5faea4ed88888676168b91cd6da4d302a1a7baaa9050fb70615f522baa",
           "builds_address": true
         },
         {
@@ -262,7 +279,8 @@
           "bytes": 437,
           "integrity": null,
           "names_hosts": [],
-          "shape": "dfde7cf5bb581004e355747a38af127140b704647989d72c36a74eb514685a53"
+          "shape": "dfde7cf5bb581004e355747a38af127140b704647989d72c36a74eb514685a53",
+          "shape_strict": "4adb2f2e76e5afb2249640b7b6fb07634453961ba68533adccda0feb3cd689d5"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-loading-DL9yBF6S.js",
@@ -279,7 +297,9 @@
             "usefusion.com.br",
             "www.w3.org"
           ],
-          "shape": "27e05299530d1ba32decb658d9c8c77a13be82a739c15f1a267d444977cca704"
+          "shape": "27e05299530d1ba32decb658d9c8c77a13be82a739c15f1a267d444977cca704",
+          "shape_strict": "ed16e85247c9142eb38ed60e6b631612b29ed60b43000c8c392c9e6f1e519921",
+          "builds_address": true
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-loading-content-CdvXx_6Y.js",
@@ -290,7 +310,8 @@
           "bytes": 74209,
           "integrity": null,
           "names_hosts": [],
-          "shape": "9f55fc8bb608c13879e208e5cf4e1552f48c73ee04ca2906a227811fa488a1be"
+          "shape": "9f55fc8bb608c13879e208e5cf4e1552f48c73ee04ca2906a227811fa488a1be",
+          "shape_strict": "d8a36d59ce2bd07733f7d1c74f4e4c8e90d2404f5485a1763903f8fc032ed03e"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-locale-resolution-s7qsWhTX.js",
@@ -301,7 +322,8 @@
           "bytes": 16346,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8deb6b52a976b8bf926b78df4834cceeaa1ee6047074b2b0b7bb3bcbe1075c9d"
+          "shape": "8deb6b52a976b8bf926b78df4834cceeaa1ee6047074b2b0b7bb3bcbe1075c9d",
+          "shape_strict": "fd75af5bd9aa3ae9f6efd0f9e1f7cf3f8d6d9f962bce73ef3571cd28ce000e3d"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-merchant-entrypoint-C5soBIkC.js",
@@ -312,7 +334,8 @@
           "bytes": 557,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7c2c51c60dbcc9efffce3e0df945039f5c2147a5ab53fa7e693e508fc7ba65bd"
+          "shape": "7c2c51c60dbcc9efffce3e0df945039f5c2147a5ab53fa7e693e508fc7ba65bd",
+          "shape_strict": "dde391b10a94e4c875459a7558e17244034573e6eb753efd1871751d3ea3e075"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-overlay-C9edjya7.js",
@@ -323,7 +346,8 @@
           "bytes": 72772,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8b2d2c2d2834e69f04c669722751c26eade08a78ee6c5c2c9377561a165fc644"
+          "shape": "8b2d2c2d2834e69f04c669722751c26eade08a78ee6c5c2c9377561a165fc644",
+          "shape_strict": "386429a92b954bf431d235935c8168521a346f034721cbd4b54508e03f78e440"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-platform-PqGJCFEh.js",
@@ -336,7 +360,8 @@
           "names_hosts": [
             "api.w.org"
           ],
-          "shape": "c716877abf74c6b2a18c8edf087799b4b282f23e80c52a1e548eaa40ae04ca59"
+          "shape": "c716877abf74c6b2a18c8edf087799b4b282f23e80c52a1e548eaa40ae04ca59",
+          "shape_strict": "51f40fc3fc15eb6986770f5f44d93dc0521bd7b16ca0466a40341b6d6be886ac"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-pre-config-gate-fJdimzOD.js",
@@ -347,7 +372,8 @@
           "bytes": 2928,
           "integrity": null,
           "names_hosts": [],
-          "shape": "378c20e3259d757e01bc812ad809d58fe3278304cbededfbc39e51339759a104"
+          "shape": "378c20e3259d757e01bc812ad809d58fe3278304cbededfbc39e51339759a104",
+          "shape_strict": "b409d322e3f6e8ba7e533a411b83ef94b58842b84c985be980795ee77c77e831"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-preload-helper-DkrJCPlE.js",
@@ -360,7 +386,8 @@
           "names_hosts": [
             "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net"
           ],
-          "shape": "b63a4baad01b39403f3f02330fdac11dba2517d5139c1006364c5f74a49d6776"
+          "shape": "b63a4baad01b39403f3f02330fdac11dba2517d5139c1006364c5f74a49d6776",
+          "shape_strict": "83889aa8b513acde9549a5a95fe308ac245dee6f9a6da71f35e92b737f11cdf4"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-FzyWIiIe.js",
@@ -371,7 +398,8 @@
           "bytes": 1509,
           "integrity": null,
           "names_hosts": [],
-          "shape": "18654166e36bb971b89a028b255c19a4201dcaf07306e90ff53f10beca193d77"
+          "shape": "18654166e36bb971b89a028b255c19a4201dcaf07306e90ff53f10beca193d77",
+          "shape_strict": "f7a2df30bec7f6c240e43d07325a3d19d84edc7dac1868f6fe7865bd7580fccb"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-dom-B5nKIa4m.js",
@@ -384,7 +412,8 @@
           "names_hosts": [
             "react.dev"
           ],
-          "shape": "9f11dc4eadf45967f6fe3927a5b90d7f7e85f57894600574e0039000647690fe"
+          "shape": "9f11dc4eadf45967f6fe3927a5b90d7f7e85f57894600574e0039000647690fe",
+          "shape_strict": "34565d8e53654f8fcd6ef80a5845dd4ad1e66063d2eb592018efa510c41c4349"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-react-l433__Un.js",
@@ -395,7 +424,8 @@
           "bytes": 7474,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8330647a4c5776ff436f718592f3adf6352305a2bae6eed9c50084facd1cc385"
+          "shape": "8330647a4c5776ff436f718592f3adf6352305a2bae6eed9c50084facd1cc385",
+          "shape_strict": "5aeaafa8c2d33a4bbd637284837a0fdcd75ee881214805015f875e389911e627"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-regex-DHqjQSkT.js",
@@ -406,7 +436,8 @@
           "bytes": 3198,
           "integrity": null,
           "names_hosts": [],
-          "shape": "408d32f1f1b4131678534cb3250c4c8277f9dc9ae8ff8aa856f5bff067d68d59"
+          "shape": "408d32f1f1b4131678534cb3250c4c8277f9dc9ae8ff8aa856f5bff067d68d59",
+          "shape_strict": "8c071ad4ffee7f9c705b1635cf62f239b41e15c0d0c02ca7e7109c2913d0251a"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-rolldown-runtime-BasYchu3.js",
@@ -417,7 +448,8 @@
           "bytes": 903,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3bb6407812f8018249d5f15a9ab79a9dc852befbba7127f2cc87c29f4569ca03"
+          "shape": "3bb6407812f8018249d5f15a9ab79a9dc852befbba7127f2cc87c29f4569ca03",
+          "shape_strict": "69e10a972ce00465c4426e6c1ac11377ce4fe129f9310d6953fbec495baaa12a"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-telemetry-CKDrmjtU.js",
@@ -428,7 +460,8 @@
           "bytes": 12163,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c63118f83a52550ebb61300c2ed062ae6070d57bc621723f87c627c7143fc7a9"
+          "shape": "c63118f83a52550ebb61300c2ed062ae6070d57bc621723f87c627c7143fc7a9",
+          "shape_strict": "8189eb9a2ae2372e292f9b785e0248e4c2c09c8ec4bd752693f4d9b041d9d505"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-telemetry-schema-DKXnJFf0.js",
@@ -439,7 +472,8 @@
           "bytes": 4617,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6d65bbc93e8f77f845f72ec3d5340b1da8246d8ac79749c609ba6da593d4e846"
+          "shape": "6d65bbc93e8f77f845f72ec3d5340b1da8246d8ac79749c609ba6da593d4e846",
+          "shape_strict": "46727071f2334ccd083e823dace7e5bd5b732db22771efe48139cf6d0fa81cfe"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-url-builders-CXldDfFi.js",
@@ -450,7 +484,8 @@
           "bytes": 6488,
           "integrity": null,
           "names_hosts": [],
-          "shape": "d0de8e7444ec717035571640e41231c22658919696734ee6991fdaf544e27959"
+          "shape": "d0de8e7444ec717035571640e41231c22658919696734ee6991fdaf544e27959",
+          "shape_strict": "ab37af78ec1d5fc4c7f1ea649a3cae1c1e08e451cf7de47e6529f9b77588ea17"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-url-scrubber-BbEoGJ1g.js",
@@ -461,7 +496,8 @@
           "bytes": 1175,
           "integrity": null,
           "names_hosts": [],
-          "shape": "5b7eaa6fa4f2fc99ed3ec8b25fb75dd56f70863d24a1b085317adac9af3fd1f7"
+          "shape": "5b7eaa6fa4f2fc99ed3ec8b25fb75dd56f70863d24a1b085317adac9af3fd1f7",
+          "shape_strict": "37e26f08dffa2e6dd55d15794b0cd8918e356ecdd52075050e7a80ca9732d8a4"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-use-i18n-diagnostics-ngL16J-q.js",
@@ -472,7 +508,8 @@
           "bytes": 3055,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a60a189dbb877db97d95434551e1d48c90e90fd065dbf432ab0c3ab3957c30e3"
+          "shape": "a60a189dbb877db97d95434551e1d48c90e90fd065dbf432ab0c3ab3957c30e3",
+          "shape_strict": "9a45f43eefb75e3de40ae3d9826c59140c0dc8e423dca1f3cacf19c92ab2231e"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-wix-cart-messaging-DlqZMikw.js",
@@ -483,7 +520,8 @@
           "bytes": 954,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c76a4445a66c60256435570fb24adf9afe28732fdd333d7c59a97ea730a09275"
+          "shape": "c76a4445a66c60256435570fb24adf9afe28732fdd333d7c59a97ea730a09275",
+          "shape_strict": "c21bddd75cd500a5cbf2601f2cc56761cbc2cbd5513e6ea54f6cf7442cb6b0a2"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/chunk-wix-commerce-relay-Dg0jiMFQ.js",
@@ -494,7 +532,8 @@
           "bytes": 5013,
           "integrity": null,
           "names_hosts": [],
-          "shape": "baddc01ad3646e5d75540fb93685a9c1e5180488d70f92303e92e99af0172e7d"
+          "shape": "baddc01ad3646e5d75540fb93685a9c1e5180488d70f92303e92e99af0172e7d",
+          "shape_strict": "14a010fb47eb1db6d1d716b63b29be78c72197a7a957b852ec401f669162b2e6"
         },
         {
           "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/assets/index-CxCYGDwo.js",
@@ -508,41 +547,32 @@
             "fonts.googleapis.com",
             "fonts.gstatic.com"
           ],
-          "shape": "85b6e733a54b1ce063b8d3c1df724e2a4b296b33c0c4dc4f3e1916847716cf0e"
+          "shape": "85b6e733a54b1ce063b8d3c1df724e2a4b296b33c0c4dc4f3e1916847716cf0e",
+          "shape_strict": "7dc22a713d80110235a841670749dbbf0b54d503e556e96333176aaa74357db5"
         },
         {
-          "key": "https://cdn.attn.tv/allbirds/dtag.js?shop=weareallbirds.myshopify.com",
-          "src": "https://cdn.attn.tv/allbirds/dtag.js?shop=weareallbirds.myshopify.com",
-          "host": "cdn.attn.tv",
+          "key": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/frontendInjection.js",
+          "src": "https://adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net/frontendInjection.js",
+          "host": "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
           "kind": "runtime",
-          "sha256": "4d154b3bfde6c6f2aa711a7e84f0727e1a5b8d67c71741652421923e03dc68d9",
-          "bytes": 10384,
+          "sha256": "1d662cdce76f1afefb39fcf2a52a089117ae443c30840367604ffe450db37f20",
+          "bytes": 16288,
           "integrity": null,
           "names_hosts": [
-            "cdn.attn.tv",
-            "events.attentivemobile.com"
+            "adsagent-staging-h6dkaeghazhegee0.b01.azurefd.net",
+            "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+            "adsagentserverprod-ekd5fygyhpbvh9bd.b01.azurefd.net"
           ],
-          "shape": "c29619f8dc7a917cabc699d3d35224baf40290998e2d3b5643329cc8ebbac33b",
-          "builds_address": true
+          "shape": "576dcf092ad171776b336a1d1c024c008e53ea5d40b7b45c7df0a00513d313b9",
+          "shape_strict": "b2e6cb5c25b58488a3c022530883cae0ac3bc263119f57935d8c2bde39e17c58"
         },
         {
-          "key": "https://cdn.attn.tv/growth-tag-assets/client-configs/SZj.js",
-          "src": "https://cdn.attn.tv/growth-tag-assets/client-configs/SZj.js",
-          "host": "cdn.attn.tv",
-          "kind": "runtime",
-          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "bytes": 0,
-          "integrity": null,
-          "names_hosts": [],
-          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-        },
-        {
-          "key": "https://cdn.shopify.com/extensions/01a28995-5ef2-7da0-9c93-12f9a71ce762/gdpr-backpack-1015-d67207de3ded1fa7e32a0118376885b058adedd46e623615d4cfbf33e6ad2889/assets/consentmo_cookie_consent.js",
-          "src": "https://cdn.shopify.com/extensions/01a28995-5ef2-7da0-9c93-12f9a71ce762/gdpr-backpack-1015-d67207de3ded1fa7e32a0118376885b058adedd46e623615d4cfbf33e6ad2889/assets/consentmo_cookie_consent.js",
+          "key": "https://cdn.shopify.com/extensions/01a2a363-dd28-719f-bea3-3773655fdd07/gdpr-backpack-1027-1d8898b009cd51eb774d578df0f2019c1b04d48d627df10d101d2be3717de53b/assets/consentmo_cookie_consent.js",
+          "src": "https://cdn.shopify.com/extensions/01a2a363-dd28-719f-bea3-3773655fdd07/gdpr-backpack-1027-1d8898b009cd51eb774d578df0f2019c1b04d48d627df10d101d2be3717de53b/assets/consentmo_cookie_consent.js",
           "host": "cdn.shopify.com",
           "kind": "classic",
-          "sha256": "32871a73caaa49cbbb3b0d91644a7aadd9f013986433854fb58fdde725fc9a81",
-          "bytes": 163848,
+          "sha256": "03fdd6ce0e9db36cacc98e519c9f0d3e4ef2859d66597ceec116b91ac64cd53a",
+          "bytes": 165396,
           "integrity": null,
           "names_hosts": [
             "4nbp277fevb5pvm2ditk5w6swe0biflq.lambda-url.eu-central-1.on.aws",
@@ -554,7 +584,8 @@
             "workers.consentmo.com",
             "www.w3.org"
           ],
-          "shape": "0468ef5ef13b686971bdc3960a3bd2c48a42cb20352a1ad0521e00e080653f30",
+          "shape": "199270c1c84f3ef9005b49304f5485f590c121a606d5516e4069ad31a75505b4",
+          "shape_strict": "51508c01861ed7b67b7df3520ec29e73f038276752673c371e5fd59163d53e11",
           "builds_address": true
         },
         {
@@ -567,22 +598,20 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "582df6ca832ac760ba607fb01c4443d5e5f72aa686272d4eb3ce5f33a5c1e7c1",
+          "shape_strict": "e6642efabd0c339a26a9629c3dc32e5377a8e6c66654e7d0a5a19d2ebd2d9012",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.authorize_DF9pVX5v.esm.js",
-          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.authorize_DF9pVX5v.esm.js",
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.SendImmediatelyOpenTelemetryClient_DOsY-iRc.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.SendImmediatelyOpenTelemetryClient_DOsY-iRc.esm.js",
           "host": "cdn.shopify.com",
           "kind": "runtime",
-          "sha256": "a9d111275685ad921ac266b118a406cb86ee6b66e8036f7f0260b88e8deea296",
-          "bytes": 392,
+          "sha256": "b6e9bdb29cc985de9e63905d999fe1b13715c2421fca2bbe4b1f1232ad1bcbc4",
+          "bytes": 532,
           "integrity": null,
-          "names_hosts": [
-            "pay.shopify.com",
-            "shop.app",
-            "shop.com"
-          ],
-          "shape": "a1f58d4a9f352453452d8f31c276672d8030e1673db9876c836d58ae458e1977"
+          "names_hosts": [],
+          "shape": "2553fe151acf1a8d60a68e7c10446763fc31dc6ad5867415fad8de56d9f9a6f3",
+          "shape_strict": "76b5be75b2c2afea27acd261ab8303b4322c0389579b7dbaf9779e0ec2976596"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.casing_U_9x-Om3.esm.js",
@@ -595,7 +624,8 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "4ed0f245f822d0e95c1dddbf9bdfd01c25c736a0e3321b9358da392d057b7c61"
+          "shape": "4ed0f245f822d0e95c1dddbf9bdfd01c25c736a0e3321b9358da392d057b7c61",
+          "shape_strict": "9bfd5558426839a229949ff077106553526205eadb9d84f4af7eece05b93d42c"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.defineInitFunction_DyjeAYT_.esm.js",
@@ -606,7 +636,8 @@
           "bytes": 289,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8a581617fe346bc99080e1419c8b785063ef7b422390d70edd2e38f0b6add2a3"
+          "shape": "8a581617fe346bc99080e1419c8b785063ef7b422390d70edd2e38f0b6add2a3",
+          "shape_strict": "0de5bf074a937ec3cd13521394580ebc803b225b5c215e4419099dab21658b4e"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.document_DMcRsBXN.esm.js",
@@ -617,29 +648,48 @@
           "bytes": 543,
           "integrity": null,
           "names_hosts": [],
-          "shape": "40e1254c83ef3793e417a752348d7cd31b27a80b6ef7b59584d8883b89095e08"
+          "shape": "40e1254c83ef3793e417a752348d7cd31b27a80b6ef7b59584d8883b89095e08",
+          "shape_strict": "fe7ba008108a21dd0bab76d29e7fa1b1e795a63d0117470be2f8983f24d96fd4"
         },
         {
-          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.hooks_llwQApgX.esm.js",
-          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.hooks_llwQApgX.esm.js",
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.hooks_1DUkfYY0.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.hooks_1DUkfYY0.esm.js",
           "host": "cdn.shopify.com",
           "kind": "runtime",
-          "sha256": "94f79fc5748ac700a12f3e489b76e963b9f89ee87bfd23a94211f5c84e3ed688",
+          "sha256": "1833a49096e9c95395a499840adb5d4db5ed810a00ace55cb69b27756638a68a",
           "bytes": 140,
           "integrity": null,
           "names_hosts": [],
-          "shape": "30aeb5176908a91ea54e3cd2b3ea93ea02b9214bb99d32f203b7fa0f727fe929"
+          "shape": "e5e8ab009f8ae0056776dbe3c3b8d6f1a69520423472c8039351902dc87b63ed",
+          "shape_strict": "e5e8ab009f8ae0056776dbe3c3b8d6f1a69520423472c8039351902dc87b63ed"
         },
         {
-          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_Dmu6TLK2.esm.js",
-          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_Dmu6TLK2.esm.js",
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_-h9ZL8L9.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_-h9ZL8L9.esm.js",
           "host": "cdn.shopify.com",
           "kind": "runtime",
-          "sha256": "76d9a7f69a60f9e3be60bc0d452430a4bd4e0e56a954737faf8328d22f770bb3",
+          "sha256": "4745debb2744efa32f0df5cd810d23129a209fac027ac6bf304854fd4ea02768",
           "bytes": 656,
           "integrity": null,
           "names_hosts": [],
-          "shape": "1a0b12848ad3a27e7013a2d96463a15adc16406ee2bfd6a4ed388b3dc55ea4ca"
+          "shape": "ef79fea668b6d637e02cc2aeacc484293d09cc9679a14bbe6fcd934f0cd2a72e",
+          "shape_strict": "462f81e4b1a9a854f26531144230e7a87e8df85fe87285ea35bc7baf545b622d"
+        },
+        {
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.isValidEvent_CvQZWtZa.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.isValidEvent_CvQZWtZa.esm.js",
+          "host": "cdn.shopify.com",
+          "kind": "runtime",
+          "sha256": "9663643d1cca8ee7c9506fd4cd57e8c4f58d82cabd3f38c75beeaa6e5d453894",
+          "bytes": 1402,
+          "integrity": null,
+          "names_hosts": [
+            "pay.shopify.com",
+            "shop.app",
+            "shop.com"
+          ],
+          "shape": "ca945705d8efbfc9f0b59b4a149dc8cf2c2f7db0dd727833c59b342bab8f6f8a",
+          "shape_strict": "47bd7f08e3276558a852cbddcf18301b8d00fa2184df9f76cea2a07d41e1c8ba"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.networkErrorMessages_Du380vAr.esm.js",
@@ -650,15 +700,16 @@
           "bytes": 381,
           "integrity": null,
           "names_hosts": [],
-          "shape": "d9b913f2062e97724671b654feec0a2c2e6035462bcbe2a927d0619c434e1ef7"
+          "shape": "d9b913f2062e97724671b654feec0a2c2e6035462bcbe2a927d0619c434e1ef7",
+          "shape_strict": "03e9ef36a86797629b094a876a711390e91911ceee2c3010a36049e9832877d1"
         },
         {
-          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_ByoCu61X.esm.js",
-          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_ByoCu61X.esm.js",
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_u9C0MylH.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_u9C0MylH.esm.js",
           "host": "cdn.shopify.com",
           "kind": "runtime",
-          "sha256": "bcc5b24f754c7444876fbcedc79e518fb6ea5687b9824e33b7c5ded3702667ed",
-          "bytes": 52187,
+          "sha256": "ab29c604cc947c45e5326d43bda4b9d1e49558f44886face81aebfc9525d5afb",
+          "bytes": 52731,
           "integrity": null,
           "names_hosts": [
             "error-analytics-production.shopifysvc.com",
@@ -667,19 +718,9 @@
             "monorail-edge.shopifysvc.com",
             "relative.invalid"
           ],
-          "shape": "21b8c319791e1203c992a64eaf413e9dc4312c2fd3d12df5efe1e52850501a1d",
+          "shape": "be990399edc12c6757cd5684e13afdd10bd9807c398f1edae61bb7058714df6c",
+          "shape_strict": "ec89087995ed6d43af9d0d296abcaae2fab0e40274a9cba4164ff2449f79e883",
           "builds_address": true
-        },
-        {
-          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.reportAssetMetrics_C8gwTmmE.esm.js",
-          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.reportAssetMetrics_C8gwTmmE.esm.js",
-          "host": "cdn.shopify.com",
-          "kind": "runtime",
-          "sha256": "e7abacd1b21ba510eb450825d15659a3fe51395c0ed35b5d6f128af903a4a874",
-          "bytes": 3179,
-          "integrity": null,
-          "names_hosts": [],
-          "shape": "b7671c9e12c52f6cd6eaffd7ef4bf15436481fc11b85d6a6f96459f7b45739b5"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.storage_n5jjEbMM.esm.js",
@@ -690,29 +731,32 @@
           "bytes": 564,
           "integrity": null,
           "names_hosts": [],
-          "shape": "82a4e88803931147c391e73c7329b232f47d80c55b1ca73e5bb989edca507918"
+          "shape": "82a4e88803931147c391e73c7329b232f47d80c55b1ca73e5bb989edca507918",
+          "shape_strict": "56750fddb4e3363be6eb79f8254d342241fc80e3343b0fb9e5deff43cbd643a4"
         },
         {
-          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useEventListener_CuzH5KV0.esm.js",
-          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useEventListener_CuzH5KV0.esm.js",
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useEventListener_DJm57I_u.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useEventListener_DJm57I_u.esm.js",
           "host": "cdn.shopify.com",
           "kind": "runtime",
-          "sha256": "6fa466b0b382e2ecfaf00a4b919630716aeaa0aa3765af0225b7b324b28bb706",
-          "bytes": 1330,
+          "sha256": "4afa93d80ee4982040a3d48388fb660889dde61b356d6d69e6be96d4e85031af",
+          "bytes": 1419,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3e6a16396a9378c54dfc026f39a4dc80ebe4efe58399eeffab13b65e59b51dd9"
+          "shape": "5a50d17244d2fcf3eb5296ccc89f7766e897c7622247438a7cc99029e4ce29e2",
+          "shape_strict": "82e8e7c954b09445108e2defad8b8fa8da2bee09a250c9294084aa7da324842f"
         },
         {
-          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useUserRecognitionSignal_DuqHBBBf.esm.js",
-          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useUserRecognitionSignal_DuqHBBBf.esm.js",
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useUserRecognitionSignal_ClJBiofh.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useUserRecognitionSignal_ClJBiofh.esm.js",
           "host": "cdn.shopify.com",
           "kind": "runtime",
-          "sha256": "4f122a9b4fd15797b5bf088a7a672a8040216b0bcaa2dfc6095e1809b1bd524f",
-          "bytes": 970,
+          "sha256": "124ef3dd339e354abdb81f1a6a3b823a9db784273c55f11328ff862308a9daf5",
+          "bytes": 1011,
           "integrity": null,
           "names_hosts": [],
-          "shape": "a24472fb0266cbfb808e3e96e5f8d425a105b9f48cde70dd31364226499cdc48"
+          "shape": "c19f9f8abe48dc7ccebc7ea4c64741ac6cb2c35988252eaa071aed07f2b8a9ce",
+          "shape_strict": "6f2ec8d92202f1a846e7fb19644a05f1822b9479ecf5630fea31a3c129bcaddb"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_DutSSBUO.esm.js",
@@ -725,7 +769,8 @@
           "names_hosts": [
             "otlp-http-production.shopifysvc.com"
           ],
-          "shape": "043e68037af5c6cfb20f51a3b4bbf5ecc8be6f2c3035193953322c42d96da217"
+          "shape": "043e68037af5c6cfb20f51a3b4bbf5ecc8be6f2c3035193953322c42d96da217",
+          "shape_strict": "e76cd50a257ceace974fb3a92fff34d62e3b1b1354ed6accb82d1eeae085d91e"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.v4_C3N_0s0v.esm.js",
@@ -738,18 +783,8 @@
           "names_hosts": [
             "github.com"
           ],
-          "shape": "4b348d456c359cd58cb15e8fe1f9b9a6e779e11725897e1c369e74357558d6c9"
-        },
-        {
-          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.validators_BbO3UEjF.esm.js",
-          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.validators_BbO3UEjF.esm.js",
-          "host": "cdn.shopify.com",
-          "kind": "runtime",
-          "sha256": "c67112438a62c1077074df97537ab7718392a2beab295701af515a12dab2d5bb",
-          "bytes": 1042,
-          "integrity": null,
-          "names_hosts": [],
-          "shape": "6916aa813432680075d195f81fb2f43eddd1290cf23e0d8d773144fdd9826c9a"
+          "shape": "4b348d456c359cd58cb15e8fe1f9b9a6e779e11725897e1c369e74357558d6c9",
+          "shape_strict": "c8ac4a521f4c4f9d0b8afb162bec35452e36ba922145eb5c3bcdbd1fe69410b7"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.window_CAbVMZox.esm.js",
@@ -760,41 +795,45 @@
           "bytes": 1264,
           "integrity": null,
           "names_hosts": [],
-          "shape": "845de584177a11ee971c0a45f4eb0f462aee963ce3b55834d541f750a169c703"
+          "shape": "845de584177a11ee971c0a45f4eb0f462aee963ce3b55834d541f750a169c703",
+          "shape_strict": "62965b195796a5d1e99ebc01d6cc8cd92db72762b4fce5c596348e4149f7cad4"
         },
         {
-          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_D54MEqFx.en.esm.js",
-          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_D54MEqFx.en.esm.js",
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_Bcb5xNbz.en.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_Bcb5xNbz.en.esm.js",
           "host": "cdn.shopify.com",
           "kind": "runtime",
-          "sha256": "47d745dcc21a730ca949dab25696866ebcf5d7c249285331710ad52871f7bb54",
-          "bytes": 2269,
+          "sha256": "514923ea6096c8b23840d6b22cd8226938b2efd6726b990296fd5ace42e2b8fc",
+          "bytes": 2296,
           "integrity": null,
           "names_hosts": [],
-          "shape": "afdf450a6673873abb98a183f0767cb898912f45111752c264e3b6b27456a1e4",
+          "shape": "9d9dba964191a59f0bdcf878a96b8f0efc4749058bc4542399bbe69189fcf124",
+          "shape_strict": "cb3dd9d549b3f948f38f3cea69f27b81584efff7063f9fd49dd8560c044b40d5",
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_oPQC6hI3.en.esm.js",
-          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_oPQC6hI3.en.esm.js",
+          "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_ClfZU5uE.en.esm.js",
+          "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_ClfZU5uE.en.esm.js",
           "host": "cdn.shopify.com",
           "kind": "runtime",
-          "sha256": "0f7526a8ee1d1337ce7b38e3e5b924be99c6a5f9b2ef0441f919056df8cd79ef",
-          "bytes": 11046,
+          "sha256": "4e66bbf56ea522f04d53cb04ebe073a9093e1850bc9d2b748bff567c0b3a3d9f",
+          "bytes": 11221,
           "integrity": null,
           "names_hosts": [],
-          "shape": "325e4d1f3a83a1770f467f2e05a4aab0e51808888cf2358b468fe1a98402fd7e"
+          "shape": "027e8935ce641232b415dff73f79d5cc9ca4764de1d5a3f52fee47407ddc7efe",
+          "shape_strict": "3f53ab0e489a9e70dd7cc4123bf39d0ea339ee9f4bb6c49f63526cc276f166ce"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
           "src": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
           "host": "cdn.shopify.com",
           "kind": "module",
-          "sha256": "6b3bc6ce762bce6291925240aec618e1dd482d04e5c2dcaa66c15b8bdb13c2f7",
-          "bytes": 751,
+          "sha256": "20ef5a9446ea3ced52fd1af57c636a46844c5897bb3f3bc1641a59f5f9d6a1c7",
+          "bytes": 778,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4438bf6c5accc34011f815d130a7438fbcbd0079bb06633ee146d48a973c0785"
+          "shape": "c9faa5276f77d5ea667e0fd1aa8de7ba5b39a43fe12fae6ac8b9f158b0f70f18",
+          "shape_strict": "2eedabdeeb21d24f46306001507a9b4bfaa0df238aa14edbfc6e312551ac7207"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
@@ -805,7 +844,8 @@
           "bytes": 1406,
           "integrity": "sha256-mv1VUnQosplAqPGqcW2WeI5E1cJCxTOCtBzoWjoMnhg=",
           "names_hosts": [],
-          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43"
+          "shape": "42c2868c336b6f40faa43dabe23753c9e09425c35f3b0596ccc8c79c7f9bfd43",
+          "shape_strict": "ea860c6a41a4e5f3c8454b02a5c1b9a3a6fd14be465aec732273be6f594afdfa"
         },
         {
           "key": "https://cdn.shopify.com/storefront/standard-actions.js",
@@ -816,71 +856,8 @@
           "bytes": 11389,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29"
-        },
-        {
-          "key": "https://connect.facebook.net/en_US/fbevents.js",
-          "src": "https://connect.facebook.net/en_US/fbevents.js",
-          "host": "connect.facebook.net",
-          "kind": "runtime",
-          "sha256": "802349c6c375897a99aa6bdf2b32497c819b5bf9bd63c593bf2c4e4eca54a024",
-          "bytes": 444534,
-          "integrity": null,
-          "names_hosts": [
-            "connect.facebook.net",
-            "developers.facebook.com",
-            "github.com",
-            "gw.conversionsapigateway.com",
-            "schema.org",
-            "wa.me",
-            "www.facebook.com",
-            "www.instagram.com"
-          ],
-          "shape": "34d47d1fd8d098eccab84fe51f19e4e0bd762494bb4a18df74754c844f930329",
-          "builds_address": true
-        },
-        {
-          "key": "https://connect.facebook.net/signals/config/*?domain=www.allbirds.com&r=stable",
-          "src": "https://connect.facebook.net/signals/config/1689016458013442?v=2.9.451&r=stable&domain=www.allbirds.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI",
-          "host": "connect.facebook.net",
-          "kind": "runtime",
-          "masked": {
-            "hme": "2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329",
-            "ex_mb": "________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI"
-          },
-          "sha256": "f2fcc2d965033ae4971fb971b1a7e31dfaeb6efcfd50e82075908b2dfda64c46",
-          "bytes": 566759,
-          "integrity": null,
-          "names_hosts": [
-            "bot.ims.ca",
-            "developers.facebook.com",
-            "developers.google.com",
-            "schema.org"
-          ],
-          "shape": "b018139cb9c074c06c8127998323f5788cdcf54aa0f116e7b85429211cc5cfda",
-          "builds_address": true
-        },
-        {
-          "key": "https://creatives.attn.tv/creatives-dynamic/multiPage/assets/index-Dq50vHsH.js",
-          "src": "https://creatives.attn.tv/creatives-dynamic/multiPage/assets/index-Dq50vHsH.js",
-          "host": "creatives.attn.tv",
-          "kind": "runtime",
-          "sha256": "8bf95969f0d08752f827608068bc11ce8f0bebc219757d93262f06ba01875f5c",
-          "bytes": 433191,
-          "integrity": null,
-          "names_hosts": [
-            "82cc9489abea.edge.sdk.awswaf.com",
-            "connect.facebook.net",
-            "creatives.attn.tv",
-            "fb.me",
-            "fonts.googleapis.com",
-            "github.com",
-            "www.datadoghq-browser-agent.com",
-            "www.facebook.com",
-            "www.googletagmanager.com",
-            "www.w3.org"
-          ],
-          "shape": "50cea40ca06231d0265d1ddd4e9f38c34249cb29a69cbb5df364b0e7d68c8968"
+          "shape": "8d06ff7d0b8a64ab4da87a531bed9e8c97e3ac6645df582cd75361dbe12b7c29",
+          "shape_strict": "7b7e71c439c8c6bc21afa3bd568f55aa421868025c0d105a69d946a58c2d83db"
         },
         {
           "key": "https://id-shop.govx.com/app/weareallbirds.myshopify.com/govx.js?shop=weareallbirds.myshopify.com",
@@ -896,7 +873,9 @@
             "id-shop.govx.com",
             "www.govx.com"
           ],
-          "shape": "6103019ff4f4477f155c5af70a727a4c4b73e37ae62012544a9e5104969d19ee"
+          "shape": "6103019ff4f4477f155c5af70a727a4c4b73e37ae62012544a9e5104969d19ee",
+          "shape_strict": "6822827f61399cc69f74662c997adc57b8601dd5a6bc1b1385cdaaba319fdf68",
+          "builds_address": true
         },
         {
           "key": "https://khmms.allbirds.com/allbirds/load",
@@ -911,6 +890,7 @@
             "events.attentivemobile.com"
           ],
           "shape": "d0bc1f302f26bb505c3f8c180684e17a9ab3ef06b172d306b2de5b83def9e667",
+          "shape_strict": "552c53c554a6b983cf82c5d49ae139ab6ec631782d79772bccc8ccffe4c7db9c",
           "builds_address": true
         },
         {
@@ -930,46 +910,51 @@
             "www.google-analytics.com"
           ],
           "shape": "6aaf45ed8955a35084e9ae7593c72dc253d0942b5d2a07b5838006db4e679b8e",
+          "shape_strict": "a3d9796d817b26e62e03bd132435a5d4fc4b595c54232dfe972c0a5ace62819a",
           "builds_address": true
         },
         {
           "key": "https://shop.app/checkouts/internal/preloads.js?locale=en-US&shop_id=11044168",
-          "src": "https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2737373264&shop_id=11044168",
+          "src": "https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2737373264&default_configuration_edited_at=1796108426&shop_id=11044168",
           "host": "shop.app",
           "kind": "classic",
           "masked": {
-            "default_configuration_id": "2737373264"
+            "default_configuration_id": "2737373264",
+            "default_configuration_edited_at": "1796108426"
           },
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "bytes": 0,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "shape": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "shape_strict": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
-          "key": "https://shopify-extension.getredo.com/1627-cc1cc1d0.js",
-          "src": "https://shopify-extension.getredo.com/1627-cc1cc1d0.js",
+          "key": "https://shopify-extension.getredo.com/1627-1f5711ba.js",
+          "src": "https://shopify-extension.getredo.com/1627-1f5711ba.js",
           "host": "shopify-extension.getredo.com",
           "kind": "runtime",
-          "sha256": "6a5ee495e4a6b0994e104184f98fc61bc1aef629e5e1fe79586e5fba35ed97db",
+          "sha256": "2b7e24730ebd705371b00a2ce953b9eeccc7a5ef57f5b7252ee705ec1af63d38",
           "bytes": 19117,
           "integrity": null,
           "names_hosts": [
             "assets.getredo.com",
             "www.w3.org"
           ],
-          "shape": "1c63c03ebd44cd5f855d55caf3bd2e1b15a6ab9ec7e721fb9eb1f8d340f5ecf2"
+          "shape": "6d0c6f772ff1b66592044120f16f676c769eb36f39b84a026b07182a064832cd",
+          "shape_strict": "e0e2b12355e2bef96f1ad6671b6f856a6849a930c8e620329cdeb705970dffa4"
         },
         {
-          "key": "https://shopify-extension.getredo.com/1902-0e450301.js",
-          "src": "https://shopify-extension.getredo.com/1902-0e450301.js",
+          "key": "https://shopify-extension.getredo.com/1902-1e57978c.js",
+          "src": "https://shopify-extension.getredo.com/1902-1e57978c.js",
           "host": "shopify-extension.getredo.com",
           "kind": "runtime",
-          "sha256": "69681a9cdff3972b3f82a95ace08db39e876b47fca18a8d08cedfcacce274902",
+          "sha256": "9269904234a6b341b844123c0110b579521f402f753da7a795549ca8cade75c1",
           "bytes": 92746,
           "integrity": null,
           "names_hosts": [],
-          "shape": "39ae3fc5b8c534e528a0a98ba5458f5be852c78d397e5104237bd665a8efd7d7"
+          "shape": "d515e0fb182a427ebb92ec2732c6d10ef249bfba5055c5e4325ffe93bccea23f",
+          "shape_strict": "ac86fc3ce862ef402e7d8543ad35f35bef9f43017bbc0f85de9c50ee16a6adb0"
         },
         {
           "key": "https://shopify-extension.getredo.com/20-8a6b32dc.js",
@@ -982,31 +967,34 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "891f40a1d9bb88796d7dfeccd3637450c4a633d626729f473af9a4935b28fa9e"
+          "shape": "891f40a1d9bb88796d7dfeccd3637450c4a633d626729f473af9a4935b28fa9e",
+          "shape_strict": "c4ed5a1378cd1c13af5fba5c93ec6a8055b52d9710f70a17853257235ed6d622"
         },
         {
-          "key": "https://shopify-extension.getredo.com/2225-ee2a2cf1.js",
-          "src": "https://shopify-extension.getredo.com/2225-ee2a2cf1.js",
+          "key": "https://shopify-extension.getredo.com/2225-31d2e5d9.js",
+          "src": "https://shopify-extension.getredo.com/2225-31d2e5d9.js",
           "host": "shopify-extension.getredo.com",
           "kind": "runtime",
-          "sha256": "766bbb61cba186258d201b727b172076299b2fecfbb18891a8b1da2e8840e987",
+          "sha256": "c8f3890b104c8b4375f8ca37430bb75b67fb8ed721be1c355ce99872420257f9",
           "bytes": 16809,
           "integrity": null,
           "names_hosts": [],
-          "shape": "31d2e9529520d590a1605a6c2138dac012c357f30df0125e599cd13938e74689"
+          "shape": "f2c9796f75c85d37a24889740c1ca203dffd3f40e9704191ef796ee9bf76a10b",
+          "shape_strict": "5ebc6023cb0b1d8cd2054c30cd1df1ac358c0c7dda55f7b44b51ef9c9b86ceec"
         },
         {
-          "key": "https://shopify-extension.getredo.com/2825-e3d98b3b.js",
-          "src": "https://shopify-extension.getredo.com/2825-e3d98b3b.js",
+          "key": "https://shopify-extension.getredo.com/2825-da2e655c.js",
+          "src": "https://shopify-extension.getredo.com/2825-da2e655c.js",
           "host": "shopify-extension.getredo.com",
           "kind": "runtime",
-          "sha256": "e5b18e96dd0e75132b9401e2bdb47730c82d145688ad4bf19ec82ee187d9aab0",
+          "sha256": "fcf6113f67bbb6cacc44d8e9089c933508168835083a4323662ca925468f1d00",
           "bytes": 49897,
           "integrity": null,
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "3690c22d12c7d9292e81e2d35d3986b85ff62a16246044ebdae522ae7341c79a"
+          "shape": "49c7f1bbb353c8202078351e5d63d26c9277d1e340dfec8e3b5e9795e35bedc1",
+          "shape_strict": "1acb3a393a6cbcd870b07490e4ca29423599e4839fe1f878daa85a67c4c75236"
         },
         {
           "key": "https://shopify-extension.getredo.com/289-534875c9.js",
@@ -1018,25 +1006,27 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "4b73d407c7c2eddf7ba6e6643b6edcbcfe52e95fa1bb17a99c6dde2a3b8679a3",
+          "shape_strict": "793add6de4f2c481cdabf1de91e1396c88dd4a5ec5607a832a033c1d1d869162",
           "builds_address": true
         },
         {
-          "key": "https://shopify-extension.getredo.com/2948-bee8885a.js",
-          "src": "https://shopify-extension.getredo.com/2948-bee8885a.js",
+          "key": "https://shopify-extension.getredo.com/2948-a1b3f7ca.js",
+          "src": "https://shopify-extension.getredo.com/2948-a1b3f7ca.js",
           "host": "shopify-extension.getredo.com",
           "kind": "runtime",
-          "sha256": "0452349a4c73e3f7e2c7c7eb2fabaebbb8f8b1c09d1be5d439ba0cc3895578e2",
+          "sha256": "90f85479f617634a89e3fe041080d9ba714ba18016c2cc8df8c5ceca7b40a172",
           "bytes": 22443,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4fd391edb439f170025b1159233c5470b627f1164c0b56470ecd19f5be458c54"
+          "shape": "16f63cceaadfb1537024dbd393dea76b64cb9186bc2445c9f7e83baf76647e6f",
+          "shape_strict": "56b093a66e2a15bf018e6b286235ff56e764cab01f14fa5f3690bbee01940181"
         },
         {
-          "key": "https://shopify-extension.getredo.com/343-699a3fd6.js",
-          "src": "https://shopify-extension.getredo.com/343-699a3fd6.js",
+          "key": "https://shopify-extension.getredo.com/343-50c397db.js",
+          "src": "https://shopify-extension.getredo.com/343-50c397db.js",
           "host": "shopify-extension.getredo.com",
           "kind": "runtime",
-          "sha256": "4463ac5cace66c81b9358e59ab323f91203edd5337c42afa2399897fad569aac",
+          "sha256": "dd54d1aeb7baf3f1f1b299cb51b961df7e2d3fe876d67a9caaa77c6e3fed75b1",
           "bytes": 140367,
           "integrity": null,
           "names_hosts": [
@@ -1045,7 +1035,8 @@
             "shopify-server.getredo.com",
             "www.w3.org"
           ],
-          "shape": "8ea1cafaa7c9bb165f890fcc2f341522d52e4c3b4bfcc1478724d766d8fc445b"
+          "shape": "c7886235c38b53eee38c065272fc1ae4adae5bbb3cfd0103aa6acef0e1832316",
+          "shape_strict": "29d8bab4312acf4badcbdbf47ef24534d220177fddc8d653be65af03e2856da9"
         },
         {
           "key": "https://shopify-extension.getredo.com/4157-3d6c9095.js",
@@ -1058,7 +1049,8 @@
           "names_hosts": [
             "mui.com"
           ],
-          "shape": "e64829449a92e8b68e5bf4b26267b4daa9e482aa94cdb65409466769a1d039d3"
+          "shape": "e64829449a92e8b68e5bf4b26267b4daa9e482aa94cdb65409466769a1d039d3",
+          "shape_strict": "513b422e24fed2e8ecbffbd7e7c07a3ecb3e3e10cab040001cd53214d0cf6a5f"
         },
         {
           "key": "https://shopify-extension.getredo.com/4339-1ceb99b1.js",
@@ -1069,7 +1061,8 @@
           "bytes": 10543,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8d4ee83988b91e2774ed163dbc63d525370bc184a3e78867e192770b31db5882"
+          "shape": "8d4ee83988b91e2774ed163dbc63d525370bc184a3e78867e192770b31db5882",
+          "shape_strict": "7231cef19dde4b1ed85bf7c0c56ab970e5265100af1e38c87949ea1ba69b3d24"
         },
         {
           "key": "https://shopify-extension.getredo.com/4479-494ff6ad.js",
@@ -1080,7 +1073,8 @@
           "bytes": 73072,
           "integrity": null,
           "names_hosts": [],
-          "shape": "034784d395b2addbd661c8e3bb2ec5cbc575ecc601134ffc83f818853aef3499"
+          "shape": "034784d395b2addbd661c8e3bb2ec5cbc575ecc601134ffc83f818853aef3499",
+          "shape_strict": "ecccccb1684969b6cc384402efd3ccc8a284f2e95499ad040748ffe24822d1d6"
         },
         {
           "key": "https://shopify-extension.getredo.com/5168-23142e20.js",
@@ -1095,6 +1089,7 @@
             "www.w3.org"
           ],
           "shape": "0b01b05d47190309a7b70f72e75c154bf859162beaf5bc63342a816344272d47",
+          "shape_strict": "3a164f137ffeda3be70cf080180a9dc7ab3d49d4ebb9745f863b32224c3c7253",
           "builds_address": true
         },
         {
@@ -1106,7 +1101,8 @@
           "bytes": 4664,
           "integrity": null,
           "names_hosts": [],
-          "shape": "44352b46d983fd7d03bfe6fce12688a7362fb8f9e304fc98f3f1ac4be1fcfddf"
+          "shape": "44352b46d983fd7d03bfe6fce12688a7362fb8f9e304fc98f3f1ac4be1fcfddf",
+          "shape_strict": "5506fbdf804c88ac9e3e5f482c1ebd4f3f93ed112ec83e588be99ad4ac2497e7"
         },
         {
           "key": "https://shopify-extension.getredo.com/5558-0bbfee6d.js",
@@ -1119,31 +1115,34 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "9e7e3d5758491432393fcb435696e65c8e22bb3e7bd4f8e06faea29778242593"
+          "shape": "9e7e3d5758491432393fcb435696e65c8e22bb3e7bd4f8e06faea29778242593",
+          "shape_strict": "6004a23b3f623adf11aa354454d321df87ca060f4124e97c73f037d48e359ebd"
         },
         {
-          "key": "https://shopify-extension.getredo.com/6745-0ec60286.js",
-          "src": "https://shopify-extension.getredo.com/6745-0ec60286.js",
+          "key": "https://shopify-extension.getredo.com/6745-62b9cd27.js",
+          "src": "https://shopify-extension.getredo.com/6745-62b9cd27.js",
           "host": "shopify-extension.getredo.com",
           "kind": "runtime",
-          "sha256": "a96e6e992175e82b9e3f123c6b0e11b0cc0d9d0939df20e8f69e32e58274a74e",
+          "sha256": "5aee4b1313bf328335fd227c8a5c00759fb0007fd5913eeba7e6eb285a36f396",
           "bytes": 10231,
           "integrity": null,
           "names_hosts": [],
-          "shape": "5049c6701188c510c8ac764ee5eec8d097045775b24c526890373a7987afcb79"
+          "shape": "b1423e2d29ffef54cc8d338944e2057d36f1fd84e860a6f34997a0003634cdfb",
+          "shape_strict": "82689a507cfa37a3d2317047a1a225f1be74a05699e7851813d05a6207d18794"
         },
         {
-          "key": "https://shopify-extension.getredo.com/7586-b6924545.js",
-          "src": "https://shopify-extension.getredo.com/7586-b6924545.js",
+          "key": "https://shopify-extension.getredo.com/7586-a75ff9be.js",
+          "src": "https://shopify-extension.getredo.com/7586-a75ff9be.js",
           "host": "shopify-extension.getredo.com",
           "kind": "runtime",
-          "sha256": "6e43bc77f544c560bc0d2550734c2ef627e89e4b6e524d8832fdc7923a2255fd",
+          "sha256": "246ae91e27ab68fa8180fc9d07e6a897b98518e92aa384ff6d5421bf4ca66621",
           "bytes": 15136,
           "integrity": null,
           "names_hosts": [
             "shopify-cdn.getredo.com"
           ],
-          "shape": "fe7cd2565e8d727419e45630d2f1468fab7873d3126466e3278de7c56a362fa7"
+          "shape": "2a2fd441c1c17ef5fb3815c006ff5beeb16c2e8960c4f3adaad94292ae8190f4",
+          "shape_strict": "b7215d55957ea5b9779c83ab8fdaaa4bb8f74d6e7538d2351349a8a66fb5fd97"
         },
         {
           "key": "https://shopify-extension.getredo.com/8107-167d95f8.js",
@@ -1154,7 +1153,8 @@
           "bytes": 24891,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e85b883392d8f3bd466ae2be66757a5ac1abc318075fa1cc1b9a4d5841bf1f95"
+          "shape": "e85b883392d8f3bd466ae2be66757a5ac1abc318075fa1cc1b9a4d5841bf1f95",
+          "shape_strict": "a11864ce3d1438417d3a3f21acb771d167efd4a2ca78e37df3a02a268474c208"
         },
         {
           "key": "https://shopify-extension.getredo.com/8604-0b31b13f.js",
@@ -1168,6 +1168,7 @@
             "json-schema.org"
           ],
           "shape": "f7da562d35356bd8a28545ee9c0b3a679e327aae63aea96db3c5a550af886e30",
+          "shape_strict": "296f44cfc019db6b34e81173f79251a9ff2ba242c3b8c26fcd6a6361c934dfcd",
           "builds_address": true
         },
         {
@@ -1179,18 +1180,20 @@
           "bytes": 160,
           "integrity": null,
           "names_hosts": [],
-          "shape": "839fab1045542ee54198f057ac0c4ed3daa7952dcd3813676fe933412fc0c651"
+          "shape": "839fab1045542ee54198f057ac0c4ed3daa7952dcd3813676fe933412fc0c651",
+          "shape_strict": "1698d55fcff923b55b6a23dddbc4e6320bb1a65fcafeee2851d4def66140944c"
         },
         {
-          "key": "https://shopify-extension.getredo.com/8889-90126be1.js",
-          "src": "https://shopify-extension.getredo.com/8889-90126be1.js",
+          "key": "https://shopify-extension.getredo.com/8889-e0366c7d.js",
+          "src": "https://shopify-extension.getredo.com/8889-e0366c7d.js",
           "host": "shopify-extension.getredo.com",
           "kind": "runtime",
-          "sha256": "f489ca09fe5a37e37e75a3b7d13ffe450bbd62e270000bd404c71b5cde174191",
+          "sha256": "9a9b2dc31752c3e62a2be459e75e841432eebb65de6514f2da072c486a5d9bad",
           "bytes": 12883,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3333903736e0e5a40feb17dcb59c6e3d0586803d33d886df8632c61a1f2eaf55"
+          "shape": "02d638a0ed74e459a0a5520344e4216f618681bbfb274b5a591bacde6320ef70",
+          "shape_strict": "81062f3ce30c107d5ad80fc3f09b682bf32ab842ffcaffb63b7507d663e2f367"
         },
         {
           "key": "https://shopify-extension.getredo.com/9600-0ae11500.js",
@@ -1201,7 +1204,8 @@
           "bytes": 9778,
           "integrity": null,
           "names_hosts": [],
-          "shape": "1a323b5d00dfc38243a81b2e4b952d341bf5d1e4ca947e0517707b4445af8c73"
+          "shape": "1a323b5d00dfc38243a81b2e4b952d341bf5d1e4ca947e0517707b4445af8c73",
+          "shape_strict": "dd474644c7d6b57649fe9e4bcf77a64ae5df7fec927272b2ce224f39dc983050"
         },
         {
           "key": "https://shopify-extension.getredo.com/9952-f4e2a9bf.js",
@@ -1212,15 +1216,16 @@
           "bytes": 42940,
           "integrity": null,
           "names_hosts": [],
-          "shape": "0bf669da787fd5783df17df49cd196167f15267317e859bcbd76a655e5bb5995"
+          "shape": "0bf669da787fd5783df17df49cd196167f15267317e859bcbd76a655e5bb5995",
+          "shape_strict": "d90c05380ee69cec190458d284eda20863aa73120eee873482610615a42bd977"
         },
         {
-          "key": "https://shopify-extension.getredo.com/v/2.382113/main.js",
-          "src": "https://shopify-extension.getredo.com/v/2.382113/main.js",
+          "key": "https://shopify-extension.getredo.com/v/2.398013/main.js",
+          "src": "https://shopify-extension.getredo.com/v/2.398013/main.js",
           "host": "shopify-extension.getredo.com",
           "kind": "runtime",
-          "sha256": "8a45610029f83a1a1120ab77325b1487a30b3f9e77bcfbab01855149eb581b5e",
-          "bytes": 438104,
+          "sha256": "a5cc173cd6e800016a440bfd4459faabb088448267caf6556a7aa0c11cd9c3f3",
+          "bytes": 438023,
           "integrity": null,
           "names_hosts": [
             "bigcommerce-checkout-extension.getredo.com",
@@ -1232,7 +1237,8 @@
             "shopify-server.getredo.com",
             "www.i18next.com"
           ],
-          "shape": "91ca81dc05bd7bed1bd21cbb054a37bd3cbbc38324e8d7315d967ab634376b90",
+          "shape": "e1f30999254ae1386de00af31f199381097c5ae9296fa6239d3862854e3f131a",
+          "shape_strict": "c1c1eb48dfd383917b8e01fac03088354544c267608ab588aeef82acb095348d",
           "builds_address": true
         },
         {
@@ -1244,7 +1250,8 @@
           "bytes": 1410,
           "integrity": null,
           "names_hosts": [],
-          "shape": "b1d8ffb7860b3f1fcc910a28a1f306e1233c77e957bb6c13fbbe59b3314e3d69"
+          "shape": "b1d8ffb7860b3f1fcc910a28a1f306e1233c77e957bb6c13fbbe59b3314e3d69",
+          "shape_strict": "99655634900243cb58f017b8a053a3011ab2df63edbb3528e7525bde69cb46dc"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/ScrollTrigger.js",
@@ -1263,7 +1270,9 @@
             "www.datadoghq-browser-agent.com",
             "www.w3.org"
           ],
-          "shape": "b6d14c5dd5fe648b2b75622b0c7b690ec76515aaaa05b6b8c7befeb220cf8aa5"
+          "shape": "b6d14c5dd5fe648b2b75622b0c7b690ec76515aaaa05b6b8c7befeb220cf8aa5",
+          "shape_strict": "38f69cbc10d367e4ad4033cf4f1aac474dc4bf0211e1d34bc828d683d0875602",
+          "builds_address": true
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/_commonjsHelpers.js",
@@ -1274,7 +1283,8 @@
           "bytes": 755,
           "integrity": null,
           "names_hosts": [],
-          "shape": "85e750f5842aa58609fa1578f075c02384545730cf85b437c4f46dddbbb39654"
+          "shape": "85e750f5842aa58609fa1578f075c02384545730cf85b437c4f46dddbbb39654",
+          "shape_strict": "8c1ee6f3d6e3d373d6740f4a650f5ddb9bf9a86ded72097b4ac3a6e35a9523d6"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/ab-carousel-wheel.js",
@@ -1285,7 +1295,8 @@
           "bytes": 1468,
           "integrity": null,
           "names_hosts": [],
-          "shape": "f8315373e7324a9540e4166251c862dc4519b79e1cfbc6e95417332bb65e6b07"
+          "shape": "f8315373e7324a9540e4166251c862dc4519b79e1cfbc6e95417332bb65e6b07",
+          "shape_strict": "dbf0c87027facdbf49b0b0f67b8013a609950fff696d2227996773c317b7129f"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/ab-quick-add.js",
@@ -1296,7 +1307,8 @@
           "bytes": 13793,
           "integrity": null,
           "names_hosts": [],
-          "shape": "27b0399485fad41ab2a6e6e1cccb0c42c5ed224ea0cdba6927c1fd70f3d7a34c"
+          "shape": "27b0399485fad41ab2a6e6e1cccb0c42c5ed224ea0cdba6927c1fd70f3d7a34c",
+          "shape_strict": "23b12136fa4aca52f9b73e6cdbdbad284fd617ef8ab6c175b89c3b0766782df0"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/analytics-data.js",
@@ -1307,7 +1319,8 @@
           "bytes": 18651,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e8ba68fa3ed896b80393b602d3e843a22e2d0ce6792706b06bd99428d232b461"
+          "shape": "e8ba68fa3ed896b80393b602d3e843a22e2d0ce6792706b06bd99428d232b461",
+          "shape_strict": "6aad70d5f442a6c62b52f73366934251c30d1f0b47d2f7886aadeff976fb1fb5"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/animations.js",
@@ -1318,7 +1331,8 @@
           "bytes": 2003,
           "integrity": null,
           "names_hosts": [],
-          "shape": "bee7a5cf1ac70515cbcde86be7614d0e8b65d93493f06f3b2f7e126370e85ed7"
+          "shape": "bee7a5cf1ac70515cbcde86be7614d0e8b65d93493f06f3b2f7e126370e85ed7",
+          "shape_strict": "28cc82f2bd4dace78b0c86eb7a4e4e02b39f115855e334e42cdc66e06c740a13"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/autoplay.js",
@@ -1329,7 +1343,8 @@
           "bytes": 4011,
           "integrity": null,
           "names_hosts": [],
-          "shape": "511b72414aa33e80602edff907abfb09a45a7fea51d0983651b3eaf4ee637c09"
+          "shape": "511b72414aa33e80602edff907abfb09a45a7fea51d0983651b3eaf4ee637c09",
+          "shape_strict": "5e78f0776fe789d3e9f313413c36ead84813e6d2fbf49b3e932041a96d629d6f"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/base-section.js",
@@ -1340,7 +1355,8 @@
           "bytes": 7087,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c955f8786f71338f32d5c2142cfe3957c74b4886744784fd907c9102a2ed93c0"
+          "shape": "c955f8786f71338f32d5c2142cfe3957c74b4886744784fd907c9102a2ed93c0",
+          "shape_strict": "233af5dd44ce56111002d1cba0120da326cde3552ed29ec73929c85dd9fc1512"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/cart-drawer-section.perf1.js",
@@ -1353,7 +1369,8 @@
           "names_hosts": [
             "images.ctfassets.net"
           ],
-          "shape": "b2666f906a7359bed25b878bf3583f4a6738f718080b928213d363ab28e02c36"
+          "shape": "b2666f906a7359bed25b878bf3583f4a6738f718080b928213d363ab28e02c36",
+          "shape_strict": "3b2f7cad445d338c2b3c465833fc5cbc04885b2f5ebdc4e82c6e3a676fc3d39c"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/category-row.js",
@@ -1364,7 +1381,8 @@
           "bytes": 3863,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ab812b13c884706eddbc24f1b1762a711ee899a675fd9793ff7169facfe4d4b7"
+          "shape": "ab812b13c884706eddbc24f1b1762a711ee899a675fd9793ff7169facfe4d4b7",
+          "shape_strict": "23dca6be0af1c3d872182aa36a69424198eb0ea9331690c07523b300db6685d2"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/classes-to-selector.js",
@@ -1375,7 +1393,8 @@
           "bytes": 124,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ee72098dd1566f95785c031604ef81c57b9af169803729e27519876b7b8e3440"
+          "shape": "ee72098dd1566f95785c031604ef81c57b9af169803729e27519876b7b8e3440",
+          "shape_strict": "ee72098dd1566f95785c031604ef81c57b9af169803729e27519876b7b8e3440"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/cookies.js",
@@ -1386,7 +1405,8 @@
           "bytes": 1521,
           "integrity": null,
           "names_hosts": [],
-          "shape": "654ba5dc50d320a2968d4b8d407abd265ccb53469d9c52a59fab522397c88659"
+          "shape": "654ba5dc50d320a2968d4b8d407abd265ccb53469d9c52a59fab522397c88659",
+          "shape_strict": "e53ce3039db5a228483945d0f5d62ab66d32d99c44834ea5ddeffe7bd565431e"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/create-element-if-not-defined.js",
@@ -1397,7 +1417,8 @@
           "bytes": 262,
           "integrity": null,
           "names_hosts": [],
-          "shape": "af9e20b484f0f8f8f54ecbed7bde1db6c274286c26ea1eec568946931ed1cfdc"
+          "shape": "af9e20b484f0f8f8f54ecbed7bde1db6c274286c26ea1eec568946931ed1cfdc",
+          "shape_strict": "c439b5c25cc0c66d036bea9354b6dcf85da3e0cf9bfdb82bc48535c31ee47c76"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/currency.js",
@@ -1408,7 +1429,8 @@
           "bytes": 1463,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3518c4d93fcd01dbaa931a254ad511bfa66828016d2ce2b218778cb4212fb861"
+          "shape": "3518c4d93fcd01dbaa931a254ad511bfa66828016d2ce2b218778cb4212fb861",
+          "shape_strict": "88ac3998f12c87928339b17b6723dd633e562ba0bbd1d758c8023a48825e6cd8"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/effect-fade.js",
@@ -1419,7 +1441,8 @@
           "bytes": 925,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e7ede2d7defa39e6469a9704d007d50f4db95076f5daa490e2419f4b5c1b65de"
+          "shape": "e7ede2d7defa39e6469a9704d007d50f4db95076f5daa490e2419f4b5c1b65de",
+          "shape_strict": "b11d63c51861b17f97a6ad5278ebf3c77c0dc9227ba94f1df21436fbcd0102ad"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/effect-virtual-transition-end.js",
@@ -1430,7 +1453,8 @@
           "bytes": 1460,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6481722c65e10eb95ac25ff715780445da2dc9b45f6876cbe21cb098703c9479"
+          "shape": "6481722c65e10eb95ac25ff715780445da2dc9b45f6876cbe21cb098703c9479",
+          "shape_strict": "96493cae1bde8d41e367fc8a7c36efc8e97f1200c55a21edef86d97088a59c05"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/footer.js",
@@ -1441,7 +1465,8 @@
           "bytes": 2435,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8ab8e8a48a7a372b28754037d462100d87b34fd50c396e1647fee1de2e8d2475"
+          "shape": "8ab8e8a48a7a372b28754037d462100d87b34fd50c396e1647fee1de2e8d2475",
+          "shape_strict": "f5b6a0b1361feab75f63e0b0f46e2c183dd2adc2699cacca50f0b02673b29946"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/full-bleed-hero.js",
@@ -1452,7 +1477,8 @@
           "bytes": 2509,
           "integrity": null,
           "names_hosts": [],
-          "shape": "5c65f85d5e8ac47a8b0bfd0406f28b673be02ea7deed6ea3c233bfa39325df95"
+          "shape": "5c65f85d5e8ac47a8b0bfd0406f28b673be02ea7deed6ea3c233bfa39325df95",
+          "shape_strict": "d396e6ba7da2aa52fd41618545085b37843a3e282a2aa7cc4a0ac87914888e9e"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/geofencing.js",
@@ -1463,7 +1489,8 @@
           "bytes": 2614,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6a223876887a03190f644915fa026ed59e57d50e4b2f4da69fe84431c19d0c5b"
+          "shape": "6a223876887a03190f644915fa026ed59e57d50e4b2f4da69fe84431c19d0c5b",
+          "shape_strict": "8ff0a43235358c0caf687b8afab8085723a7cb26415b7f6d861867d12ee2fb2b"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/geofencing2.js",
@@ -1509,7 +1536,8 @@
             "www.allbirdsfinland.fi",
             "www.allbirdssweden.se"
           ],
-          "shape": "16653be51c27ccda6d7189f354243b793055e3a69ba9ea73a351a05fb8bb5fe5"
+          "shape": "16653be51c27ccda6d7189f354243b793055e3a69ba9ea73a351a05fb8bb5fe5",
+          "shape_strict": "79b553993ae0ccf34b14645c434219a57bfd3399bdf9a70d6c98da087646dd07"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/global-banner.js",
@@ -1520,7 +1548,8 @@
           "bytes": 2640,
           "integrity": null,
           "names_hosts": [],
-          "shape": "eee43fb87f7e5b66ae8bb5343aac3c2e73886ed3240e77f7fc891fd9f8c68e27"
+          "shape": "eee43fb87f7e5b66ae8bb5343aac3c2e73886ed3240e77f7fc891fd9f8c68e27",
+          "shape_strict": "05e06661ef7c633b1cbbc7c19d12d62f79d71044ed426f0c47d9339b7efce54a"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/header.js",
@@ -1531,7 +1560,8 @@
           "bytes": 26036,
           "integrity": null,
           "names_hosts": [],
-          "shape": "0c1fb1eec1f4ecbbb158476d2a67e8ac23df31b2078e41fb43366cb844ce165a"
+          "shape": "0c1fb1eec1f4ecbbb158476d2a67e8ac23df31b2078e41fb43366cb844ce165a",
+          "shape_strict": "99b332c1fc8a28bbb0638579b0184c1042bec16ba1af65f6a7bb2e5d05d1a47c"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/icon-svg.js",
@@ -1544,7 +1574,8 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "85f03bb43cd16425221334896f4e438e7349bb71d295dcb323df0625059f404d"
+          "shape": "85f03bb43cd16425221334896f4e438e7349bb71d295dcb323df0625059f404d",
+          "shape_strict": "cd4a3fc311be6f97aa48770f872f814a4d09d0e35111e05ab87f16c00874874e"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/item-cart-properties.js",
@@ -1555,7 +1586,8 @@
           "bytes": 234,
           "integrity": null,
           "names_hosts": [],
-          "shape": "7c8f2c10d15401de6d29fa2bea23f6d796bab172e3bcd973ce70c6e7058765ff"
+          "shape": "7c8f2c10d15401de6d29fa2bea23f6d796bab172e3bcd973ce70c6e7058765ff",
+          "shape_strict": "6e055f519832b141389f18c4120b11040e19bbfda85abb38b97360c0b53ba9e9"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/iterable.js",
@@ -1566,7 +1598,8 @@
           "bytes": 2111,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3be9490feb046bd827729b7f2f0c76e4e07b4fca7b5cb04a2b733cc4b67a249b"
+          "shape": "3be9490feb046bd827729b7f2f0c76e4e07b4fca7b5cb04a2b733cc4b67a249b",
+          "shape_strict": "429087187d398c83bd06f5a9d34d9f001e752d1ea31a3aea32a9c10984cb3966"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/keyboard.js",
@@ -1577,7 +1610,8 @@
           "bytes": 1995,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e96e98e46d353322ca9a660e6d7c7180b571edf9fb1f22cdbe9cd3a8cb9610f7"
+          "shape": "e96e98e46d353322ca9a660e6d7c7180b571edf9fb1f22cdbe9cd3a8cb9610f7",
+          "shape_strict": "9ef36498de09e5e30af5deaf771ab5ca4deffe4ab10ce12c2e4abf06998c313d"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/navigation.js",
@@ -1590,7 +1624,8 @@
           "names_hosts": [
             "www.w3.org"
           ],
-          "shape": "c573ec264a23c776231c813c6b83390b6c6473b8f6e4c6c1ab2fa635deddbb41"
+          "shape": "c573ec264a23c776231c813c6b83390b6c6473b8f6e4c6c1ab2fa635deddbb41",
+          "shape_strict": "0720001bf3e0fac081ed76d10ff3a36808f18f339257fa39e57f29aab6da27f6"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/pagination.js",
@@ -1601,7 +1636,8 @@
           "bytes": 8838,
           "integrity": null,
           "names_hosts": [],
-          "shape": "5dd0d37c86d0c78ad231c1409f5b079ac131675e7496bad7709abd515a17faaf"
+          "shape": "5dd0d37c86d0c78ad231c1409f5b079ac131675e7496bad7709abd515a17faaf",
+          "shape_strict": "1cd0b6b364247ad35bb38d14fe6a1584d19a624c76ebc3a586842ffb78a46066"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/post-atc-modal-section.js",
@@ -1612,7 +1648,8 @@
           "bytes": 3388,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6ae24ed951f60e497f19632f0d1aa344eb7503ad7d9dd6617f1cb81213aa1f22"
+          "shape": "6ae24ed951f60e497f19632f0d1aa344eb7503ad7d9dd6617f1cb81213aa1f22",
+          "shape_strict": "3d937b75b51bb964425282889f462b2864c6222070d7e3a25ad8f027386de7fd"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/returns-insurance.js",
@@ -1623,7 +1660,8 @@
           "bytes": 1705,
           "integrity": null,
           "names_hosts": [],
-          "shape": "12fd8d07e2285a5b0173e234980dedaf7d15514170dad7b16c2582da75f59d95"
+          "shape": "12fd8d07e2285a5b0173e234980dedaf7d15514170dad7b16c2582da75f59d95",
+          "shape_strict": "39e0643f786f1b8a55bd5877808557a96c8410a221f4155b2f34184ae5124596"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/scrollbar.js",
@@ -1634,7 +1672,8 @@
           "bytes": 5782,
           "integrity": null,
           "names_hosts": [],
-          "shape": "92172d3eb6adcd2b75870e0f2a61f70ba78deda799821bb857fcb0036da5b7d2"
+          "shape": "92172d3eb6adcd2b75870e0f2a61f70ba78deda799821bb857fcb0036da5b7d2",
+          "shape_strict": "aaaed646a9e813a37c5eb7f450a759bee13b2724a34c6cb26ca419c746c6c2f3"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/standard-product-carousel.js",
@@ -1645,7 +1684,8 @@
           "bytes": 3909,
           "integrity": null,
           "names_hosts": [],
-          "shape": "670dee1432419bbe659aa27956312b3fadd299f61ff689d584b52f9ad88be345"
+          "shape": "670dee1432419bbe659aa27956312b3fadd299f61ff689d584b52f9ad88be345",
+          "shape_strict": "56929b56d0a477fad3ced4d69d2b80ad680f45bad71458c0dd228e85353757dc"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/swiper-core.js",
@@ -1657,6 +1697,7 @@
           "integrity": null,
           "names_hosts": [],
           "shape": "68e108c55e2b905023fd32ec9e28f2845c3a9787e66fc28695f76ffc82c73ed5",
+          "shape_strict": "517657de39f6edd0fb2901a4bc3a68f76804c20c45bdf0cc3f8deea1becf6fac",
           "builds_address": true
         },
         {
@@ -1668,7 +1709,8 @@
           "bytes": 1351,
           "integrity": null,
           "names_hosts": [],
-          "shape": "cbc7a9a9f6a92daf320520a2aa0ca6b94d7d8e6a794f6546ea9bdc78684d47c4"
+          "shape": "cbc7a9a9f6a92daf320520a2aa0ca6b94d7d8e6a794f6546ea9bdc78684d47c4",
+          "shape_strict": "5d2cac636a3723da7842f1416e191f7ada008b89b402150a50e0e3d09240f820"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/theme2.js",
@@ -1692,6 +1734,7 @@
             "sr-client-cfg.eu.amplitude.com"
           ],
           "shape": "711c4977a974f3725428b71543a70bae68778f1d08f6177c7d184ee0539bc7b3",
+          "shape_strict": "5b50d2791e0e11057016a1983d8163ee002427b82b3dac7b2b0f18fdf3038141",
           "builds_address": true
         },
         {
@@ -1709,6 +1752,7 @@
             "flag.lab.eu.amplitude.com"
           ],
           "shape": "d33d329c67eed7b30a65016e871e41306c9bf885cc117d49b368539d53f28697",
+          "shape_strict": "49214eba233421b389346e506cc107543e5aee9ca7bf11244526dbe762370fbe",
           "builds_address": true
         },
         {
@@ -1720,7 +1764,8 @@
           "bytes": 5119,
           "integrity": null,
           "names_hosts": [],
-          "shape": "3b3c5ace5d284f8b36f35a89789f13133cf1cb1392eed88c270d7c3141729e6b"
+          "shape": "3b3c5ace5d284f8b36f35a89789f13133cf1cb1392eed88c270d7c3141729e6b",
+          "shape_strict": "cf8666d72d9920a9ac158caf5cf860d927c63d30868c603f8234bea5bb70885e"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-master-product-card.js",
@@ -1731,7 +1776,8 @@
           "bytes": 11486,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ed13cde0f50e8ead5ac152e6e4cf3f4e40c3690a1854f0a96120a54a90e3473f"
+          "shape": "ed13cde0f50e8ead5ac152e6e4cf3f4e40c3690a1854f0a96120a54a90e3473f",
+          "shape_strict": "b429ef2a228aa144a592dab5602a54ab22e8c243d016019dd0598407f8654fb2"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-modal.js",
@@ -1742,7 +1788,8 @@
           "bytes": 627,
           "integrity": null,
           "names_hosts": [],
-          "shape": "01cc7ffacee7fa51512d59402edb2b43a16469e52f7a4793b99dc111b6f3b4a3"
+          "shape": "01cc7ffacee7fa51512d59402edb2b43a16469e52f7a4793b99dc111b6f3b4a3",
+          "shape_strict": "356af679067dad7147a6d7262a70a42fe92b5f273012d2230ee4ef5b68034a00"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-post-atc-modal.js",
@@ -1753,7 +1800,8 @@
           "bytes": 3763,
           "integrity": null,
           "names_hosts": [],
-          "shape": "db2b2b4c2e1c0da48e935b061e742ee011c5f6d3148415480ea1d02e70f477ec"
+          "shape": "db2b2b4c2e1c0da48e935b061e742ee011c5f6d3148415480ea1d02e70f477ec",
+          "shape_strict": "aa3b48f3e6903d036495913a6c4c124de08e52ab68ba2230dd3ac0aa06866be6"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-product-section-visibility.js",
@@ -1764,7 +1812,8 @@
           "bytes": 2088,
           "integrity": null,
           "names_hosts": [],
-          "shape": "2fdadd4a8e61facbc4b137e80bbbb521e98d687f0472704563f839162387faad"
+          "shape": "2fdadd4a8e61facbc4b137e80bbbb521e98d687f0472704563f839162387faad",
+          "shape_strict": "c9e724745482128be87c2eb9d0e38f3360a5e44d1a82586bf722c1d68f3cde04"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-recently-viewed.js",
@@ -1775,7 +1824,8 @@
           "bytes": 394,
           "integrity": null,
           "names_hosts": [],
-          "shape": "123f848b6fbb83d073c9c3c75de5069a8b23b3c692ccd28abd0573c39af7c264"
+          "shape": "123f848b6fbb83d073c9c3c75de5069a8b23b3c692ccd28abd0573c39af7c264",
+          "shape_strict": "df19e638c646622665bc6dab7fd5ee907a76b77a5b550fee4bfdec1acb2f3a49"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-safe-navigation.js",
@@ -1786,7 +1836,8 @@
           "bytes": 772,
           "integrity": null,
           "names_hosts": [],
-          "shape": "cd919ef3be77936d9c970d4e69e5f8246353f3db2db5bb3f1f7695e1f49d596b"
+          "shape": "cd919ef3be77936d9c970d4e69e5f8246353f3db2db5bb3f1f7695e1f49d596b",
+          "shape_strict": "cd919ef3be77936d9c970d4e69e5f8246353f3db2db5bb3f1f7695e1f49d596b"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-scroll-jack-section.js",
@@ -1797,7 +1848,8 @@
           "bytes": 154,
           "integrity": null,
           "names_hosts": [],
-          "shape": "8b803fee9216ec5d69645eacb14582841c9746c132bdaccc314ea98a239ff634"
+          "shape": "8b803fee9216ec5d69645eacb14582841c9746c132bdaccc314ea98a239ff634",
+          "shape_strict": "1559212ac22f9a5bae37f7f4fc7bb3194d0c38ddc3857e729a223ede51b1a82f"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-scroll-lock.js",
@@ -1808,7 +1860,8 @@
           "bytes": 2450,
           "integrity": null,
           "names_hosts": [],
-          "shape": "40e87f5cc64e48a529a7d98d8ad4184a367422cfd6fed0002fde795dcd05c8b8"
+          "shape": "40e87f5cc64e48a529a7d98d8ad4184a367422cfd6fed0002fde795dcd05c8b8",
+          "shape_strict": "657c7edf39e739cbbc56d70b5f5d813f43de32d79fcf9a3d4d90c54cbe3a47fb"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-sticky-scroll-behavior.js",
@@ -1819,7 +1872,8 @@
           "bytes": 1340,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ff26de0c636a5cd53338fd70c798e9a184e7731839c158363db24d9ce2e91bf5"
+          "shape": "ff26de0c636a5cd53338fd70c798e9a184e7731839c158363db24d9ce2e91bf5",
+          "shape_strict": "f435567082346c33bdcfc05c31865a5617e6993d96d7fd6dbddee46b2e4c9760"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-video.js",
@@ -1830,7 +1884,8 @@
           "bytes": 1495,
           "integrity": null,
           "names_hosts": [],
-          "shape": "e598a030ceffae671c247ffc9b818efac033f0a22c7f342cdfe76a3325425326"
+          "shape": "e598a030ceffae671c247ffc9b818efac033f0a22c7f342cdfe76a3325425326",
+          "shape_strict": "da14de7f91fc815496e563152059b0ad5fe0adb7a599a377f8255dbe22d5e766"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/use-viewport-size.js",
@@ -1841,7 +1896,8 @@
           "bytes": 1438,
           "integrity": null,
           "names_hosts": [],
-          "shape": "5400412f5bdcbd11001113d433239f5ec91ca2c68520550d091e38749b824c88"
+          "shape": "5400412f5bdcbd11001113d433239f5ec91ca2c68520550d091e38749b824c88",
+          "shape_strict": "85b472b1a1ec16691f034ae827906b7ebf24ac48d575ccd3f99e7ba092682653"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/validator.js",
@@ -1852,7 +1908,8 @@
           "bytes": 918,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4c3bafc41857806de1be52a57ac7bc066bc3c41dc99a23890f4d046cac93b7dd"
+          "shape": "4c3bafc41857806de1be52a57ac7bc066bc3c41dc99a23890f4d046cac93b7dd",
+          "shape_strict": "04b9194fd5cb3b6394de5c7fa8ea7e5bb7134b8cc6dae5ff3c407e01a342fa4f"
         },
         {
           "key": "https://www.allbirds.com/cdn/shop/t/4159/assets/vue.esm-bundler.js",
@@ -1867,6 +1924,7 @@
             "www.w3.org"
           ],
           "shape": "e6cf4f78d6fd044798a880ebadf6c75fd69ab18d207484daf7d1540f2d205236",
+          "shape_strict": "f52852ec0e7ca689dd888e50038b64d2bc11dc3c3ba6410063f930540419b7b4",
           "builds_address": true
         },
         {
@@ -1878,7 +1936,8 @@
           "bytes": 63012,
           "integrity": null,
           "names_hosts": [],
-          "shape": "54f2a2b22b0a712aaf518404503902b3530e4428b4f7ab0b00850ed8b672cdc4"
+          "shape": "54f2a2b22b0a712aaf518404503902b3530e4428b4f7ab0b00850ed8b672cdc4",
+          "shape_strict": "1ee58d24cc074b35349f1d8d35e9c9bd3be89c62c54637b8c527104ae6a33155"
         },
         {
           "key": "https://www.allbirds.com/cdn/shopifycloud/consent-tracking-api/v0.1/consent-tracking-api.js",
@@ -1894,6 +1953,7 @@
             "shopify.dev"
           ],
           "shape": "d8b82f009bb2660c6589913bc79896dc38873ad932a1012c8dce4200bbafa484",
+          "shape_strict": "0cfd44ff47760d99b9842ddec9db9908ac5b61cfd0d33f00b9d83f9d59d3d666",
           "builds_address": true
         },
         {
@@ -1913,6 +1973,7 @@
             "otlp-http-production.shopifysvc.com"
           ],
           "shape": "f1da8258f19845311ddc4cff91ee5c71924f2d98c620fb686ec19d2fae1b9410",
+          "shape_strict": "2ed48ece943071b6b680a7122de0b995f6ffd7172866fc5bf608d7e65ea76084",
           "builds_address": true
         },
         {
@@ -1927,6 +1988,7 @@
             "shopify.com"
           ],
           "shape": "d5dba5b422e63076c0cc71aa02e2539bc006db15283c9d2482e2fa70b141881c",
+          "shape_strict": "7c69f4e5fdaa2f7d9796f54c0efa4529c498b0c227364d1d7da64ec76f0140fc",
           "builds_address": true
         },
         {
@@ -1938,18 +2000,8 @@
           "bytes": 44312,
           "integrity": null,
           "names_hosts": [],
-          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d"
-        },
-        {
-          "key": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter_origin_attribution-2b56bd7e.js",
-          "src": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter_origin_attribution-2b56bd7e.js",
-          "host": "www.allbirds.com",
-          "kind": "runtime",
-          "sha256": "1b73c83d5adb4fa70297360c05a41cc76daaea778f45411d619dbf2e47d31748",
-          "bytes": 6607,
-          "integrity": null,
-          "names_hosts": [],
-          "shape": "b6e26d4c898c9c81e981691060718ba6a05bd884445be51da1fb43a699628196"
+          "shape": "aa46f0c531d629cc8904ac91d4ce881660f50dc5de2977616134510b4150987d",
+          "shape_strict": "e8a2abcc4458a08f92bcb77e664b22b53147b80aa0dc62e35f2a2c5f7c68c565"
         },
         {
           "key": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
@@ -1960,7 +2012,8 @@
           "bytes": 14007,
           "integrity": "sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=",
           "names_hosts": [],
-          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe"
+          "shape": "bd00fb4d367e911d3e7cf218f585961c1459495257f5c819215b0a67caff49fe",
+          "shape_strict": "7a207bf73008cd6aa8034b66a07cfc218310d24411389cb327c47d08a5f7ccc6"
         },
         {
           "key": "https://www.allbirds.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
@@ -1972,15 +2025,16 @@
           "integrity": "sha256-q06R2qqzcI85U2jIYyTrMzhRaD05kBj66X3Qk1FYuF0=",
           "names_hosts": [],
           "shape": "5126154c39f097acbd1e9ee8af56debe85b7f14b3e9758d399694267effdba8f",
+          "shape_strict": "3401f4fd7261ae1e9e298b7e1e3d91f55367c37d7ee3614054bcac4aa22e50b4",
           "builds_address": true
         },
         {
-          "key": "https://www.allbirds.com/cdn/wpm/b1213a1c2wc659c192pbb476f8cmde3b20dcm.js",
-          "src": "https://www.allbirds.com/cdn/wpm/b1213a1c2wc659c192pbb476f8cmde3b20dcm.js",
+          "key": "https://www.allbirds.com/cdn/wpm/b0f83e33cw857f2f89p7f0f4c4am13274a4dm.js",
+          "src": "https://www.allbirds.com/cdn/wpm/b0f83e33cw857f2f89p7f0f4c4am13274a4dm.js",
           "host": "www.allbirds.com",
           "kind": "runtime",
-          "sha256": "d7b291712c80be25f9dcbe9d7078bc70e87d5ee6242d966636f3b5b81bb3ab04",
-          "bytes": 310292,
+          "sha256": "7d3f81e14091b9dcb195f5c8c36cd26ba8a585cd1c72d928b148d2229c94f6b4",
+          "bytes": 315095,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
@@ -1992,15 +2046,16 @@
             "shopify.com",
             "shopify.dev"
           ],
-          "shape": "260340bcd30b604a775e8d2b897ac5833f7a1dbda6fc41654f5ba7a26cc5a4b9",
+          "shape": "baf56b7145844db197f540963bf8575ab1434e90668d5cf3b8e8d1c105597ce5",
+          "shape_strict": "7286e0b1fc06448bdf2989361fc1cd8b2a81a5e717771c5ae5a56ea368c99f3c",
           "builds_address": true
         },
         {
-          "key": "https://www.allbirds.com/cdn/wpm/s1213a1c2wc659c192pbb476f8cmde3b20dcm.js",
-          "src": "https://www.allbirds.com/cdn/wpm/s1213a1c2wc659c192pbb476f8cmde3b20dcm.js",
+          "key": "https://www.allbirds.com/cdn/wpm/s0f83e33cw857f2f89p7f0f4c4am13274a4dm.js",
+          "src": "https://www.allbirds.com/cdn/wpm/s0f83e33cw857f2f89p7f0f4c4am13274a4dm.js",
           "host": "www.allbirds.com",
           "kind": "runtime",
-          "sha256": "6f9219a6cdc1752f28ef0a1ecb4c9a845b222c1266c9ba030e8840b23142e7fb",
+          "sha256": "3a033536b5e30b309951fae4fd00eed322e1e87d417aba6cec0f0279408bbed7",
           "bytes": 77253,
           "integrity": null,
           "names_hosts": [
@@ -2009,147 +2064,48 @@
             "github.com"
           ],
           "shape": "c92ca961fb7fc680e581b976fb44755729f5105f1947ede90c9f56f10452e15f",
+          "shape_strict": "4390611b8e249709e45f3d1c8d7c6f8c33dab24055b848a61fef85bb675a6a2e",
           "builds_address": true
         },
         {
           "key": "https://www.allbirds.com/checkouts/internal/preloads.js?locale=en-US",
-          "src": "https://www.allbirds.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2737373264",
+          "src": "https://www.allbirds.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2737373264&default_configuration_edited_at=1796108426",
           "host": "www.allbirds.com",
           "kind": "classic",
           "masked": {
-            "default_configuration_id": "2737373264"
+            "default_configuration_id": "2737373264",
+            "default_configuration_edited_at": "1796108426"
           },
-          "sha256": "87377c3c292c96a9dece612045cbe4f430ecd09ce033762df037fa49cc9b973a",
+          "sha256": "41b74ca64cacfac68afeecd2b14bb89a95932da874a03c8780044076d884af75",
           "bytes": 16838,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
             "extensions.shopifycdn.com"
           ],
-          "shape": "31d7f6725bfd977bfde6a8578422304bb9d7da2212d0bd494485730628f183e4"
+          "shape": "44e3ad10b036c9e489d5ddfcbefe0fefedc7507e338a7d03e5d30189290371cb",
+          "shape_strict": "57751811a9e7e3e5b64b87fc17bde4eec71ce011ea1ced6316c334f836c76db4"
         },
         {
-          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/app/web-pixel-1126039632@7c462d7c43e27d81552f0952a7483978~2/pixel.modern.js",
-          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/app/web-pixel-1126039632@7c462d7c43e27d81552f0952a7483978~2/pixel.modern.js",
+          "key": "https://www.allbirds.com/web-pixels@0f83e33cw857f2f89p7f0f4c4am13274a4d/web-pixel-1039007824@563e0053ed5256caadf8f5b3d1a9fcec/sandbox/worker.modern.js",
+          "src": "https://www.allbirds.com/web-pixels@0f83e33cw857f2f89p7f0f4c4am13274a4d/web-pixel-1039007824@563e0053ed5256caadf8f5b3d1a9fcec/sandbox/worker.modern.js",
           "host": "www.allbirds.com",
           "kind": "runtime",
-          "sha256": "008071dc57be5bd98b67732aed3dfce75906abff32e08dcf5081ee9b945f0200",
-          "bytes": 13139,
-          "integrity": null,
-          "names_hosts": [
-            "connect.facebook.net"
-          ],
-          "shape": "5ba32c762190f07cfb07a7437598bdc6551601d75adee1d83de0bf6af852fecf"
-        },
-        {
-          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1006829648@91bddec8ebff813a840c53b77216cb26/sandbox/worker.modern.js",
-          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1006829648@91bddec8ebff813a840c53b77216cb26/sandbox/worker.modern.js",
-          "host": "www.allbirds.com",
-          "kind": "runtime",
-          "sha256": "68d7a192b9fb87244fc96331909864cd37c05203fafa961f679fca744371bd1d",
+          "sha256": "6e9542d961403886ff34e9fe964abccb05651634a6fd120a27fcca72998826af",
           "bytes": 298,
           "integrity": null,
           "names_hosts": [
             "www.allbirds.com"
           ],
-          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
-        },
-        {
-          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1039007824@563e0053ed5256caadf8f5b3d1a9fcec/sandbox/worker.modern.js",
-          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1039007824@563e0053ed5256caadf8f5b3d1a9fcec/sandbox/worker.modern.js",
-          "host": "www.allbirds.com",
-          "kind": "runtime",
-          "sha256": "3e0fa9eef79841c5efbe3e512edd1a3f25755234b474d7bee889e38ef4209ae2",
-          "bytes": 298,
-          "integrity": null,
-          "names_hosts": [
-            "www.allbirds.com"
-          ],
-          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
-        },
-        {
-          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1056473168@2066bff610c5c92c0538059190a8d779/sandbox/worker.modern.js",
-          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1056473168@2066bff610c5c92c0538059190a8d779/sandbox/worker.modern.js",
-          "host": "www.allbirds.com",
-          "kind": "runtime",
-          "sha256": "15c9a7a3beb464aadb4ea013829df15fb13a2bea9bd9c61ca5d94e531994dea3",
-          "bytes": 298,
-          "integrity": null,
-          "names_hosts": [
-            "www.allbirds.com"
-          ],
-          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
-        },
-        {
-          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1061847120@56b3af4aeb2b284e80da0e7e739e9669/sandbox/worker.modern.js",
-          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-1061847120@56b3af4aeb2b284e80da0e7e739e9669/sandbox/worker.modern.js",
-          "host": "www.allbirds.com",
-          "kind": "runtime",
-          "sha256": "dbfcba711ac1e9abf16233c644bbcc68f60a31381d4ae88be84de496a3ca14c7",
-          "bytes": 298,
-          "integrity": null,
-          "names_hosts": [
-            "www.allbirds.com"
-          ],
-          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
-        },
-        {
-          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-855048272@1acdf0d97f9185a2c575e8798960f614/sandbox/worker.modern.js",
-          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-855048272@1acdf0d97f9185a2c575e8798960f614/sandbox/worker.modern.js",
-          "host": "www.allbirds.com",
-          "kind": "runtime",
-          "sha256": "634f919976d71f99b50501e3da2942ae67fe9d067000a309ee844081af0b7159",
-          "bytes": 296,
-          "integrity": null,
-          "names_hosts": [
-            "www.allbirds.com"
-          ],
-          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
-        },
-        {
-          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-982777936@7a4b146e507fcdfa9610d134a4f51725/sandbox/worker.modern.js",
-          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-982777936@7a4b146e507fcdfa9610d134a4f51725/sandbox/worker.modern.js",
-          "host": "www.allbirds.com",
-          "kind": "runtime",
-          "sha256": "ec64cc664505523703daacb841b92ea9b42dcd6bf5c65e171ae6e7e0c9053bf2",
-          "bytes": 296,
-          "integrity": null,
-          "names_hosts": [
-            "www.allbirds.com"
-          ],
-          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
-        },
-        {
-          "key": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-shopify-app-pixel@0541/sandbox/worker.modern.js",
-          "src": "https://www.allbirds.com/web-pixels@1213a1c2wc659c192pbb476f8cmde3b20dc/web-pixel-shopify-app-pixel@0541/sandbox/worker.modern.js",
-          "host": "www.allbirds.com",
-          "kind": "runtime",
-          "sha256": "ff7e154c397611bca3948c47d9426537053385841dc5ffad485d31c0efc3bf4a",
-          "bytes": 284,
-          "integrity": null,
-          "names_hosts": [
-            "www.allbirds.com"
-          ],
-          "shape": "d595b12d54ef9bece8398cb3d574c9e59a561656fcd0d403ee762488001514b6"
-        },
-        {
-          "key": "https://www.datadoghq-browser-agent.com/datadog-logs.js",
-          "src": "https://www.datadoghq-browser-agent.com/datadog-logs.js",
-          "host": "www.datadoghq-browser-agent.com",
-          "kind": "runtime",
-          "sha256": "912bc848d461e328a48863196601323b69ed445926c856f23a426efe674e67eb",
-          "bytes": 33510,
-          "integrity": null,
-          "names_hosts": [],
-          "shape": "3cc9664ed735fac6b87e06c96e5537f91f1e0b2f8bf47abd0965b709abcb29cb",
-          "builds_address": true
+          "shape": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774",
+          "shape_strict": "9471f4970166614488d307e3f67152d333191f0263402c6e88f49972a4860774"
         },
         {
           "key": "https://www.googletagmanager.com/gtag/js?cx=c&gtm=4e6cg1&id=AW-736740096",
           "src": "https://www.googletagmanager.com/gtag/js?id=AW-736740096&cx=c&gtm=4e6cg1",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "4ecfc89019034087bb822340b0748f186fa31229865df4dee8e6c4383b5aff3d",
+          "sha256": "01a139320fd77ed6c308a3886d79ccd895f1dcaa44fc699099560d31dea8a07e",
           "bytes": 501755,
           "integrity": null,
           "names_hosts": [
@@ -2165,7 +2121,9 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "d574981638b1f957cf297e5140b6bc5784242c175a3c9b2f451ec537c38e4cd8",
+          "shape": "dc4ecd6605cc12d003e2d9c1c1655eef97b27ddd54196b81010c2fa27c0d8aac",
+          "shape_strict": "f0d594d61eaa978ce9daa3356eb08bd24626429756a3e30908af87e9add32af9",
+          "words": "001de5008177008f0700b10900b57300b92900cf1400d8d30125880126f90136ad0147c30147ee015e87017c4601ad4901be3001c23a01d6ef020944020bc2021af1026511027d760296ad029b7d02b9f502bd1702c59202cd2f02fb880301840311c8031a8f033d1f034a0303510a036563036c3b03771003a92103fdb00482c204a9fb04b37e04d21304f19104f899050575050fc70518d105416f05788e05d8ef05f896065186066135068f960695b506b29b06c60407014f071a2e072a7d07397d073c160755dd078bbc078d88078f2f07a87507a9d707c15307da1407e02707e5f008279c082e300842ac084e99085fab0863e608756308891108ec3508ee3e090619090772093452093e7d0972400973c2097542099c1609a32309d30309f8320a083c0a51050a62e60a779f0a83b50aa8d20ab2dd0abe970ae5dc0b15340b236a0b31510b6f390b75e60b8e9e0ba17f0ba8e10bddfe0bf4740bfe930c162c0c21320c3f0b0c70580c77670c89db0c9cb20c9faa0cd8960cf67f0d0f3b0d19660d34910d6e400d9db00deeb80df9980e060b0e06170e08e30e0fbf0e41b90e537b0e543d0e7a520e89ff0eb1460eb42a0ec7940eda700efe470f3f840f540d0f82ac0f82fe0f8bb90faf980fd0a40fde3e0fdf7e0fdfea0fec420fed680fedea1000d7103d1c105d931064d210910010aca110afe110ed7210f5f710fd87110c081123981134bf11364a113b9611440d1165911180411185f311a62c11b66111da7311e15812283012423e124e6c1272dc127b72127c8c12886f129ce5129d1212bfcd12dd6f12dd9712ea121300e91303c0130cd71310ca1310f6131222133c8e13482713534a13c27713d0b513d66913fba3140ba0140bed141a5914208a1423fc14621a1480fb1498f214ebe514ec6f14ed1014fdc015016615593b15a95615cf6015eaa715f82015fb9a160ef616170d161ac8161bbe16269f166492167cf0169cc216d34b16f81617118317226b177ca717bb3317e57d17e66317f576181fdd1823e6184a2c1876af1889cf1891ac18bcf01901ed193c451940eb19459a19559f1981d0199b8719b73219dbf71a4e311a6d491a7a161a7b301a87031a9b351aa4cb1ab5ec1ab7171aba561abc681aca801ad8101ade601af0501b06681b0d621b0ec11b35261b52161b5edf1b6b181b9acd1bafe11bc04b1bd1ac1bed1f1bede01c15181c21281c31621c45741ca7b21cab671cff391d0c4c1d1ae71d28901d510e1d5f6b1d62d71d63011d75fd1d7d5b1dc0201dd1841de0311e0d0b1e26751e5e6a1eafaf1eb7961ebd701ec5431ed4f21ee7051eec971f22b11f43ad1f58b91f59f81f5bb91f7a271fbdbd1fd6df1fe2891fe50b1ff2e71ff9001ffaa920034b2015822023c120433f2053db205c3e20765320af5420c9752104e5210ec6211d07214041214895215128215d1921637521678421a02721af6f21c90721d42821edb821ff032215b7221617221b95221bc22242d82279bf227b0e2295ff2298c2229e64229efc22a1ba22a7aa22b07422b7d522ebdc230315230d832313642326b82345bf236473239803239f5923a13023aa0923cbcf23cde223d34723dcb723dd87241932241ffe245d032475cb24760f24938c24947124a07d24b0d324b11424dfa324e6652514cc25450625570325759e259aa825bf8e25c96a25feb4260b2726137e26264a266d90266fa726907526d7d926f1de27042f2706c62710252715b9276866276d9e27708927b09427d32227d66c27d95727e52327ec23280d44280e88282595283c1c284a0e28a32f28a78328e6f529076f292a6a2934fb2937012947af294a632954a92956752958d4297e6129867e298ba32992b22999e629c17329f9562a093a2a361e2a72262a74862acc742ae14c2afaae2b02a32b10222b32752b6dd12b9c5d2bb1182bb80d2be0a62be9c42c00c92c05c52c0c152c27542c58082c68582c7f722c805a2c89a82c9ab42cab952cb4b12cc4972cf24d2d15682d4a632d4f122d59932db15c2dba242dcd7e2de7d72e1cfa2e29d12e33222e594f2e633b2e7f8e2ea1842ea66f2ea88c2ebd182ec9a72f1b742f26232f31212f71592fcf762fd8de30096930226e30256530407b307f8d3091ee3092a530a75630c47130d90b30dc5030e2af30f0563101f83128383148403182aa318c5a319b1b31b87a31c53b31c6a931df8631e39231e69331eb6031f35f323748324496324c323250fd3253923279da327ea832ce9d32d16632e2fd32e31132f6ba331634331cea333c04335102336074336a603385ff33cd7333e140341e57342810344a6e346aae346ac234814234999234a04034a1d834c54934f66f3513d93514cf351a213547cb3563a2356e303571ed35af6835cc6635d1ed360f84362e7836546d365fa83660313670ad36814836bde636fcf83710d637339737691b378035378f373795a937a8ee37b32237d17c37f23d37f67f38194038a03d38a81e38a9c138b06438bb7538da7738fdf539099b3912f6391f90394d4c3955f8396429397cfb39a8be39bcae39c82d39d06539e0f539f52d3a157a3a31273a44783a53db3a6eb03a81413a87e43a8f7b3a9f503add993ae4773b32513b49fa3b62483b93c93b9c353be1a93be5b43be6c33bed2c3bedf23c38a73c46233c48233c59e03c8ea73ca67c3d16413d1a0e3d295e3d59f73d6fa63d7de93d84033d85323d873d3db5303dbd073dc2603dc9043dcc013dfc5a3dfc613e01af3e02393e10e33e19433e30703e37043e57b13e860f3edbd63ee55c3ee5913f767d3f8d733fb5343fe1403fe9a23fea284004644019824026384027f5405abc40609e4064da40687240978840d20640d680410caa41104b411b04412f594137b0413c904173f5417dee417fb241a7bc41c2b641cf6741d5e641dbb44216b54217554219744219fd4223c34241264250274259fa425ae74261e0427ab7429ce042bc5742d5bd42efe543008f430d0443148b4321194336b0433fe543551643610b436579436fff4377c04381dc43868e43c22043c40d43cbdf43cc2343ef174406414415d0442eff44575c445929445be5445f7844930744aa7744d31c44da6444e53244ff7b45447b45468145569d457361457cf4457e904632154650144653c5465f5946632d466e5b46b18646b4ff46eb8b470ebe47133b4732874740ae47537f47a1e547aecc47ed9b47f1cd4800cf481da34824084828e64850b14862f448803c48a53f48a58c48c76148d49248da2348e4e348e61b48f24a4906e14907bf49117d4911914945a7496aca498d0c49a25f49b20749ba4749d88449e3744a048f4a10d94a18984a33ea4a3cdf4a439c4a459d4a9b374aa82a4ac2894b168d4b481c4b565f4b5af44b6d574b87da4ba6234ba6974bdc4e4be9a44bf0744c09094c1e2e4c77414c7e984ca3034cb4ea4cbbf14cc3594cd3004cd6c24cd9ca4cdfec4d040d4d202e4d4c7e4d5dea4d671f4d6ea74d82ac4d84414d88b34dcc054dd7204dee084e1f494e2f3a4e63b64e8d8d4e918f4ea1404ed3794f02664f03a04f17c84f361b4f81d54f846c4f9a8f4fa2604fa3a04fbb2e4fdd3b4fe3cd500173505b8f505d14509f1750b33050cca750d58b50df8150e57a51175b51280d5164d65182e251936f519c3b519c8751a56651b59951b8a051ec8a52044952346752362452367a523f9c524901527b0052904d52ab6f52c4f452ca2f52d07652d58452eb3d52f7885303c2530b615329b353ad6753b3a153e4d55421bc5428a9544074549e9b54a0e854b75954baae54c4c754d65254dfe054f58c55369a5568a1556bcb556eb455700255769555b7d755dc4a55ea095612d3561662561ced562a77563db5566147567fa25692f65694d056962456b0f256b62b56c78456cce656e3ee56e84b56f96e576ba7577d6257818c57ab9157c7c857d72d57f5c057fff65830d05839325855cd586ccb587b8058886758b48b58bf9c58d3f258dd2058e49858f6ff5916a85930ab593fea5941ca594cfd59521e598eb259ab0959c62d59d45259d59b59e7b659f03d5a638a5a78535a92f65a95db5a965d5ab3f65ac4d35ae8e85b08585b257f5b27235b36b35b729e5b7e6b5bd13e5bf68f5bfe675c28355c343a5c3a095c67e85c7c195c92ee5ca4f35cbc105cbe405cc0ca5ccee55cde0f5cee125ceeb65cfc695d1f975d28a95d29465d2a3c5d347f5d4af75d4df35d64675d68f45d6e495d7b775db7025dbf355de9535e08295e0c3d5e0d345e0e635e19205e1a1f5e1e585e1ece5e2b4c5e31795e5df15e638f5e71375e875b5e88485e9c025ec6435eee885ef8245f03305f161c5f16b75f220b5f24415f3c4f5f63c05f9bcc5faf885fbedb5fdab05ff44b5ff9f56008616008c2600ac8600faa6030ce6040e86045c4605185606737607fe460896e60ab4860c0b660e0336105d66112026121ce613752614bd861841c61975961cb8861cc8f61de5561ed346201eb620ca16221fe623210623230624ada62955f62a2fe62a6da62d63562d6c262df2562e1506308e5630ba06315b2631784631aad63307d63334663466c6356ca635a2b637d7b63903663beab63ef286424236461556464266469646482d064998864b86a64bb9e64bf7864cc0a64d62964ee4c64fb2a6529bc6551f3655c32657c976590426593ce65f9816600bc662d8666332f6643ba6648f2665c08666147669d5166a42466ca8266d53366da8666e8f167102e6715cc672e666752416754af67982e679f7c67ab6e67ffd9683259683715683ac4683b53684b4e68739468e12468f125693b05694fe86973dd6985ca6997c669adbd69b6c369cd0569fd1b69fe396a07bd6a0ad66a2edf6a30096a3e386a5f006a65056a6c036a7fd06a934b6a982c6a9a936a9ec26aaa506aaed86aafb76ab8b46ac7d56ae5146af40c6b309c6b341c6b52906b5e2b6b8b2e6bc6d66bca246be36c6bf7c06c003d6c35496c47a76c5a696c617a6c621d6c76436c83126cb3bf6ccb216cd6f46cec686cfd586d12e76d48ff6d4a896d4b5f6d58276d612a6d895a6dbe796ddc3f6de7416deb956e05c66e16db6e2e566e42616e7cea6e8ca56ea56f6eb7bb6ebf226ec8b36ee08e6ee6a66f04f06f06cc6f1e4c6f202f6f216e6f303f6f4f1e6f64476f780a6f88606fa7996fbf316fc1776fca176fd81d6fe2846fe9eb702bf07048dc704d3f70517070594d7063de706f8070724870961770b83370be2f70c73470c76f70fc5e712297713a147143997143a2715dc871691e716b187187f071c09571e90771f3ce7202d97206bd722215722310722c6172309c7252377257b872808d72926e72eda673196b7321ea736168737522738371739ffe740062740fb474234e74470974480b745cc27460df746bd1747d8674dc4b7503ee752e1f75490b75589b756a9b75818e75857a758766759e0f75b07b75b12375c59175c75e75f33e75fc3c75fcdf762cc876498d7665b6766adc7684a476857976a26c76c4da76d83f76e25577617377647a7778da778887779c4a779e8a77a5b177bc0677bfd177f15e7801d27806387814a078263a78302878377b785e94785f16787cc378984d789b6e78b49f78d8a778f9ac78ffc67952fc7953a3797b2d797c6879941e79b14979bd2b79e21679e4d67a24197a29e27a849d7a8e977aa1897ab1a67ab3777ac4bd7ada3c7af3397afbb37b04567b04577b12be7b17a37b32557b47677b634a7b86cf7baa997bb7ae7bb8cb7bbecd7bc4da7bdedb7be2a07be7ab7beafd7bec5c7c52d77c75cd7c81077c9da37cd5887cda787ce1aa7ced9a7cef7a7cf5857d09b07d234a7d2fb37d36387d5f087d6d8a7da38e7da4a67da5047da5bd7dd5307ddcdc7de01e7e19977e21317e507d7e56087e5e387e70c47e88a57e9ce17ec1d87edb367f15ac7f17767f7b1b7f81607f8a167fdbb48001c2802518804bb680514980688f80887c80966f80b71c80cfa38118ff813884816271816cf08179d4817c8281824c819f1581a5b781b06d81b16581bae881cc2481ce4281ce9781dc0781e2dc81eb9e822444822876823412823f6a8241a6824812824d8082593082a35383286283372e8338d18367cd8377968397a283ca6883df2783fcb58426fe842b52842fc8844ba184936384991484bcd784bdac84de5384e3608510be852f3c853303853916854eac8551868562178583b2858c648598fd85b55d860334862417864008869abf872063875820875928875c5087780f878a7a87911b87a67587d05c87e67287ec4087ef3087f6aa882d3a882fcc8843cf884f7388607e88b99788cc3388da7288dbb888e97589195189201689445e894d1c8952f8898fde89b08989db0e89e38a8a143f8a236d8a31fb8a410b8a44478a4af88a631c8a7d268a85f58a8dec8ab9978adb838b16478b18338b20858b2df88b33698b4c918b63fb8b6ce28b74ce8b82e38b84418b8ea48b98bb8bbcba8bc2498bec878c279b8c39668c4b8b8c59678c63668c659f8c74008c93898cd2068cd47b8d3ce98d3d948d5cb48d64e68d7edb8d84608dbcca8dd3208df7908dfc778e07b98e21678e37958e4bb28e55908e55bd8e57d88e5c098e6c428e79aa8e7d8d8e7f7b8e7fc08e84f58e8fc98e9edd8eb9968ed9078ee29b8ee3d88f0eec8f3f408f403e8f6d358f6dff8f79518f7be68fcfcc901740901a7d9091249093c990a7a590eae6910d3b9113a89123dc913a4c9177a0917ea4918823918933918ebb91937691b41191bb7291cba792018b923457923fe59280d89292609294d992ab3692b43492b4bb92ca4c92e94e92f14392f7629300b4930b699363ba9372c493732d93b01b93b0a393b44093c1ab93c5a793d88793de509428d99442339471819471e09472f294959b94afe194ee2c94f106950ece95320195538f955f819569f3956c8b956e45957288957f7395832d9586b7958dfa95a86395e16795e81a95e8da95eea595f519961572961eb496207f96371d96852c96879696adb996b0c296b32496c34a96e7c29741c6977e0697830a978c2f97a36d97a5e497b05697c39e97f91a982391982b41982d9e9835ac985fbf986b9598706c98818098b2be98c1eb98da3a98dba498e50f98eef599131f9941619946bc994af4994c0d994e20996850997b8499c11d99c40a99f49999fb2199feb89a00199a43b69a60c19a6daa9a70f69aee6b9af0b69af2119b01bd9b10589b42349b50e09b61d89b69099b97729beadb9c0aa39c18fc9c26539c66419c8fd69cba4a9cbdb59ce1b59cec249d35b69d706a9d74469d79a59d94059da2539ddf7c9dff509e2e9c9e30069e3eaa9e9f239ebb7e9ec5e19f2e6d9f59839f66f19f86d09f925c9fa9199fbee69fe2969fe3759ffe78a044d0a066ffa0672da067c6a070c3a0af9fa11a75a135d1a1362ea14ba6a15820a16483a18603a18b86a1954ba195f9a1da34a20b52a20e10a228c2a24094a264e6a26b95a26d77a2709da2af3ca2bbf7a2f545a310ada324a3a32542a33039a34516a364e7a365c0a398aca39a7fa3cdd2a3ce0ba3e1f4a3f052a42d51a42f1da43178a441b1a456e0a45f1ba4c3eda4c465a4ef30a501a2a5374da54084a5574da56034a5621da58a24a58ddfa5a024a5c7d1a5e9bca5fb51a621c2a6539aa67689a681c8a6b46da6bf1ba6d2dda7046fa70b44a727efa763f6a76beba79101a7933ea7937ba793aba79e8fa7b009a7d9c7a7dc3da7e01ea7ee3ea80bada82f60a83a31a8b771a8f31ca8f616a902dca91444a92515a92936a935cba94a21a9534fa97b09a9823ba98d26a9c44ba9c794a9f4b3aa1067aa3a05aa4840aa59e2aa7ef8aaa310aaac15aaaf30aad310aae66daaf0eeaaf232ab125bab1d85ab530aab7c56ab8903ab8a28abb327abd5bdabd6a5abe75cac053eac06e4ac0de2ac1b98ac572cac6abaac7062aca3bfacb794ace997ad1034ad1a64ad29aaad3b87ad3f3cad5111ad5aabad6c46ad74b4ad936fad9a0bada386ada4e2ada762ada8feadafe1adb8beadc956add980ade73fae387fae4312ae657daeb14faeb240aedbe9aee408aef7deaf2f97af7acdafa6e9afafb1afd6bbafe3d5afe3e6aff64eaff6cab012e6b01854b0225ab024dab03e8db07114b0b048b0b178b0d86ab1121ab1207cb133a0b140fbb19201b197a8b1a36db1b1bdb1d370b1fa10b1fc35b20a07b21aa1b221d9b23a6ab23dccb24d6db25619b27653b277fdb2c1c0b2ca13b2d7f2b2eeadb2ef23b31402b31478b34563b3ffdeb41f90b42469b42bb4b431aeb47535b485d7b4bf8db4c389b4d239b53100b56674b56d55b57932b57b2bb59a9db5bd86b5bea4b5c755b5d6a2b5d795b5e92fb61ff3b620b7b645f7b64b50b6596eb66001b6643db67228b675bbb68c01b6a7e2b6a819b6bf7bb6c458b6f77ab7012db71121b71770b718a6b7367eb74f83b751b7b7543bb754f1b76436b764cdb76a7cb79606b7a31db7ad56b7bf4fb7c9fab7d18eb7d64ab7e94bb7f5a8b7fda3b80a37b8213eb86794b87138b8892cb8bc0eb8bf1bb8d34db8e1f8b8fd70b9014eb9595bb9a4b8ba0e4aba10a3ba128cba231eba2929ba3d0fba73e0ba75baba8312ba85f4baaddfbac13bbac1efbada02bae4a6baf790bafd60bafd7abb5406bb65f2bb826bbb8d9bbbb522bbdefabbe150bbea3bbbfcd4bc0b26bc4588bc7cf6bcc649bcd1c3bcd475bcde68bcf769bd17bebd2528bd2735bd2855bd2ac7bd42bebd43ebbd5ed4bd82cfbd84a4bd938cbd9a40bda9a1bdac24bdd51abdd993be04eebe4bd5be578abe6bdfbe7781be9b76bec421beeb20bef32dbf0363bf0448bf37c7bf50eebf5865bf6beabf6e6bbf84d3bf9351bfc1e2bfc7cdc00062c0090fc01071c011d6c032f1c04e12c071cfc0954dc095a1c0a18dc0ae7dc0b150c0b600c0b943c0cbffc0d03cc0d285c0e5dec0f69ac11649c125d0c1656fc17084c183ffc18df5c1a8b9c1e19ec1f100c1fd5bc2127ec22662c23925c24f67c25bdbc266adc27204c28c6dc28e39c2dcd9c3011ac35f80c36579c395d5c3d594c3e2d7c446a2c4907ac49890c4c05dc4c55cc4d0cfc4d0efc4e4e7c4ef2ec51769c51faac52853c57d37c58ac2c5a797c5c2f7c5df50c5e6dbc60b04c60cdfc626dbc627c0c6347fc671ebc67b66c67bf4c697d2c6a91ec6c1c9c6e02ac6ec6fc6fde5c71826c72f05c73bbbc7567cc762fcc76f1cc77d34c7ce94c7d3d9c7ff6dc80371c842cfc869e6c8791ec8a69fc8c889c8cd82c8cf48c8eee2c9046fc9054ec91819c922a9c925b6c927c9c92cebc93dcbc956a1c9584dc96c6dc96c6ec9741ec97c29c99900c9a01fc9a678ca00fcca4f42ca6ba4ca99b7caa79acab749cae662caef91cb26e6cb4a56cb68accb6bd0cb85b9cb86ebcba537cbaad3cbc3d5cbc471cbd393cbee61cc0f4fcc0f52cc124ecc1c25cc1d3bcc431acc67f4cc73c9ccaaacccdb80ccdb85ccdcbecced28cd0f9ccd4240cd6956cd7d61cdb010cdc93ccdcb41cdd155cde0fbcdebb5ce1cfdce2087ce6990ce6c89ce6d9cce7465ce7706ce7a7cce91b4ce9225ce948ccea1ebcea2ebced797cee9fccf175ecf38d9cf4583cf65accf9e4fcf9eb6d03e2ed04b98d072a5d07b4ad0a363d0cda6d0cdded107ead13503d15d17d1963fd19884d1a7b0d1b0e3d1b2ebd1c016d1cf56d1f906d23f8cd242b6d24a19d2666dd2726dd294fcd29952d2d434d2d826d2f22ed300e9d30438d320bed34a56d363bdd3747ed3751dd37cd6d37e0cd3ac13d3f5add45df2d461a4d46b8bd47712d48500d48e4ed4abf1d4bd35d4db71d4ee8bd4f0bcd524c1d52e0ed53cd2d5621dd59802d5d035d5e168d5eb79d61a65d61aa2d63240d65c67d68942d69a22d6a65ed6b266d6b41bd6bc42d6bd8cd6d904d6e5d5d6ebb8d6ec68d70afcd70d5ad744eed74ff0d76b61d772ebd78de9d7afa2d7dc05d7e83ed7ee6fd7f562d80c9bd82703d82fbfd853b4d8bcf1d8e3add8e9a5d90e16d92676d92c6ad93808d99ed4d9a061d9c009d9cfd0d9e9a7da0e50da20bcda2f07da7241dab69edac1d7dad804dad9a7dadb3cdb05ecdb080fdb1a21db218fdb58bbdb59c3db5ee1db6d3adb771cdb80b2dbb6b5dbc531dbcc96dbe42cdc20b3dc45f9dc4660dc5056dc6433dca83edcc79fdcd229dcdf88dd1679dd21dadd44b3dd515ddd656cdd6bc4dda980ddc9e6ddd27fddd7c5dddf68ddf074de48d6de4bf7de53bbde7260de75a4de78a9de8e90de9feadea5f9deaa3bdec0f0ded321ded4dddede54dee250dee8acdeeeabdefb70df0ad6df2bfadf42a4df537fdf54addfbb88dfc337dfe246dff9a8e02f58e03ba2e045b9e04bf0e0603ce0690ce0856ae0880ae0d0ade0d303e0e3ede13001e13e10e17dd9e19bcae1e582e20291e20df8e213e9e24c6fe256eee26e76e26ef1e27eb1e28817e2a3f4e2dbf8e2ef85e318f0e31b65e325f8e33b62e33e53e3818ce38487e3c170e3db3be42932e43048e434e2e45d4ce46cd5e46f92e47125e4843fe4bde9e524b5e53842e538bae54154e564b4e5a1f7e5b73ae5ba7be5c4eae5c6fde5c7ffe5d3e4e5d5b9e5dfd4e5e239e61a8fe61ef3e642b1e65884e6640de66f88e6a0f3e6ae31e6bf96e6eaeae71922e73156e74a25e7553de77a4fe77b03e77f5be7a2e8e7a67ae7d379e7e6c7e8424ee8675be892bde8aa0ce8b551e8b883e8caa0e8d208e8ea57e8f57ae8f87ae904c9e90d61e91a54e92c38e93372e93cb4e94748e967d1e97412e9897ce992cce9c66be9d822e9d899e9f4bdea0f53ea19cdea1aaeea38d1ea3bd7ea51fbea5339ea761fea7792ea7bf4ea94deeaa41feabc01eae0d4eaf2e6eb0080eb045deb41c9eb430feb4571ebc12debc401ebf49debfe39ec1343ec136eec1a82ec3361ec350eec41b9ec5ba0ec654fec864fec88f4ecc487ecd3faece62beceb10ed0809ed3c7bed7002eda717edaaecedb2cdedbbbaedcac7edd766ee01b9ee06a8ee382cee4d8aee53d4ee6479ee67f9ee695cee6c1cee959deebb60eebbf6eedc44eef93eeefd1cef3d80ef5487ef647def67e7ef9baeef9d0eefbf88efcd80efd738efdc29f0218bf037d1f04baaf05442f069aff06a27f08dd8f0940ff0a538f0a9a1f0b168f0bfebf0cf39f0d66af0f68ef127f3f18623f198c5f1b3fcf1b4dbf1c8c7f1ef80f20200f23ccaf23dd4f25066f2579df28008f2ff83f304eef385baf3a4faf3deebf40fd5f420a6f42625f436c6f44723f47d48f494a7f4acaef4bd46f4c80bf4d3aef4d568f520c8f52821f52b37f52b42f52e75f5445ff54c88f55335f559c6f56175f58514f58d30f59753f5ae27f5cccff5df0bf5dfd1f5fa56f5fa78f603d6f633a2f67923f68db4f69d72f6a214f6c80ff6d0bff6eb27f72f0af74463f747e4f76ce2f776c1f77d1bf78362f790d4f79ccff7a186f7a608f7b8bbf7da04f7e996f7f91af8252ff83448f83916f83b5cf84ee9f86fa4f8860ef89d6bf8d397f902aaf904a6f946b7f95dacf96848f96c94f98dd9f992b3f99eebf9c6c7f9ccdefa2c8cfa6f42fa7444fa8847fa9da0faaeeefab56efac47cfacfc1fb12a0fb2f7dfb61e6fb67fdfb7b3efb9ef8fba142fbaba0fc1a70fc1e3afc2efdfc3ef4fc40fdfc573bfc5e71fc6672fc7f88fc9184fc99bffca9fcfcbcf1fd3ae3fd6b4afd7934fd83f8fd9a7cfdcdaefdeb33fdecc1fdecc4fdf09cfe0efdfe26ebfe405dfe6d34fe73bdfea45ffedcd1fee0c6feef39ff4859ffba99ffbc2dffca04ffde3bffe8c9",
           "builds_address": true
         },
         {
@@ -2173,7 +2131,7 @@
           "src": "https://www.googletagmanager.com/gtag/js?id=AW-786649265&cx=c&gtm=4e6cg1",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "06ccb03b15a35d67de8a0e94a1d99cf1bbe7882c6dd10c57062d190acf4f43ed",
+          "sha256": "98505278a3cc5e68e1f4d4e8075117fca0d908992e4eef16bc3bda196a0c4eff",
           "bytes": 501755,
           "integrity": null,
           "names_hosts": [
@@ -2189,7 +2147,9 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "d574981638b1f957cf297e5140b6bc5784242c175a3c9b2f451ec537c38e4cd8",
+          "shape": "dc4ecd6605cc12d003e2d9c1c1655eef97b27ddd54196b81010c2fa27c0d8aac",
+          "shape_strict": "f0d594d61eaa978ce9daa3356eb08bd24626429756a3e30908af87e9add32af9",
+          "words": "001de5008177008f0700b10900b57300b92900cf1400d8d30125880126f90136ad0147c30147ee015e87017c4601ad4901be3001c23a01d6ef020944020bc2021af1026511027d760296ad029b7d02b9f502bd1702c59202cd2f02fb880301840311c8031a8f033d1f034a0303510a036563036c3b03771003a92103fdb00482c204a9fb04b37e04d21304f19104f899050575050fc70518d105416f05788e05d8ef05f896065186066135068f960695b506b29b06c60407014f071a2e072a7d07397d073c160755dd078bbc078d88078f2f07a87507a9d707c15307da1407e02707e5f008279c082e300842ac084e99085fab0863e608756308891108ec3508ee3e090619090772093452093e7d0972400973c2097542099c1609a32309d30309f8320a083c0a51050a62e60a779f0a83b50aa8d20ab2dd0ab6e70abe970ae5dc0b15340b236a0b31510b6f390b75e60b8e9e0ba17f0ba8e10bddfe0bf4740bfe930c162c0c21320c3f0b0c70580c77670c89db0c9cb20c9faa0cd8960cf67f0d0f3b0d19660d34910d6e400d9db00deeb80df9980e060b0e06170e08e30e0fbf0e41b90e537b0e543d0e7a520e89ff0eb1460eb42a0ec7940eda700efe470f3f840f540d0f82ac0f82fe0f8bb90faf980fd0a40fde3e0fdf7e0fdfea0fec420fed680fedea1000d7103d1c105d931064d210910010aca110afe110ed7210f5f710fd87110c081123981134bf11364a113b9611440d1165911180411185f311a62c11b66111da7311e15812283012423e124e6c1272dc127b72127c8c12886f129ce5129d1212bfcd12dd6f12dd9712ea121300e91303c0130cd71310ca1310f6131222133c8e13482713534a13c27713d0b513d66913fba3140ba0140bed141a5914208a1423fc14621a1480fb1498f214ebe514ec6f14ed1014fdc015016615593b15a95615cf6015eaa715f82015fb9a160ef616170d161ac8161bbe16269f166492167cf0169cc216d34b16f81617118317226b177ca717bb3317e57d17e66317f576181fdd1823e6184a2c1876af1889cf1891ac18bcf018e7ed1901ed193c451940eb19459a19559f1981d0199b8719b73219dbf71a4e311a6d491a7a161a7b301a87031a9b351aa4cb1ab5ec1ab7171aba561abc681aca801ad8101ade601af0501b06681b0d621b0ec11b35261b52161b5edf1b6b181b9acd1bafe11bc04b1bd1ac1bed1f1bede01c15181c21281c31621c45741ca7b21cab671cff391d0c4c1d1ae71d28901d510e1d5f6b1d62d71d63011d75fd1d7d5b1dc0201dd1841de0311e0d0b1e26751e5e6a1eafaf1eb7961ebd701ec5431ed4f21ee7051eec971f22b11f43ad1f58b91f59f81f5bb91f7a271fbdbd1fd6df1fe2891fe50b1ff2e71ff9001ffaa920034b2015822023c120433f2053db205c3e20765320af5420c9752104e5210ec6211d07214041214895215128215d1921637521678421a02721af6f21c90721d42821edb821ff032215b7221617221b95221bc22242d82279bf227b0e2295ff2298c2229e64229efc22a1ba22a7aa22b07422b7d522ebdc230315230d832313642326b82345bf236473239803239f5923a13023aa0923cbcf23cde223d34723dcb723dd87241932241ffe245d032475cb24760f24938c24947124a07d24b0d324b11424dfa324e6652514cc25450625570325759e259aa825bf8e25c96a25feb4260b2726137e26264a266d90266fa726907526d7d926f1de27042f2706c62710252715b9276866276d9e27708927b09427d32227d66c27d95727e52327ec23280d44280e88282595283c1c284a0e28a32f28a78328e6f529076f292a6a2934fb2937012947af294a632954a92956752958d4297e6129867e298ba32992b22999e629c17329f9562a093a2a361e2a72262a74862acc742ae14c2afaae2b02a32b10222b32752b6dd12b9c5d2bb1182bb80d2be0a62be9c42c00c92c05c52c0c152c27542c58082c68582c7f722c805a2c89a82c9ab42cab952cb4b12cc4972cf24d2d15682d4a632d4f122d59932db15c2dba242dcd7e2de7d72e1cfa2e29d12e33222e594f2e633b2e7f8e2ea1842ea66f2ea88c2ebd182ec9a72f1b742f26232f31212f71592fcf762fd8de30096930226e30256530407b307f8d3091ee3092a530a75630c47130d90b30dc5030e2af30f0563101f83128383148403182aa318c5a319b1b31b87a31c53b31c6a931df8631e39231e69331eb6031f35f323748324496324c323250fd3253923279da327ea832ce9d32d16632e2fd32e31132f6ba331634331cea333c04335102336074336a603385ff33cd7333e140341e57342810344a6e346aae346ac234814234999234a04034a1d834c54934f66f3513d93514cf351a213547cb3563a2356e303571ed35af6835cc6635d1ed360f84362e7836546d365fa83660313670ad36814836bde636fcf83710d637339737691b378035378f373795a937a8ee37b32237d17c37f23d37f67f38194038a03d38a81e38a9c138b06438bb7538da7738fdf539099b3912f6391f90394d4c3955f8396429397cfb39a8be39bcae39c82d39d06539e0f539f52d3a157a3a31273a44783a53db3a6eb03a81413a87e43a8f7b3a9f503add993ae4773b32513b49fa3b62483b93c93b9c353be1a93be5b43be6c33bed2c3bedf23c38a73c46233c48233c59e03c8ea73ca67c3d16413d1a0e3d295e3d59f73d6fa63d7de93d84033d85323d873d3db5303dbd073dc2603dc9043dcc013dfc5a3dfc613e01af3e02393e10e33e19433e30703e37043e57b13e860f3edbd63ee55c3ee5913f767d3f8d733fb5343fe1403fe9a23fea284004644019824026384027f5405abc40609e4064da40687240978840d20640d680410caa41104b411b04412f594137b0413c904173f5417dee417fb241a7bc41c2b641cf6741d5e641dbb44216b54217554219744219fd4223c34241264250274259fa425ae74261e0427ab7429ce042bc5742d5bd42efe543008f430d0443148b4321194336b0433fe543551643610b436579436fff4377c04381dc43868e43c22043c40d43cbdf43cc2343ef174406414415d0442eff44575c445929445be5445f7844930744aa7744d31c44da6444e53244ff7b45447b45468145569d457361457cf4457e904632154650144653c5465f5946632d466e5b46b18646b4ff46eb8b470ebe47133b4732874740ae47537f47a1e547aecc47ed9b47f1cd4800cf481da34824084828e64850b14862f448803c48a53f48a58c48c76148d49248da2348e4e348e61b48f24a4906e14907bf49117d4911914945a7496aca498d0c49a25f49b20749ba4749d88449e3744a048f4a10d94a18984a33ea4a3cdf4a439c4a459d4a9b374aa82a4ac2894b168d4b481c4b565f4b5af44b6d574b87da4ba6234ba6974bdc4e4be9a44bf0744c09094c1e2e4c77414c7e984ca3034cb4ea4cbbf14cc3594cd3004cd6c24cd9ca4cdfec4d040d4d202e4d4c7e4d5dea4d671f4d6ea74d82ac4d84414d88b34dcc054dd7204dee084e1f494e2f3a4e63b64e8d8d4e918f4ea1404ed3794f02664f03a04f17c84f361b4f81d54f846c4f9a8f4fa2604fa3a04fbb2e4fdd3b4fe3cd500173505b8f505d14509f1750b33050cca750d58b50df8150e57a51175b51280d5164d65182e251936f519c3b519c8751a56651b59951b8a051ec8a52044952346752362452367a523f9c524901527b0052904d52ab6f52c4f452ca2f52d07652d58452eb3d52f7885303c2530b615329b353ad6753b3a153e4d55421bc5428a9544074549e9b54a0e854b75954baae54c4c754d65254dfe054f58c55369a5568a1556bcb556eb455700255769555b7d755dc4a55ea095612d3561662561ced562a77563db5566147567fa25692f65694d056962456b0f256b62b56c78456cce656e3ee56e84b56f96e576ba7577d6257818c57ab9157c7c857d72d57f5c057fff65830d05839325855cd586ccb587b8058886758b48b58bf9c58d3f258dd2058e49858f6ff5916a85930ab593fea5941ca594cfd59521e598eb259ab0959c62d59d45259d59b59e7b659f03d5a638a5a78535a92f65a95db5a965d5ab3f65ac4d35ae8e85b08585b257f5b27235b36b35b729e5b7e6b5bd13e5bf68f5bfe675c28355c343a5c3a095c67e85c7c195c92ee5ca4f35cbc105cbe405cc0ca5ccee55cde0f5cee125ceeb65cfc695d1f975d28a95d29465d2a3c5d347f5d4af75d4df35d64675d68f45d6e495d7b775db7025dbf355de9535e08295e0c3d5e0d345e0e635e19205e1a1f5e1e585e1ece5e2b4c5e31795e5df15e638f5e71375e875b5e88485e9c025ec6435eee885ef8245f03305f161c5f16b75f220b5f24415f3c4f5f63c05f9bcc5faf885fbedb5fdab05ff44b5ff9f56008616008c2600ac8600faa6030ce6040e86045c4605185606737607fe460896e60ab4860c0b660e0336105d66112026121ce613752614bd861841c61975961cb8861cc8f61de5561ed346201eb620ca16221fe623210623230624ada62955f62a2fe62a6da62d63562d6c262df2562e1506308e5630ba06315b2631784631aad63307d63334663466c6356ca635a2b637d7b63903663beab63ef286424236461556464266469646482d064998864b86a64bb9e64bf7864cc0a64d62964ee4c64fb2a6529bc6551f3655c32657c976590426593ce65f9816600bc662d8666332f6643ba6648f2665c08666147669d5166a42466ca8266d53366da8666e8f167102e6715cc672e666752416754af67982e679f7c67ab6e67ffd9683259683715683ac4683b53684b4e68739468e12468f125693b05694fe86973dd6985ca6997c669adbd69b6c369cd0569fd1b69fe396a07bd6a0ad66a2edf6a30096a3e386a5f006a65056a6c036a7fd06a934b6a982c6a9a936a9ec26aaa506aaed86aafb76ab8b46ac7d56ae5146af40c6b309c6b341c6b52906b5e2b6bc6d66bca246be36c6bf7c06c003d6c35496c47a76c5a696c617a6c621d6c76436c83126cb3bf6ccb216cd6f46cec686cfd586d12e76d48ff6d4a896d4b5f6d58276d612a6d895a6dbe796ddc3f6de7416deb956e05c66e16db6e2e566e42616e7cea6e8ca56ea56f6eb7bb6ebf226ec8b36ee08e6ee6a66f04f06f06cc6f1e4c6f202f6f216e6f303f6f4f1e6f64476f780a6f88606fa7996fbf316fc1776fca176fd81d6fe2846fe9eb702bf07048dc704d3f70517070594d7063de706f8070724870961770b83370be2f70c73470c76f70fc5e712297713a147143997143a2715dc871691e716b187187f071c09571e90771f3ce7202d97206bd722215722310722c6172309c7252377257b872808d72926e72eda673196b7321ea736168737522738371739ffe740062740fb474234e74470974480b745cc27460df746bd1747d8674dc4b7503ee752e1f75490b75589b756a9b75818e75857a758766759e0f75b07b75b12375c59175c75e75f33e75fc3c75fcdf762cc876498d7665b6766adc7684a476857976a26c76c4da76d83f76e25577617377647a7778da778887779c4a779e8a77a5b177bc0677bfd177f15e7801d27806387814a078263a78302878377b785e94785f16787cc378984d789b6e78b49f78d8a778f9ac78ffc67952fc7953a3797b2d797c6879941e79b14979bd2b79e21679e4d67a24197a29e27a849d7a8e977aa1897ab1a67ab3777ac4bd7ada3c7af3397afbb37b04567b04577b12be7b17a37b32557b47677b634a7b86cf7baa997bb7ae7bb8cb7bbecd7bc4da7bdedb7be2a07be7ab7beafd7bec5c7c52d77c75cd7c81077c9da37cd5887cda787ce1aa7ced9a7cef7a7cf5857d09b07d234a7d2fb37d36387d5f087d6d8a7da38e7da4a67da5047da5bd7dd5307ddcdc7de01e7e19977e21317e507d7e56087e5e387e70c47e88a57e9ce17ec1d87edb367f15ac7f17767f7b1b7f81607f8a167fdbb48001c2802518804bb680514980688f80887c80966f80b71c80cfa38118ff813884816271816cf08179d4817c8281824c819f1581a5b781b06d81b16581bae881cc2481ce4281ce9781dc0781e2dc81eb9e822444822876823412823f6a8241a6824812824d8082593082a35383286283372e8338d18367cd8377968397a283ca6883df2783fcb58426fe842b52842fc8844ba184936384991484bcd784bdac84de5384e3608510be852f3c853303853916854eac8551868562178583b2858c648598fd85b55d860334862417864008869abf872063875820875928875c5087780f878a7a87911b87a67587d05c87e67287ec4087ef3087f6aa882d3a882fcc8843cf884f7388607e88b99788cc3388da7288dbb888e97589195189201689445e894d1c8952f8898fde89b08989db0e89e38a8a143f8a236d8a31fb8a410b8a44478a4af88a631c8a7d268a85f58a8dec8ab9978adb838b16478b18338b20858b2df88b33698b4c918b63fb8b6ce28b74ce8b82e38b84418b8ea48b98bb8bbcba8bc2498bec878c279b8c39668c4b8b8c59678c63668c659f8c74008c93898cd2068cd47b8d3ce98d3d948d5cb48d64e68d7edb8d84608dbcca8dd3208df7908dfc778e07b98e21678e37958e4bb28e55908e55bd8e57d88e5c098e6c428e79aa8e7d8d8e7f7b8e7fc08e84f58e8fc98e9edd8eb9968ed9078ee29b8ee3d88f0eec8f3f408f403e8f6d358f6dff8f79518f7be68fcfcc901740901a7d9091249093c990a7a590eae6910d3b9113a89123dc913a4c9177a0917ea4918823918933918ebb91937691b41191bb7291cba792018b923457923fe59280d89292609294d992ab3692b43492b4bb92ca4c92e94e92f14392f7629300b4930b699363ba9372c493732d93b01b93b0a393b44093c1ab93c5a793d88793de509428d99442339471819471e09472f294959b94afe194ee2c94f106950ece95320195538f955f819569f3956c8b956e45957288957f7395832d9586b7958dfa95a86395e16795e81a95e8da95eea595f519961572961eb496207f96371d96852c96879696adb996b0c296b32496c34a96e7c2977e0697830a978c2f97a36d97a5e497b05697c39e97f91a982391982b41982d9e9835ac985fbf986b9598706c98818098b2be98c1eb98da3a98dba498e50f98eef599131f9941619946bc994af4994c0d994e20996850997b8499c11d99c40a99f49999fb2199feb89a00199a43b69a60c19a6daa9a70f69aee6b9af0b69af2119b01bd9b10589b42349b50e09b61d89b69099b97729beadb9c0aa39c18fc9c26539c66419c8fd69cba4a9cbdb59ce1b59cec249d35b69d706a9d74469d79a59d94059da2539ddf7c9dff509e2e9c9e30069e3eaa9e9f239ebb7e9ec5e19f2e6d9f59839f66f19f86d09f925c9fa9199fbee69fe2969fe3759ffe78a044d0a066ffa0672da067c6a070c3a0a230a0af9fa11a75a135d1a1362ea14ba6a15820a16483a18603a18b86a1954ba195f9a1da34a20b52a20e10a228c2a24094a264e6a26b95a26d77a2709da2af3ca2bbf7a2f545a310ada324a3a32542a33039a34516a364e7a365c0a398aca39a7fa3cdd2a3ce0ba3e1f4a3f052a42d51a42f1da43178a441b1a456e0a45f1ba4c3eda4c465a4ef30a501a2a5374da54084a5574da56034a5621da58a24a58ddfa5a024a5c7d1a5e9bca5fb51a621c2a6539aa67689a681c8a6b46da6bf1ba6d2dda7046fa70b44a727efa763f6a76beba79101a7933ea7937ba793aba79e8fa7b009a7d9c7a7dc3da7e01ea7ee3ea80bada82f60a83a31a8b771a8f31ca8f616a902dca91444a92515a92936a935cba94a21a9534fa97b09a9823ba98d26a9c44ba9c794a9f4b3aa1067aa3a05aa4840aa59e2aa7ef8aaa310aaac15aaaf30aad310aae66daaf0eeaaf232ab125bab1d85ab530aab7c56ab8903ab8a28abb327abd5bdabd6a5abe75cac053eac06e4ac0de2ac1b98ac572cac6abaac7062aca3bfacb794ace997ad1034ad1a64ad29aaad3b87ad3f3cad5111ad5aabad6c46ad74b4ad936fad9a0bada386ada4e2ada762ada8feadafe1adb8beadc956add980ade73fae387fae4312ae657daeb14faeb240aedbe9aee408aef7deaf2f97af7acdafa6e9afafb1afd6bbafe3d5afe3e6aff64eaff6cab012e6b01854b0225ab024dab03e8db07114b0b048b0b178b0d86ab1121ab1207cb133a0b140fbb19201b197a8b1a36db1b1bdb1d370b1fa10b1fc35b20a07b21aa1b221d9b23a6ab23dccb24d6db25619b27653b277fdb2c1c0b2ca13b2d7f2b2eeadb2ef23b31402b31478b34563b3ffdeb41f90b42469b42bb4b431aeb47535b485d7b4bf8db4c389b4d239b53100b56674b56d55b57932b57b2bb59a9db5bd86b5bea4b5c755b5d6a2b5d795b61ff3b620b7b645f7b64b50b6596eb66001b6643db67228b675bbb68c01b6a7e2b6a819b6bf7bb6c458b6f77ab7012db71121b71770b718a6b7367eb74f83b751b7b7543bb754f1b76436b764cdb76a7cb79606b7a31db7ad56b7bf4fb7c9fab7d18eb7d64ab7e94bb7f5a8b7fda3b80a37b8213eb86794b87138b8892cb8bc0eb8bf1bb8d34db8e1f8b8fd70b9014eb9595bb9a4b8ba0e4aba10a3ba128cba231eba2929ba3d0fba73e0ba75baba8312ba85f4baaddfbac13bbac1efbada02bae4a6baf790bafd60bafd7abb5406bb65f2bb826bbb8d9bbbb522bbdefabbe150bbea3bbbfcd4bc0b26bc4588bc7cf6bcc649bcd1c3bcd475bcde68bcf769bd17bebd2528bd2735bd2855bd2ac7bd42bebd43ebbd5ed4bd82cfbd84a4bd938cbd9a40bda9a1bdac24bdd51abdd993be04eebe4bd5be578abe6bdfbe7781be9b76bec421beeb20bef32dbf0363bf0448bf37c7bf50eebf5865bf6beabf6e6bbf84d3bf9351bfc1e2bfc7cdc00062c0090fc01071c011d6c032f1c04e12c071cfc0954dc095a1c0a18dc0ae7dc0b150c0b600c0b943c0cbffc0d03cc0d285c0e5dec0f69ac11649c125d0c1656fc17084c183ffc18df5c1a8b9c1e19ec1f100c1fd5bc2127ec22662c23925c24f67c25bdbc266adc27204c28c6dc28e39c2dcd9c3011ac35f80c36579c395d5c3d594c3e2d7c446a2c4907ac49890c4c05dc4c55cc4d0cfc4d0efc4e4e7c4ef2ec51769c51faac52853c57d37c58ac2c5a797c5c2f7c5df50c5e6dbc60b04c60cdfc626dbc627c0c6347fc671ebc67b66c67bf4c697d2c6a91ec6c1c9c6e02ac6ec6fc6fde5c71826c72f05c73bbbc7567cc762fcc76f1cc77d34c7ce94c7d3d9c7ff6dc80371c842cfc869e6c8791ec8a69fc8c889c8cd82c8cf48c8eee2c9046fc9054ec91819c922a9c925b6c927c9c92cebc93dcbc956a1c9584dc96c6dc96c6ec9741ec97c29c99900c9a01fc9a678ca00fcca4f42ca6ba4ca99b7caa79acab749cae662caef91cb26e6cb4a56cb68accb6bd0cb85b9cb86ebcba537cbaad3cbc3d5cbc471cbd393cbee61cc0f4fcc0f52cc124ecc1c25cc1d3bcc431acc67f4cc73c9ccaaacccdb80ccdb85ccdcbecced28cd0f9ccd4240cd6956cd7d61cdb010cdc93ccdcb41cdd155cde0fbcdebb5ce1cfdce2087ce6990ce6c89ce6d9cce7465ce7706ce7a7cce91b4ce9225ce948ccea1ebcea2ebced797cee9fccf175ecf38d9cf4583cf65accf9e4fcf9eb6d03e2ed04b98d072a5d07b4ad0a363d0cda6d0cdded107ead13503d15d17d1963fd19884d1a7b0d1b0e3d1b2ebd1c016d1cf56d1f906d23f8cd242b6d24a19d2666dd2726dd294fcd29952d2d434d2d826d2f22ed300e9d320bed34a56d363bdd3747ed3751dd37cd6d37e0cd3ac13d3f5add45df2d461a4d46b8bd47712d48500d48e4ed4abf1d4bd35d4db71d4ee8bd4f0bcd524c1d52e0ed53cd2d5621dd59802d5d035d5e168d5eb79d61a65d61aa2d63240d65c67d68942d69a22d6a65ed6b266d6b41bd6bc42d6bd8cd6d904d6e5d5d6ebb8d6ec68d70afcd70d5ad744eed74ff0d76b61d772ebd78de9d7afa2d7dc05d7e83ed7ee6fd7f562d80c9bd82703d82fbfd853b4d8bcf1d8e3add8e9a5d90e16d92676d92c6ad93808d99ed4d9a061d9c009d9cfd0d9e9a7da0e50da20bcda2f07da7241dab69edac1d7dad804dad9a7dadb3cdb05ecdb080fdb1a21db218fdb58bbdb59c3db5ee1db6d3adb771cdb80b2dbb6b5dbc531dbcc96dbe42cdc20b3dc45f9dc4660dc5056dc6433dca83edcc79fdcd229dcdf88dd1679dd21dadd44b3dd515ddd656cdd6bc4dda980ddc9e6ddd27fddd7c5dddf68ddf074de48d6de4bf7de53bbde7260de75a4de78a9de8e90de9feadea5f9deaa3bdec0f0ded321ded4dddede54dee250dee8acdeeeabdefb70df0ad6df2bfadf42a4df537fdf54addfbb88dfc337dfe246dff9a8e02f58e03ba2e045b9e04bf0e0603ce0690ce0856ae0880ae0d0ade0d303e0e3ede13001e13e10e17dd9e19bcae1e582e20291e20df8e213e9e24c6fe256eee26e76e26ef1e27eb1e28817e2a3f4e2dbf8e2ef85e318f0e31b65e325f8e33b62e33e53e3818ce38487e3c170e3db3be42932e43048e434e2e45d4ce46cd5e46f92e47125e4843fe4bde9e524b5e53842e538bae54154e564b4e5a1f7e5b73ae5ba7be5c4eae5c6fde5c7ffe5d3e4e5d5b9e5dfd4e5e239e61a8fe61ef3e642b1e65884e6640de66f88e6a0f3e6ae31e6bf96e6eaeae71922e73156e74a25e7553de77a4fe77b03e77f5be7a2e8e7a67ae7d379e7e6c7e8424ee8675be892bde8aa0ce8b551e8b883e8caa0e8d208e8ea57e8f57ae8f87ae904c9e90d61e91a54e92c38e93372e93cb4e94748e967d1e97412e9897ce992cce9c66be9d822e9d899e9f4bdea0f53ea19cdea1aaeea38d1ea3bd7ea51fbea5339ea761fea7792ea7bf4ea94deeaa41feabc01eae0d4eaf2e6eb0080eb045deb41c9eb430feb4571ebc12debc401ebf49debfe39ec1343ec136eec1a82ec3361ec350eec41b9ec5ba0ec654fec864fec88f4ecc487ecd3faece62beceb10ed0809ed3c7bed7002eda717edaaecedb2cdedbbbaedcac7edd766ee01b9ee06a8ee382cee4d8aee53d4ee6479ee67f9ee695cee6c1cee959deebb60eebbf6eedc44eef93eeefd1cef3d80ef5487ef647def67e7ef9baeef9d0eefbf88efcd80efd738efdc29f0218bf037d1f04baaf05442f069aff06a27f08dd8f0940ff0a538f0a9a1f0b168f0bfebf0cf39f0d66af0f68ef127f3f18623f198c5f1b3fcf1b4dbf1c8c7f1ef80f20200f23ccaf23dd4f25066f2579df28008f2ff83f304eef385baf3a4faf3deebf40fd5f420a6f42625f436c6f44723f47d48f494a7f4acaef4bd46f4c80bf4d3aef4d568f520c8f52821f52b37f52b42f52e75f5445ff54c88f55335f559c6f56175f58514f58d30f59753f5ae27f5cccff5df0bf5dfd1f5fa56f5fa78f603d6f633a2f67923f68db4f69d72f6a214f6c80ff6d0bff6eb27f72f0af74463f747e4f76ce2f776c1f77d1bf78362f790d4f79ccff7a186f7a608f7b8bbf7da04f7e996f7f91af8252ff83448f83916f83b5cf84ee9f86fa4f8860ef89d6bf8d397f902aaf904a6f946b7f95dacf96848f96c94f98dd9f992b3f99eebf9c6c7f9ccdefa2c8cfa6f42fa7444fa8847fa9da0faaeeefab56efac47cfacfc1fb12a0fb2f7dfb61e6fb67fdfb7b3efb9ef8fba142fbaba0fc1a70fc1e3afc2efdfc3ef4fc40fdfc573bfc5e71fc6672fc7f88fc9184fc99bffca9fcfcbcf1fd3ae3fd6b4afd7934fd83f8fd9a7cfdcdaefdeb33fdecc1fdecc4fdf09cfe0efdfe26ebfe405dfe6d34fe73bdfea45ffedcd1fee0c6feef39ff4859ffba99ffbc2dffca04ffde3bffe8c9",
           "builds_address": true
         },
         {
@@ -2197,7 +2157,7 @@
           "src": "https://www.googletagmanager.com/gtm.js?id=GTM-TH8KRSBJ",
           "host": "www.googletagmanager.com",
           "kind": "runtime",
-          "sha256": "e650a0f72bdfbbbf2803e0d39f7562fada070ff070f9755e7e464529468e9539",
+          "sha256": "1242b1b2b80b85cae4fb3f0e99ad80e42ca6c1e1d5edfc84f4e9beadb2922ca4",
           "bytes": 667298,
           "integrity": null,
           "names_hosts": [
@@ -2227,15 +2187,44 @@
             "www.googletagmanager.com",
             "www.youtube.com"
           ],
-          "shape": "86709da76cc17676c71848b58e7bd3ea419b846db548a9b52255417dcbbe779b",
+          "hides_address": [
+            "ad.doubleclick.net",
+            "ade.googlesyndication.com",
+            "adservice.google.com",
+            "allbirds.com",
+            "amplify.outbrain.com",
+            "analytics.tiktok.com",
+            "api.ipify.org",
+            "bat.bing.com",
+            "c0.adalyser.com",
+            "c5.adalyser.com",
+            "cct.google",
+            "cdn-widgetsrepository.yotpo.com",
+            "connect.facebook.net",
+            "dynamic.criteo.com",
+            "github.com",
+            "m.youtube.com",
+            "pagead2.googlesyndication.com",
+            "pixel.mathtag.com",
+            "pixel.pointmediatracker.com",
+            "tags.creativecdn.com",
+            "www.facebook.com",
+            "www.google.com",
+            "www.googleadservices.com",
+            "www.googletagmanager.com",
+            "www.youtube.com"
+          ],
+          "shape": "ecbf3019540edd4f9b8a50dff55c1106e40f66065d6d87abbce0017616cfcf59",
+          "shape_strict": "977fe2bc06d8350224f3a083639c12b9b7d46df6f65d11df58085f07fe5d8b80",
+          "words": "0025c2005add00699f007dcc008177008637008989008f0700b10900b92900d8d3010d160125880126f90136ad0147c30147ee015e87017c4601ad4901be3001c23a01d6ef01ea5d020944020bc2021af1024b93026511027d76028f080296ad029b7d02b9f502bd1702c59202cd2f02dc9c02fb880301840311c80312ca0318de033a12033d1f034a03034e5a03510a036563036c3b03771003999e03a92103dbee03ed6c03fdb0040ffd0423f70482c204a9fb04b37e04d21304f19104f52a04f899050575050fc70518d105343e05416f0543d905788e05d8ef05f8960614160621ce06271b064497065186066135068f960695b506b29b06c60406cb7507014f0715eb071672071a2e07239d07397d073c160755dd078bbc078d8807a87507a9d707c15307c61407da1407e02707e5f008043208141908279c0842ac084e99085fab0863e6087563088911089dea08bb4208c2f308d10b08ec3508ee3e08f0be090619090772093452093e7d095cf30972400973c2097542098bbb09996709a32309bd6909d30309f8320a03690a083c0a14980a30a80a3e270a51050a5f4b0a62e60a779f0a80da0a83b50aa8d20ab2dd0abba40abe970ae5dc0b15340b236a0b31510b6f390b75e60b8e9e0ba8e10bddfe0be64a0bf4740bfb750bfe930c162c0c21320c3f0b0c67ea0c67fe0c77670c9cb20c9faa0cd8960cf67f0d0f3b0d19660d34910d5a010d6be60d6e400d76080d7d120d8d780d9db00deeb80e060b0e06170e0fbf0e1cb30e2bb10e41b90e537b0e543d0e7a520e89ff0ead1c0eb1460eb42a0ec7940ef49a0efe470f044f0f22030f3f840f72970f780b0f82ac0f82fe0f84d30f8bb90faf980fc0760fc4df0fd0a40fde3e0fdf7e0fdfea0fec420fed680fedea1000d7101a6c101f23102acc103d1c105d931064d210815c10910010aca110afe110e0eb10ed7210f5f710fd871123981134bf11364a113b9611440d114eda116591116dc81180411185f311907311a62c11b66111c84411da7311e158120559120970120e571216b212283012419312423e124e6c127b72127c8c12886f128da5129ce5129d1212b83912bfcd12da0112dd6f12dd9712ea121300e91303c0130cd71310ca131222133c8e13482713534a13862313c27713d0b513d669140ba0140bed141a591423fc142a661430aa143b2714621a1480fb1497f11498f214b9ea14d24f14df6e14ebe514ec6f14ed1014fdc015016615137015196b155f811570481579ac15a1a615a95615cf6015eaa715f3a215f82015fda6160ef616170d161ac8161bbe16269f163546167cf0169cc2169f9016d34b16f78a16f81617093017118317226b173013177ca7178bca17a5b917e57d17e66317eb3c17f576181fdd1823e618267e184a2c185f371876af1878971889cf1891671891ac18a96418bcf01901ed190d01193c451940eb19459a19559f1981d0199b8719b73219d5a019d5b819dbf719e9f31a4e311a6d491a6f8a1a7a161a7b301a87031a9b351aa4cb1ab5ec1ab7171aba561abc681aca801ad8101ade601af0501af8511b06681b0d621b0ec11b35261b52161b5edf1b7c481b89b41b9acd1bafe11bbd171bc04b1bd1ac1bed1f1bede01c15181c21281c31621c42dd1c66841c83841c924a1ca26d1ca7b21cab671cc10a1ce93d1cff391d0c4c1d0fea1d1ae71d28901d2fce1d510e1d589a1d62d71d63011d75fd1d7d5b1daaa31dc0201dd1841de0311dfd361e05841e0d0b1e25731e26751e3ec21e5e6a1e82c61eafaf1eb7961ec5431ed4f21eec971f22b11f44a81f58b91f59f81f5bb91f71011f7a271f9c3b1fa7661fb5191fbdbd1fd6df1fe2891fe50b1ff2e71ff57a1ff9001ffaa920034b2015822023c12053db205c3e2071ea20765320c97520fc012104e5210ec6211d072138e721404121512821637521678421a02721af6f21c90721d42821d76c21edb82215b7221617221b95221bc22242d82251162279bf227b0e2298c2229e64229efc22a1ba22a7aa22a83f22b07422b7d522e69a230315230d832326b8233d8c2345bf2348f9234ca12364732374d9239803239f5923a13023aa0923cbcf23cde223d34723dcb723dd8723e3e723ea0223ee48241236241932241ffe245971245d032475cb24760f2476102481a624938c24947124a07d24b0d324b11424dfa324e66524e97524eafe2514cc252f5225430725450625570325759e259aa825bf8e25c96a25feb4260b2726137e26264a266d90266fa7267bdd2686af26907526c24026c87b26d7d926f1de27042f2706c62710252715b9276866276c7a276d9e27708927b09427d32227d66c27d95727e52327ec23280e88281d48282595283c1c284a0e28a32f28a78328b47728e6f5290a7b291873292a6a2934fb2935512937012947af294a632954a92956752958d429723f297e61297fdf29811d29867e298ba32992b22999e629c17329ce7429e60c29f94c29f9562a093a2a361e2a72262a74862a78022a97062aa8852ab3fe2acc742ae14c2afaae2b02a32b10222b32752b6dd12b8b962b9c5d2bb1182bb4e72bb80d2bb8bf2bd8062be0a62be9c42c00c92c05c52c0c152c19522c229c2c27542c4b072c4e352c58082c68582c7f722c89a82cab952cbc0d2cc4972d15682d1b182d1edf2d4a632d4f122d59932d987e2db15c2dba242dcd7e2de7d72e0e962e15c32e29d12e33222e594f2e633b2e922f2ea04a2ea0d22ea1842ea3ed2ea66f2ea88c2ebd182ec9a72ed4122f1af52f1b742f26232f31212f35502f36292f71592f7bfe2fb40a2fcf762fd8de2fdefd2fdf1d2ff5ab30096930226e30256530407b30468b305899307f8d3091ee3092a530a75630c47130c77c30d3dd30d90b30dc5030e2af30f0203101f8310ff2314840316d42316eb73182aa318c5a319b1b31ac1731b87a31c53b31c6a931df8631e39231e69331e7f031eb6031f35f31fbef323748324496324c323250fd32539232678b3279da327ea83288553298dc32ce9d32d16632de3b32e2fd32e31132f6ba331634331b17331cea333c04335102336074336505336a603374183385ff33cd7333e140341e573428103446ff344a6e346aae346ac234814234999234a04034a1d834b0d534b29134c54934f66f3513d93514cf351a213547cb355b2c3563a23571ed35cc6635d1ed35d64a360f84362e7836546d365fa83660313676d036814836addc36bde636f2e436fcf8371f7e37219f373397373bfc37691b3778e0378035378489378f373795a937a00237a8ee37b32237d17c37e1cf37f23d37f67f381940385165386eaf3875be38a03d38a5e138a81e38a9c138b06438bb7538da7738fdf539099b390e2c3912f63918f8391f90394d4c3955f83960a4396429397cfb39a8be39bcae39c82d39d06539e0f539f52d3a157a3a24323a31273a44783a53db3a6eb03a7bd33a81413a87e43a8f7b3a9f503ae4773b32513b49fa3b62483b7ebf3b93c93b9c353be1a93be5b43bed2c3bedf23c38a73c46233c59e03c77f23c8ea73cbf1a3d16413d1a0e3d295e3d59f73d6fa63d7de93d84033d85323d873d3db65f3dbd073dc0db3dc2603dc9043dcc013dd2373ded203dfc5a3dfc613e01af3e10e33e19433e30703e37043e57b13e64cc3e860f3edbd63ee55c3ee5913eeb7e3f3d3b3f767d3f8a7e3f8d733fb5343fe1403fe9a23fea2840040c4004644016864019824026384027f5405abc40609e4064da40687240940f40978840adeb40d20640d680410caa41104b4110b1411b04412f594137b0413c90414fdb4173f5417dee417fb241a04241a7bc41a8e241af1341c2b641cf6741d5e641dbb441dd3f4211014216b54217554219744219fd4223c34241264259fa425ae74261e0427ab7427c4342838d429ce042bc5742d58242d5bd43008f430d0443148b4321194336b0433fe543551643610b4362c8436579436fff4373204377c043868e43c22043c40d43cbdf43cc2343ef174406414415d0442eff4431924432c0444d8544574c44575c445929445be5445f7844930744aa7744c6f244d26e44d31c44da6444e53244ff7b45447b45468145569d457361457cf4457e9045823e458daa45aaac45aeaf4632154638164650144653c5465f5946632d466e5b46b18646b4ff46eb8b470ebe47133b4732874740a94740ae47537f47538647594947a1e547aecc47cd6e47e22747ed9b47f1cd4800cf480d1c48134948139a481da34824084828e64850b148803c48a53f48a58c48c76148d49248da2348e4e348e61b48eb6348f24a4902604906e14907bf49117d491191491ba2491ea949232449285a4945a7494ca7496aca497e22498d0c49a25f49b20749ba4749d2dc49d88449e3744a048f4a10d94a18984a33ea4a439c4a459d4a91ee4a9b374aa82a4ac2894ad5764afed24b168d4b481c4b54e14b565f4b5af44b6d574b87da4ba6234ba6974bb6ca4bb99b4bd5db4bdc4e4be9a44bf0744c033c4c08c74c1e2e4c51704c77414c7e984ca3034ca53d4caf664cb4ea4cbbf14cc3594cd3004cd6c24cd9ca4cdfec4cf0c14cfdde4d040d4d1b144d202e4d21fd4d4c7e4d5dea4d671f4d6ea74d71f74d82ac4d84414d88b34dcc054dd7204dee084e1f494e2f3a4e5b544e63b64e7cf34e7f254e8d8d4e918f4ea1404ebdd94ed3794f02664f03a04f17c84f361b4f55e94f65d34f81d54f846c4f8a2c4f935a4fa2604fa3a04fb6824fbb2e4fe3cd4ff979505d14508e6450923c509f1750cca750d50750d58b50d85850df8151175b51280d5164d35164d65182e251936f519c3b519c8751a56651b59951b8a051d23651d26f51ec8a52044952346752362452367a523f9c524901527b00528ed052904d52a0f952ab6f52c4f452ca2f52d07652d58452d8bb52dfb952f7885303c25329b35392aa53ad6753adb953b3a153d56b53e4d553ec565421bc5428a9542c33543e33544074546410546ebb549e9b54a0e854a8c954b75954baae54bae854c4c754dfe054f58c5509dc552c5d55369a5568a1556bcb556eb45570025571cd55769555b5c555b7d755dc4a55ea0955ebf555faf55612d3561662561ced562a77563db5565f03566147566b96567fa25692f65694d056b0f256b62b56c78456cce656dc4256e3ee56e84b56f96e5714de57414b574b74576ba7577d6257818c57966c57c7c857d72d57d96857dc5057f5c057fd7a57fff65823605830d05839325855cd58580d587b8058886758aca858b48b58bf9c58dd2058e49858f6ff5916a8593fea5941ca594cfd59521e5975cf59779d597ee0598eb2599f7759ab0959c62d59d45259d59b59f03d59ffe15a178c5a45245a638a5a78535a92f65a95db5a965d5ab3f65ac4d35ae8e85b08585b09365b0b695b257f5b27235b36b35b5e9c5b729e5b7e6b5ba0385bd13e5bea3a5beeaf5bf68f5bfe675c23c85c28355c28b25c343a5c3a095c53f35c67e85c7c195c92ee5ca4f35cbc105cbe405cc0ca5cc7405ccee55cde0f5ceeb65cfa895cfc695d1f975d28a95d29465d2a3c5d347f5d4af75d4df35d64675d68f45d6e495d7b775d8df35db7025dbf355dc2d05de9535e08295e0c3d5e0d345e0e635e19205e1a1f5e1e585e1ece5e2b4c5e31795e5df15e638f5e71375e875b5e88485e8c035e9c025ec6435ec9c25ede565edefc5eee885ef8245f03305f161c5f16b75f24415f3c4f5f62005f63c05f7a685f9bcc5faf885fbedb5fdab05ff44b5ff6f85ff9f56007406008616008c26030ce603e7f6040e8605185606737607fe460896e608b9d60ab4860bb8660c0b660cc8460d42a60df1460e0336105d66112026121ce613583613752614bd861817361841c61975961be0461cb8861de556201eb6208c9620ca16221fe623210623230624865624ada62570c62a2fe62a6da62b9bf62d63562d6c262df2562e15062fa5a6308e5630ba06315b2631784631aad63334663466c6356ca635a2b6377b5637958637d7b638e2463903663a6d863beab63d49e63ef28641d8564242364249a64615564642664696464747a6482d064998864b86a64bb9e64bf7864cc0a64d62964ee4c64fb2a6504516528f86529bc652bcc6537d2655c32657c976590426593ce65ea0f65f98165fbdd6600bc66312e66332f6643ba6645ac6648f2665c08666147669d5166a42466ca8266d53366da8666e8f167102e6715cc672e66674606674ac46752416754af67982e679f7c67ab6e67b5d767de0d67ffd968068b683ac4683b53684b4e68739468f125693b05694fe8696d176973dd6985ca6997c669adbd69b24b69cd0569f81669fd1b69fe396a07bd6a0ad66a1a396a24c36a2edf6a30096a3e386a5db16a5f006a65056a6c036a78456a7fd06a934b6a982c6a9a936a9ec26aaa506aaed86aafb76ab8b46ac7d56acc996ae5146af40c6b22286b309c6b341c6b37bd6b52906b5e2b6b88956bc6d66bca246be0906be36c6bf7c06c003d6c35496c47a76c49366c5a696c621d6c76436c83126c8ad86cb3bf6cc5906ccb216cd6f46cdfd26ce22e6cec686cfd586d12e76d2d596d48ff6d4a896d4b5f6d55106d58276d612a6d7d3e6d895a6da5266dbe796ddc3f6de3356de7416deb956e16db6e2e566e42616e57896e7cea6e8ca56ea56f6eb7bb6ebf226ec8b36ee08e6ee6a66f04f06f06cc6f1e4c6f202f6f216e6f303f6f4f1e6f64476f780a6f88606f99506fa7996fbf316fc1776fca176fca9b6fe2846fe7346fe9eb70108e702bf07048dc7048f370517070594d7063de706f80707248707eab70961770b36670b83370be2f70c73470c76f70fc5e710c3971185071229771270d713a147143a2715dc871691e716ac1716b187170e47171be71799f717bad7187f071c09571e2f671e90771ea9871f3ce71faac7202d97206bd722215722310722c6172309c7252377257b87264e272808d72926e72a5d772d90a72eda673196b7321ea733972733ffc7348e07352f373616873752273779d739ffe73c76d73e50674006274234e74320674470974480b744861745cc27460df746871746bd174724b74803674c05d74dc4b74de4b74e8927503ee752e1f75348d75490b7554f275589b756a9b75818e75857a758766759e0f75b07b75b12375c01f75c59175c75e75d1b475d95a75f33e75fc3c75fcdf762cc876498d7665b6766adc7684717684a47685797692a17694f276d0c876d83f76ecf377212a7761737768bb7778da777c9e778887779c4a779e8a77a5b177a5ec77bc0677bfd177f15e7801d27814a078263a782beb78302878369b78377b785e94785f16787cc378984d789b6e78af7b78b49f78f9ac78ffc67952fc7953a3797c6879941e79b14979bd2b79dc2079e21679e4d679fa337a0ca67a23b17a24197a29e27a372d7a849d7aa1897ab1a67ab3777ab4427af3397afbb37b04567b04577b12be7b17a37b32557b35027b47677b5c4a7b62497b634a7b86cf7b99347bb7ae7bb8cb7bc4da7bdedb7be2a07be7ab7beafd7bec5c7c52d77c75cd7c81077c8d527c9da37cd5887ce1aa7ced9a7cef7a7cf5857d09b07d2fb37d36387d45657d5f087d68837d6d277d95d37da38e7da4a67da5047da5bd7dd1ca7dd5307ddcdc7de01e7dfa697e0a147e19977e1b0d7e21317e507d7e56087e5e387e70c47e71067e88a57e9ce17ec1d87ec9b27ed5a77edb367ee62b7f15ac7f17767f7b1b7f81607f8a167fdbb48001c28018d9802518804bb680887c80966f80b71c80cfa38118ff813884815cdc815eaa816271816cf08171ba817c8281824c818a8c819f1581a5b781b06d81b16581bae881c51181cc2481ce4281ce9781dc0781e2dc81eb9e8210348212e2822444822876823412823f6a8241a6824812824d80825930825e23828feb82a35382b4398306ec831ce483286283372e8338d18367cd8377968397a283b12c83c99683df2783fcb584086d8426fe842b52842fb6842fc8844ba184936384b78784bcd784cb7884e36084f98e8510be852f3c853303853916854eac8551868583b2858c648598fd85b55d85cbe985de57860334862304862417864008869abf86eb1f872063875928875c5087780f877dac878a7a87911b879c75879d8f87a67587d05c87dc7187e67287ec4087ef3087f6aa87f75087f76c881d5f882d3a8843cf884f73885924885b4d88607e88877788b99788cc3388da7288daae88dbb888e97589195189201689445e89496f894d1c8952f8898fde89b08989c69689c93a89db0e89e38a8a10228a143f8a236d8a31fb8a410b8a44478a4af88a631c8a6bdb8a72268a7d268a85f58a8dec8ab4618ab9978ac5c18adb838af0298b16478b18338b20858b2d068b2df88b33698b42168b4c918b63fb8b6ce28b74ce8b82e38b84418b88a88b96878b98bb8b9c648bbcba8bec878c1d028c279b8c39668c4a038c4b8b8c59678c63668c659f8c6ea18c74008c93898cd2068cd47b8d08248d1d598d3ce98d5cb48d639a8d64e68d7edb8d84608d90018dbcca8dd3208df7908dfc778dff278e07b98e0b5d8e21678e22b08e37958e4bb28e4dff8e55908e57d88e5c098e61728e6c428e79aa8e7d8d8e7f7b8e84168e84f58e8fc98e9edd8eb9968ec6f18ed9078ee3d88f10688f3f408f43758f6d358f6dff8f6f588f79518f7be68fcc9d8fcfcc8fd1268fd84b901740901a7d9024c19091249093c990a7a590eae6910d3b9113a89123dc913a4c9177a0917ea4918823918933918ebb91937691b41191b95291bb7291cba792018b920281921fc9923457923fe59280d89292609294d992ab3692b43492b91992ca4c92e94e92f7629300b4932c12932ffe933f09934b229359ee9363ba9372c493732d93b01b93b0a393b44093c1ab93c5a793d88793de509428d9944233945b6b9471819471e09472f294959b94afe194ee2c94f106950ece955f70955f819569f3956c8b956e45957f7395832d9586b7958dfa95a86395ba4e95c47095e16795e81a95eea595f519961572961881961eb496207f96371d96774496852c968796969ccb96adb996b0c296c34a96d45296d87096dc0297186b975a3597759d977e0697830a978c2f97998397a36d97a5e497b05697b79497c39e97f91a982391982b41982d86982d9e9835ac984d1c985fbf986b9598706c98796b98818098a4c098ad1798b2be98c1eb98cc3f98da3a98dba498e50f98eef599131f99236e9941619946bc994af4994c0d994e20996850997b8499c11d99c40a99e71f99f49999fb2199feb89a00199a25929a43b69a60c19a6daa9a70f69aee6b9af0b69af2119afc849b01bd9b10589b42349b4b759b50e09b61d89b69099b86bb9b97729b9f6d9bb32b9beadb9bf5a29c02119c0aa39c14319c26539c4feb9c631a9c66419c8fd69ca18c9ca3259cba4a9cbc9b9cbdb59ce1b59cec249d0d6f9d35b69d63229d69439d6ab59d706a9d79a59d94059d966c9da2539ddf7c9de6fc9dff509e2e9c9e30069e33919e3eaa9e45239e7f329e9f239eb4299ebb7e9ec5e19ecc639ed65c9ee0ca9f2e6d9f49fa9f4ce69f59839f66f19f86d09f925c9f9fea9fa9199fbee69fe2969fe3759fe8049ffe78a03aaaa044d0a066ffa0672da067c6a070c3a07c01a0af9fa0c500a11a75a135d1a1362ea14ba6a151cea15820a16483a18603a18b86a18fbea1954ba195f9a1b70ca1da34a1ec62a20b52a20e10a228c2a23bd8a24094a25cb0a25fe1a264e6a26b95a26cf8a26d77a2709da28941a2af3ca2bbf7a2be1ba2f545a310ada324a3a32542a33039a34516a34bb6a365c0a398aca39a7fa3b2c3a3cdd2a3ce0ba3d972a3e1f4a3e5efa4262ea4282ea42d51a441b1a456e0a45ac1a45f1ba4c3eda4c465a4cbc8a4e564a4ef30a501a2a5374da54084a54875a5574da56034a5621da58a24a58da7a5a024a5a4a2a5c7d1a5dd74a5e9bca5ef2aa5fb51a60c6fa621c2a624a0a633bea6539aa67689a681c8a69defa6a32da6b46da6bf1ba6fffca7046fa70b44a7134fa7439da763f6a76beba79101a7933ea7937ba793aba79e8fa7a4dea7a9dca7b009a7d9c7a7dc3da7e01ea7ee3ea80bada82f60a83a31a87921a89151a8b771a8f091a8f616a902dca90baba91444a92160a92515a92936a92bfda935cba94a21a9534fa956e3a97b09a9823ba98d26a9b057a9c44ba9c794a9fa98aa0613aa1067aa18feaa3a05aa4840aa59e2aa7ef8aa8c7eaaa310aaaf30aad310aadb1aaae66daaf0eeaaf232aaf9f1ab125bab1d85ab530aab8363ab8903ab8a28ab8a4fab98a8abb327abd5bdabd6a5abe75cabed2fac0320ac053eac06e4ac0de2ac1b98ac3e28ac45feac572cac6abaaca3bfacb794ad1034ad1a64ad29aaad3b87ad3f3cad5111ad5751ad5aabad6c46ad74b4ad936fad9a0bada386ada4e2ada762ada8feadafe1adb8beadc956add980ade73fae387fae4312ae524bae657daeb14faeb240aeb4ecaecc05aedbe9aee408aee891aef7deaf2f97af7acdafafb1afce74afd6bbafde79afe333afe3d5afe3e6aff64eaff6cab012e6b01854b024dab03e8db05b46b06a8cb07114b08648b0b048b0b178b0c499b0d86ab0e062b0f9f6b10d5eb1121ab1207cb140fbb14454b15728b16fbdb19201b197a8b1a36db1b1bdb1d370b1da2db1e026b1e1c5b1ee27b1fa10b1fc35b20a07b21aa1b23a6ab23dccb24d6db25619b25f80b26480b27653b277fdb2a55bb2c1c0b2ca13b2d7f2b2e014b2eeadb2ef23b31402b31478b322b6b34563b387d5b41f90b42469b4269ab461a8b47535b48111b485d7b4abdcb4af39b4bf8db4c389b4d239b4fa8db4fc6cb530fdb53100b56674b56d55b57932b57b2bb59a9db5bd86b5bea4b5c755b5d6a2b5d795b604c1b61ff3b620b7b645f7b64b50b6596eb6643db67228b675bbb68c01b68d35b6a7e2b6a819b6b542b6bf7bb6c458b6d4c8b6f77ab7012db71121b71199b71770b718a6b71fb0b72843b7367eb74998b74ca0b74f83b751b7b754f1b76436b764cdb76a7cb77442b79606b7a31db7ad56b7bf4fb7c9fab7d18eb7d64ab7e94bb7f5a8b7fda3b80a37b81456b8213eb83c77b86794b87138b8892cb8a7e2b8b4e9b8bf1bb8e1f8b8e4ebb8f185b8fd70b9014eb901bab928bdb9595bb982a0b9a4b8ba0223ba0e4aba10a3ba2003ba231eba3d0fba5caaba75baba8312ba85f4ba8a50ba95fcbaaddfbab08ababdd7bac13bbac1efbaca11bada02bae4a6bae56abaeda0baf790bafd60bafd7abb5406bb55fabb65f2bb826bbb8d9bbbb522bbdefabbe150bbea3bbbed43bbfcd4bc0b26bc1449bc4588bc4936bc7369bc7cf6bcc649bcd1c3bcd31fbcd475bcde68bcef11bcf769bd17bebd2528bd26eebd2735bd2855bd2ac7bd42bebd43ebbd5679bd5ed4bd651bbd82cfbd84a4bd938cbd9a40bda9a1bdac24bdd51abdd993bded4dbe04eebe4bd5be578abe636ebe6bdfbe7781be9b76bec421bedc26beeb20bef32dbef5ddbf0363bf0448bf2555bf3763bf37c7bf5865bf6beabf6e6bbf84d3bf9351bfa062bfa134bfc1e2bfc7cdc00062c0090fc01071c011d6c02d20c032f1c071cfc08245c0954dc095a1c0a18dc0ae7dc0b010c0b600c0b943c0cbffc0d03cc0e5dec0f69ac0fcf1c11649c125d0c12d93c13da5c1656fc17084c18df5c19a34c1a8b9c1c1b2c1e19ec1eeb2c1f100c1fd5bc2127ec22662c23925c24f67c25bdbc262b8c266adc27204c2749cc28c6dc28e39c29fb9c2b559c2dcd9c2ed53c3011ac31192c35f80c36579c3812fc3adadc3d594c3e2d7c40f11c446a2c44bb2c4907ac49890c4b3f4c4c05dc4c55cc4d0cfc4ef2ec5032cc51769c51faac52853c57d37c58ac2c5921ac59558c5a797c5c2f7c5d55bc5df50c5e6dbc60b04c60cdfc626dbc627c0c6347fc671ebc67b66c67bf4c69327c697d2c6a91ec6c1c9c6dc2ac6ec6fc6fde5c72f05c73bbbc7567cc762fcc76f1cc7761ec779fac77d34c7a5afc7d3d9c7ff6dc80371c84034c842cfc8791ec880acc886ffc8a69fc8c889c8cd82c8cf48c8d1adc8eee2c8f907c8f940c9046fc9054ec91819c922a9c925b6c927c9c92cebc93790c93dcbc956a1c96c6dc96c6ec9741ec97c29c99900c9a01fc9a678c9e0a5c9e32dca00fcca13a6ca4f42ca6ba4ca7483ca99b7caa42bcaa79acab749caba16cae662caef91cafbc2cb0575cb26e6cb4796cb4a56cb68accb6bd0cb7bf5cb85b9cb86ebcb8887cba537cbaad3cbc3d5cbc471cbd393cbf36acbfe07cc0e38cc0f4fcc0f52cc124ecc1c25cc1d3bcc431acc46b2cc67f4cc73c9ccaaacccb102ccb711ccdb80ccdb85ccdcbecce8a4cced28cd0f9ccd336fcd4240cd6956cd7d61cdb010cdc93ccdcb41cdd155cde0fbcdebb5cdffb4ce1b45ce1cfdce2087ce5eecce6990ce6c89ce6d9cce7465ce7706ce7a7cce91b4ce9225ce948ccea1ebcea2ebced797cedbe8cee9fccf05e6cf0708cf175ecf1d4fcf2539cf4583cf65accf9c76cf9e4fcf9eb6cff277d01de3d03e2ed04b98d0633ed06446d072a5d073b0d07b4ad0a363d0b0dfd0b1a8d0cda6d0cdded107ead13398d13503d15690d15d17d1963fd19884d1a7b0d1b0e3d1c016d1f906d23f8cd242b6d24a19d25cfbd294fcd29952d2d434d2d826d2f018d2f22ed300e9d320bed34a56d363bdd36db9d3747ed37b3dd37cd6d37e0cd3ac13d3ef01d402b8d45df2d461a4d46b8bd4768dd47712d47d7cd48500d48e4ed4a9f9d4abf1d4bd35d4d08dd4db71d4ee8bd4f0bcd4f75ed4f762d502b4d5185ad524c1d52e0ed53cd2d5621dd56eb4d59802d5a08bd5d035d5e168d5e768d5eb79d5f6d5d61a65d61aa2d62618d65c67d695cfd69a22d6b266d6b41bd6bc42d6bd8cd6d198d6d904d6ebb8d6ec68d70604d70afcd70d5ad744eed74ff0d76774d76b61d772ebd77af8d788d6d78de9d78f2ad7afa2d7b83dd7cbbbd7cdcfd7e83ed7ee6fd7f562d80c9bd80eefd82703d82fbfd853b4d87f46d8a13ed8bcf1d8e3add8e9a5d90e16d92676d9298ad92c6ad93808d99ed4d9a061d9c009d9ce68d9cfd0d9e9a7da0e50da20bcda26a9da2f07da7241dab69edac1d7dad804dad9a7dadb3cdb05ecdb1a21db218fdb2b74db58bbdb59c3db5ee1db6b24db6d3adb771cdb8d1bdba36bdbb6b5dbc531dbdd2bdbe42cdbed7fdc0829dc20b3dc3c24dc44ffdc45f9dc5056dc6433dc8ffddc9c5edca83edcc79fdcc839dcd229dcdf88dce6f6dcf6efdd1679dd21dadd44b3dd515ddd656cdd6bc4dda980ddc9e6ddd27fddd34eddd7c5dddf68ddf074de1826de4813de48d6de4bf7de53bbde63eade7260de75a4de78a9de8e90dea5f9deaa3bdec0f0ded321ded4dddede54dee250dee8acdee9badeeeabdefb70df0ad6df1de6df2690df2bfadf42a4df42eedf537fdf54addfbb88dfc105dfc337dfe246dff9a8e02f58e03ba2e045b9e04bf0e04eb2e0603ce0690ce0856ae0880ae0cb72e0d0ade0d303e0e3ede13001e13350e13e10e14869e16a9de17d5fe17dd9e1ad45e1b9d1e1e582e20291e20df8e21014e213e9e22299e24c6fe256eee26e76e26ef1e27eb1e28817e2a3f4e2bf66e2dbf8e2ef85e318f0e31b65e325f8e33b62e33e53e3460de3818ce38487e3c170e3db3be428a0e42932e42b36e43048e434e2e45d4ce46cd5e46f92e47125e4843fe4afc0e4ba21e4bb9fe4bde9e53842e538bae5557ae564b4e5a1f7e5b73ae5ba7be5c4eae5c6fde5c7ffe5d3e4e5d5b9e5dfd4e5e239e61a3de61a8fe61ef3e642b1e64a47e65884e6640de66f88e6a0f3e6bf96e6e467e6eaeae71922e721fee72302e72d5de73156e739cbe74a25e75d96e77a4fe77b03e77f5be78de1e7a1fee7a2e8e7a67ae7d379e7e6c7e7f90be8424ee8675be8aa0ce8b551e8b883e8bfb4e8caa0e8ea57e8f57ae8f87ae904c9e90d61e91a54e92c38e93372e93cb4e94748e967d1e97412e9897ce992cce9d119e9d291e9d822e9d899e9f4bdea0f53ea19cdea1aaeea1d16ea2103ea38d1ea3bd7ea51fbea5339ea761fea7792ea7bf4eaa589eaac79eabc01eae0d4eaf2e6eb0080eb045deb41c9eb430feb4571ebc12debc401ebe9a0ebf49debfe39ec04bfec1343ec136eec1a82ec3361ec350eec41b9ec5ba0ec5ffbec654fec864fec9614ec994aecc487ecd3faece62beceb10ed0809ed1569ed1be3ed1f00ed3c7bed574aed7002eda603eda717edaaecedb2cdedbbbaedcac7edcf93edd766ee01b9ee06a8ee1319ee382cee4d8aee53d4ee67f9ee695cee6c1cee7da9ee959dee9d75ee9fa5eebb60eebbf6eedc44eef93eeefd1cef3d80ef5487ef647def67e7ef9baeef9d0eefbf88efcd80efd738efdc29f01f35f0218bf037d1f04baaf04f1ff05442f069aff06a27f08dd8f0940ff09914f0a538f0b168f0bfebf0cf39f0d66af0e68af0eb2df0f68ef11b23f127f3f12be3f16f93f181bbf18623f18d76f198c5f1b3fcf1b4dbf1c70cf1c8c7f1ef80f20200f223faf2377ef23dd4f25066f2507bf2579df26313f28008f2e3e4f2ff83f302dcf304eef329d9f37a02f385baf385f9f3deebf3e171f40fd5f420a6f42625f4305cf436c6f44723f4475bf45adff46afcf47d48f494a7f4acaef4bd46f4c80bf4d3aef4d568f520c8f52821f52b37f52b42f52e75f5445ff54c88f55335f559c6f56175f58514f58d30f59753f5ae27f5cccff5df0bf5dfd1f5fa56f5fa78f603d6f61a27f633a2f6725ff67923f68db4f69d72f6a214f6c80ff6d88bf6eb27f6fc84f72e6ff72f0af73caef74463f747e4f75f48f76ce2f776c1f77d1bf790d4f79ccff7a608f7b8bbf7da04f7e364f7e996f7f91af80094f8252ff83b5cf84ca2f84ee9f86fa4f8860ef89d6bf8d397f8e113f902aaf904a6f9145df946b7f95dacf96848f96d06f98dd9f992b3f99b36f99eebf9c6c7f9ccdef9d1b8fa043ffa2c8cfa6f42fa7444fa76d9fa862ffa8847fa9da0fab56efaba7efac47cfacfc1fb12a0fb2f7dfb3b2efb5f27fb61e6fb67fdfb7b3efb7e58fb9cf7fb9ef8fba142fbaba0fc1a70fc1e3afc3ef4fc40fdfc573bfc5e71fc613bfc6672fc6d18fc7f88fc9184fc99bffca9fcfcbcf1fd12e1fd3ae3fd3bb1fd59ccfd61bdfd6b4afd7934fd83f8fd9a7cfdeb33fdecc1fdecc4fdf09cfe0efdfe26ebfe3fbbfe405dfe6d34fe73bdfea45ffeb672feb7cafedcd1fee0c6feef39fef5c8ff1f51ff3b0dff4859ff7772ff9a1affba99ffbc2dffca04ffde3bffe8c9",
           "builds_address": true
         }
       ],
       "inline": [
         {
-          "sha256": "02dbe29b86a536a2134e61e4b5279310c4a91037bdcdad69bb7f019ee6290893",
-          "shape": "26307d56b77716459238b6cc406382d67ce2bd78a9e715b2a296065df39fedd5",
-          "bytes": 2178,
+          "sha256": "066a6065e2189efcb7018d303d425522221463d5b2712805365792ebced2ffc9",
+          "shape": "dae05a3bf92462a5244e6ea3eea56d04239fa730d297959cfd1535275fdeead4",
+          "bytes": 4054,
           "kind": "classic"
         },
         {
@@ -2269,13 +2258,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "1a5f985c5f44a9e0d966d3c0e54a74ad8d7a3021995e68a53f28a32a2dd0225c",
-          "shape": "607269114048ea8c91201a5ddb5b310e8f35a3c0f3116f3d387dc6668513f23e",
-          "bytes": 15675,
-          "kind": "classic",
-          "builds_address": true
-        },
-        {
           "sha256": "1ab4a47d9ea2884ee463035434bc3eb7426f46e05b4d09e99fb8c0fdddc877e5",
           "shape": "7085bbf66446d4316b773578fac04abd39f5c9c5e326e512219b4d317d39dd84",
           "bytes": 1269,
@@ -2285,12 +2267,6 @@
           "sha256": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
           "shape": "1e5b325e3887e07d412925fc755e9779b45fc16f1babf48b25fb28605ba2ea0e",
           "bytes": 352,
-          "kind": "classic"
-        },
-        {
-          "sha256": "2142e9f17d4413ab85006563a5fc745e73df94b248e5499a6e7d3c149f32385f",
-          "shape": "29088172c4bb0efcd6e8db571191813f3fae0f3bbc0fc7b32a6a04c4a1678d52",
-          "bytes": 1812,
           "kind": "classic"
         },
         {
@@ -2306,9 +2282,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "2508e3cdaa882122e0a4cce2c2408edb6fa913b38538c35a1602dfa0041de9f1",
-          "shape": "c0266daae8e2f3642ea9da8a81ebf10362c09d9687e95b3bdf05f41cc7bf0205",
-          "bytes": 22481,
+          "sha256": "2672dfba27984a65204661e6bb1bfce6e252b057f687edff1a7ec181cd34632e",
+          "shape": "e525a5a981ba0212d2b2e1a3078f562b3acf1c378a0c013486a0eac0e6bf6c91",
+          "bytes": 772,
           "kind": "classic"
         },
         {
@@ -2324,9 +2300,9 @@
           "kind": "handler"
         },
         {
-          "sha256": "33a64738e4dc9a6dc79e8f3825fa038d9fdcfcf265d2997679f54aa6bcb67097",
-          "shape": "9aa2e35ebf9b0fad4cac74488cd0d8bc89e435d937938c1e54ac34013e0ce8b3",
-          "bytes": 1262,
+          "sha256": "33d37fb8ff9b2fdef026d0b30451eeeaa753a86cd3aa1a81068b51b811e7f517",
+          "shape": "38aeeb19f15336fd1ebcc03ee18b1329ec7b83fd822b5a1b3a794b0a448a63c1",
+          "bytes": 367,
           "kind": "classic"
         },
         {
@@ -2348,21 +2324,27 @@
           "kind": "classic"
         },
         {
-          "sha256": "453e5d0eb00b2b299ee05f152484df4289918e1ba8ff0b6d4f462b044da18642",
-          "shape": "dae05a3bf92462a5244e6ea3eea56d04239fa730d297959cfd1535275fdeead4",
-          "bytes": 4054,
-          "kind": "classic"
-        },
-        {
           "sha256": "4badd0fb5a46f91c13adf68613210d10b335363679d21201cb651dd3db8a01e2",
           "shape": "4badd0fb5a46f91c13adf68613210d10b335363679d21201cb651dd3db8a01e2",
           "bytes": 111,
           "kind": "classic"
         },
         {
+          "sha256": "5949666bdab330c234d84a182708b4e79ae50af0fd61e1f7b1c6aefb1d088bf9",
+          "shape": "29088172c4bb0efcd6e8db571191813f3fae0f3bbc0fc7b32a6a04c4a1678d52",
+          "bytes": 1812,
+          "kind": "classic"
+        },
+        {
           "sha256": "6e59412ef306427e01c7871f5f34bdd757929f97ee9af34aa1af200c9345f945",
           "shape": "6e59412ef306427e01c7871f5f34bdd757929f97ee9af34aa1af200c9345f945",
           "bytes": 89,
+          "kind": "classic"
+        },
+        {
+          "sha256": "722a0b610c820b67fc8364856cf4827b10be7101f78283cf2256ec3a84091b6b",
+          "shape": "e111dc361bf6501c21051f303511449d3c269fb7cb1ec0196a615c7007885705",
+          "bytes": 1140,
           "kind": "classic"
         },
         {
@@ -2414,21 +2396,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "973eed1b7a985c083b92f717fa0e79f531b86fde5e03c8885be3a7cfe13cd012",
-          "shape": "38aeeb19f15336fd1ebcc03ee18b1329ec7b83fd822b5a1b3a794b0a448a63c1",
-          "bytes": 367,
-          "kind": "classic"
-        },
-        {
           "sha256": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
           "shape": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
           "bytes": 68,
-          "kind": "classic"
-        },
-        {
-          "sha256": "9ed3b3a422cc975bddce0284e38f1c06e89f4a1ced7f065e5ab4e080e2a053f5",
-          "shape": "1d4ea10f375c2dee7df1dd3f9ce08930062d9a04d268a6e4f255510b94fb2020",
-          "bytes": 2590,
           "kind": "classic"
         },
         {
@@ -2447,12 +2417,6 @@
           "sha256": "ae32df6f1f13c80e1628f5d60b3081e574bd8eaa099bc0770e5d7700b59b62fa",
           "shape": "ae32df6f1f13c80e1628f5d60b3081e574bd8eaa099bc0770e5d7700b59b62fa",
           "bytes": 89,
-          "kind": "classic"
-        },
-        {
-          "sha256": "b271d960eef287a3432f3701bb094bf0c0d1d9f937a09e4c1715e7a6798e2b76",
-          "shape": "58e0bd2621a2a2c5b531034bf0a05b257321568d3a25777f9e4e01c7ee8a2f08",
-          "bytes": 20166,
           "kind": "classic"
         },
         {
@@ -2498,15 +2462,33 @@
           "kind": "classic"
         },
         {
+          "sha256": "cb7dfa2c880847cf630edd6027f0414f39fed6d892eb65ff99066b453e4a0310",
+          "shape": "b9f587bf1b3d71f6981845c3236b6095fdd250b121e01536a791f877e0489d3a",
+          "bytes": 20607,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d3d311dd28c7daca28ec2bc176d9e7d5a61b33c294758872b3e288bbd34bb3ca",
+          "shape": "1cc3fc3e7c9998a9e9aaa20475b3e9e204d5116263836e7889adffec6f25c6bd",
+          "bytes": 3521,
+          "kind": "classic"
+        },
+        {
           "sha256": "d6c712db15c21be0d679e1c1b142b1783eacafa1f0230db80c75778f8ce18f28",
           "shape": "5ddb5558a3889cd41b6158e93e946644b9e5f795f88742cfef65af37b9417528",
           "bytes": 1090,
           "kind": "classic"
         },
         {
-          "sha256": "d70cdca91fbc599a214567fe2ecc6d03457c91899616f9a7137b514632d56f20",
+          "sha256": "e4e38b8a5ff15e147c3972887ac485f45d315104ec706a277ff6b9e8eb6e9021",
           "shape": "1ea7b1481dec5b83372aeed987fa646f2ce32e77565e7fb6e7fd92af5c79be5b",
           "bytes": 163,
+          "kind": "classic"
+        },
+        {
+          "sha256": "ea75f90ddc15180e585b49638b71c9d9e4a65b301da9aba40dacdaf9f2ffa7bc",
+          "shape": "26307d56b77716459238b6cc406382d67ce2bd78a9e715b2a296065df39fedd5",
+          "bytes": 2178,
           "kind": "classic"
         },
         {
@@ -2516,14 +2498,22 @@
           "kind": "classic"
         },
         {
-          "sha256": "f67a1f47671c796e1d8ed36778c18b5f39dbe8441a096fdbe6c73e3a47e31b27",
-          "shape": "31e7127e57a4f4b29cfeae7653b84d488416d7c8410ea2b32424578e7924807e",
-          "bytes": 1140,
+          "sha256": "f6d7e92797c73f1dd0296a5dc47c7b233d973fdfd1bec37adea33f8e8e1b9ac9",
+          "shape": "d9ae2184498e1acd1e4e18898285bff6e621195cf660982fbb7083e01d8f735d",
+          "bytes": 23809,
           "kind": "classic"
+        },
+        {
+          "sha256": "fc97fefb630ad5069d552681018ba1eb07f426ceb2a8555be65521b4a329a5ad",
+          "shape": "df81cef0ecb01098aff383cececaea8a3b66650719ac8f9397c58ad6b334ca4e",
+          "bytes": 18067,
+          "kind": "classic",
+          "builds_address": true
         }
       ],
       "inline_names_hosts": [
         "adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net",
+        "allbirds.sku-fun.us",
         "cdn.attn.tv",
         "cdn.shopify.com",
         "chat-widget.getredo.com",
@@ -2537,6 +2527,12 @@
         "www.allbirds.com",
         "www.googletagmanager.com",
         "www.w3.org"
+      ],
+      "inline_hides_address": [
+        "allbirds.sku-fun.us",
+        "extensions.shopifycdn.com",
+        "shopify-server.getredo.com",
+        "www.allbirds.com"
       ],
       "header_seen": {
         "strict-transport-security": [
@@ -2574,14 +2570,13 @@
         "9c9793680ab5e2c64c04dce23f89f3544c24ea73957d84a908da6da898b1b8b8",
         "6b5f50f3a9a7507d8da75e449f6d70549bd549dbcb28d23955023738cbc07f36",
         "0b913076e380cc3e36603026305d64e325d6f78cad9d13c08ffdcebfa0fc985e",
-        "1e131b18ede26a3bd83d189a5c118196fb14c7ce86208ddde7cba57c9481b788",
+        "7b241b70e157f37af8647de7ed4afc1d2f75bcb1c290ce8bd873ef26cba13cd6",
         "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
         "90cc06bc8bf6d6420f94a3fe64977df81c31d79bdaff09bd4de0d56a2dfc7396"
       ],
       "runtime_alt_hosts": [
         "4nbp277fevb5pvm2ditk5w6swe0biflq.lambda-url.eu-central-1.on.aws",
         "5ma5p56xtyzgg6xqqy2zih7rku0teqkb.lambda-url.eu-central-1.on.aws",
-        "82cc9489abea.edge.sdk.awswaf.com",
         "ad.doubleclick.net",
         "ade.googlesyndication.com",
         "adsagent-staging-h6dkaeghazhegee0.b01.azurefd.net",
@@ -2612,7 +2607,6 @@
         "bat.bing.com",
         "bigcommerce-checkout-extension.getredo.com",
         "bigcommerce-server.getredo.com",
-        "bot.ims.ca",
         "c0.adalyser.com",
         "c5.adalyser.com",
         "cct.google",
@@ -2626,15 +2620,12 @@
         "creatives.attn.tv",
         "d20xtzwzcl0ceb.cloudfront.net",
         "d3uc069fcn7uxw.cloudfront.net",
-        "developers.facebook.com",
-        "developers.google.com",
         "docs.datadoghq.com",
         "dynamic.criteo.com",
         "error-analytics-production.shopifysvc.com",
         "error-analytics-sessions-production.shopifysvc.com",
         "events.attentivemobile.com",
         "extensions.shopifycdn.com",
-        "fb.me",
         "flag.lab.amplitude.com",
         "flag.lab.eu.amplitude.com",
         "fonts.bunny.net",
@@ -2644,7 +2635,6 @@
         "frontend-event-collector.shopifysvc.com",
         "github.com",
         "gsap.com",
-        "gw.conversionsapigateway.com",
         "hrlaunchbox.com",
         "i5.govx.net",
         "id-shop.govx.com",
@@ -2666,7 +2656,6 @@
         "react.dev",
         "reactjs.org",
         "relative.invalid",
-        "schema.org",
         "shop.app",
         "shop.com",
         "shopify-cdn.getredo.com",
@@ -2680,7 +2669,6 @@
         "tags.creativecdn.com",
         "usefusion.com.br",
         "vuejs.org",
-        "wa.me",
         "wekre6r5lsxxzzbnlltsbyfm6i0dcqrs.lambda-url.eu-central-1.on.aws",
         "workers.consentmo.com",
         "www.allbirds.ae",
@@ -2723,20 +2711,25 @@
         "www.googletagmanager.com",
         "www.govx.com",
         "www.i18next.com",
-        "www.instagram.com",
         "www.w3.org",
         "www.youtube.com"
       ]
     }
   },
-  "browser": true,
   "concurrency": 3,
+  "browser": true,
   "audit": [
     {
       "at": "2026-12-21T05:44:49.088Z",
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 167 script files"
+    },
+    {
+      "at": "2026-12-23T16:47:26.167Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 critical:inline_names_new_host, 1 high:script_hides_address, 1 high:script_added, 2 high:script_changed, 1 high:phone_inline_differs, 1 high:inline_hides_address, 1 high:inline_changed; reason: benchmark 2026-12-23: daily re-record"
     }
   ]
 }

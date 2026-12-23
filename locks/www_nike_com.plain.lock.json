@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T05:47:33.247Z",
+  "taken_at": "2026-12-23T16:50:14.798Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -19,13 +19,7 @@
         "x-frame-options": "sameorigin"
       },
       "read_twice": true,
-      "phone_only_inline": [
-        {
-          "sha256": "689b7a7a5d0508408aa6c2f22d3f0554e5350608cc976af595556d65a5d75426",
-          "shape": "f68d41605b4a8534f681c2223e0c0b800ca71b9f09841345afb18ee92c9fd8e2",
-          "bytes": 418
-        }
-      ],
+      "phone_only_inline": [],
       "varying_params": [],
       "targets": [
         {
@@ -57,6 +51,7 @@
             "www.w3.org"
           ],
           "shape": "a7a468a000c44ea2d657a166c671fb9bd5e8bba915f35562526ece4a02e7f3a8",
+          "shape_strict": "899ca32e7d0f1902ced35abe980547aaaddc4313bba1d83bda349e32665b5a4a",
           "builds_address": true
         },
         {
@@ -64,13 +59,14 @@
           "src": "https://www.nike.com/149e9513-01fa-4fb0-aad4-566afd725d1b/2d206a39-8ed7-437e-a3be-862e0f06eea3/p.js",
           "host": "www.nike.com",
           "kind": "classic",
-          "sha256": "383ca8ca87c9637fa6050d3af4746320d53ec9da1edc2c2c080bcc18ec8a40b2",
-          "bytes": 160226,
+          "sha256": "4e3cd7c1f92ab7192b5049e951b7b6cb94c2fe2216e45ac52fadc525642e0fde",
+          "bytes": 157794,
           "integrity": null,
           "names_hosts": [
             "github.com"
           ],
-          "shape": "9084c35dbc36385e35c1667eb85e1b567b33217124288ae4633c4744125eb98b",
+          "shape": "3a68af08ae2893ad63b424371b03a1c0f7a318ea034bd1de163baae97d539009",
+          "shape_strict": "acaf1604a17c0aed437a8987c11e503334faba603f0a46c3823aa91afc1a18f2",
           "builds_address": true
         },
         {
@@ -82,7 +78,8 @@
           "bytes": 589,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4a215361e33d0dbb2d2066f675c7c88c83c1e540a7b9aeb78dff3de2c1c9100f"
+          "shape": "4a215361e33d0dbb2d2066f675c7c88c83c1e540a7b9aeb78dff3de2c1c9100f",
+          "shape_strict": "7798c52cd615d16d5842df535ef2842d66299421d9cd13d3d645aafd11b467df"
         },
         {
           "key": "https://www.nike.com/_next/static/3rArTrlxil05LpluRpbvW/_ssgManifest.js",
@@ -93,7 +90,8 @@
           "bytes": 77,
           "integrity": null,
           "names_hosts": [],
-          "shape": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e"
+          "shape": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e",
+          "shape_strict": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e"
         },
         {
           "key": "https://www.nike.com/_next/static/chunks/710-70268ed587ff5229.js",
@@ -106,7 +104,8 @@
           "names_hosts": [
             "fb.me"
           ],
-          "shape": "6d3ca8a8c897ffa0aeaafbe66b48c392be5694cabba305a64d5053f67adf89bc"
+          "shape": "6d3ca8a8c897ffa0aeaafbe66b48c392be5694cabba305a64d5053f67adf89bc",
+          "shape_strict": "2ac7eba7a8c52a5e1b74baf128b47f4d3cb74462081b310a0e1c027e2a002a48"
         },
         {
           "key": "https://www.nike.com/_next/static/chunks/framework-6f33a84c5592a490.js",
@@ -117,7 +116,8 @@
           "bytes": 834,
           "integrity": null,
           "names_hosts": [],
-          "shape": "4a7858cc751028dd8c825d54c79a37ac6bd4feaf836250708e2b0cd13f883d6e"
+          "shape": "4a7858cc751028dd8c825d54c79a37ac6bd4feaf836250708e2b0cd13f883d6e",
+          "shape_strict": "09155efcc00ace86c6e68a7cba1ed0274555e582a0b7f2f33cce7af6645f2d73"
         },
         {
           "key": "https://www.nike.com/_next/static/chunks/main-c6a5aa7ea7abe2d7.js",
@@ -131,6 +131,7 @@
             "nextjs.org"
           ],
           "shape": "75249b410693567bd051a445e7796b63bc110d19afb4d12668de0b78e107fe7f",
+          "shape_strict": "12b7b666bc0cedf3e3405bf8c72f956dbf20fe3076c4f3563f00fada3686dccc",
           "builds_address": true
         },
         {
@@ -171,7 +172,8 @@
             "www.wikidata.org",
             "www.youtube.com"
           ],
-          "shape": "a8aa5e856ea2ee499fa99adc7010095583c3eb117b383ca3e9916b58836c85aa"
+          "shape": "a8aa5e856ea2ee499fa99adc7010095583c3eb117b383ca3e9916b58836c85aa",
+          "shape_strict": "8f1a437aad665addb9793668385f7bbaedcf31f4f73415452c5f6d3eba88a3f9"
         },
         {
           "key": "https://www.nike.com/_next/static/chunks/pages/_app-16a16a16e4ce3d00.js",
@@ -193,6 +195,7 @@
             "www.nike.com"
           ],
           "shape": "e0a9f06f52f1c788d02ad714199c7f5f3cbb620a3abedaab13bb9913e50f8358",
+          "shape_strict": "283e73fd96921df12f1d2ae158f75180afe2b59a46f4df89306865b01644b2c5",
           "builds_address": true
         },
         {
@@ -207,6 +210,7 @@
             "github.com"
           ],
           "shape": "86c884391bab64de7cf910cbfad18c7cc2977aeee67cd22cbf0405a2b846f4ec",
+          "shape_strict": "382ff7559ca988584ff05c093e12863a131ac0bb641fd93db76cae8821b248e1",
           "builds_address": true
         },
         {
@@ -218,7 +222,8 @@
           "bytes": 5344,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c14c3a0456027bdd3b0fa32aa1094c1b2f3eb4dcd4cf17a0eda7c3c63ff37140"
+          "shape": "c14c3a0456027bdd3b0fa32aa1094c1b2f3eb4dcd4cf17a0eda7c3c63ff37140",
+          "shape_strict": "f8a7cd74aaf5b7a61835bc22447b22255ee880c2564daddd64b26027a73c8e7a"
         },
         {
           "key": "https://www.nike.com/assets/measure/data-capture/mc.js",
@@ -236,7 +241,9 @@
             "product-proxy.adtech-prod.nikecloud.com.cn",
             "www.nike.com.cn"
           ],
-          "shape": "b7f3035b3b18d45ab05a96ed0e09815e6dacd2a54a0fb50a01a2207a06614085"
+          "shape": "b7f3035b3b18d45ab05a96ed0e09815e6dacd2a54a0fb50a01a2207a06614085",
+          "shape_strict": "f33a74a1a1e4168a0bdf73ef83e1839c9779f99003bd28abf6bb5f7e33fc1a57",
+          "builds_address": true
         },
         {
           "key": "https://www.nike.com/assets/vendor/@emotion/core/10.3.1/core.umd.min.js",
@@ -247,7 +254,8 @@
           "bytes": 17951,
           "integrity": null,
           "names_hosts": [],
-          "shape": "27fe7b15e3ab31f207f832c4f15c9dbdffa9b6e1d1d29caf5f91c581d3a3c390"
+          "shape": "27fe7b15e3ab31f207f832c4f15c9dbdffa9b6e1d1d29caf5f91c581d3a3c390",
+          "shape_strict": "cb7b97cb8d4d3c073d01fe0b01c1207663fe538e424a2f84a87311626236aed1"
         },
         {
           "key": "https://www.nike.com/assets/vendor/@emotion/styled-base/10.3.0/styled-base.umd.min.js",
@@ -258,7 +266,8 @@
           "bytes": 10353,
           "integrity": null,
           "names_hosts": [],
-          "shape": "025b1d8a3d761d8f59a2118d69e197be56b9c7306f38da9dc8a0e3a8626a3c19"
+          "shape": "025b1d8a3d761d8f59a2118d69e197be56b9c7306f38da9dc8a0e3a8626a3c19",
+          "shape_strict": "5a92f9cbe231100cdceb85bf724b4badb8248a9f718781dfe5d045231c27e24d"
         },
         {
           "key": "https://www.nike.com/assets/vendor/@emotion/styled/10.3.0/styled.umd.min.js",
@@ -269,7 +278,8 @@
           "bytes": 11414,
           "integrity": null,
           "names_hosts": [],
-          "shape": "9255b0dc4e303d5268ad65c7667a037fa218c907e02a36c7960f06f14df8927a"
+          "shape": "9255b0dc4e303d5268ad65c7667a037fa218c907e02a36c7960f06f14df8927a",
+          "shape_strict": "5e11cb66f32e631b23ee85bd7d69f0455c9cabb5bc99823759d45b75de2dbd5f"
         },
         {
           "key": "https://www.nike.com/assets/vendor/react-dom/18.3.1/react-dom.production.min.js",
@@ -284,6 +294,7 @@
             "www.w3.org"
           ],
           "shape": "739b0078f68ccee9afbe9ae133351e3947ceb237120524770753d3b67147ca6a",
+          "shape_strict": "8e02c693546895b73b47f00080a743f3b3ba71f4a8a52208491ee355ee25114f",
           "builds_address": true
         },
         {
@@ -295,7 +306,8 @@
           "bytes": 10751,
           "integrity": null,
           "names_hosts": [],
-          "shape": "87f94b3284e1b1e7fa1af291b4ec3aa6f6621adda34da7864851cb19b9c71dea"
+          "shape": "87f94b3284e1b1e7fa1af291b4ec3aa6f6621adda34da7864851cb19b9c71dea",
+          "shape_strict": "a228c2f1bf2409d0a37ef0c7db43ff6b4f1e5bf8549f50e8b9958904c8aaeb82"
         },
         {
           "key": "https://www.nike.com/static/analytics-client/public/analytics-client.min.js",
@@ -310,6 +322,7 @@
             "www.nike.com"
           ],
           "shape": "cd3e4ebd51c9d988aaebf38eb6aeacbac346a596ebd983462d93fb2f702f9c0a",
+          "shape_strict": "603a05e957de6d9db418b449961cc43ea2643118833bbc03d668f88a50b8ba02",
           "builds_address": true
         },
         {
@@ -326,6 +339,7 @@
             "insights-collector.newrelic.com"
           ],
           "shape": "e39731e2c57d178b5a678c3e41485aa927a243244819b47b1489fea631da1362",
+          "shape_strict": "91441ec125a77c8335269fbc81957e92a11aa1c61b1acd6120cf4d90424e1333",
           "builds_address": true
         },
         {
@@ -339,7 +353,8 @@
           "names_hosts": [
             "insights-collector.newrelic.com"
           ],
-          "shape": "70a4edb51107877215862751556419d7a093ecf9624170f3e399355dc93f2725"
+          "shape": "70a4edb51107877215862751556419d7a093ecf9624170f3e399355dc93f2725",
+          "shape_strict": "95696687e3e8ec20c54a277c29e59841b6cef298283820fa2530a50071df14dd"
         },
         {
           "key": "https://www.nike.com/static/experience/experimentation-eng/optimization-client/optimization-client.js",
@@ -359,6 +374,7 @@
             "www.w3.org"
           ],
           "shape": "10b9939ddd12f99e019b73056953c8b34f350e042c6da2237092ce1ab961083c",
+          "shape_strict": "168ff55894d54c6d12ec7a17afe9cec03b50853f48194f45d268b6c1414de04c",
           "builds_address": true
         },
         {
@@ -374,6 +390,7 @@
             "redux.js.org"
           ],
           "shape": "860fcb0b93b5a03be065b650a3e241e7e385de9bc847fabe3aae94d00104b14c",
+          "shape_strict": "69cab6b0c840455432e6c71c9b70df883abc1e0895ec2be0751dd822ec52fce0",
           "builds_address": true
         },
         {
@@ -390,7 +407,8 @@
             "github.com",
             "medium.com"
           ],
-          "shape": "3b4b6bb7b082dc24babf2075017e8c24c84163b2db2a11b91d924f1c38e18b13"
+          "shape": "3b4b6bb7b082dc24babf2075017e8c24c84163b2db2a11b91d924f1c38e18b13",
+          "shape_strict": "84b99a530ccecaabe752e0e97c8de7639e6ecf09b41e07c39a7468c9533491ce"
         },
         {
           "key": "https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/footer.clientBundle.55d12c6ea7804d5c3705.js",
@@ -420,6 +438,7 @@
             "www.nike.sa"
           ],
           "shape": "06d0d86e0cbcb0790ec70301f4d16b92d1903998b69160d66e2ffcd5aa1f33e8",
+          "shape_strict": "c8ca445b42af96575ee2dfbae23720bea2cca6c05cddc63d34a11ca4a7c817f5",
           "builds_address": true
         },
         {
@@ -447,7 +466,8 @@
             "www.nike.sa",
             "www.w3.org"
           ],
-          "shape": "53163db5474fb736440d74bbfa0f11f9f61bb052b621d790c0f78d3958014a9f"
+          "shape": "53163db5474fb736440d74bbfa0f11f9f61bb052b621d790c0f78d3958014a9f",
+          "shape_strict": "173195b25864cb630afc86cf88a92890a20e9ec453713300914510cd48d9d66d"
         },
         {
           "key": "https://www.nike.com/static/uxf/web-shell-client/v1/bundle.umd.js",
@@ -469,6 +489,7 @@
             "www.nike.com.cn"
           ],
           "shape": "9654ea5cb8baa95e923a5a0f26a27f7b20d30aeb10beff10c6c857f4b4f5c076",
+          "shape_strict": "77b2a6b583b70e130ce845faaba1214b9678c95bba1d01ab9debcac1c1cd9e09",
           "builds_address": true
         }
       ],
@@ -492,9 +513,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "4c303fc21a6e5b5dd9c00a705de2f6161afd5254f164e14c679f188bead668ff",
-          "shape": "a9df1c29d7b0db2fabf6b0f92ae6c5efe9b522e2cd07d29bd290511019ec1524",
-          "bytes": 10725,
+          "sha256": "4574884fe2c894f46e7bfe735e3fdd390020b762e1fb418d28cb5dae99b4a6a2",
+          "shape": "855ee6393c4d17571b1a4427eb5cf77d0faab56d8d19dabf9a85364cb251bb2c",
+          "bytes": 170519,
           "kind": "classic"
         },
         {
@@ -502,6 +523,13 @@
           "shape": "1d735ca091c153cbfc4df1ca7c33511f54d09b54dfdf6231b1664f474f85d902",
           "bytes": 1292,
           "kind": "classic"
+        },
+        {
+          "sha256": "4f5f0717207906224aa9ad232d42fed369145a0d4cbf77d625a0b9334232263d",
+          "shape": "e8e601a4e1535e3ccbffb41b674b5fcff9bed2a65eed720ed5cf12732b52c9c0",
+          "bytes": 82295,
+          "kind": "classic",
+          "builds_address": true
         },
         {
           "sha256": "68f855de6a3e48d4c7107f85d60ba65e93fca7f6033e0ea38e4a6a90c61c7c45",
@@ -513,6 +541,12 @@
           "sha256": "69f189236d54da04b9865073ebbc6f905b557c44f11b0717277cbe9fd69f85d3",
           "shape": "0cb537130274f6100f4e08c2b041d392aee1f70d032276102ccf40c1625625a9",
           "bytes": 832,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6c7f5a1062308847ac19c9de9c2f0012282ffec609bc111e76ee661cb76e5e3f",
+          "shape": "a9df1c29d7b0db2fabf6b0f92ae6c5efe9b522e2cd07d29bd290511019ec1524",
+          "bytes": 10725,
           "kind": "classic"
         },
         {
@@ -540,28 +574,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "b4632b0375e2ef76eb9e623927e69c67bdcb0632442eb588df7c44d3ac869fb0",
-          "shape": "855ee6393c4d17571b1a4427eb5cf77d0faab56d8d19dabf9a85364cb251bb2c",
-          "bytes": 155362,
-          "kind": "classic"
-        },
-        {
           "sha256": "bb857d454531e0d3ba7701ae45257645083f4625866a18cbca95af7cb750cab1",
           "shape": "313c3d38b75c005577ad494cdd10f70d440b55cd55b1b382194578444aa98f19",
           "bytes": 2426,
-          "kind": "classic"
-        },
-        {
-          "sha256": "c75f4deb02d05460b3812dd608a09f1d51f3dbc4d086891faf9435764d6ca35a",
-          "shape": "e8e601a4e1535e3ccbffb41b674b5fcff9bed2a65eed720ed5cf12732b52c9c0",
-          "bytes": 82295,
-          "kind": "classic",
-          "builds_address": true
-        },
-        {
-          "sha256": "c86877a76c3769429ca1cff5a73d10da9af824d7f0ce66b700042209354eac51",
-          "shape": "8071dc849614f59ef5f7424cdee0c5be38cb51699aad4f630d580916114fe954",
-          "bytes": 4229,
           "kind": "classic"
         },
         {
@@ -571,9 +586,9 @@
           "kind": "module"
         },
         {
-          "sha256": "d4788ead8192e5d12e364066a8dc18746d13f5bad29b0d034c29ac20806109f4",
-          "shape": "4de6a9bb60d24444ac13f33022640c0ba469c26522b1a098a52cacfb17af6a56",
-          "bytes": 417,
+          "sha256": "d4dc85dd0c2b57ee21d2417fac6e12f6ffd6a4478682a1e31fe43db066e8445b",
+          "shape": "8071dc849614f59ef5f7424cdee0c5be38cb51699aad4f630d580916114fe954",
+          "bytes": 4230,
           "kind": "classic"
         },
         {
@@ -592,6 +607,12 @@
           "sha256": "f9d32c087b0a765c0dab30113a69cd799d5abe98264d5e5a1bd2ee0a7ed064a1",
           "shape": "06ee4acf86f8a85f6da6e635fb1985002671c20e62edc3331682b31c5474a20f",
           "bytes": 46,
+          "kind": "classic"
+        },
+        {
+          "sha256": "f9f24e97be129b2f37f87a87ed87a947fd29add86683bd1fc858a8d208297d84",
+          "shape": "f68d41605b4a8534f681c2223e0c0b800ca71b9f09841345afb18ee92c9fd8e2",
+          "bytes": 418,
           "kind": "classic"
         }
       ],
@@ -660,6 +681,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:inline_changed; reason: benchmark 2026-12-21: daily re-record"
+    },
+    {
+      "at": "2026-12-23T16:50:14.810Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:inline_changed; reason: benchmark 2026-12-23: daily re-record"
     }
   ]
 }
