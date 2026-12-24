@@ -1,0 +1,821 @@
+{
+ "day": "2026-12-24",
+ "scriptwatch": "0.4.5",
+ "results": [
+  {
+   "store": "https://allbirds.com/cart",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 2094,
+   "critical": 0,
+   "high": 1,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "68bfe8538fd1",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 2 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://allbirds.com/cart",
+   "platform": "Shopify",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 10609,
+   "critical": 0,
+   "high": 3,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "32003424a27a",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-TH8KRSBJ, added while the page ran, changed (667298 to 667810 bytes) and names no new host"
+    },
+    {
+     "id": "2c897bf619a4",
+     "level": "high",
+     "code": "phone_inline_differs",
+     "detail": "the page given to a phone has 1 script(s) a desktop browser is not given, and they put a web address together from pieces or decode one; skimmers do this to hide from scanners"
+    },
+    {
+     "id": "68bfe8538fd1",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 2 new or changed, 8 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://gymshark.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 909,
+   "critical": 0,
+   "high": 1,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "34e700ff4cfe",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 2 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://gymshark.com",
+   "platform": "Shopify",
+   "mode": "browser",
+   "step": "record",
+   "code": 3,
+   "ms": 21301
+  },
+  {
+   "store": "https://kyliecosmetics.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 2907,
+   "critical": 0,
+   "high": 1,
+   "notes": 3,
+   "findings": [
+    {
+     "id": "5a78bc8a87b3",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 2 new or changed, 3 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://brooklinen.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 3171,
+   "critical": 0,
+   "high": 2,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "e9b7755c3b37",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-930458877 changed (502533 to 502533 bytes) and its code uses 8 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    },
+    {
+     "id": "beab3690ce53",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 2 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://brooklinen.com",
+   "platform": "Shopify",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 12990,
+   "critical": 0,
+   "high": 9,
+   "notes": 6,
+   "findings": [
+    {
+     "id": "278195c1c999",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://t.contentsquare.net/uxa/ea6942bbd7cb0.js, added while the page ran, changed (8126 to 8068 bytes) and names no new host"
+    },
+    {
+     "id": "7a9eb37852c4",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-973522331&cx=c&gtm=4e6cg1, added while the page ran, changed (462265 to 462265 bytes) and names no new host"
+    },
+    {
+     "id": "05f14ab97b13",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=DC-11096279&cx=c&gtm=4e6cg1, added while the page ran, changed (436329 to 436329 bytes) and names no new host"
+    },
+    {
+     "id": "a38f4c209286",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=G-80JGCF4NMJ&cx=c&gtm=4e6cg1, added while the page ran, changed (598137 to 598137 bytes) and names no new host"
+    },
+    {
+     "id": "f5307f666bde",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-973522331, added while the page ran, changed (462254 to 462254 bytes) and names no new host"
+    },
+    {
+     "id": "670a876ad713",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=DC-11096279, added while the page ran, changed (436318 to 436318 bytes) and names no new host"
+    },
+    {
+     "id": "b8b8484f29b8",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=G-80JGCF4NMJ, added while the page ran, changed (598126 to 598126 bytes) and names no new host"
+    },
+    {
+     "id": "e9b7755c3b37",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-930458877 changed (502533 to 502533 bytes) and its code uses 8 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    },
+    {
+     "id": "beab3690ce53",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 2 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.skullcandy.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 3288,
+   "critical": 0,
+   "high": 3,
+   "notes": 4,
+   "findings": [
+    {
+     "id": "aefae9df8eb4",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/extensions/01a2a757-e062-7eda-b573-6f25aed5956e/orbe-geolocation-545-6b008118f6e29e905f99037bebf220e1888907c07343f345be5b282a87dbf162/assets/orbe.min.js"
+    },
+    {
+     "id": "b4d3b34e3145",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/Q58vDd/klaviyo.js?company_id=Q58vDd changed (15212 to 15212 bytes)"
+    },
+    {
+     "id": "6e261b600eda",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 2 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.burton.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 3820,
+   "critical": 0,
+   "high": 3,
+   "notes": 6,
+   "findings": [
+    {
+     "id": "292dffb22c54",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://config.gorgias.chat/bundle-loader/shopify/burton-na-production.myshopify.com changed (1869 to 1869 bytes)"
+    },
+    {
+     "id": "3cd560700b65",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/VBxQ9i/klaviyo.js?company_id=VBxQ9i changed (13747 to 13747 bytes)"
+    },
+    {
+     "id": "eeb87459a98a",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 2 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.mvmt.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 2103,
+   "critical": 0,
+   "high": 2,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "495eca091734",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://cdn-widgetsrepository.yotpo.com/v1/loader/kxsexXwHlT77dMAupSHKvbfxIs6MaGivuYechC2U?languageCode=en changed (97088 to 95248 bytes)"
+    },
+    {
+     "id": "cf88e5334e6d",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 3 new or changed, 3 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.olivela.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 5073,
+   "critical": 0,
+   "high": 4,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "ac16307cc4ad",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://cdn.intelligems.io/esm/10bcf7d8ec7b/bundle.js changed (269866 to 269866 bytes) and its code uses 2 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    },
+    {
+     "id": "12f5ee44e783",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/RfL9z2/klaviyo.js?company_id=RfL9z2 changed (15205 to 15205 bytes)"
+    },
+    {
+     "id": "6c0ef0d1a057",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=RfL9z2 changed (15206 to 15206 bytes)"
+    },
+    {
+     "id": "b6bd065a11c3",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 3 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.ruggable.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 1666,
+   "critical": 0,
+   "high": 3,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "39f97cac889a",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://ruggable.com/_next/static/RJRqyMRRZarEQCXyB4Omg/_buildManifest.js"
+    },
+    {
+     "id": "1fec076ac64c",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://ruggable.com/_next/static/RJRqyMRRZarEQCXyB4Omg/_ssgManifest.js"
+    },
+    {
+     "id": "1932925a9596",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-PQL52XW&l=dataLayer changed (600221 to 600221 bytes) and its code uses 8 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    }
+   ]
+  },
+  {
+   "store": "https://www.puravidabracelets.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 6201,
+   "critical": 0,
+   "high": 4,
+   "notes": 3,
+   "findings": [
+    {
+     "id": "d18ba7fe0846",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://cdn.intelligems.io/esm/74f1b220e7d6/bundle.js changed (277977 to 277977 bytes) and its code uses 2 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    },
+    {
+     "id": "86652efc67b1",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/extensions/01a2a435-af00-715e-87d0-faa3dd231b5b/judgeme-912-7fbfa44b139028d88b30feff7b39e979fc964cf55254c22ae64c0b0e2dad8d3d/assets/loader.js"
+    },
+    {
+     "id": "52b92264047b",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/JpiXrs/klaviyo.js?company_id=JpiXrs changed (15175 to 15175 bytes)"
+    },
+    {
+     "id": "73f3d5eac27f",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 2 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.liquidiv.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 2616,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://www.burrow.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 1788,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://store.ubi.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 3751,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://www.camelbak.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 1502,
+   "critical": 0,
+   "high": 1,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "f6c4727459a6",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VeWB6c changed (13748 to 13748 bytes)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.helzberg.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 6998,
+   "critical": 0,
+   "high": 1,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "60bad0c2dccb",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://pay.google.com/gp/p/js/pay.js changed (257633 to 257342 bytes); it also served the recorded version on a later download, so the new version is served only some of the time"
+    }
+   ]
+  },
+  {
+   "store": "https://www.helzberg.com",
+   "platform": "SFCC",
+   "mode": "browser",
+   "step": "record",
+   "code": 3,
+   "ms": 24760
+  },
+  {
+   "store": "https://www.loft.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 2169,
+   "critical": 0,
+   "high": 4,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "017540e471fc",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://assets.eshopworld.com/public/extensions/purpur/40960d34-83df-46f1-9008-350c430d9ef1.js changed (563178 to 563176 bytes)"
+    },
+    {
+     "id": "09b4d99d7a75",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.loft.com/on/demandware.static/-/Sites-Loft-Library/default/v1798100483490/webassets/homepage/2025/hpNavPopUp.js"
+    },
+    {
+     "id": "4f791a0fc330",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.loft.com/on/demandware.static/-/Sites-Loft-Library/default/v1798100483490/webassets/homepage/2026/LOFT-HP-components-v1.js"
+    },
+    {
+     "id": "ce2506a91c7f",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 4 new or changed, 2 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.paulaschoice.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 1168,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://www.ty.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 2993,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://www.heinz.com",
+   "platform": "Next.js",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 1567,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://www.nike.com",
+   "platform": "Next.js",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 3259,
+   "critical": 0,
+   "high": 1,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "7b8e1848778d",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.nike.com",
+   "platform": "Next.js",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 45236,
+   "critical": 0,
+   "high": 2,
+   "notes": 6,
+   "findings": [
+    {
+     "id": "aa9e628a9ac1",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.nike.com/mtrx9k/?id=GTM-NTF2X45&l=marketingClientDataLayer, added while the page ran, changed (740634 to 740634 bytes) and names no new host"
+    },
+    {
+     "id": "7b8e1848778d",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.nintendo.com/us/",
+   "platform": "Next.js",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 1353,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://woocommerce.com/cart/",
+   "platform": "WooCommerce",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 4748,
+   "critical": 0,
+   "high": 1,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "29d14c327913",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://js.stripe.com/v3/?ver=3.0 changed (1280160 to 1280256 bytes)"
+    }
+   ]
+  },
+  {
+   "store": "https://woocommerce.com/cart/",
+   "platform": "WooCommerce",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 13764,
+   "critical": 0,
+   "high": 5,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "12c967fd0001",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VrfsGg, added while the page ran, changed (13748 to 13748 bytes) and names no new host"
+    },
+    {
+     "id": "91db223230e0",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-878432221&cx=c&gtm=4e6cg1, added while the page ran, changed (498684 to 498684 bytes) and names no new host"
+    },
+    {
+     "id": "763b01f54fdc",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=G-98K30SHWB2&cx=c&gtm=4e6cg1, added while the page ran, changed (601698 to 601698 bytes) and names no new host"
+    },
+    {
+     "id": "ff81fe4c5e51",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-W64W8Q, added while the page ran, changed (639438 to 639434 bytes) and names no new host"
+    },
+    {
+     "id": "29d14c327913",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://js.stripe.com/v3/?ver=3.0 changed (1280160 to 1280256 bytes)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.natoli.com",
+   "platform": "WordPress",
+   "mode": "plain",
+   "step": "check",
+   "code": 3,
+   "ms": 16307,
+   "critical": 0,
+   "high": 1,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "527ab52ddae3",
+     "level": "high",
+     "code": "script_not_checked",
+     "detail": "https://natoli.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js: could not download it (status 429), so it was not checked"
+    }
+   ]
+  },
+  {
+   "store": "https://www.coca-colastore.com",
+   "platform": "Magento",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 696,
+   "critical": 0,
+   "high": 1,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "e84d50c7de6a",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.coca-colastore.com",
+   "platform": "Magento",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 9277,
+   "critical": 0,
+   "high": 1,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "e84d50c7de6a",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.berlinpackaging.com",
+   "platform": "BigCommerce",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 2579,
+   "critical": 0,
+   "high": 2,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "1913f931b39f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn11.bigcommerce.com/r-6460cd4c4ab862dd631d67ec701a2bd12ad1712b/javascript/visitor_stencil.js"
+    },
+    {
+     "id": "a2bf41822708",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.berlinpackaging.com",
+   "platform": "BigCommerce",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 11454,
+   "critical": 0,
+   "high": 4,
+   "notes": 4,
+   "findings": [
+    {
+     "id": "33f1d4289e95",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=DC-10286813, added while the page ran, changed (429327 to 428825 bytes) and names no new host"
+    },
+    {
+     "id": "8ddac551f527",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-MSCTNT, added while the page ran, changed (674383 to 674379 bytes) and names no new host"
+    },
+    {
+     "id": "1913f931b39f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn11.bigcommerce.com/r-6460cd4c4ab862dd631d67ec701a2bd12ad1712b/javascript/visitor_stencil.js"
+    },
+    {
+     "id": "a2bf41822708",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.lacoste.com/us/",
+   "platform": "Custom",
+   "mode": "plain",
+   "step": "check",
+   "code": 3,
+   "ms": 148,
+   "critical": 0,
+   "high": 1,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "912660eba964",
+     "level": "high",
+     "code": "page_not_checked",
+     "detail": "could not read the page (status 403). Nothing on it was checked."
+    }
+   ]
+  },
+  {
+   "store": "https://www.patagonia.com",
+   "platform": "Custom",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 1588,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://www.patagonia.com",
+   "platform": "Custom",
+   "mode": "browser",
+   "step": "check",
+   "code": 0,
+   "ms": 7736,
+   "critical": 0,
+   "high": 0,
+   "notes": 1,
+   "findings": []
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-23T16:48:39.828Z",
+  "taken_at": "2026-12-24T16:42:07.772Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -33,7 +33,7 @@
           "src": "https://cdn-loyalty.yotpo.com/loader/8Xak2lAthmSbCqUFHfEcNA.js?shop=www.burton.com",
           "host": "cdn-loyalty.yotpo.com",
           "kind": "classic",
-          "sha256": "d0087067514a8a00fee53fb22bc2e536d90104aa7260b151564ddcbff06447ba",
+          "sha256": "63476f3885d1ce7a0254bdff8247f6e2da6c26f138947e82a5e7da4f6351d58c",
           "bytes": 46364,
           "integrity": null,
           "names_hosts": [
@@ -52,7 +52,7 @@
           "src": "https://cdn-widgetsrepository.yotpo.com/v1/loader/8Xak2lAthmSbCqUFHfEcNA",
           "host": "cdn-widgetsrepository.yotpo.com",
           "kind": "classic",
-          "sha256": "b6d45d8004583b2233ec826a94920889d8bcfe7f8799d95fc1d57edd333888a6",
+          "sha256": "fa317820d4020e9543019b5f6a0d61c70f9ee0856e776ba7ce9378c87878c2fe",
           "bytes": 534152,
           "integrity": null,
           "names_hosts": [
@@ -72,7 +72,7 @@
           "src": "https://cdn-widgetsrepository.yotpo.com/v1/loader/bvtBsZIO72nL0aBglzQnDt18cWTh5sHBRHMezEZ7?languageCode=en",
           "host": "cdn-widgetsrepository.yotpo.com",
           "kind": "classic",
-          "sha256": "6304d2b615b0aaaa1ae526d25ba046a0887c4873c054327152a1822ac08673a0",
+          "sha256": "1cd2068822bef3abdba589e6ecdadadf4ecb58a73e3c6ab155413f9e35c5bea4",
           "bytes": 93770,
           "integrity": null,
           "names_hosts": [
@@ -169,15 +169,15 @@
           "src": "https://config.gorgias.chat/bundle-loader/shopify/burton-na-production.myshopify.com",
           "host": "config.gorgias.chat",
           "kind": "classic",
-          "sha256": "048eac963aca48560bb7d90c0a69c61b84fb53b90e17625a08887b3f0eb15882",
+          "sha256": "95f75d2befb6a9ee392ce957ea592c9adda1a8ac54ea879c461cc0fa3ec529c5",
           "bytes": 1869,
           "integrity": null,
           "names_hosts": [
             "config.gorgias.chat",
             "docs.gorgias.com"
           ],
-          "shape": "16650ec9e90f6210d653181cb8489797e3bdf3ba2eea4ef225f2327332dfe21a",
-          "shape_strict": "076149474f62398883c3e7749cac8adea0df433b9e8e9414bd8d7cb6f412a7df"
+          "shape": "1b98753d2d3281421298c841c3845e911b04608a77d310498f5595e920f7dcb0",
+          "shape_strict": "f579fe7275a353924ab51ee73b6d981d4cda3a6fee339d457679344367358840"
         },
         {
           "key": "https://config.gorgias.help/api/contact-forms/replace-mailto-script.js?shopName=burton-na-production",
@@ -196,7 +196,7 @@
           "src": "https://content.9gtb.com/loader.js",
           "host": "content.9gtb.com",
           "kind": "classic",
-          "sha256": "646a004631718c765a1ca9835c5774de685b97bd0bd5cc60122dba6d1645bf27",
+          "sha256": "d3abee9445de6e211d76c48a431293d0ee728d54cba51cdc3e7f571964e6f773",
           "bytes": 2094,
           "integrity": null,
           "names_hosts": [
@@ -228,7 +228,7 @@
           "src": "https://static.klaviyo.com/onsite/js/VBxQ9i/klaviyo.js?company_id=VBxQ9i",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "73f95cbc73b4acd699a30dfdbbe6f6217d23b7d6f634237bb1857e9a9574da4d",
+          "sha256": "c386c92496e5fda86d8f5af1c6747ce0ddb8fa9d533e335704c00f179b5e68da",
           "bytes": 13747,
           "integrity": null,
           "names_hosts": [
@@ -240,14 +240,14 @@
             "static-tracking.klaviyo.com"
           ],
           "shape": "3ef7c094fbb4ce2c0eb152b730c7dc962b18a5cdebd7d5cc2119a5363cd74a46",
-          "shape_strict": "ab4e43a54cd479b342e87001829541dc93aa5850834858ecf7b5e9ccc293c821"
+          "shape_strict": "48a4e2aace88a1dcd2aaf04eb7ad0a5dbe5d7bad790334e0558e92f522e46c7d"
         },
         {
           "key": "https://static.runconverge.com/pixels/zkBsBF.js",
           "src": "https://static.runconverge.com/pixels/zkBsBF.js",
           "host": "static.runconverge.com",
           "kind": "classic",
-          "sha256": "957cb75c5eb3d5f31f9edd70c3170139dd8ce09c08b0858e874737c2ee83b483",
+          "sha256": "b7634c4582b1f0934db8e45caa7ba78a01cfd19bf8b452b1709bc9c3f96b93ff",
           "bytes": 234726,
           "integrity": null,
           "names_hosts": [
@@ -1181,14 +1181,14 @@
             "default_configuration_id": "3821863169",
             "default_configuration_edited_at": "1796761328"
           },
-          "sha256": "8e9fd4aa701381620bb6a90222186100126962f8310ac88b75983d6d5096d8c9",
-          "bytes": 16788,
+          "sha256": "3c1a37e99a61222d404c7791dcb57930653843e6d0fcff41cc262968df6629fb",
+          "bytes": 16724,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
             "extensions.shopifycdn.com"
           ],
-          "shape": "8026e8ff29b18026750d5bd4012e5c3c71b8441f06c2f7de821ec88621a9175d",
+          "shape": "10d5c85e654532257997815c4f52825297165c086fa12473c9099c8df5d0d739",
           "shape_strict": "136343ae055af21f44febd27119c0dc97cd5df199fa069b2ebf11b42db41810d"
         },
         {
@@ -1238,12 +1238,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "177dda6ce437b0f251d3f8d3c4e6e85241ead249c1c256e9a64ec52fafd9318e",
-          "shape": "d9ae2184498e1acd1e4e18898285bff6e621195cf660982fbb7083e01d8f735d",
-          "bytes": 23814,
-          "kind": "classic"
-        },
-        {
           "sha256": "1929aa5d1e0cb3bc556fc290df55a7fd34e95c5960f704d2e054ba4cd2d41ca2",
           "shape": "1929aa5d1e0cb3bc556fc290df55a7fd34e95c5960f704d2e054ba4cd2d41ca2",
           "bytes": 177,
@@ -1256,21 +1250,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "21172c57e214c630af260397ccce7ee8da1165ab4a5b93b228013df1edb8236c",
-          "shape": "66134fec6cc79416bfd0b40d3cca8f086e7ebf24e4375f7a0fb2f76872eda9c5",
-          "bytes": 165,
-          "kind": "classic"
-        },
-        {
           "sha256": "2672dfba27984a65204661e6bb1bfce6e252b057f687edff1a7ec181cd34632e",
           "shape": "e525a5a981ba0212d2b2e1a3078f562b3acf1c378a0c013486a0eac0e6bf6c91",
           "bytes": 772,
-          "kind": "classic"
-        },
-        {
-          "sha256": "2834156a8c0b0e8956515042994fff639602e19d1693669215c80a4bf7ceb3b9",
-          "shape": "8007ccbeda542e195fad01cba329becd6a684a4de0fa2258412ddc48187de85a",
-          "bytes": 23203,
           "kind": "classic"
         },
         {
@@ -1283,6 +1265,12 @@
           "sha256": "330ec4641f37eb96cf4960eddfd5dedecb2bdb08cd29f36c11b47f0ef1cbf0ae",
           "shape": "330ec4641f37eb96cf4960eddfd5dedecb2bdb08cd29f36c11b47f0ef1cbf0ae",
           "bytes": 213,
+          "kind": "classic"
+        },
+        {
+          "sha256": "39aeb562b82f0160a4031975a34877b751afa756e6f9d0b8720e2f57d4a5e82c",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
           "kind": "classic"
         },
         {
@@ -1325,6 +1313,12 @@
           "sha256": "6103a44faa6ad3f7fb9b18275375584fe5b59147a8326060a6dc9ad0d531abd6",
           "shape": "6103a44faa6ad3f7fb9b18275375584fe5b59147a8326060a6dc9ad0d531abd6",
           "bytes": 1171,
+          "kind": "classic"
+        },
+        {
+          "sha256": "61e95cb2d8118bec607e6754f446739baf6af147ed09d351ef5c70f1283fa74c",
+          "shape": "66134fec6cc79416bfd0b40d3cca8f086e7ebf24e4375f7a0fb2f76872eda9c5",
+          "bytes": 165,
           "kind": "classic"
         },
         {
@@ -1376,6 +1370,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "8d29edca40733ed206e0237fc2fd349a38fbfdac5db59a28610af8d90cc582cc",
+          "shape": "e49377cba1618f4c97d1158db7dfbde947f900b1f80f59d361c398ea967e8b45",
+          "bytes": 24236,
+          "kind": "classic"
+        },
+        {
           "sha256": "9231fdb227cc4f46781998671767516348a4f289d526b8cc1c629413766f7f7a",
           "shape": "188991920f6a3ac211e839f4605fd7c99894de10f91b211d05469cb570166a00",
           "bytes": 773,
@@ -1394,20 +1394,13 @@
           "kind": "classic"
         },
         {
-          "sha256": "a28c8d8f500e4773974fb162840b1a048b143922be8ebd851b7d8364a9c660f7",
-          "shape": "f2ef8c9911f4377d008ce12bd01fcf226de8648a5e543da0c8e44b31f3a0de84",
-          "bytes": 170736,
-          "kind": "classic",
-          "builds_address": true
-        },
-        {
           "sha256": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
           "shape": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
           "bytes": 109,
           "kind": "classic"
         },
         {
-          "sha256": "a81f854a3e61ab755be695610b0e47bc8ea4fb50094964e64ec092a11fdd9da7",
+          "sha256": "af46573906b084006b7b9a91a2d732e0f8f47b4ca2b885f56d9fe0185608bfef",
           "shape": "221f58bab58ceb998ca077001728713685ded9ad8c6de0745f72aa77278279ae",
           "bytes": 4050,
           "kind": "classic"
@@ -1467,10 +1460,17 @@
           "kind": "classic"
         },
         {
-          "sha256": "d108e846440d4b214f32eb21563a1717f105723b44cdde7d68805712f2730623",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
+          "sha256": "cb6c9e46318b8915443eff3886b41d7b303587ccca239cae36e5963fbd750065",
+          "shape": "0434fc658a98d0a8a7f1c1f305ac2ed31036ab4ad59abab47a2c2d0dd951e960",
+          "bytes": 23228,
           "kind": "classic"
+        },
+        {
+          "sha256": "d10812a65bd2d61f7f666e3057c9a9c2dec82690feeea49445453b49238d9612",
+          "shape": "f2ef8c9911f4377d008ce12bd01fcf226de8648a5e543da0c8e44b31f3a0de84",
+          "bytes": 170736,
+          "kind": "classic",
+          "builds_address": true
         },
         {
           "sha256": "e404c8427df99e12b54dcca9d1afcb44a09f9a48b154d6c9c4610310a383d5d5",
@@ -1609,6 +1609,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:script_added, 2 high:script_changed, 1 high:inline_changed; reason: benchmark 2026-12-23: daily re-record"
+    },
+    {
+      "at": "2026-12-24T16:42:07.787Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "2 high:script_changed, 1 high:inline_changed; reason: benchmark 2026-12-24: daily re-record"
     }
   ]
 }

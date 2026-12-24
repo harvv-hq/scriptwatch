@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-23T16:47:50.302Z",
+  "taken_at": "2026-12-24T16:41:12.896Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -55,8 +55,8 @@
           "src": "https://cdn-widgetsrepository.yotpo.com/v1/loader/k9U3ir6NipYghgdtZL7sTQ",
           "host": "cdn-widgetsrepository.yotpo.com",
           "kind": "classic",
-          "sha256": "a43bb2139fd2f4504128d4fbef982da8b4f986b01af2e0200ff276ab64c63620",
-          "bytes": 630931,
+          "sha256": "bf4dfb379977336274540007cac536e09433623be9536e48a6f9422792b2bafd",
+          "bytes": 630935,
           "integrity": null,
           "names_hosts": [
             "cdn-swell-paperclip.yotpo.com",
@@ -553,14 +553,14 @@
             "default_configuration_id": "2085355762",
             "default_configuration_edited_at": "1781161967"
           },
-          "sha256": "aefaa4e8caaab1a3eeb892231a9e078427b4ef424814abee9eac1c59170f724d",
-          "bytes": 16850,
+          "sha256": "410c4f62df8ed4ad4ab4f079db024babc6d5dac3e6cec9bbc62db81d6349cd21",
+          "bytes": 16786,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
             "extensions.shopifycdn.com"
           ],
-          "shape": "135c59820736132cce429f64c3bcc6128b30db96897c976df78ebcb933aae0e5",
+          "shape": "b580b41a7b5c820c688bc207583946cef876c325f4a57229743b197f6e962f0f",
           "shape_strict": "9dc7946dd489c26cc132702f63d7e2ae3c17e06c686d7375c29cff1f6e0e6c1d"
         },
         {
@@ -585,7 +585,7 @@
           "src": "https://static.klaviyo.com/onsite/js/XqQ9Vp/klaviyo.js?company_id=XqQ9Vp",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "09bdd9a66db1820c242116895dcaa21722090281f356bf86acbdc65de2767f85",
+          "sha256": "78b3476fc3de609e2d4e69f657222e9453a3bb41e42c9dcfd6ff66264ac79487",
           "bytes": 15126,
           "integrity": null,
           "names_hosts": [
@@ -616,6 +616,12 @@
       ],
       "inline": [
         {
+          "sha256": "08b0099918b582a15e7294f24874797bf25c606584af892f4b36b599a0a18741",
+          "shape": "e49377cba1618f4c97d1158db7dfbde947f900b1f80f59d361c398ea967e8b45",
+          "bytes": 24237,
+          "kind": "classic"
+        },
+        {
           "sha256": "0a11883567c99bf9226008f287f03aef83974996de9c307791cae0f8b324b914",
           "shape": "0a11883567c99bf9226008f287f03aef83974996de9c307791cae0f8b324b914",
           "bytes": 179,
@@ -631,12 +637,6 @@
           "sha256": "0d7719dc58f264f57679985d69d4ac908a355f810221a20a5af237ac9d908581",
           "shape": "b0192e5fea89e62dcc2444ab0aa6e10afd24d838f980c514fe47e1cc11bb3946",
           "bytes": 2670,
-          "kind": "classic"
-        },
-        {
-          "sha256": "0da50eaff37163cfd6aa521f32b73297d59e6d2acf1f0373f2e9a79245b76eaa",
-          "shape": "d9ae2184498e1acd1e4e18898285bff6e621195cf660982fbb7083e01d8f735d",
-          "bytes": 23815,
           "kind": "classic"
         },
         {
@@ -730,6 +730,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "342e45855c4ba3f96372782f27e3176d370416da7cad24744e3e37e1e172a28a",
+          "shape": "5e680bb10c02c00cd82e3d6ed1041f66fb50b653b0ab1a416f1b3d34b65ca733",
+          "bytes": 164,
+          "kind": "classic"
+        },
+        {
           "sha256": "3612c5233f1d697aec9e43d760dfc17eb4e6702ed065b48fa710aa33244d9ab1",
           "shape": "e172f2b233c9054d8c28b46b32908bc7371db89f7bfbce2faac0e3ea9aa9bcb7",
           "bytes": 1142,
@@ -748,15 +754,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "4114bafd5d8760d32b6ba91224b296c682369157646b60ead807ae4de73a3ebe",
-          "shape": "5e680bb10c02c00cd82e3d6ed1041f66fb50b653b0ab1a416f1b3d34b65ca733",
-          "bytes": 164,
-          "kind": "classic"
-        },
-        {
           "sha256": "45881f9d8cb515f478bb99405f540f722b6f53680269a2d846e97e33c21280de",
           "shape": "45881f9d8cb515f478bb99405f540f722b6f53680269a2d846e97e33c21280de",
           "bytes": 350,
+          "kind": "classic"
+        },
+        {
+          "sha256": "4c142ab0704190899e14c5e53235f174d548217626bf5ea83d83b204b09e2e39",
+          "shape": "895b6fe52c0d710f68753ced4a01a3baf9f8ba16bc967233896048ead26454b7",
+          "bytes": 4055,
           "kind": "classic"
         },
         {
@@ -922,6 +928,12 @@
           "kind": "handler"
         },
         {
+          "sha256": "8eaa75bce96c3cff34fca6c6472cb5f0db9a412405cf915db936dbf1037a10c7",
+          "shape": "47614de0e69c75527772101d6b3aad675edfd5ec5956693515d3ca82d41af875",
+          "bytes": 18272,
+          "kind": "classic"
+        },
+        {
           "sha256": "8fc69146c1bc8d12eff3eac26958e96258bde9188bdc1ac3ca79d04fb6723e0f",
           "shape": "8fc69146c1bc8d12eff3eac26958e96258bde9188bdc1ac3ca79d04fb6723e0f",
           "bytes": 168,
@@ -946,9 +958,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "96f5b95a845bf8d4de3d85b8dae4433cc979417f94a4a66450637e201c11d2f9",
-          "shape": "a18cabcb8598473ba7b55ab6c5d91741a463d9e02cbb8e1fbf0af500e48ed288",
-          "bytes": 18247,
+          "sha256": "952d04e0b08d5573758729a1fd5a6114c83c6167f725fa3408e0e93f08d8f5b5",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
           "kind": "classic"
         },
         {
@@ -1075,18 +1087,6 @@
           "sha256": "d0b64373961bac8a91c8061e5e83abc74f88b84850064dd73a5ecfe80dd72db4",
           "shape": "0e55a4af8560874ac8a03f7a43567dce660ff739e3c70d7c492b8ab7a2de8e17",
           "bytes": 645,
-          "kind": "classic"
-        },
-        {
-          "sha256": "d7b0075bc099b2321b7bd5b36760964d8ee870b21f8ac31f4e66a0ba538cb073",
-          "shape": "895b6fe52c0d710f68753ced4a01a3baf9f8ba16bc967233896048ead26454b7",
-          "bytes": 4055,
-          "kind": "classic"
-        },
-        {
-          "sha256": "d93f51b434323303a1f1e841a536eab7eb4ae4865d518c1d1d62db27213e9610",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
           "kind": "classic"
         },
         {
@@ -1221,10 +1221,7 @@
         "csp:report_only": [
           null
         ]
-      },
-      "inline_alt": [
-        "9aa2e35ebf9b0fad4cac74488cd0d8bc89e435d937938c1e54ac34013e0ce8b3"
-      ]
+      }
     }
   },
   "concurrency": 3,
@@ -1252,6 +1249,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "2 high:script_changed, 22 high:script_added, 1 high:inline_changed; reason: benchmark 2026-12-23: daily re-record"
+    },
+    {
+      "at": "2026-12-24T16:41:12.919Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:inline_changed; reason: benchmark 2026-12-24: daily re-record"
     }
   ]
 }
