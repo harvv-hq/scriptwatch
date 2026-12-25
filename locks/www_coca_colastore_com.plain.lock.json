@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-24T16:45:58.990Z",
+  "taken_at": "2026-12-25T16:50:17.288Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -225,6 +225,18 @@
           "kind": "classic"
         },
         {
+          "sha256": "14385084299809f1e6f4867cdd304892c78354ebf2395b6e140e8295fb00fe67",
+          "shape": "4248e0d68b83dc01f6d054115b077f1103c3884f4f7ef97f592cf598451e7997",
+          "bytes": 307,
+          "kind": "classic"
+        },
+        {
+          "sha256": "17695898ddaabe6f088dd3d39e9823b4c08785fea8829ce53a8698c33bf88ed4",
+          "shape": "20eeb99070087ed9a4bd70d863f6228730eea887ea0c73c629f3866328500bab",
+          "bytes": 1010,
+          "kind": "classic"
+        },
+        {
           "sha256": "2b0aa2d8f6b81e3260551929ae35cbb5304c09cee95cf0ca741ae04de469a185",
           "shape": "61e9fd078aa0dbe565e0e8101b41d3ae025247f8523c3911925c1f29f75258af",
           "bytes": 242,
@@ -234,12 +246,6 @@
           "sha256": "403715a06a027d8e191bca8e7ccf3c8b42b577c7566da83a7d9cd1cda3219693",
           "shape": "433e0211c63c787ad3375a508117daa25ffad46b270e28a4d72d088d3bd308f3",
           "bytes": 799,
-          "kind": "classic"
-        },
-        {
-          "sha256": "4a10fb3a2a492405f78acbc97c410c810927ca14dc3f8c9bd30429b5a3d136a6",
-          "shape": "b35e904eaccaea7442e3ddf820f69223ade8f98063fcd442461de8de3ac59e16",
-          "bytes": 1376,
           "kind": "classic"
         },
         {
@@ -279,6 +285,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "b1e87f791bf27a66fc32eafa43ac66b16df821c30ff5bf284e7988b683326367",
+          "shape": "b35e904eaccaea7442e3ddf820f69223ade8f98063fcd442461de8de3ac59e16",
+          "bytes": 1376,
+          "kind": "classic"
+        },
+        {
           "sha256": "b2400a886d6cd4b96f4e2ffd66ab08676e2e621434e04da335176280c11d61bf",
           "shape": "b48749e844cb5a50ea052d8ed6a3324f1c6847a6c93d002d2f6ac566c5cbc74a",
           "bytes": 304,
@@ -289,12 +301,6 @@
           "shape": "bd17e6f71a257941ea5353627cabd722fb878548d46f9890b6439e0f67ca1259",
           "bytes": 23,
           "kind": "handler"
-        },
-        {
-          "sha256": "bf76546bdb1a5259e8d2f2f18fd6bc6c80a74a50206e850b3530a9f0f214dc6f",
-          "shape": "e9e54d6e51a9a4734857f57a946796dec81956b1c3a569c6bc1edcb07545c9f7",
-          "bytes": 1010,
-          "kind": "classic"
         },
         {
           "sha256": "c6de742205dc4b916b17c1c722ebea43f9f06227ffbe35b2add777a64273de00",
@@ -351,12 +357,6 @@
           "bytes": 1760,
           "kind": "classic",
           "builds_address": true
-        },
-        {
-          "sha256": "f6b6dea397e9167ef7c1d54061b5cb65b2f63acc0a6e428358dbd7c7dc13af7c",
-          "shape": "4248e0d68b83dc01f6d054115b077f1103c3884f4f7ef97f592cf598451e7997",
-          "bytes": 307,
-          "kind": "classic"
         }
       ],
       "inline_names_hosts": [
@@ -440,6 +440,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:inline_changed; reason: benchmark 2026-12-24: daily re-record"
+    },
+    {
+      "at": "2026-12-25T16:50:17.309Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:inline_changed; reason: benchmark 2026-12-25: daily re-record"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-24T16:42:46.540Z",
+  "taken_at": "2026-12-25T16:46:38.072Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -89,7 +89,7 @@
           "src": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VeWB6c",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "d6d30b8cd485d0fb63ee3122e8a457725a0a002cfb9999acbdef70509fe6a831",
+          "sha256": "b3eba9584588fec397de625bbfbf711f362c9724be7270973828d23dc4a5136a",
           "bytes": 13748,
           "integrity": null,
           "names_hosts": [
@@ -101,11 +101,11 @@
             "static-tracking.klaviyo.com"
           ],
           "shape": "9ae88e28f730bb7f429d194840470b072cf50cee1575f4eeb010c25fc27602f9",
-          "shape_strict": "321574f4018f8e1c246458e89f469fecf6d9037636e67f265e2b4db309268be1"
+          "shape_strict": "081a256390e78205111aa060224f24056cf107ffbb312b420d3ceb1c983891a9"
         },
         {
           "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/internal/jscript/dwac-21.7.1.js",
-          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1798100744944/internal/jscript/dwac-21.7.1.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1798187162884/internal/jscript/dwac-21.7.1.js",
           "host": "www.camelbak.com",
           "kind": "classic",
           "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
@@ -117,7 +117,7 @@
         },
         {
           "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/internal/jscript/dwanalytics-22.2.js",
-          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1798100744944/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1798187162884/internal/jscript/dwanalytics-22.2.js",
           "host": "www.camelbak.com",
           "kind": "classic",
           "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
@@ -132,7 +132,7 @@
         },
         {
           "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/js/adaptors/sfcc/events.js",
-          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1798100744944/js/adaptors/sfcc/events.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1798187162884/js/adaptors/sfcc/events.js",
           "host": "www.camelbak.com",
           "kind": "classic",
           "sha256": "82761227f7fca3ecad4d0c22a07636525406b43a1193022a48cd4c0bb0c017ba",
@@ -144,7 +144,7 @@
         },
         {
           "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/js/dataLayer/push.js",
-          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1798100744944/js/dataLayer/push.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1798187162884/js/dataLayer/push.js",
           "host": "www.camelbak.com",
           "kind": "classic",
           "sha256": "f0918ab70eae4e729f3fb4d7bed563e644f2aeaa80a544a8e57a7483cf66481e",
@@ -156,7 +156,7 @@
         },
         {
           "key": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/*/js/main.js",
-          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1798100744944/js/main.js",
+          "src": "https://www.camelbak.com/on/demandware.static/Sites-CamelbakUS-Site/-/en_US/v1798187162884/js/main.js",
           "host": "www.camelbak.com",
           "kind": "classic",
           "sha256": "4601b4bb7bb6f69cde69c213e25df95a9689abe48b688cbdd84502321240bf42",
@@ -404,6 +404,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:script_changed; reason: benchmark 2026-12-24: daily re-record"
+    },
+    {
+      "at": "2026-12-25T16:46:38.091Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:script_changed; reason: benchmark 2026-12-25: daily re-record"
     }
   ]
 }
