@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-27T16:30:17.315Z",
+  "taken_at": "2026-12-28T20:18:32.587Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -219,15 +219,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "11ecf65c2955c8e3b4dc4eea4d152a535894c3aacaec939a045f637e5c1a6ca0",
-          "shape": "921fc1321316a2f75a0c4f184fda70d2d918d5d16f813f0cb2014bb736479327",
-          "bytes": 3679,
+          "sha256": "0e20425313ebfba5b671ecaf818a3750fb59ddec92a4ebd054cb6330a999bccd",
+          "shape": "b1eaa56cc9d189a84e9f0793393adaaa9d5c6cb90401fd232672f53fb2e58da7",
+          "bytes": 1010,
           "kind": "classic"
         },
         {
-          "sha256": "1974792396b0f1a9828d390240c4b1e96de9fbec10662e30666b953b61227c73",
-          "shape": "cb39dacffb5f534678e741f29dee5a938d4e309ed030f653679e5cd3361a9b97",
-          "bytes": 1010,
+          "sha256": "11ecf65c2955c8e3b4dc4eea4d152a535894c3aacaec939a045f637e5c1a6ca0",
+          "shape": "921fc1321316a2f75a0c4f184fda70d2d918d5d16f813f0cb2014bb736479327",
+          "bytes": 3679,
           "kind": "classic"
         },
         {
@@ -267,12 +267,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "7d534452bd3303e1ca4b9ca16dc9c0c58f6144f7ba814c4e889a8af1daaece4c",
-          "shape": "b35e904eaccaea7442e3ddf820f69223ade8f98063fcd442461de8de3ac59e16",
-          "bytes": 1376,
-          "kind": "classic"
-        },
-        {
           "sha256": "a28cce984a8a6229cc49e1617b2935faac7064234d61f3a5c4bec1edaf39db1f",
           "shape": "95dbc5ee7330be3a724db292947e29e218dab0e08c93b277ba3bacbdc972f5a6",
           "bytes": 1084,
@@ -282,6 +276,12 @@
           "sha256": "ac99e738dfb4a003aa429dc785b6d8d644f686e345cc523ade079e91e58bfefa",
           "shape": "e6f10b40ab56807fd76ccab3ffd55e38f8f32abbb5f66589792bc4fabbe4d7b2",
           "bytes": 447,
+          "kind": "classic"
+        },
+        {
+          "sha256": "aebfb7fe06a675154cd99f2f9d435c78d4d7c976cfd55d0ed30ef359b951aa8a",
+          "shape": "b35e904eaccaea7442e3ddf820f69223ade8f98063fcd442461de8de3ac59e16",
+          "bytes": 1376,
           "kind": "classic"
         },
         {
@@ -316,6 +316,12 @@
           "builds_address": true
         },
         {
+          "sha256": "cc473ac613463cab92a87142fb3b303781fdd4ff9d697cc4174084fb02c6d1e9",
+          "shape": "4248e0d68b83dc01f6d054115b077f1103c3884f4f7ef97f592cf598451e7997",
+          "bytes": 307,
+          "kind": "classic"
+        },
+        {
           "sha256": "ce666a2ba23a320bf3a2af1029a1d8c06240432b6cf0ab3ad1751bccb79830f4",
           "shape": "ce666a2ba23a320bf3a2af1029a1d8c06240432b6cf0ab3ad1751bccb79830f4",
           "bytes": 88,
@@ -331,12 +337,6 @@
           "sha256": "d83c648c09f3be1256036dfad2a5755829f946737073f39106d54652b7383504",
           "shape": "d83c648c09f3be1256036dfad2a5755829f946737073f39106d54652b7383504",
           "bytes": 156,
-          "kind": "classic"
-        },
-        {
-          "sha256": "d8ad11c940f5861d513b8a143cf3757f3afa439bfc356cb22e5799b604521aef",
-          "shape": "4248e0d68b83dc01f6d054115b077f1103c3884f4f7ef97f592cf598451e7997",
-          "bytes": 307,
           "kind": "classic"
         },
         {
@@ -458,6 +458,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:inline_changed; reason: benchmark 2026-12-27: daily re-record"
+    },
+    {
+      "at": "2026-12-28T20:18:32.599Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:inline_changed; reason: benchmark 2026-12-28: daily re-record"
     }
   ]
 }
