@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-21T03:15:54.745Z",
+  "taken_at": "2026-12-29T17:34:30.733Z",
   "user_agent": null,
   "strict": true,
   "compare_agents": true,
@@ -17,7 +17,7 @@
       "read_twice": true,
       "phone_only_inline": [
         {
-          "sha256": "5ffd55d899c746b7c15bab43e3896bb4afb448f30abf0c29a440e0a38a370233",
+          "sha256": "2be2d9265284ed96b711bb03c9e5040d45b8acdda91da5f595fbe644a5861249",
           "shape": "48d84cc3f3d22fd9395be4e615497e36940545f0e6cab5180466198656a723c9",
           "bytes": 1048
         },
@@ -52,7 +52,7 @@
           "bytes": 38
         },
         {
-          "sha256": "c28f3e152b0255482661929d405a606ea9c4e429e84b5c64eaac27ff3a2c39cb",
+          "sha256": "7871f7ed746dea8111af4bc7b85f2d5d23459b38963a33d0c30cb42e59118d1f",
           "shape": "aafabf9bec514ea3d93f133e8b67b96d9950b2a1d0bd8836ec2ff8c736a4cc8e",
           "bytes": 235
         },
@@ -72,12 +72,12 @@
           "bytes": 3083
         },
         {
-          "sha256": "985634452aef0045b41c749dced884754e20d579fbc22e9601f8e1f0072f028c",
+          "sha256": "5897368e9e5ec023ab05be00bc6ba9c67c43b2bc7101411bd52cb7d0db3869b4",
           "shape": "0923e7839945d4f435c5da3366a94b14c1a8ae18fa43b9bf69418f6117d22abc",
           "bytes": 298
         },
         {
-          "sha256": "5e26ae4c915c5e9402fe91776f7d958404f444163152c986f6854ada4261fc4f",
+          "sha256": "ccc84f155b549c03e63f95f8d78dd17ad4872f5acaa994681718f3e9926daa56",
           "shape": "e1c65b44ddc6a95e578dd944fa84e294eb84cb85fdf208a6777803a7b4f7f6d5",
           "bytes": 445
         },
@@ -87,17 +87,17 @@
           "bytes": 232
         },
         {
-          "sha256": "4ecfce1929bf55e9930c5266be350841b3998a2f914eba1850dd5c8280cfc035",
+          "sha256": "3d1a3b8a9c3bfd83b5037ccecb217d81af67c02ac35fb25270bb271def4428ca",
           "shape": "21623c586af118f310b1aec17a3abfd8b0f3086d74f43cbfe6b70246e3d8ec0f",
           "bytes": 877
         },
         {
-          "sha256": "4ecfce1929bf55e9930c5266be350841b3998a2f914eba1850dd5c8280cfc035",
+          "sha256": "3d1a3b8a9c3bfd83b5037ccecb217d81af67c02ac35fb25270bb271def4428ca",
           "shape": "21623c586af118f310b1aec17a3abfd8b0f3086d74f43cbfe6b70246e3d8ec0f",
           "bytes": 877
         },
         {
-          "sha256": "4ecfce1929bf55e9930c5266be350841b3998a2f914eba1850dd5c8280cfc035",
+          "sha256": "3d1a3b8a9c3bfd83b5037ccecb217d81af67c02ac35fb25270bb271def4428ca",
           "shape": "21623c586af118f310b1aec17a3abfd8b0f3086d74f43cbfe6b70246e3d8ec0f",
           "bytes": 877
         },
@@ -112,22 +112,22 @@
           "bytes": 646
         },
         {
-          "sha256": "c05e2f7d579ed7ed29d430ab60987066cd7149d26265af5d7b922ddd7f1785f6",
+          "sha256": "06b5bcbc3010b5c6f4cb1ba0ce578d198ecc87164582166ec1139ff134bed472",
           "shape": "c7b70dbf49996176bb52fdc109b32c7668208e70d2b4cd150924edc861a8541c",
           "bytes": 162
         },
         {
-          "sha256": "5d2edbec263a7aa7798bee896faca44b6a945f4c3963cdffa4f24e267afbc766",
+          "sha256": "4bc741803abd097970a1996a45576c1be2c263c3517c1b0bc0556c280ceafab4",
           "shape": "7b5ace4dc08f89b0fb6e090ee7f80b830457ce620489815a145ce996ec356b56",
           "bytes": 155
         },
         {
-          "sha256": "5e68e714b96d13f3fd713a24b45ac282d3417ea1fe0aefb2634e7802f27a3594",
+          "sha256": "840bcd24254ce847bbbbf6be1c5068102f3ca7eab61fc22acd109b4804f1f8c5",
           "shape": "f3a62ac28b7c92490da98ca897eb141cb78cf044643c935b3a23c164294e6d92",
           "bytes": 145
         },
         {
-          "sha256": "aba86666e41dfd473927055bd3f163f88b123c893e0f55ffb072be5045750cc2",
+          "sha256": "8f81d45620cd6b31ba405956a471dec2782d64f3b251deade4f854735111b76d",
           "shape": "eae4c5782c9c6724a4a2c9c0b56774373eae6fbcb75a162dbf8b16bc3549b34d",
           "bytes": 138
         },
@@ -173,6 +173,7 @@
             "github.com"
           ],
           "shape": "c950df990d888810764714235695d0726abbeb4f76c25d3825639a121db48be2",
+          "shape_strict": "ad20a956cd8205275b4e7dbb78728ea38c0696b7a141d4d19c43118033b4b35a",
           "builds_address": true
         },
         {
@@ -184,7 +185,8 @@
           "bytes": 6498,
           "integrity": null,
           "names_hosts": [],
-          "shape": "c347278a3b2923e77960c2066e8b02bf17e716ab94a07ec1099c9d77c99ce8ff"
+          "shape": "c347278a3b2923e77960c2066e8b02bf17e716ab94a07ec1099c9d77c99ce8ff",
+          "shape_strict": "ebe5c2d3e5bf87cc522f106cc721d92177ffb9ca5086542d94f04e182001031c"
         },
         {
           "key": "https://fast.fonts.net/jsapi/bd16aca4-c519-460b-b3d9-01e74db801a5.js",
@@ -198,7 +200,8 @@
             "api2.fonts.com",
             "fast.fonts.net"
           ],
-          "shape": "c6f3ef3765c684bbfd66471e3fcccba85884320db5800030b23fe24bd3f051d7"
+          "shape": "c6f3ef3765c684bbfd66471e3fcccba85884320db5800030b23fe24bd3f051d7",
+          "shape_strict": "b9504be7679fc26458e3b1f80336ad4cb7c6a840210b8e68c01bb366eac6e4e2"
         },
         {
           "key": "https://rapid-cdn.yottaa.com/rapid/lib/-CdRH2wT0hSE1A.js",
@@ -213,6 +216,7 @@
             "www.yottaa.com"
           ],
           "shape": "2f113a3a88d027c6dfdf2dbcc6778f97407e320187a059e66bf28ebe4f7e1b17",
+          "shape_strict": "7d6c9303bd37ae6e2d00af71b261befe4ba9b5d542d49b6b559ee17258818c4f",
           "builds_address": true
         },
         {
@@ -227,6 +231,7 @@
             "cloudflareinsights.com"
           ],
           "shape": "87a08ace8f306feea3ca00279edc29b5b4b00249da79a1c5ade7745e50a21d23",
+          "shape_strict": "3f2ceacd3016f370d6850d86698ca109438266daafe94f0c3d33ab1d07e6fbb3",
           "builds_address": true
         },
         {
@@ -234,13 +239,14 @@
           "src": "https://try.abtasty.com/814b17ea9b73a9873ef74ca0fda5871a.js",
           "host": "try.abtasty.com",
           "kind": "mobile",
-          "sha256": "feadaef045b727c2261ab25647f351063b137c5edfb62cf3eb1bd2e4dbc84c81",
+          "sha256": "542ff7c40abf117fb92d0c4c601e20846fc46e5652a8829b92a3714b7667ff98",
           "bytes": 10712,
           "integrity": null,
           "names_hosts": [
             "try.abtasty.com"
           ],
-          "shape": "0e6e3f2208db87f502a4d88f465ea9a49b439ca2ed28315669ef66c06df7f5fc"
+          "shape": "97d25b502d034b5587cd5902ad0f124b5e6841814069d438ddd497da857e53fe",
+          "shape_strict": "b221a4ab4a5f7d8c11d1883e815142fedf879dcf70e78d84425ea64b8414d064"
         },
         {
           "key": "https://www.patagonia.com/media/outage/assets/js/main.js",
@@ -251,33 +257,36 @@
           "bytes": 1763,
           "integrity": null,
           "names_hosts": [],
-          "shape": "dceaa079df4e18707ff0990ac568a00635c2e1a4d8a45592dd86710987982721"
+          "shape": "dceaa079df4e18707ff0990ac568a00635c2e1a4d8a45592dd86710987982721",
+          "shape_strict": "dceaa079df4e18707ff0990ac568a00635c2e1a4d8a45592dd86710987982721"
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/internal/jscript/applepay-order-tracking.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1797613343005/internal/jscript/applepay-order-tracking.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/internal/jscript/applepay-order-tracking.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "5fbcf82cf006f956b9fdb232175bbb57dc5b4f596ba502f7ee2ddb14780973fa",
           "bytes": 14694,
           "integrity": null,
           "names_hosts": [],
-          "shape": "ab2a947212f12337135ffa4d0e62e35018d012f7077f876a1dd28cf1a58bc136"
+          "shape": "ab2a947212f12337135ffa4d0e62e35018d012f7077f876a1dd28cf1a58bc136",
+          "shape_strict": "2c35f6a9e81496ec57af6300757ddaa6ebcfff83c93515b45edc24b709cd1fb9"
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/internal/jscript/dwac-21.7.1.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1797613343005/internal/jscript/dwac-21.7.1.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/internal/jscript/dwac-21.7.1.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
           "bytes": 6652,
           "integrity": null,
           "names_hosts": [],
-          "shape": "0cf2f6f15f6e87a780b5dd83decc77d4860d78dc2655941ffc98496c5c005069"
+          "shape": "0cf2f6f15f6e87a780b5dd83decc77d4860d78dc2655941ffc98496c5c005069",
+          "shape_strict": "c0bd15c9a2460b5d38b7b34db5a8324855038895384dcd220dcaff6e23ed23cd"
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/internal/jscript/dwanalytics-22.2.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1797613343005/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/internal/jscript/dwanalytics-22.2.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
@@ -287,11 +296,12 @@
             "piwik.org",
             "www.gnu.org"
           ],
-          "shape": "78fa2d310908fbcb7d3c382e4242a9aec57bc16fc5d6983215f29853c8194236"
+          "shape": "78fa2d310908fbcb7d3c382e4242a9aec57bc16fc5d6983215f29853c8194236",
+          "shape_strict": "aff174f6c02d85e36427ea1ec98564b479b9d9d88f2813826c83dc94e1bd6bfb"
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/js/chunks/main-core-modern.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1797613343005/js/chunks/main-core-modern.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/js/chunks/main-core-modern.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "22fa302ec7059e28977fa6924ed644943108dad408792dd5f665046d90a728f5",
@@ -302,11 +312,12 @@
             "www.w3.org"
           ],
           "shape": "859ab74e0194142cb54cdeec1666128767103846c79ff1d36bd819ddbddffaea",
+          "shape_strict": "c07e8381ade9afbc61d889512cf8441b5f3b8f954fe3a92d5d14ca643a31bea2",
           "builds_address": true
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/js/chunks/main-core.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1797613343005/js/chunks/main-core.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/js/chunks/main-core.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "9e4edcaab28350f8c26a4d34f0227f4efb3de203bd4bfc1d39470fea6c47e9ba",
@@ -317,11 +328,12 @@
             "www.w3.org"
           ],
           "shape": "a435820215ffc30d0d57b83dcc1eb505de9669b7647db7e7cbf929745476c44a",
+          "shape_strict": "5095853dd327a017e79899bef6332ec55144aabdc3ef74971b945d0f5901db78",
           "builds_address": true
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/js/main-modern.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1797613343005/js/main-modern.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/js/main-modern.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "6f8ebe7eec71706f28b284ec562b14fb5586f8103f53e59ba2073238dec7805d",
@@ -337,11 +349,12 @@
             "www.patagonia.com",
             "www.w3.org"
           ],
-          "shape": "1d25fba876ce982d16bd956531fd9a0338404f2d1cbf1e48fc53be8b2b9b0686"
+          "shape": "1d25fba876ce982d16bd956531fd9a0338404f2d1cbf1e48fc53be8b2b9b0686",
+          "shape_strict": "888ef8541eb1de10b5c085c4702e51b995b38c4f681e73395fd7d207f4d48a6c"
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/js/main.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1797613343005/js/main.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/js/main.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "bf015ae215f3882d9656d13a9f4d105e599edc26853be68641723e1e020507a2",
@@ -358,30 +371,23 @@
             "www.patagonia.com",
             "www.w3.org"
           ],
-          "shape": "ded1c862a7576fec4a1372e3fcdee8ff165f9523a2af39d2fba22ab8c9a4cd08"
+          "shape": "ded1c862a7576fec4a1372e3fcdee8ff165f9523a2af39d2fba22ab8c9a4cd08",
+          "shape_strict": "7e932e01358903b259913b0efc058305bcdacc005324e9afe009f0741a81d59d"
         }
       ],
       "inline": [],
-      "inline_names_hosts": [
-        "cdn.brcdn.com",
-        "help.patagonia.com",
-        "www.googletagmanager.com",
-        "www.patagonia.com"
-      ],
+      "inline_names_hosts": [],
       "header_seen": {
         "strict-transport-security": [
-          "max-age=31536000; includesubdomains; preload",
           null
         ],
         "permissions-policy": [
           null
         ],
         "x-frame-options": [
-          null,
-          "sameorigin"
+          null
         ],
         "x-content-type-options": [
-          "nosniff",
           null
         ],
         "referrer-policy": [
@@ -397,41 +403,12 @@
           null
         ],
         "csp:header": [
-          "frame-ancestors 'self' https://help.patagonia.com/ https://notouchie-patagoniacommunity.cs7.force.com/ https://service.force.com https://utt.impactcdn.com https://Patagonia.pxf.io",
           null
         ],
         "csp:report_only": [
           null
         ]
       },
-      "inline_alt": [
-        "48d84cc3f3d22fd9395be4e615497e36940545f0e6cab5180466198656a723c9",
-        "7165d3f741d797a299722f68c8ea7b63fabdc2bde40069b259d1d03894597d83",
-        "adfb2edd7d0ef818cc571c443079b006a52199062c1db0e67aa3b5bbbd912d55",
-        "2082aa6eaf4fb92cf64c4722e741499bf214583952e7eddf455a345fa2896771",
-        "452ec81e5bfe588799490fa5aa99a5bd9e0858bef4394ab99a681db9ad417c7f",
-        "0b6543ffde39c37ad01031c8ca5eafec60172184de3f61985235337230e7d973",
-        "d63026c985dc46aeb316574b7bf1828080c906238e35d5e34cb80414c0e70d23",
-        "aafabf9bec514ea3d93f133e8b67b96d9950b2a1d0bd8836ec2ff8c736a4cc8e",
-        "4ffbc0440011a089e51df04be5a88813228b9f4627a86df904f27cd91ce15979",
-        "06102e9eac36e332b8b201b763b1ee7da44a96f2ea6c7e15d14f3eeda6ce73be",
-        "8dddd80d0355b980ca514a330176cb897a21d30c2f76e944bc81ce57e732976d",
-        "0923e7839945d4f435c5da3366a94b14c1a8ae18fa43b9bf69418f6117d22abc",
-        "e1c65b44ddc6a95e578dd944fa84e294eb84cb85fdf208a6777803a7b4f7f6d5",
-        "e6e9b3bf12c7c2e568465b85f487d34c0c06cdab798b8686c27b163c1ef7a743",
-        "21623c586af118f310b1aec17a3abfd8b0f3086d74f43cbfe6b70246e3d8ec0f",
-        "e097e1303fc5ddab3f224d9bb21aab7b798c0ef3c34ac98784bbeb320e0cf6ff",
-        "06c18cebce7d95f8e57220b3f4d5bb93b7379c51097895f4aa90c0a072cf8fac",
-        "c7b70dbf49996176bb52fdc109b32c7668208e70d2b4cd150924edc861a8541c",
-        "7b5ace4dc08f89b0fb6e090ee7f80b830457ce620489815a145ce996ec356b56",
-        "f3a62ac28b7c92490da98ca897eb141cb78cf044643c935b3a23c164294e6d92",
-        "eae4c5782c9c6724a4a2c9c0b56774373eae6fbcb75a162dbf8b16bc3549b34d",
-        "ce04acde40cfe7c4acb7dfcdeafece99819ecb569d2dafab387422c1ff82451c",
-        "bd8013b65080ab26d52f9a9a5010c212df3b898ab719b8e725db33632582c6df",
-        "6189727b32add5092b7ad5c93a884784aa167fb0765a971160557f3a63cc6bec",
-        "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
-        "ecef82145c495ab67dfc5e5913f4aa98d9621dc667351d78a8a096046d3e3acf"
-      ],
       "runtime_alt_hosts": [
         "api2.fonts.com",
         "fast.fonts.net",
@@ -439,14 +416,20 @@
       ]
     }
   },
-  "browser": true,
   "concurrency": 3,
+  "browser": true,
   "audit": [
     {
       "at": "2026-12-21T03:15:54.746Z",
       "by": "harvv-agent",
       "action": "init",
       "detail": "1 page(s), 14 script files"
+    },
+    {
+      "at": "2026-12-29T17:34:30.744Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:script_changed; reason: benchmark 2026-12-29: daily re-record"
     }
   ]
 }

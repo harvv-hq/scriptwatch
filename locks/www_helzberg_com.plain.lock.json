@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-28T20:16:22.711Z",
+  "taken_at": "2026-12-29T17:29:58.561Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -107,18 +107,6 @@
           "builds_address": true
         },
         {
-          "key": "https://cdn.jsdelivr.net/npm/@dragdroptouch/drag-drop-touch@latest/dist/drag-drop-touch.esm.min.js",
-          "src": "https://cdn.jsdelivr.net/npm/@dragdroptouch/drag-drop-touch@latest/dist/drag-drop-touch.esm.min.js",
-          "host": "cdn.jsdelivr.net",
-          "kind": "module",
-          "sha256": "119fba63ae4cb989a6cff4dd291d2937a93fbbcdaf2714f9ec02ff85c08f001c",
-          "bytes": 7731,
-          "integrity": null,
-          "names_hosts": [],
-          "shape": "d557b38533dcbe8326e8bcd13af5bb43c81de394502d0e161da5686b84d031d0",
-          "shape_strict": "dc563ddb63b78a9788252a9cd28b7acda4d66f7555d17496301794db9eef732a"
-        },
-        {
           "key": "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js",
           "src": "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js",
           "host": "cdn.jsdelivr.net",
@@ -214,7 +202,7 @@
           "src": "https://js.klarna.com/web-sdk/v1/klarna.js",
           "host": "js.klarna.com",
           "kind": "classic",
-          "sha256": "3ac3672d3fffca3d65d2d5a7ec52436cddb5eebbe6b2d344f6b9b09db3448ce6",
+          "sha256": "1dac9c34f5a011acf5184bae8de4e284748c1103a0661c52aff06c5460a699d0",
           "bytes": 84857,
           "integrity": null,
           "names_hosts": [
@@ -444,7 +432,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/custom/cybersource-custom.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/custom/cybersource-custom.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/custom/cybersource-custom.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "ca947743fba005cc15f0febced56e8934bcd89abdde80ad4c89a002f0a7d63e0",
@@ -456,7 +444,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/custom/googlepay.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/custom/googlepay.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/custom/googlepay.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "c1eae1b33170eef42801e6032a6020af5a695e4e2175aeff679833835400e418",
@@ -470,7 +458,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/custom/lib/jquery/jquery-3.5.1.min.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/custom/lib/jquery/jquery-3.5.1.min.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/custom/lib/jquery/jquery-3.5.1.min.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "f7f6a5894f1d19ddad6fa392b2ece2c5e578cbf7da4ea805b6885eb6985b6e3d",
@@ -483,7 +471,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/internal/jscript/applepay.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/internal/jscript/applepay.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/internal/jscript/applepay.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "3e7938fd5c17bb1b600de328beb4372fd16d07ef78ec200436f4b683d465ffa0",
@@ -495,7 +483,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/internal/jscript/dwac-21.7.1.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/internal/jscript/dwac-21.7.1.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/internal/jscript/dwac-21.7.1.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
@@ -507,7 +495,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/internal/jscript/dwanalytics-22.2.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/internal/jscript/dwanalytics-22.2.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
@@ -521,8 +509,20 @@
           "shape_strict": "aff174f6c02d85e36427ea1ec98564b479b9d9d88f2813826c83dc94e1bd6bfb"
         },
         {
+          "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/einsteinCarousel.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/js/einsteinCarousel.js",
+          "host": "www.helzberg.com",
+          "kind": "classic",
+          "sha256": "03a50d41c282b3ea392b91d3e811995881b0cf5114df63dcfb8da7d94c2a5ec5",
+          "bytes": 2419,
+          "integrity": null,
+          "names_hosts": [],
+          "shape": "8049ab1fa19cfa48e5f55e60eab9eae322036fef14bfccde47bc049aad6988d2",
+          "shape_strict": "70ad7288c59367db228a68ed332fac2097b2bc6bbc5bbc29d26f33bc9b19df95"
+        },
+        {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/main.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/js/main.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/js/main.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "5dd8f1d8d5046edaa131df6557df1832f3212ec20f4f7ad090cd782992e0145c",
@@ -543,7 +543,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/pageDesignerCommon.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/js/pageDesignerCommon.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/js/pageDesignerCommon.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "c7ca5807733381d54252877947d8179f7000c6d9dc7bef6a28ff7ff2af7b3974",
@@ -557,7 +557,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/pdCarousel.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/js/pdCarousel.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/js/pdCarousel.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "2c1b228d3c3ff0ed5109f84013168a65dc88e5b02e106dcfa90abf1ac34a7694",
@@ -569,7 +569,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/pdHeroVideoLoadCheck.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/js/pdHeroVideoLoadCheck.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/js/pdHeroVideoLoadCheck.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "1fadc42e301283366763c13700fcc81b160666d820f8c9c2bebbefd781782407",
@@ -581,7 +581,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/promotionalDrawer.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/js/promotionalDrawer.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/js/promotionalDrawer.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "5fa87ef782fe6f3a98472db45fd497c6c7e95ea9309b06078398532c97d74ba0",
@@ -594,7 +594,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/resendEmail.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/js/resendEmail.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/js/resendEmail.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "1f6f00f4a8cacea65dde36c7f9a9ff7bf7743aaa61b588876dc3dcee2a5736a2",
@@ -606,7 +606,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/teasers.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/js/teasers.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/js/teasers.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "4b8e0b300aa0dd28f252fc76c43f8aa4c00fed6986a26eea1678314510ae66f4",
@@ -620,7 +620,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/teasersProductGrid.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/js/teasersProductGrid.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/js/teasersProductGrid.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "9cad6f03a2dd42aa864866b44cadb194186477d0c454a9dd4425d3fa600cc962",
@@ -634,7 +634,7 @@
         },
         {
           "key": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/*/js/vcn.js",
-          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798448760517/js/vcn.js",
+          "src": "https://www.helzberg.com/on/demandware.static/Sites-Helzberg-Site/-/en_US/v1798562833959/js/vcn.js",
           "host": "www.helzberg.com",
           "kind": "classic",
           "sha256": "2697aafb89817b0c03c3910583c214614ffbd06e532fb2ebe4fed850994bd03b",
@@ -688,6 +688,12 @@
           "shape": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
           "bytes": 11,
           "kind": "handler"
+        },
+        {
+          "sha256": "0aeb272315a27d4f36f344e63de966c57409d8af5a850b92f9faf6e1518182cc",
+          "shape": "0ac4cb71e1e4f42caafe0fbf6274e35be5b7f73f684bc6be5498b5aea5feebec",
+          "bytes": 231,
+          "kind": "classic"
         },
         {
           "sha256": "127b930840366d485ae8ef419fef4b5ff76d89f3b9a29de2b8141f15f4128df6",
@@ -840,15 +846,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "4cdee89325c30e8c2961ca4c614d40bf90e98c4389813974c48d747cfe16ef89",
-          "shape": "0ac4cb71e1e4f42caafe0fbf6274e35be5b7f73f684bc6be5498b5aea5feebec",
-          "bytes": 231,
-          "kind": "classic"
-        },
-        {
           "sha256": "616767cfa123c4595d337c0a21e7bdcf8e60682edc5eb0209e694f83626d2297",
           "shape": "616767cfa123c4595d337c0a21e7bdcf8e60682edc5eb0209e694f83626d2297",
           "bytes": 17,
+          "kind": "classic"
+        },
+        {
+          "sha256": "71368ff7aef687ca67a2380f176b6520bfa0160cb55d35dca70fa41049c6e508",
+          "shape": "db3e3c80540f6d12c381477504cd5c3d7450ef4fec8ef3101b5815e8a33bb327",
+          "bytes": 790,
           "kind": "classic"
         },
         {
@@ -874,12 +880,6 @@
           "shape": "8e8a2c313092ea8c4b5cdfe9e66ba721c8674d2fd5785c79b709cc6a432321b5",
           "bytes": 21,
           "kind": "handler"
-        },
-        {
-          "sha256": "987528e70afc7f7df0c962628f0a56cb8c04901ad01199c8ecc1f85ba26af20a",
-          "shape": "db3e3c80540f6d12c381477504cd5c3d7450ef4fec8ef3101b5815e8a33bb327",
-          "bytes": 790,
-          "kind": "classic"
         },
         {
           "sha256": "a00b8571005c7abbdc20a084b89ae01c80c752848a4ad184bfb63664b8934cea",
@@ -1026,6 +1026,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:script_changed; reason: benchmark 2026-12-28: daily re-record"
+    },
+    {
+      "at": "2026-12-29T17:29:58.572Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:script_changed, 1 high:script_added; reason: benchmark 2026-12-29: daily re-record"
     }
   ]
 }

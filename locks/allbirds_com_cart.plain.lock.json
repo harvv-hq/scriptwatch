@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-28T20:13:56.106Z",
+  "taken_at": "2026-12-29T17:27:21.873Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -799,14 +799,14 @@
             "default_configuration_id": "2737373264",
             "default_configuration_edited_at": "1796108426"
           },
-          "sha256": "fc5b63b2da6cc7b3d59e1788e2400413324bfec8fcdc65888287859fee295cf0",
-          "bytes": 16774,
+          "sha256": "c27a3b5e53ddf6b71cb4f4c00866d9cd686fa007db7f1a43f0f1ca5db2546b59",
+          "bytes": 16710,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
             "extensions.shopifycdn.com"
           ],
-          "shape": "307d03bbda1c2073610eeeb61d2bb3f425f1a8fe6cc16eede2441f29b7f6ed1a",
+          "shape": "3afedf20addf4a4b297076972dc12577efd0d7189b69935a85fcc59be0b9465b",
           "shape_strict": "57751811a9e7e3e5b64b87fc17bde4eec71ce011ea1ced6316c334f836c76db4"
         }
       ],
@@ -884,12 +884,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "28b010e8c0cc27bdf40f0463894e85707b282e017087eed9d25b8e0a0873f86b",
-          "shape": "29088172c4bb0efcd6e8db571191813f3fae0f3bbc0fc7b32a6a04c4a1678d52",
-          "bytes": 1812,
-          "kind": "classic"
-        },
-        {
           "sha256": "3124b678b0c5e1b76bc3a450e77cb65069109335a7bb28dc3c40892d594926f3",
           "shape": "3124b678b0c5e1b76bc3a450e77cb65069109335a7bb28dc3c40892d594926f3",
           "bytes": 319,
@@ -926,15 +920,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "6e59412ef306427e01c7871f5f34bdd757929f97ee9af34aa1af200c9345f945",
-          "shape": "6e59412ef306427e01c7871f5f34bdd757929f97ee9af34aa1af200c9345f945",
-          "bytes": 89,
+          "sha256": "6a51903d4705be4ccf8f7b2d27e1138d14667bffb4c9817dce44e6d66e92e597",
+          "shape": "38aeeb19f15336fd1ebcc03ee18b1329ec7b83fd822b5a1b3a794b0a448a63c1",
+          "bytes": 367,
           "kind": "classic"
         },
         {
-          "sha256": "7244e18ceb61fc981d433c9da46f0e496a750cdf100d5c8324f90b1d7c17b537",
-          "shape": "1ea7b1481dec5b83372aeed987fa646f2ce32e77565e7fb6e7fd92af5c79be5b",
-          "bytes": 163,
+          "sha256": "6e59412ef306427e01c7871f5f34bdd757929f97ee9af34aa1af200c9345f945",
+          "shape": "6e59412ef306427e01c7871f5f34bdd757929f97ee9af34aa1af200c9345f945",
+          "bytes": 89,
           "kind": "classic"
         },
         {
@@ -974,6 +968,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "881d48677d50f1a1f6ff47979594673aa9431133025e8001266d361ea3fe1122",
+          "shape": "8457c40f19fe2a5eddc15123233e3830d7151b09cff23f99ac3b3c5384585d5a",
+          "bytes": 22966,
+          "kind": "classic"
+        },
+        {
           "sha256": "8d105ba31de46042d30656c7e4c52e6dadee793f5b54a2766de8a1fd6980e570",
           "shape": "8d105ba31de46042d30656c7e4c52e6dadee793f5b54a2766de8a1fd6980e570",
           "bytes": 50,
@@ -989,12 +989,6 @@
           "sha256": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
           "shape": "9c9520fb055b87d52f3cd2e6e6beb0bfcbeb93b5a624e9f56d400c87aaa9071a",
           "bytes": 68,
-          "kind": "classic"
-        },
-        {
-          "sha256": "a120b05e07d87fbd60e65816765b2e59295a938e6aa83180a09d2512e259920c",
-          "shape": "dae05a3bf92462a5244e6ea3eea56d04239fa730d297959cfd1535275fdeead4",
-          "bytes": 4054,
           "kind": "classic"
         },
         {
@@ -1016,15 +1010,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "b040a6842e310c5c4741811a227b9c9350c6bd301bac68b88d1b7484fa59a758",
-          "shape": "38aeeb19f15336fd1ebcc03ee18b1329ec7b83fd822b5a1b3a794b0a448a63c1",
-          "bytes": 367,
-          "kind": "classic"
-        },
-        {
           "sha256": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
           "shape": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
           "bytes": 75,
+          "kind": "classic"
+        },
+        {
+          "sha256": "bbd856fbef83c5833a7551e5fd77b0c644653a4a771df2e738936c59e97eedc9",
+          "shape": "1ea7b1481dec5b83372aeed987fa646f2ce32e77565e7fb6e7fd92af5c79be5b",
+          "bytes": 163,
           "kind": "classic"
         },
         {
@@ -1064,6 +1058,18 @@
           "kind": "classic"
         },
         {
+          "sha256": "cbc35df3cf1ceceab7600077e6f0bc90e3792c75a7e16bcb632d8b6cf6dbb282",
+          "shape": "dae05a3bf92462a5244e6ea3eea56d04239fa730d297959cfd1535275fdeead4",
+          "bytes": 4054,
+          "kind": "classic"
+        },
+        {
+          "sha256": "cf137c2e54ac0c9072b67df46b69eb3fa32e3a3264af1a622a596de29b96c175",
+          "shape": "29088172c4bb0efcd6e8db571191813f3fae0f3bbc0fc7b32a6a04c4a1678d52",
+          "bytes": 1812,
+          "kind": "classic"
+        },
+        {
           "sha256": "d3d311dd28c7daca28ec2bc176d9e7d5a61b33c294758872b3e288bbd34bb3ca",
           "shape": "1cc3fc3e7c9998a9e9aaa20475b3e9e204d5116263836e7889adffec6f25c6bd",
           "bytes": 3521,
@@ -1073,12 +1079,6 @@
           "sha256": "d6c712db15c21be0d679e1c1b142b1783eacafa1f0230db80c75778f8ce18f28",
           "shape": "5ddb5558a3889cd41b6158e93e946644b9e5f795f88742cfef65af37b9417528",
           "bytes": 1090,
-          "kind": "classic"
-        },
-        {
-          "sha256": "e0be99be029a6f46a09cd8a576d3d4ff62eef83f740646d36e4a1669cd533655",
-          "shape": "9a9a119e58d2c610a6da99468625f512876fa6c25407acb688683dd58aae0ff5",
-          "bytes": 22678,
           "kind": "classic"
         },
         {
@@ -1213,6 +1213,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:inline_changed; reason: benchmark 2026-12-28: daily re-record"
+    },
+    {
+      "at": "2026-12-29T17:27:21.888Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:inline_changed; reason: benchmark 2026-12-29: daily re-record"
     }
   ]
 }
