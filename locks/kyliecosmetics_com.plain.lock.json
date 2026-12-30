@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-28T20:14:51.280Z",
+  "taken_at": "2026-12-30T17:12:57.565Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -554,14 +554,14 @@
             "default_configuration_id": "2085355762",
             "default_configuration_edited_at": "1781161967"
           },
-          "sha256": "f57d06d3d7cbded8478432a635ac0fbb6d8216e1cc5d9bbc1c631a6d946a1f73",
+          "sha256": "e31c63d4fc12c97c95fdbb03c3787c29b3c8494fb3ebf509c54e031fc4b38b8e",
           "bytes": 16786,
           "integrity": null,
           "names_hosts": [
             "cdn.shopify.com",
             "extensions.shopifycdn.com"
           ],
-          "shape": "f823eb15d3df97d1e4b98d7911dbf06713235de4cd53ac6c3ef54e7fa205e1af",
+          "shape": "9378c2bd6164385ef6c8eab104517c60dfe7817d3e34f55396d902aa2a9fa6c8",
           "shape_strict": "9dc7946dd489c26cc132702f63d7e2ae3c17e06c686d7375c29cff1f6e0e6c1d"
         },
         {
@@ -586,8 +586,8 @@
           "src": "https://static.klaviyo.com/onsite/js/XqQ9Vp/klaviyo.js?company_id=XqQ9Vp",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "f998165a3c27150b8835b5d6626ac346b32ff4c62d57934784f2b455d23fcba1",
-          "bytes": 15126,
+          "sha256": "042b6ec4007a6e2769b4f64deaea5886be3bc4b86f23e98fb58f18fc51d61e43",
+          "bytes": 15096,
           "integrity": null,
           "names_hosts": [
             "a.klaviyo.com",
@@ -598,7 +598,7 @@
             "static-tracking.klaviyo.com"
           ],
           "shape": "6191a2801e9894269b5d69064f9c5781f1578709a1fe32c7e3a7cb422cac3c47",
-          "shape_strict": "d62cda1570dbd27b01f90516bfe418fbcfb5fdde43013d0f175ae39052a885c8"
+          "shape_strict": "ffdfd150ba4e2a78229a195b0c6c3d23211b4850b6f71478046296ac01b436be"
         },
         {
           "key": "https://try.abtasty.com/7d655db3779c4ddeb8db201448618389.js",
@@ -752,12 +752,6 @@
           "sha256": "583e0e4cab8e1228cf576f805d8a7eae62141abb1722e900f4889163f1c75cab",
           "shape": "7317b63eb40e90934d53a247c26eb171c47a775c133b62937a8e7d81b2642fab",
           "bytes": 125302,
-          "kind": "classic"
-        },
-        {
-          "sha256": "5b47e5f65d112d6f8823c273800fbef7468dd59afe8eb4e599879d992a5b8090",
-          "shape": "895b6fe52c0d710f68753ced4a01a3baf9f8ba16bc967233896048ead26454b7",
-          "bytes": 4055,
           "kind": "classic"
         },
         {
@@ -959,6 +953,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "9326d6bdbf56ba88aa3398491c2db36a99ec82ff023ad6f93118f54fc7051d05",
+          "shape": "5e680bb10c02c00cd82e3d6ed1041f66fb50b653b0ab1a416f1b3d34b65ca733",
+          "bytes": 164,
+          "kind": "classic"
+        },
+        {
           "sha256": "9a6f7cc7fafd72e26a884f6ebc148708959db3684b4c2bfa9e7ffacfd0d0f126",
           "shape": "9a6f7cc7fafd72e26a884f6ebc148708959db3684b4c2bfa9e7ffacfd0d0f126",
           "bytes": 54,
@@ -974,12 +974,6 @@
           "sha256": "a070a8303bac5aef29c742c5363723164e31926b773b46a278784a1f04739457",
           "shape": "ceafa62974de5e062ea470e1dcfea36a9bdad461f6dfe9748071a2838273859e",
           "bytes": 1886,
-          "kind": "classic"
-        },
-        {
-          "sha256": "a27948ce9d5775eacd8cde86e325e680501253aeceecc2f96bea4a9180baa9f2",
-          "shape": "5e680bb10c02c00cd82e3d6ed1041f66fb50b653b0ab1a416f1b3d34b65ca733",
-          "bytes": 164,
           "kind": "classic"
         },
         {
@@ -1007,21 +1001,15 @@
           "kind": "handler"
         },
         {
-          "sha256": "ab77ca5baf5859efdde9926c96a2931e50e795b159a664547f3d96907ee207a0",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
+          "sha256": "aafaa88f4056b8542c6cc557193a13fd3fac82ed81d8e73b79dcdebfdaad91dd",
+          "shape": "c21f3b7add74a4ff90cfb72c1369785149ce87380bafdd60c4fa9f70edf2e387",
+          "bytes": 20373,
           "kind": "classic"
         },
         {
           "sha256": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
           "shape": "b6eae8b04633b3010bd43084c9010b59ceb78d139e9c8381ddc1fedf12e66a8b",
           "bytes": 75,
-          "kind": "classic"
-        },
-        {
-          "sha256": "b7e1e9bfc55f55b0ac3d46bb08e51b0909e95a18e3c33cb10695c43d73411201",
-          "shape": "c21f3b7add74a4ff90cfb72c1369785149ce87380bafdd60c4fa9f70edf2e387",
-          "bytes": 20373,
           "kind": "classic"
         },
         {
@@ -1079,6 +1067,12 @@
           "kind": "handler"
         },
         {
+          "sha256": "d05dbf86f369b0ce019c9c0ed4aab50d8f7c193aeb12ecaa6ea5d41307ec2fdd",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
+          "kind": "classic"
+        },
+        {
           "sha256": "d0b64373961bac8a91c8061e5e83abc74f88b84850064dd73a5ecfe80dd72db4",
           "shape": "0e55a4af8560874ac8a03f7a43567dce660ff739e3c70d7c492b8ab7a2de8e17",
           "bytes": 645,
@@ -1112,6 +1106,12 @@
           "sha256": "e74d76a1998bce26f1882c74e1a65d8e591243c53d2585e6e1503f85d17859d6",
           "shape": "850fa872b1b6b746bc90404566685679447e1a01e0ce68f415c6c3c7100e3579",
           "bytes": 37287,
+          "kind": "classic"
+        },
+        {
+          "sha256": "e7979df31ad8fa9cb2b162f5de99277528cf323468ae5f27ff150f054fdd7bda",
+          "shape": "895b6fe52c0d710f68753ced4a01a3baf9f8ba16bc967233896048ead26454b7",
+          "bytes": 4055,
           "kind": "classic"
         },
         {
@@ -1234,10 +1234,7 @@
         "csp:report_only": [
           null
         ]
-      },
-      "inline_alt": [
-        "9aa2e35ebf9b0fad4cac74488cd0d8bc89e435d937938c1e54ac34013e0ce8b3"
-      ]
+      }
     }
   },
   "concurrency": 3,
@@ -1283,6 +1280,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "22 high:script_added, 1 high:inline_changed; reason: benchmark 2026-12-28: daily re-record"
+    },
+    {
+      "at": "2026-12-30T17:12:57.579Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:script_changed; reason: benchmark 2026-12-30: daily re-record"
     }
   ]
 }

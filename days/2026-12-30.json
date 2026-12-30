@@ -1,0 +1,1190 @@
+{
+ "day": "2026-12-30",
+ "scriptwatch": "0.4.5",
+ "results": [
+  {
+   "store": "https://allbirds.com/cart",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 2725,
+   "critical": 0,
+   "high": 2,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "40e29f1f9f4c",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.allbirds.com/cdn/shop/t/4159/assets/cart-drawer-section.perf2.js"
+    },
+    {
+     "id": "68bfe8538fd1",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://allbirds.com/cart",
+   "platform": "Shopify",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 12858,
+   "critical": 0,
+   "high": 6,
+   "notes": 3,
+   "findings": [
+    {
+     "id": "40f44e21de39",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-736740096&cx=c&gtm=4e6cg1, added while the page ran, changed (501755 to 501755 bytes) and names no new host"
+    },
+    {
+     "id": "5c9e243c5e27",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-786649265&cx=c&gtm=4e6cg1, added while the page ran, changed (501755 to 501755 bytes) and names no new host"
+    },
+    {
+     "id": "32003424a27a",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-TH8KRSBJ, added while the page ran, changed (667298 to 667298 bytes) and names no new host"
+    },
+    {
+     "id": "40e29f1f9f4c",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.allbirds.com/cdn/shop/t/4159/assets/cart-drawer-section.perf2.js"
+    },
+    {
+     "id": "2c897bf619a4",
+     "level": "high",
+     "code": "phone_inline_differs",
+     "detail": "the page given to a phone has 1 script(s) a desktop browser is not given, and they put a web address together from pieces or decode one; skimmers do this to hide from scanners"
+    },
+    {
+     "id": "68bfe8538fd1",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 7 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://gymshark.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 1340,
+   "critical": 0,
+   "high": 0,
+   "notes": 1,
+   "findings": []
+  },
+  {
+   "store": "https://gymshark.com",
+   "platform": "Shopify",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 11111,
+   "critical": 0,
+   "high": 4,
+   "notes": 4,
+   "findings": [
+    {
+     "id": "4fa25564d2a3",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://10ef4229c7d0.edge.sdk.awswaf.com/10ef4229c7d0/f2cb19c6a7d6/challenge.js, added while the page ran, changed (725955 to 907362 bytes) and names no new host"
+    },
+    {
+     "id": "9157b993b99f",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://mp.gymshark.com/tags/JS/v2/eu1-ebd2cad076757c498ce604d818b0d8ae/mparticle.js?env=0&plan_id=gymshark_data_plan_shop, added while the page ran, changed (504345 to 504345 bytes) and names no new host"
+    },
+    {
+     "id": "0f58e32cf0fd",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://st.dynamicyield.com/st?sec=8786363&ref=https%3A%2F%2Fus.checkout.gymshark.com%2F&scriptVersion=2.106.0&inHead=true&id=0&jsession=wciwo9ljcwktxbmbbqkj73985iajclfu&isSesNew=true&landingUrl=www.gymshark.com&dyid_server=0&ctx=%7B%22type%22%3A%22HOMEPAGE%22%7D, added while the page ran, changed ("
+    },
+    {
+     "id": "43cbc4fa0182",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.gymshark.com/metrics/, added while the page ran, changed (910328 to 910328 bytes) and names no new host"
+    }
+   ]
+  },
+  {
+   "store": "https://kyliecosmetics.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 3598,
+   "critical": 0,
+   "high": 1,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "dec34d927e4e",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/XqQ9Vp/klaviyo.js?company_id=XqQ9Vp changed (15126 to 15096 bytes)"
+    }
+   ]
+  },
+  {
+   "store": "https://brooklinen.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 4747,
+   "critical": 0,
+   "high": 2,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "e9b7755c3b37",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-930458877 changed (502533 to 502533 bytes) and its code uses 6 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    },
+    {
+     "id": "beab3690ce53",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://brooklinen.com",
+   "platform": "Shopify",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 13004,
+   "critical": 0,
+   "high": 8,
+   "notes": 5,
+   "findings": [
+    {
+     "id": "850a180905e2",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://2b36d2a1092a.cdn4.forter.com/sn/2b36d2a1092a/script.js, added while the page ran, changed (574052 to 578843 bytes) and names no new host"
+    },
+    {
+     "id": "7a9eb37852c4",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-973522331&cx=c&gtm=4e6cg1, added while the page ran, changed (462265 to 462265 bytes) and names no new host"
+    },
+    {
+     "id": "f5307f666bde",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-973522331, added while the page ran, changed (462254 to 462254 bytes) and names no new host"
+    },
+    {
+     "id": "670a876ad713",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=DC-11096279, added while the page ran, changed (436318 to 436318 bytes) and names no new host"
+    },
+    {
+     "id": "b8b8484f29b8",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=G-80JGCF4NMJ, added while the page ran, changed (598126 to 598126 bytes) and names no new host"
+    },
+    {
+     "id": "8fc026bdc14e",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-N3WBV32, added while the page ran, changed (683972 to 684073 bytes) and names no new host"
+    },
+    {
+     "id": "e9b7755c3b37",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-930458877 changed (502533 to 503035 bytes) and its code uses 8 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    },
+    {
+     "id": "beab3690ce53",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.skullcandy.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 3325,
+   "critical": 0,
+   "high": 1,
+   "notes": 3,
+   "findings": [
+    {
+     "id": "b4d3b34e3145",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/Q58vDd/klaviyo.js?company_id=Q58vDd changed (15212 to 15182 bytes)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.burton.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 4606,
+   "critical": 0,
+   "high": 64,
+   "notes": 67,
+   "findings": [
+    {
+     "id": "3cd560700b65",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/VBxQ9i/klaviyo.js?company_id=VBxQ9i changed (13747 to 13717 bytes)"
+    },
+    {
+     "id": "988ffdb4f1e1",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/accordion-group.js?v=38475178617294064691798558901"
+    },
+    {
+     "id": "74f4d0038d7f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-carousel.js?v=52730735770225108591798558901"
+    },
+    {
+     "id": "a5a5154f541a",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-cart.js?v=30551506454348350151798558901"
+    },
+    {
+     "id": "c0b6dcc036e0",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-custom-element.js?v=166085879487581956251798558901"
+    },
+    {
+     "id": "321897fab4fe",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-cycler.js?v=21525716723937485251798558901"
+    },
+    {
+     "id": "aefc769fbebb",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-details-disclosure.js?v=75718277762601428951798558901"
+    },
+    {
+     "id": "4c324687f73f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-event-bus.js?v=120213979582113567311798558901"
+    },
+    {
+     "id": "e3c34a32d295",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-events.js?v=149977624445123325901798558901"
+    },
+    {
+     "id": "325750580dc2",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-listeners.js?v=87240129845085296921798558901"
+    },
+    {
+     "id": "efee0102b65b",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-media.js?v=145747973704402995021798558901"
+    },
+    {
+     "id": "eb050e349efd",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-reactive-state.js?v=61933209685463784261798558901"
+    },
+    {
+     "id": "eb1edfb83c44",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-section-rendering.js?v=125844375017508263241798558901"
+    },
+    {
+     "id": "2403d3ec98ea",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/bao-utils.js?v=90742732358075814381798558901"
+    },
+    {
+     "id": "1bb934fec662",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/blurred-title.js?v=99913818278774751361798558901"
+    },
+    {
+     "id": "324ee489d382",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/burton-forms-address.js?v=93420848476904709191798558901"
+    },
+    {
+     "id": "0912f14811cb",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/burton-forms-core.js?v=76622740995493209761798558901"
+    },
+    {
+     "id": "ca612d31d322",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/burton-forms-subdivision-options.js?v=63258098114125725781798558901"
+    },
+    {
+     "id": "38e76f5a2a51",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/burton-forms-validate.js?v=176156767330544714101798558901"
+    },
+    {
+     "id": "c4396c244c19",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/burton-forms-validators.js?v=69089152811919335551798558901"
+    },
+    {
+     "id": "10df9acca801",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/burton-forms-wrapper.js?v=144655448701443173251798558901"
+    },
+    {
+     "id": "e8ee17716d77",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/cart-carousel.js?v=181875260349719038491798558901"
+    },
+    {
+     "id": "92a0efd7856a",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/cart-count.js?v=105561291094620610201798558901"
+    },
+    {
+     "id": "ec68d5755168",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/cart-item.js?v=18562099208064536851798558901"
+    },
+    {
+     "id": "d9028d0e441f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/cart-upsells.js?v=7008566772774359171798558901"
+    },
+    {
+     "id": "647612dbc4c2",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/circle-cta.js?v=147629886644449685381798558901"
+    },
+    {
+     "id": "132d2d9e0e0b",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/collection-scroll-position.js?v=135671795014220904351798558901"
+    },
+    {
+     "id": "a8197c748414",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/discount-code.js?v=28081788878195824541798558901"
+    },
+    {
+     "id": "57723a86d6cd",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/gift-with-purchase.js?v=144496659255256355051798558901"
+    },
+    {
+     "id": "c642824eb765",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/global.js?v=58707065058282247761798558901"
+    },
+    {
+     "id": "f04eb25d9082",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/header-dropdown.js?v=34476348409885106051798558901"
+    },
+    {
+     "id": "54fc5a901e47",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/header-ticker.js?v=56634970331669919921798558901"
+    },
+    {
+     "id": "926a0152c918",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/lazy-video.js?v=72751212282452983431798558901"
+    },
+    {
+     "id": "3acf6082166f",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/message-ticker-scroller.js?v=70107433066962829001798558901"
+    },
+    {
+     "id": "082b38589f18",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/mobile-menu.js?v=143265584284317017921798558901"
+    },
+    {
+     "id": "2eb073bc70eb",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/mobile-promo-carousel.js?v=63520893883574317151798558901"
+    },
+    {
+     "id": "2fd05d3a0488",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/parallax-image.js?v=68407552361136337351798558901"
+    },
+    {
+     "id": "9205ff3c6706",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/product-card.js?v=10428947340306247801798558901"
+    },
+    {
+     "id": "84a154030d5b",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/product-feed.js?v=74314073069226504351798558901"
+    },
+    {
+     "id": "dfb5ddceddef",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/product-form.js?v=184408981124770210551798558901"
+    },
+    {
+     "id": "1bd6f6217db3",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/product-info.js?v=62853795831663259411798558901"
+    },
+    {
+     "id": "a537be1389e5",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/product-labels.js?v=123860529461973890241798558901"
+    },
+    {
+     "id": "7d0b5f4ec48d",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/product-options.js?v=98205728310245536001798558901"
+    },
+    {
+     "id": "29f927d73b93",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/promo-carousel.js?v=56623298474423718081798558901"
+    },
+    {
+     "id": "30932d12c518",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/push-cart-error.js?v=35144863473639573891798558901"
+    },
+    {
+     "id": "dfb433091075",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/push-cart.js?v=182884166157039491631798558901"
+    },
+    {
+     "id": "6e6bc089fad5",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/quantity-adjuster.js?v=164791595334343789391798558901"
+    },
+    {
+     "id": "794d876e81a1",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/quick-view.js?v=18683037958703827201798558901"
+    },
+    {
+     "id": "e9cfec9d7f85",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/site-drawer.js?v=176656752713342077021798558901"
+    },
+    {
+     "id": "42f94dc1d1d0",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/site-drawers.js?v=25718412252044918341798558901"
+    },
+    {
+     "id": "9bb93f2ef0f9",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/site-modal.js?v=94273845886146856571798558901"
+    },
+    {
+     "id": "a072c3b4609e",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/sticky-header.js?v=154246777818934910841798558901"
+    },
+    {
+     "id": "3d9716476fe7",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/store-switcher.js?v=7276886246521416391798558901"
+    },
+    {
+     "id": "d695383ae10d",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/styled-select.js?v=146548285936570896741798558901"
+    },
+    {
+     "id": "cad90a11cbbd",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/tabs-list.js?v=82462124441086735531798558901"
+    },
+    {
+     "id": "95674812134e",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/tagalys-quick-search.js?v=165448629541803349241798558901"
+    },
+    {
+     "id": "1eb51a263403",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/team-carousel.js?v=50747767125243486511798558901"
+    },
+    {
+     "id": "1706485b4d02",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/vendor-date-fns.js?v=106536665844072533531798558901"
+    },
+    {
+     "id": "c7901bd219a8",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/vendor-keen-slider.js?v=51097834193392103911798558901"
+    },
+    {
+     "id": "c586ebb08bf9",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/wishlist-button.js?v=54891775449233922081798558901"
+    },
+    {
+     "id": "389e303443d4",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/wishlist-modal.js?v=162677449633168731291798558901"
+    },
+    {
+     "id": "301de6aa1e80",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/wishlist.js?v=5469188526966048181798558901"
+    },
+    {
+     "id": "93e4d6a8d0e1",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://www.burton.com/cdn/shop/t/155/assets/youtube-video.js?v=41425002528982485581798558901"
+    },
+    {
+     "id": "eeb87459a98a",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.mvmt.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 2564,
+   "critical": 0,
+   "high": 3,
+   "notes": 4,
+   "findings": [
+    {
+     "id": "64427885d6fd",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/extensions/01a2c7ed-5f21-72d8-a622-beaddbcb4389/regios-automatic-discounts-1714-5af21915b06cd386054512c68ad7607c285ef3530b76b02099d471e6d18ab8bf/assets/regios_add_to_cart_embed.js"
+    },
+    {
+     "id": "7a41338bbdcc",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/extensions/01a2c7ed-5f21-72d8-a622-beaddbcb4389/regios-automatic-discounts-1714-5af21915b06cd386054512c68ad7607c285ef3530b76b02099d471e6d18ab8bf/assets/regios_discounts_embed.js"
+    },
+    {
+     "id": "cf88e5334e6d",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 0 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.olivela.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 5355,
+   "critical": 0,
+   "high": 3,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "ac16307cc4ad",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://cdn.intelligems.io/esm/10bcf7d8ec7b/bundle.js changed (269866 to 269865 bytes) and its code uses 2 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    },
+    {
+     "id": "12f5ee44e783",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/RfL9z2/klaviyo.js?company_id=RfL9z2 changed (15205 to 15175 bytes)"
+    },
+    {
+     "id": "6c0ef0d1a057",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=RfL9z2 changed (15206 to 15176 bytes)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.ruggable.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 2156,
+   "critical": 0,
+   "high": 3,
+   "notes": 2,
+   "findings": [
+    {
+     "id": "2c8d9e3946e4",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://ruggable.com/_next/static/uzdLSHjpmsk37ROsfr6OR/_buildManifest.js"
+    },
+    {
+     "id": "72fe0d866cbb",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://ruggable.com/_next/static/uzdLSHjpmsk37ROsfr6OR/_ssgManifest.js"
+    },
+    {
+     "id": "1932925a9596",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-PQL52XW&l=dataLayer changed (600221 to 600221 bytes) and its code uses 6 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    }
+   ]
+  },
+  {
+   "store": "https://www.puravidabracelets.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 4452,
+   "critical": 0,
+   "high": 4,
+   "notes": 3,
+   "findings": [
+    {
+     "id": "d18ba7fe0846",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://cdn.intelligems.io/esm/74f1b220e7d6/bundle.js changed (277977 to 277976 bytes) and its code uses 2 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    },
+    {
+     "id": "d99cd8bea573",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn.shopify.com/extensions/01a2c2f1-3512-750e-be81-e452a180461b/judgeme-929-83841754efe5c5f9885054d4b0a48135d4ceb8426f3ed34a25eceaa242759bdf/assets/loader.js"
+    },
+    {
+     "id": "52b92264047b",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/JpiXrs/klaviyo.js?company_id=JpiXrs changed (15175 to 15145 bytes)"
+    },
+    {
+     "id": "73f3d5eac27f",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.liquidiv.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 3481,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://www.burrow.com",
+   "platform": "Shopify",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 2692,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://store.ubi.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 4158,
+   "critical": 0,
+   "high": 0,
+   "notes": 1,
+   "findings": []
+  },
+  {
+   "store": "https://www.camelbak.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 2002,
+   "critical": 0,
+   "high": 1,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "f6c4727459a6",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VeWB6c changed (13748 to 13718 bytes)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.helzberg.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 4836,
+   "critical": 0,
+   "high": 0,
+   "notes": 1,
+   "findings": []
+  },
+  {
+   "store": "https://www.helzberg.com",
+   "platform": "SFCC",
+   "mode": "browser",
+   "step": "record",
+   "code": 0,
+   "ms": 22080
+  },
+  {
+   "store": "https://www.loft.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 2473,
+   "critical": 0,
+   "high": 1,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "017540e471fc",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://assets.eshopworld.com/public/extensions/purpur/40960d34-83df-46f1-9008-350c430d9ef1.js changed (563180 to 563177 bytes)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.paulaschoice.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 1639,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://www.ty.com",
+   "platform": "SFCC",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 3051,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://www.heinz.com",
+   "platform": "Next.js",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 2165,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://www.nike.com",
+   "platform": "Next.js",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 4126,
+   "critical": 0,
+   "high": 0,
+   "notes": 1,
+   "findings": []
+  },
+  {
+   "store": "https://www.nike.com",
+   "platform": "Next.js",
+   "mode": "browser",
+   "step": "check",
+   "code": 0,
+   "ms": 16328,
+   "critical": 0,
+   "high": 0,
+   "notes": 7,
+   "findings": []
+  },
+  {
+   "store": "https://www.nintendo.com/us/",
+   "platform": "Next.js",
+   "mode": "plain",
+   "step": "check",
+   "code": 0,
+   "ms": 1329,
+   "critical": 0,
+   "high": 0,
+   "notes": 0,
+   "findings": []
+  },
+  {
+   "store": "https://woocommerce.com/cart/",
+   "platform": "WooCommerce",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 5319,
+   "critical": 1,
+   "high": 2,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "03b757bbdaba",
+     "level": "critical",
+     "code": "inline_names_new_host",
+     "detail": "code written into the page now names js-agent.newrelic.com (named in the code; scriptwatch reads code, it cannot see whether data is sent there)"
+    },
+    {
+     "id": "edd0e017ccaf",
+     "level": "high",
+     "code": "inline_builds_address",
+     "detail": "1 more script(s) in the page now put a web address together from pieces or decode one at run time (string joins, atob, fromCharCode, eval); a skimmer does this to hide where it sends the card"
+    },
+    {
+     "id": "3062c6c09eec",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 3 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://woocommerce.com/cart/",
+   "platform": "WooCommerce",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 13038,
+   "critical": 0,
+   "high": 2,
+   "notes": 3,
+   "findings": [
+    {
+     "id": "12c967fd0001",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VrfsGg, added while the page ran, changed (13748 to 13718 bytes) and names no new host"
+    },
+    {
+     "id": "3062c6c09eec",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.natoli.com",
+   "platform": "WordPress",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 57189,
+   "critical": 0,
+   "high": 3,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "32b0a0320f46",
+     "level": "high",
+     "code": "script_not_checked",
+     "detail": "https://natoli.com/wp-content/plugins/ultimate-member/assets/libs/jquery-form/jquery-form.min.js: could not download it (status 429), so it was not checked"
+    },
+    {
+     "id": "9b22985bcd46",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=G-3CVKMJWCSM changed (555286 to 555788 bytes) and its code uses 8 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    },
+    {
+     "id": "fa7c8133829d",
+     "level": "high",
+     "code": "vendor_script_code_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=GT-578K9RFX changed (559169 to 559169 bytes) and its code uses 7 word(s) it did not use before; it is a vendor file that is often rebuilt, so this is often a publish or a vendor update, but new code is checked whoever ships it"
+    }
+   ]
+  },
+  {
+   "store": "https://www.coca-colastore.com",
+   "platform": "Magento",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 975,
+   "critical": 0,
+   "high": 1,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "e84d50c7de6a",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.coca-colastore.com",
+   "platform": "Magento",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 8712,
+   "critical": 0,
+   "high": 2,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "8a0cec618ab3",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-KQXQMX, added while the page ran, changed (675471 to 675471 bytes) and names no new host"
+    },
+    {
+     "id": "e84d50c7de6a",
+     "level": "high",
+     "code": "inline_changed",
+     "detail": "scripts written into the page: 1 new or changed, 1 gone (often normal: tokens, prices, A/B tests)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.berlinpackaging.com",
+   "platform": "BigCommerce",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 2926,
+   "critical": 0,
+   "high": 1,
+   "notes": 1,
+   "findings": [
+    {
+     "id": "a9fb4b37b235",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn11.bigcommerce.com/r-60554326b5618fc1522d00eb937647f15797d23b/javascript/visitor_stencil.js"
+    }
+   ]
+  },
+  {
+   "store": "https://www.berlinpackaging.com",
+   "platform": "BigCommerce",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 11661,
+   "critical": 0,
+   "high": 4,
+   "notes": 4,
+   "findings": [
+    {
+     "id": "d907b5967b09",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=AW-1069689824&cx=c&gtm=4e6cg1, added while the page ran, changed (501807 to 501807 bytes) and names no new host"
+    },
+    {
+     "id": "33f1d4289e95",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtag/js?id=DC-10286813, added while the page ran, changed (428825 to 428825 bytes) and names no new host"
+    },
+    {
+     "id": "8ddac551f527",
+     "level": "high",
+     "code": "runtime_script_changed",
+     "detail": "https://www.googletagmanager.com/gtm.js?id=GTM-MSCTNT, added while the page ran, changed (674379 to 674379 bytes) and names no new host"
+    },
+    {
+     "id": "a9fb4b37b235",
+     "level": "high",
+     "code": "script_added",
+     "detail": "a new script: https://cdn11.bigcommerce.com/r-60554326b5618fc1522d00eb937647f15797d23b/javascript/visitor_stencil.js"
+    }
+   ]
+  },
+  {
+   "store": "https://www.lacoste.com/us/",
+   "platform": "Custom",
+   "mode": "plain",
+   "step": "check",
+   "code": 3,
+   "ms": 172,
+   "critical": 0,
+   "high": 1,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "912660eba964",
+     "level": "high",
+     "code": "page_not_checked",
+     "detail": "could not read the page (status 403). Nothing on it was checked."
+    }
+   ]
+  },
+  {
+   "store": "https://www.patagonia.com",
+   "platform": "Custom",
+   "mode": "plain",
+   "step": "check",
+   "code": 1,
+   "ms": 1939,
+   "critical": 0,
+   "high": 1,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "3e6d9fc93911",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://try.abtasty.com/814b17ea9b73a9873ef74ca0fda5871a.js changed (10712 to 10712 bytes)"
+    }
+   ]
+  },
+  {
+   "store": "https://www.patagonia.com",
+   "platform": "Custom",
+   "mode": "browser",
+   "step": "check",
+   "code": 1,
+   "ms": 7380,
+   "critical": 0,
+   "high": 1,
+   "notes": 0,
+   "findings": [
+    {
+     "id": "3e6d9fc93911",
+     "level": "high",
+     "code": "script_changed",
+     "detail": "https://try.abtasty.com/814b17ea9b73a9873ef74ca0fda5871a.js changed (10712 to 10712 bytes)"
+    }
+   ]
+  }
+ ]
+}
