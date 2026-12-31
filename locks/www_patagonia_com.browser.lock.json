@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-30T17:20:09.681Z",
+  "taken_at": "2026-12-31T17:34:10.259Z",
   "user_agent": null,
   "strict": true,
   "compare_agents": true,
@@ -17,7 +17,7 @@
       "read_twice": true,
       "phone_only_inline": [
         {
-          "sha256": "2be2d9265284ed96b711bb03c9e5040d45b8acdda91da5f595fbe644a5861249",
+          "sha256": "9b0b5e8d37df394082d7776155b70c84cf12582829e1fe1ba7a3165d902adf80",
           "shape": "48d84cc3f3d22fd9395be4e615497e36940545f0e6cab5180466198656a723c9",
           "bytes": 1048
         },
@@ -32,9 +32,9 @@
           "bytes": 677
         },
         {
-          "sha256": "a4a377fe68bcb320651b1153f33d9c7c0f265948704e65d5c850efdf3a03a066",
-          "shape": "2082aa6eaf4fb92cf64c4722e741499bf214583952e7eddf455a345fa2896771",
-          "bytes": 49645
+          "sha256": "77a6919c31664e3c9b09401990a3d18fdcb8c4653c25a924e724bdc45e1c79b4",
+          "shape": "12a1414f94ef189e1be4bbae347e68dde01ec093319376b1eec184f9152f0340",
+          "bytes": 49178
         },
         {
           "sha256": "452ec81e5bfe588799490fa5aa99a5bd9e0858bef4394ab99a681db9ad417c7f",
@@ -52,7 +52,7 @@
           "bytes": 38
         },
         {
-          "sha256": "7871f7ed746dea8111af4bc7b85f2d5d23459b38963a33d0c30cb42e59118d1f",
+          "sha256": "d9b483f90be243b4aff2e411e1d88b6ed1c3d318841988552647b262e7247969",
           "shape": "aafabf9bec514ea3d93f133e8b67b96d9950b2a1d0bd8836ec2ff8c736a4cc8e",
           "bytes": 235
         },
@@ -72,12 +72,12 @@
           "bytes": 3083
         },
         {
-          "sha256": "5897368e9e5ec023ab05be00bc6ba9c67c43b2bc7101411bd52cb7d0db3869b4",
+          "sha256": "e69593ec05697b7cdcfaae6b74fb0e8d79ebe3543ed2e2d7cd1f20a5b90df78c",
           "shape": "0923e7839945d4f435c5da3366a94b14c1a8ae18fa43b9bf69418f6117d22abc",
           "bytes": 298
         },
         {
-          "sha256": "ccc84f155b549c03e63f95f8d78dd17ad4872f5acaa994681718f3e9926daa56",
+          "sha256": "8c1396c83238be505a9aa855eb26f7b8c62ea34c2adea68af6a33a4ef02e19be",
           "shape": "e1c65b44ddc6a95e578dd944fa84e294eb84cb85fdf208a6777803a7b4f7f6d5",
           "bytes": 445
         },
@@ -87,17 +87,17 @@
           "bytes": 232
         },
         {
-          "sha256": "3d1a3b8a9c3bfd83b5037ccecb217d81af67c02ac35fb25270bb271def4428ca",
+          "sha256": "868755921b37481de6659ee2de26c23f5a746015e1a8b03f9e938647c8980fd6",
           "shape": "21623c586af118f310b1aec17a3abfd8b0f3086d74f43cbfe6b70246e3d8ec0f",
           "bytes": 877
         },
         {
-          "sha256": "3d1a3b8a9c3bfd83b5037ccecb217d81af67c02ac35fb25270bb271def4428ca",
+          "sha256": "868755921b37481de6659ee2de26c23f5a746015e1a8b03f9e938647c8980fd6",
           "shape": "21623c586af118f310b1aec17a3abfd8b0f3086d74f43cbfe6b70246e3d8ec0f",
           "bytes": 877
         },
         {
-          "sha256": "3d1a3b8a9c3bfd83b5037ccecb217d81af67c02ac35fb25270bb271def4428ca",
+          "sha256": "868755921b37481de6659ee2de26c23f5a746015e1a8b03f9e938647c8980fd6",
           "shape": "21623c586af118f310b1aec17a3abfd8b0f3086d74f43cbfe6b70246e3d8ec0f",
           "bytes": 877
         },
@@ -112,29 +112,29 @@
           "bytes": 646
         },
         {
-          "sha256": "06b5bcbc3010b5c6f4cb1ba0ce578d198ecc87164582166ec1139ff134bed472",
+          "sha256": "3a5f7da262179b8d626c3625c68752ae2ba98f6895c86de784fca9d491a7c72b",
           "shape": "c7b70dbf49996176bb52fdc109b32c7668208e70d2b4cd150924edc861a8541c",
           "bytes": 162
         },
         {
-          "sha256": "4bc741803abd097970a1996a45576c1be2c263c3517c1b0bc0556c280ceafab4",
+          "sha256": "4d99b867c5b50315e02529053601849445187039426540b701501dec52168df4",
           "shape": "7b5ace4dc08f89b0fb6e090ee7f80b830457ce620489815a145ce996ec356b56",
           "bytes": 155
         },
         {
-          "sha256": "840bcd24254ce847bbbbf6be1c5068102f3ca7eab61fc22acd109b4804f1f8c5",
+          "sha256": "195eff3685bda394ce9bae34901265fcdcd21ce778544757209bf78f81c8c83d",
           "shape": "f3a62ac28b7c92490da98ca897eb141cb78cf044643c935b3a23c164294e6d92",
           "bytes": 145
         },
         {
-          "sha256": "8f81d45620cd6b31ba405956a471dec2782d64f3b251deade4f854735111b76d",
+          "sha256": "3a315630c79d236f0704b0b2d6f131a623ed3f26351b5447d721ef6c3b79a8a7",
           "shape": "eae4c5782c9c6724a4a2c9c0b56774373eae6fbcb75a162dbf8b16bc3549b34d",
           "bytes": 138
         },
         {
-          "sha256": "387fb3e482fa1167c0f91c1004af9fe3657afabd2e67bea759069bcd3b2da409",
-          "shape": "ce04acde40cfe7c4acb7dfcdeafece99819ecb569d2dafab387422c1ff82451c",
-          "bytes": 537
+          "sha256": "7a48b210e655900db8e4c7fe43c6a5cdf1716b12b782438436bbbf000085ad8d",
+          "shape": "32e3095bc8c7ce1a6be9d08afa1010fd53624f49a59e7cc750113c189fc6347e",
+          "bytes": 563
         },
         {
           "sha256": "e94a0ccd635cc70f1c4d3f5e46f1947256d7180ee9ea82313654e427861cca0f",
@@ -239,14 +239,14 @@
           "src": "https://try.abtasty.com/814b17ea9b73a9873ef74ca0fda5871a.js",
           "host": "try.abtasty.com",
           "kind": "mobile",
-          "sha256": "9a09ab1d60ecab2af821208e873fe4f1e05f4e943c609d51b5c5bc724a87000a",
+          "sha256": "51669236c48c24e8c4e70faa62dc491f89a6e64e63720be70734d681cf175b9c",
           "bytes": 10712,
           "integrity": null,
           "names_hosts": [
             "try.abtasty.com"
           ],
-          "shape": "0e6e3f2208db87f502a4d88f465ea9a49b439ca2ed28315669ef66c06df7f5fc",
-          "shape_strict": "1bd01bdf98a0f190d65324e60b95330b262f97c0de5b1b2f4522d62adb533599"
+          "shape": "fadcd6b65a86a7402183ff49f73aa04a5ddacb55cd81f9403cc3eb67d1afb4e3",
+          "shape_strict": "4431c257a3565ba30102511a9d97d67657837346602521da928212a0f2718cd4"
         },
         {
           "key": "https://www.patagonia.com/media/outage/assets/js/main.js",
@@ -262,7 +262,7 @@
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/internal/jscript/applepay-order-tracking.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/internal/jscript/applepay-order-tracking.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798657838007/internal/jscript/applepay-order-tracking.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "5fbcf82cf006f956b9fdb232175bbb57dc5b4f596ba502f7ee2ddb14780973fa",
@@ -274,7 +274,7 @@
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/internal/jscript/dwac-21.7.1.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/internal/jscript/dwac-21.7.1.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798657838007/internal/jscript/dwac-21.7.1.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
@@ -286,7 +286,7 @@
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/internal/jscript/dwanalytics-22.2.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798657838007/internal/jscript/dwanalytics-22.2.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
@@ -301,7 +301,7 @@
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/js/chunks/main-core-modern.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/js/chunks/main-core-modern.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798657838007/js/chunks/main-core-modern.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "22fa302ec7059e28977fa6924ed644943108dad408792dd5f665046d90a728f5",
@@ -317,7 +317,7 @@
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/js/chunks/main-core.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/js/chunks/main-core.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798657838007/js/chunks/main-core.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "9e4edcaab28350f8c26a4d34f0227f4efb3de203bd4bfc1d39470fea6c47e9ba",
@@ -333,7 +333,7 @@
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/js/main-modern.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/js/main-modern.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798657838007/js/main-modern.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "6f8ebe7eec71706f28b284ec562b14fb5586f8103f53e59ba2073238dec7805d",
@@ -354,7 +354,7 @@
         },
         {
           "key": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/*/js/main.js",
-          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798068588035/js/main.js",
+          "src": "https://www.patagonia.com/on/demandware.static/Sites-patagonia-us-Site/-/en_US/v1798657838007/js/main.js",
           "host": "www.patagonia.com",
           "kind": "mobile",
           "sha256": "bf015ae215f3882d9656d13a9f4d105e599edc26853be68641723e1e020507a2",
@@ -436,6 +436,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:script_changed; reason: benchmark 2026-12-30: daily re-record"
+    },
+    {
+      "at": "2026-12-31T17:34:10.275Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:script_changed; reason: benchmark 2026-12-31: daily re-record"
     }
   ]
 }

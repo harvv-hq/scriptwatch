@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-30T17:13:46.449Z",
+  "taken_at": "2026-12-31T17:27:21.444Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -85,7 +85,7 @@
           "src": "https://cdn-loyalty.yotpo.com/loader/Wz3yVFHte9i9flc6mEhjFw.js?shop=www.skullcandy.com",
           "host": "cdn-loyalty.yotpo.com",
           "kind": "classic",
-          "sha256": "7072c03379aa1e0780bfe49c07ea104dacaecbfd35d9375a3c35b0cb6ddc6fb9",
+          "sha256": "c7495a91f35810f90a2f948b9e9f955b62990e6ed5a5edf5e5f0ba7c1147e627",
           "bytes": 48094,
           "integrity": null,
           "names_hosts": [
@@ -103,15 +103,15 @@
           "src": "https://cdn-widgetsrepository.yotpo.com/v1/loader/DMWE2vqdaiL2vSEKQf2zWCbC2i8wc1uLafmvoCNG?languageCode=en",
           "host": "cdn-widgetsrepository.yotpo.com",
           "kind": "classic",
-          "sha256": "d830ca5b1f3977035930f97e7348cf731b4e80e9dbae251ace8df7203a308516",
-          "bytes": 109583,
+          "sha256": "fc8404235cf615a691df982c7416beb6bdd55395a43f5f0d0d8b27763a14f4f1",
+          "bytes": 109671,
           "integrity": null,
           "names_hosts": [
             "cdn-widgetsrepository.yotpo.com",
             "www.w3.org"
           ],
-          "shape": "92a7db77dce174f7bd87533703dcb1eea5e4fc30c592c915613ec0ed33c2e0e8",
-          "shape_strict": "0ab770963f6ac5a2527b0a8a383ef91ce7e1ee9283326b3e0e46de2854624584"
+          "shape": "49e015393779517a7e86af07b2dc01b5e835f66832ad83a5e56a66a50332a7d1",
+          "shape_strict": "5b4de2363d6ba31701b0510dac6750178d0c73bac87f83116014c70ef27dca0d"
         },
         {
           "key": "https://cdn-widgetsrepository.yotpo.com/v1/loader/Wz3yVFHte9i9flc6mEhjFw",
@@ -319,7 +319,7 @@
           "src": "https://static.klaviyo.com/onsite/js/Q58vDd/klaviyo.js?company_id=Q58vDd",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "e5b6007cf35d0d51f8c6313c33a7759bd2e84484ab6dfb1a618e2b8371608ddd",
+          "sha256": "5efffd236a754cc838a4140b663501fb369a3e0435745844f708617348f5addc",
           "bytes": 15182,
           "integrity": null,
           "names_hosts": [
@@ -331,7 +331,7 @@
             "static-tracking.klaviyo.com"
           ],
           "shape": "5e52dea643eefe24f35517131933278759bdc08bb77951a32b7abb60bd2cbb17",
-          "shape_strict": "f222831ad74853c2dabab3cf6c08fe2191feac6955d5f9991965e983ee3816f7"
+          "shape_strict": "becc1feaaa6236e986df6d9266798fc57356e9a46a91d300a4441edb9600e90a"
         },
         {
           "key": "https://www.skullcandy.com/cdn/shop/t/3/assets/bootstrap.bundle.min.js",
@@ -595,7 +595,7 @@
             "default_configuration_id": "3839426617",
             "default_configuration_edited_at": "1797279762"
           },
-          "sha256": "0a0213140e82ecb293b42d55862291112dda0be95260b7886785c11391bddc0f",
+          "sha256": "2e3d119d2704f641aeffc190dc5695169b18f53f91c5ff2c479e85dcf81496e8",
           "bytes": 16841,
           "integrity": null,
           "names_hosts": [
@@ -603,7 +603,7 @@
             "extensions.shopifycdn.com",
             "fonts.shopifycdn.com"
           ],
-          "shape": "75911f514472e7d0fd5ea0bcf3c61c9efd473ec84f4f70cb0cf067fc2bcf9428",
+          "shape": "82eef6cff787ff421dad7d23116e2d780514821ab7736d72d8b2bcedb2bbe174",
           "shape_strict": "2dbd5d70503707644f67e6ccc8a95bb6e0c06896097f7850f4abdd8a84970b18"
         }
       ],
@@ -621,10 +621,11 @@
           "kind": "classic"
         },
         {
-          "sha256": "0f7a41a29cc1701acc3cca45eb4de08ea7010c9e3916e1bf843903bac26a2676",
-          "shape": "9d94494c2b97db33b4690f3193cc4089b6534afdb05cd7f0eaaeb6cd6cdf83fa",
-          "bytes": 4055,
-          "kind": "classic"
+          "sha256": "082f4dd6481dac1643e7d3b3cc5bc183c7fbd1b743c4129e12ef4a29a92ae326",
+          "shape": "b6d2a334aa2415f1f5cce975b957529f1f3dc83c6c456390ca25badb49c516a5",
+          "bytes": 175115,
+          "kind": "classic",
+          "builds_address": true
         },
         {
           "sha256": "104264e0887dc96d33b9d2d3dae3842a269d5b1dc678305b8a5c9c88f2b1ca0a",
@@ -639,15 +640,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "143732decef4d006f5974b107352123377fe619b0cc246f0efc8e8977b41ab5c",
-          "shape": "484c2cfb36e22605949cb6c760cba454439024eb818aeb61aa6aeac570802c16",
-          "bytes": 164,
-          "kind": "classic"
-        },
-        {
           "sha256": "15052a94a912ce722866c44ff093237c10192080f51cdeddaa291bffefdc54c2",
           "shape": "9aedb476f7bc514a5c8432cce0846976183fa86ea5f514a44e70ef542e2b5121",
           "bytes": 48,
+          "kind": "classic"
+        },
+        {
+          "sha256": "16ad1cbe12ec2d1e2aa5b856b9b219211fa3acee8f287800a0e328e513a6133b",
+          "shape": "dbfe905cd7579dc7316b78fcc2ac23a7e7357cc35ecf99cab4307a5a40883c94",
+          "bytes": 15706,
           "kind": "classic"
         },
         {
@@ -717,6 +718,12 @@
           "kind": "handler"
         },
         {
+          "sha256": "3821a4f85c7a67b02b05be840aaaf043630c9b7089bce1f0eff404006d8e6de9",
+          "shape": "9d94494c2b97db33b4690f3193cc4089b6534afdb05cd7f0eaaeb6cd6cdf83fa",
+          "bytes": 4055,
+          "kind": "classic"
+        },
+        {
           "sha256": "3a5c1ec3a7ae1ff2122f60d7f2f16981bb2ebf142d1975a34d335a4b207dca8d",
           "shape": "8b4b22b997084223da874e0814a3960b7c795f4e13554e49fc2152aeac57fc7c",
           "bytes": 302,
@@ -738,12 +745,6 @@
           "sha256": "4d337f702f74024d5f06a2cb115adbeb549d5a8216eb1bc6ef393501ad897d9b",
           "shape": "28fc606c9962db9c19d52fa9182e350c864182af1f823cc196c08e6c7cac43c3",
           "bytes": 1263,
-          "kind": "classic"
-        },
-        {
-          "sha256": "4f5d4aca4f8b390af6c99c40eeeec696db1bed940975b98baf42a3b014752143",
-          "shape": "dbfe905cd7579dc7316b78fcc2ac23a7e7357cc35ecf99cab4307a5a40883c94",
-          "bytes": 15706,
           "kind": "classic"
         },
         {
@@ -777,15 +778,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "6101bc62c756493e6b315ae8e11b1191f8105e28f9234a344e9e88e58da810e1",
-          "shape": "bb51c4c207e69848305314be719bd7dfdc1bee3f8668516f9a0f08e24d55d517",
-          "bytes": 6070,
+          "sha256": "5c4ef18a96505d5761a6cd2c10309c1dab2e7d0eeae5b46472d6152ef7bc4461",
+          "shape": "484c2cfb36e22605949cb6c760cba454439024eb818aeb61aa6aeac570802c16",
+          "bytes": 164,
           "kind": "classic"
         },
         {
-          "sha256": "655b0f73fa4664a5867d7c901bc9aa58ce9f879a74e5e1ecd9d05f0b145a705c",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
+          "sha256": "6101bc62c756493e6b315ae8e11b1191f8105e28f9234a344e9e88e58da810e1",
+          "shape": "bb51c4c207e69848305314be719bd7dfdc1bee3f8668516f9a0f08e24d55d517",
+          "bytes": 6070,
           "kind": "classic"
         },
         {
@@ -878,13 +879,6 @@
           "shape": "932f5a0fa9e47dcc49a75bf2ad197d4d7630991253b620629489850e2fcaaef3",
           "bytes": 80,
           "kind": "classic"
-        },
-        {
-          "sha256": "98bb5f06cf6de7f3ec5d654048aaeeb4991420c9dd9b561437525c7d755dfc90",
-          "shape": "f2ef8c9911f4377d008ce12bd01fcf226de8648a5e543da0c8e44b31f3a0de84",
-          "bytes": 174431,
-          "kind": "classic",
-          "builds_address": true
         },
         {
           "sha256": "9a6f7cc7fafd72e26a884f6ebc148708959db3684b4c2bfa9e7ffacfd0d0f126",
@@ -993,6 +987,12 @@
           "sha256": "cebe59547d5fa1b1c540d2d3ca9bea8da008cf0be5e66a1fa2a012f08780a2fc",
           "shape": "cebe59547d5fa1b1c540d2d3ca9bea8da008cf0be5e66a1fa2a012f08780a2fc",
           "bytes": 922,
+          "kind": "classic"
+        },
+        {
+          "sha256": "d217e9b3f9060e4146661a1c0a050270d77a0f06bd351413157b6b2fd5c55486",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
           "kind": "classic"
         },
         {
@@ -1153,6 +1153,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:script_changed; reason: benchmark 2026-12-30: daily re-record"
+    },
+    {
+      "at": "2026-12-31T17:27:21.463Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "2 high:script_changed, 1 high:inline_changed; reason: benchmark 2026-12-31: daily re-record"
     }
   ]
 }

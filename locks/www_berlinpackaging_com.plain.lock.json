@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-30T17:19:15.217Z",
+  "taken_at": "2026-12-31T17:33:13.415Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -107,8 +107,8 @@
           "shape_strict": "0262d04aea453a8510a57802d7c4f35395fbce9efea163ed8b9edbdfdfb92984"
         },
         {
-          "key": "https://cdn11.bigcommerce.com/r-60554326b5618fc1522d00eb937647f15797d23b/javascript/visitor_stencil.js",
-          "src": "https://cdn11.bigcommerce.com/r-60554326b5618fc1522d00eb937647f15797d23b/javascript/visitor_stencil.js",
+          "key": "https://cdn11.bigcommerce.com/r-5866d219fbc8b44d61207ed8ba6c90482ba2657b/javascript/visitor_stencil.js",
+          "src": "https://cdn11.bigcommerce.com/r-5866d219fbc8b44d61207ed8ba6c90482ba2657b/javascript/visitor_stencil.js",
           "host": "cdn11.bigcommerce.com",
           "kind": "classic",
           "sha256": "039bd6e8e3957d061a22d2987a26998574744e243834dc71affe60922455fa21",
@@ -120,8 +120,8 @@
           "builds_address": true
         },
         {
-          "key": "https://cdn11.bigcommerce.com/s-neo29sbo9q/stencil/5dc559b0-e104-013f-b635-3eb0c459c69c/e/b4587ae0-9df9-013e-46b0-5223db2fabfb/dist/theme-bundle.head_async.js?v1.15.2=",
-          "src": "https://cdn11.bigcommerce.com/s-neo29sbo9q/stencil/5dc559b0-e104-013f-b635-3eb0c459c69c/e/b4587ae0-9df9-013e-46b0-5223db2fabfb/dist/theme-bundle.head_async.js?v1.15.2",
+          "key": "https://cdn11.bigcommerce.com/s-neo29sbo9q/stencil/ee87b4b0-e743-013f-2d5e-52068fea159f/e/b4587ae0-9df9-013e-46b0-5223db2fabfb/dist/theme-bundle.head_async.js?v1.15.2=",
+          "src": "https://cdn11.bigcommerce.com/s-neo29sbo9q/stencil/ee87b4b0-e743-013f-2d5e-52068fea159f/e/b4587ae0-9df9-013e-46b0-5223db2fabfb/dist/theme-bundle.head_async.js?v1.15.2",
           "host": "cdn11.bigcommerce.com",
           "kind": "classic",
           "sha256": "8f9e26257c92d35992b9e5c9c83f29adaf9c25f1a4fa605270daa01fac789125",
@@ -132,8 +132,8 @@
           "shape_strict": "1be5538620ab7a8aa34af71bd1bd8849155cd349a58a7e53600ba7f94f02733b"
         },
         {
-          "key": "https://cdn11.bigcommerce.com/s-neo29sbo9q/stencil/5dc559b0-e104-013f-b635-3eb0c459c69c/e/b4587ae0-9df9-013e-46b0-5223db2fabfb/dist/theme-bundle.main.js",
-          "src": "https://cdn11.bigcommerce.com/s-neo29sbo9q/stencil/5dc559b0-e104-013f-b635-3eb0c459c69c/e/b4587ae0-9df9-013e-46b0-5223db2fabfb/dist/theme-bundle.main.js",
+          "key": "https://cdn11.bigcommerce.com/s-neo29sbo9q/stencil/ee87b4b0-e743-013f-2d5e-52068fea159f/e/b4587ae0-9df9-013e-46b0-5223db2fabfb/dist/theme-bundle.main.js",
+          "src": "https://cdn11.bigcommerce.com/s-neo29sbo9q/stencil/ee87b4b0-e743-013f-2d5e-52068fea159f/e/b4587ae0-9df9-013e-46b0-5223db2fabfb/dist/theme-bundle.main.js",
           "host": "cdn11.bigcommerce.com",
           "kind": "classic",
           "sha256": "ccbba3efa913e88665b90182d002390946d0f54e29652c2119a9825edccf9e8e",
@@ -326,6 +326,12 @@
           "kind": "classic"
         },
         {
+          "sha256": "0c050cbfcfbb709f957ba98c747330d6057d673ebd775adb6b00bf0ce50c5f8b",
+          "shape": "b4ce78d2c542e7355b85b922f419840e2ded62667e94a21b4f1c7886eebdb1bf",
+          "bytes": 168,
+          "kind": "classic"
+        },
+        {
           "sha256": "1533e409ed3500ba7241bec7b5f0c45ca24e5774e5e03da6f244abef202c2ab9",
           "shape": "f4499d386d268c606870b1f1c44318b66c1437a99c3ce90acb4cc158de90f65a",
           "bytes": 125,
@@ -356,6 +362,12 @@
           "kind": "handler"
         },
         {
+          "sha256": "23a5615bc21bb27306a4407d3e7579ad6347e9584c5ed4292bb572658cf6f778",
+          "shape": "450e886bdcc42ebd1032f43a804af678bb95f57a95dd5be487728b6cbffd93aa",
+          "bytes": 649,
+          "kind": "classic"
+        },
+        {
           "sha256": "2844fe1ebde1be38d9f0f17b5fe1ebf6d1a9cc882046077f9b88605ea3431afb",
           "shape": "2844fe1ebde1be38d9f0f17b5fe1ebf6d1a9cc882046077f9b88605ea3431afb",
           "bytes": 47,
@@ -380,21 +392,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "3baed04d1c5b92b68f8fc4ef4762dd46f10b1db50f286142e1b8aeba909f9b71",
-          "shape": "e1c4399954541fd325612577e14f8b18501fce8ef7b28894e81ec530ddd8ee2a",
-          "bytes": 3826,
-          "kind": "classic"
-        },
-        {
           "sha256": "40fd5abe516780405a47f052b4122c7b876c0dc78d4fdf5cb3dbef1c134fde09",
           "shape": "40fd5abe516780405a47f052b4122c7b876c0dc78d4fdf5cb3dbef1c134fde09",
           "bytes": 1510,
-          "kind": "classic"
-        },
-        {
-          "sha256": "411c8614aa488119531b633cf6320f9816414edf0b99d6b9fb07a900061c6282",
-          "shape": "77ff2dd6632d9c3428de8c52696b9dce5ce8e25901ab660d9c3078614b547f2e",
-          "bytes": 794,
           "kind": "classic"
         },
         {
@@ -410,27 +410,28 @@
           "kind": "classic"
         },
         {
-          "sha256": "4a437838caaa212d5aee23702ce1016af28854c7fe54fe65e03baf3455fd35c0",
-          "shape": "b4ce78d2c542e7355b85b922f419840e2ded62667e94a21b4f1c7886eebdb1bf",
-          "bytes": 168,
-          "kind": "classic"
-        },
-        {
           "sha256": "4e38c5b03d1804b081d15ac4ef6de90ebb24d0e3e5492589b66932ceba5afdde",
           "shape": "cb8035579693d27b47d0d2976077758c248765e720b9324d0366eb79a9f04c27",
           "bytes": 5431,
           "kind": "module"
         },
         {
-          "sha256": "4edbb6a1c1ff502fa34c80086886a81c16b0c20ce997aa611047a95283f0ecfb",
-          "shape": "450e886bdcc42ebd1032f43a804af678bb95f57a95dd5be487728b6cbffd93aa",
-          "bytes": 649,
-          "kind": "classic"
+          "sha256": "53cd651388c616340175f58bcf6a87b01ff7cba24a816488adcae5e627597dfa",
+          "shape": "7cb31baf514d0744221754e284ecda817d1605e34ebdfe074fc55b38b528953b",
+          "bytes": 896,
+          "kind": "classic",
+          "builds_address": true
         },
         {
           "sha256": "5e6482f3363981575c5f084759664f7193abbfe08752e464f71c2dbf31730c90",
           "shape": "dcaa9ee58851cd65adb590f5e4efc8bb1f8a59417bae226bf89fc3959426722d",
           "bytes": 937,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6554d5df2bb9360799ce5b9db9c744117bdef5f01ce458caedb94a8aea3e0c5f",
+          "shape": "ebbc73a3116d7615a2491e9dfabf64ebc6133e65c4095a985b33eafacaa0a0ce",
+          "bytes": 3963,
           "kind": "classic"
         },
         {
@@ -443,6 +444,12 @@
           "sha256": "7f4ba7af0792b328f71c4913fae13d1b010ee30eda1d79bb719a40f92a53e891",
           "shape": "7f4ba7af0792b328f71c4913fae13d1b010ee30eda1d79bb719a40f92a53e891",
           "bytes": 373,
+          "kind": "classic"
+        },
+        {
+          "sha256": "82aa17ab148dad5c8e7875040afeaf83611bb09dd03092b9e737e0f4e286bdf3",
+          "shape": "77ff2dd6632d9c3428de8c52696b9dce5ce8e25901ab660d9c3078614b547f2e",
+          "bytes": 794,
           "kind": "classic"
         },
         {
@@ -480,13 +487,6 @@
           "shape": "4a0484de848aa0bd40e5745be2ee6cfabf90235fdbdd6fe2fb5473f72a03071e",
           "bytes": 6259,
           "kind": "classic"
-        },
-        {
-          "sha256": "b094e83b6291b9da46e87fcd5e001a14883a6b656da8c09691800a68221f5b8e",
-          "shape": "7cb31baf514d0744221754e284ecda817d1605e34ebdfe074fc55b38b528953b",
-          "bytes": 896,
-          "kind": "classic",
-          "builds_address": true
         },
         {
           "sha256": "bc717cc6f9a817f645596c0cf8741090873930e26534e78772ca72d6a97f886d",
@@ -555,15 +555,15 @@
           "kind": "classic"
         },
         {
-          "sha256": "e94fe130f2ccb9603e2566688c078b82e05f34a6b65245c104ad80bd6c648cf5",
-          "shape": "a6b06fc08b75a672f8d126c778a1f7d9970f5deb18409821584cf16380fe5a93",
-          "bytes": 4887,
+          "sha256": "e88686b6953f91b91327f93fc2222ddf5c7208006e9d50acab477f41660dca68",
+          "shape": "416a6237dda09530ce3c707b23020b74b0893b0e9834f0408ebc6adcc1f626f5",
+          "bytes": 384,
           "kind": "classic"
         },
         {
-          "sha256": "fc871f27f0f37c3cc9db1ab45f797acf034239544a8f9777f2316655ea858623",
-          "shape": "416a6237dda09530ce3c707b23020b74b0893b0e9834f0408ebc6adcc1f626f5",
-          "bytes": 384,
+          "sha256": "e94fe130f2ccb9603e2566688c078b82e05f34a6b65245c104ad80bd6c648cf5",
+          "shape": "a6b06fc08b75a672f8d126c778a1f7d9970f5deb18409821584cf16380fe5a93",
+          "bytes": 4887,
           "kind": "classic"
         },
         {
@@ -582,7 +582,6 @@
       "inline_names_hosts": [
         "10286813.fls.doubleclick.net",
         "acsbapp.com",
-        "aesearch.americaneagle.com",
         "api.segment.io",
         "aws.berlinpackaging.com",
         "berlinpackaging.my.salesforce-scrt.com",
@@ -591,8 +590,9 @@
         "cdn.segment.com",
         "cdn11.bigcommerce.com",
         "ecommplugins-scripts.trustpilot.com",
-        "recs.americaneagle.com",
-        "tracking.americaneagle.com",
+        "freund.lusearchapi-na.hawksearch.com",
+        "freund.recs-na.hawksearch.com",
+        "freund.tracking-na.hawksearch.com",
         "us-content.vergic.com",
         "www.berlinpackaging.com",
         "www.googletagmanager.com",
@@ -675,6 +675,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:script_added; reason: benchmark 2026-12-30: daily re-record"
+    },
+    {
+      "at": "2026-12-31T17:33:13.434Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 critical:inline_names_new_host, 3 high:script_added, 1 high:inline_changed; reason: benchmark 2026-12-31: daily re-record"
     }
   ]
 }
