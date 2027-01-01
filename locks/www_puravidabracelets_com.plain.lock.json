@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "taken_at": "2026-12-31T17:27:51.775Z",
+  "taken_at": "2027-01-01T17:40:25.470Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
@@ -56,20 +56,6 @@
           "builds_address": true
         },
         {
-          "key": "https://cdn.shopify.com/extensions/01a2a014-baaf-7180-9ed9-1b8b9df8bc85/rivo-loyalty-rewards-referrals-852-3dd42172b11bfc6b19ed044bba8c471b00a1e9fc46b17a7ba5df0d9f73090187/assets/rivo-app-embed.js",
-          "src": "https://cdn.shopify.com/extensions/01a2a014-baaf-7180-9ed9-1b8b9df8bc85/rivo-loyalty-rewards-referrals-852-3dd42172b11bfc6b19ed044bba8c471b00a1e9fc46b17a7ba5df0d9f73090187/assets/rivo-app-embed.js",
-          "host": "cdn.shopify.com",
-          "kind": "classic",
-          "sha256": "06f445757a1ddd758b7477c64cb87c8c576bbc8328443abeae6fa44ed67457ea",
-          "bytes": 5778,
-          "integrity": null,
-          "names_hosts": [
-            "cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js"
-          ],
-          "shape": "163d4a55cbf2693f4fad05a87962adb1702c97472368e32a2069974847f9478a",
-          "shape_strict": "3cb26f403041beddf09decfefce6f6e69a0e9106d8f9c0177090062f3fa49aa3"
-        },
-        {
           "key": "https://cdn.shopify.com/extensions/01a2cbd0-c961-716a-ad85-ae2ef2c511fa/gdpr-cookie-consent-447-da34cf173bc29408d0fde6dd40e0778910cd9b6629f27317e6fb48dca4409686/assets/pandectes-core-latest.js",
           "src": "https://cdn.shopify.com/extensions/01a2cbd0-c961-716a-ad85-ae2ef2c511fa/gdpr-cookie-consent-447-da34cf173bc29408d0fde6dd40e0778910cd9b6629f27317e6fb48dca4409686/assets/pandectes-core-latest.js",
           "host": "cdn.shopify.com",
@@ -105,6 +91,20 @@
           ],
           "shape": "78d1742b6a1a1e450d4c02f37661a75e2f684fe27e6467397ae529ca4e874293",
           "shape_strict": "26a4ecfeac638af9dfc85d477e2603cc92daedd0aa42937e4f2a3ca890d2d84d"
+        },
+        {
+          "key": "https://cdn.shopify.com/extensions/01a2cdc1-210b-7d3a-bd55-59b5ef377bb4/rivo-loyalty-rewards-referrals-853-7ffe9df9407686f13a831774a7b6dd3a061ccb092f5d07ad804f01cfff753925/assets/rivo-app-embed.js",
+          "src": "https://cdn.shopify.com/extensions/01a2cdc1-210b-7d3a-bd55-59b5ef377bb4/rivo-loyalty-rewards-referrals-853-7ffe9df9407686f13a831774a7b6dd3a061ccb092f5d07ad804f01cfff753925/assets/rivo-app-embed.js",
+          "host": "cdn.shopify.com",
+          "kind": "classic",
+          "sha256": "06f445757a1ddd758b7477c64cb87c8c576bbc8328443abeae6fa44ed67457ea",
+          "bytes": 5778,
+          "integrity": null,
+          "names_hosts": [
+            "cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js"
+          ],
+          "shape": "163d4a55cbf2693f4fad05a87962adb1702c97472368e32a2069974847f9478a",
+          "shape_strict": "3cb26f403041beddf09decfefce6f6e69a0e9106d8f9c0177090062f3fa49aa3"
         },
         {
           "key": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
@@ -189,7 +189,7 @@
           "src": "https://static.klaviyo.com/onsite/js/JpiXrs/klaviyo.js?company_id=JpiXrs",
           "host": "static.klaviyo.com",
           "kind": "classic",
-          "sha256": "4c3d49c308cd25f27ffcdc5f4b42249e40186ddc5dcb1f98abdd7835ae5c2488",
+          "sha256": "8943b3759b590f78cd2cf77cee610eebc9980e51486ed216f1b6900307d00e21",
           "bytes": 15145,
           "integrity": null,
           "names_hosts": [
@@ -201,14 +201,14 @@
             "static-tracking.klaviyo.com"
           ],
           "shape": "6fb5ae17828701c1674b1d2a53fae3b1247869298b651758f613314723f8513e",
-          "shape_strict": "1a9db7d1cf6e70004fe41e20927b9ccf7694ebff0bc938ed78763067b11ab23a"
+          "shape_strict": "2e278c702ceb4fe1d33d0702e8220ddf07991ad8287017c224b1b35135772838"
         },
         {
           "key": "https://www.puravidabracelets.com/apps/cm/v1/load?source=embed",
           "src": "https://www.puravidabracelets.com/apps/cm/v1/load?source=embed",
           "host": "www.puravidabracelets.com",
           "kind": "classic",
-          "sha256": "b92aceb09c1c163df574bae887c0fb8b8caf0ebf5048bec2ecd6207b61e7d9f1",
+          "sha256": "5828731e82407121507827ca746998d61cb17ee088ed9913142ec6ed85dabbb8",
           "bytes": 840,
           "integrity": null,
           "names_hosts": [
@@ -386,12 +386,6 @@
       ],
       "inline": [
         {
-          "sha256": "034f4438a1ec481476873b60759b1d604517548fa148081eaa26ba05a7aac458",
-          "shape": "41375fe28be1ab3589a78f3a1afcbdbfda6f0f9fc8099d0bfb5c1957b8503da6",
-          "bytes": 167,
-          "kind": "classic"
-        },
-        {
           "sha256": "058d2615e017efe16150f6a19441c6432910f1f8febdbc56757ed0c61dc8985b",
           "shape": "e972eb2a9ea93bef23ae7101cc4ffd3c1efdd8e1b5eeffdd32da5374bbade612",
           "bytes": 329,
@@ -494,15 +488,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "57d63594392f72bd76b949d7a97fd11ea21bf834d013a2ba66bdfe21c4524781",
-          "shape": "0a20ec10a80c377c6398bd611072726c9444cb0008cd542e2301eb965a1ed8c2",
-          "bytes": 1809,
-          "kind": "classic"
-        },
-        {
-          "sha256": "5f0795a21cd208237d2e124b0cffd477628d49410ba0cb10527eb20aef5d2cfe",
-          "shape": "82908172d98eb1662138477793b46d30e98a61092ff25613d077a5317e7e2116",
-          "bytes": 79230,
+          "sha256": "63f00bdfab8a7e6a276fda0f7b4d44c9620ebdc0fe0ea99d460ef98a83addee3",
+          "shape": "41375fe28be1ab3589a78f3a1afcbdbfda6f0f9fc8099d0bfb5c1957b8503da6",
+          "bytes": 167,
           "kind": "classic"
         },
         {
@@ -515,6 +503,18 @@
           "sha256": "682271cb926e4b1b7e7c432e32b4e877e05a9925bd8ca3159d9eb70026aeecf4",
           "shape": "682271cb926e4b1b7e7c432e32b4e877e05a9925bd8ca3159d9eb70026aeecf4",
           "bytes": 250,
+          "kind": "classic"
+        },
+        {
+          "sha256": "69f9b9c801933608ac862d8dd41ad3938e1e144da967f9a4fd8743cda60b1d1d",
+          "shape": "2e72c434ec0e94bbff3e9da2f887edf8c195fb0e15625476299304aeca806c90",
+          "bytes": 78929,
+          "kind": "classic"
+        },
+        {
+          "sha256": "6b083706e3afc57996d55b93c8e268c3fe80f2405ffb5ed62ace5d03e82b0b0d",
+          "shape": "0c1ea3bc4e6c8656c474b9e3654c08793677d4deda46b50f552614b9c6e62e71",
+          "bytes": 206632,
           "kind": "classic"
         },
         {
@@ -3512,9 +3512,9 @@
           "kind": "classic"
         },
         {
-          "sha256": "78678d517d1a93c27461aaaf3a756b0686e88d6d9dac68416b7d2c7855c86d48",
-          "shape": "0c1ea3bc4e6c8656c474b9e3654c08793677d4deda46b50f552614b9c6e62e71",
-          "bytes": 206632,
+          "sha256": "7a0dbd1968c8e649cc5d618b3bae527d641f3300485487dd4bccd35e3faea8bb",
+          "shape": "917480aaee45d1b530e7e88116a1b24465dd48b4a6108f2b3ee8ee4386ac9359",
+          "bytes": 4059,
           "kind": "classic"
         },
         {
@@ -3551,6 +3551,12 @@
           "sha256": "82091488863909741b29bbc8d68ca3a686b6cf958ae3f91e094870a0346cfea0",
           "shape": "b314d427821d5f1d7268be2dc6a8ad04df0bc3d907480bbfe71257c15c7a8428",
           "bytes": 1577,
+          "kind": "classic"
+        },
+        {
+          "sha256": "835da248b773cabc72fe13d7bda6b3b6976eb343d4743e5e929fb76eab751344",
+          "shape": "0a20ec10a80c377c6398bd611072726c9444cb0008cd542e2301eb965a1ed8c2",
+          "bytes": 1809,
           "kind": "classic"
         },
         {
@@ -3596,12 +3602,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "a29cdd795fa5be3633435f6f8f43dbf102181c985d913ad3d1d9caa9e952e865",
-          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
-          "bytes": 367,
-          "kind": "classic"
-        },
-        {
           "sha256": "a4a47ce2d696e7acbfe3b7556bf42719671051cfa09c76c14f31c0113904e7fa",
           "shape": "ff66132967dcda0b09a678402f5ffcbe09636eb7922a2a45141b4d9571cd5887",
           "bytes": 888,
@@ -3611,12 +3611,6 @@
           "sha256": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
           "shape": "a57dcbfb170a8db671c576acfa2164ba79e12dc323d910084d6a13aa1c87a2ea",
           "bytes": 109,
-          "kind": "classic"
-        },
-        {
-          "sha256": "a6588a5dd385a6e85c577853e3e09137426d543e4bef5cbe36c402d05ee48956",
-          "shape": "917480aaee45d1b530e7e88116a1b24465dd48b4a6108f2b3ee8ee4386ac9359",
-          "bytes": 4059,
           "kind": "classic"
         },
         {
@@ -3773,6 +3767,12 @@
           "sha256": "faa65f6109f1e71a3818dd0867602ade22d26ee2519494fccf81fdea640ed09a",
           "shape": "9aa2e35ebf9b0fad4cac74488cd0d8bc89e435d937938c1e54ac34013e0ce8b3",
           "bytes": 1270,
+          "kind": "classic"
+        },
+        {
+          "sha256": "fb625d310ba91aa00bd6a68230f3b5b8113c3a633e3ea02e1f14750f64f565d9",
+          "shape": "f5c471cd06050f0c9fe3797f849dfa2abd17b7cbf50d985f9a1225fec4bd9386",
+          "bytes": 367,
           "kind": "classic"
         }
       ],
@@ -3932,6 +3932,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:vendor_script_code_changed, 2 high:script_added, 1 high:script_changed, 1 high:inline_changed; reason: benchmark 2026-12-31: daily re-record"
+    },
+    {
+      "at": "2027-01-01T17:40:25.490Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:script_added, 1 high:script_changed, 1 high:inline_changed; reason: benchmark 2027-01-01: daily re-record"
     }
   ]
 }
