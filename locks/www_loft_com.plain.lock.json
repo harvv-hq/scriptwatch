@@ -1,12 +1,12 @@
 {
   "version": 3,
-  "taken_at": "2027-01-01T17:41:28.207Z",
+  "taken_at": "2027-01-02T16:31:50.066Z",
   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
   "strict": true,
   "compare_agents": true,
   "pages": {
     "https://www.loft.com": {
-      "final_url": "https://www.loft.com/on/demandware.store/Sites-Loft-Site/default/PX-Show?url=aHR0cHM6Ly93d3cubG9mdC5jb20vb24vZGVtYW5kd2FyZS5zdG9yZS9TaXRlcy1Mb2Z0LVNpdGU%3d&frame=1798825285702",
+      "final_url": "https://www.loft.com/on/demandware.store/Sites-Loft-Site/default/PX-Show?url=aHR0cHM6Ly93d3cubG9mdC5jb20vb24vZGVtYW5kd2FyZS5zdG9yZS9TaXRlcy1Mb2Z0LVNpdGU%3d&frame=1798907507614",
       "base": null,
       "csp": {
         "header": "frame-ancestors 'self' http://api.securedvisit.com http://track.securedvisit.com http://content.securedvisit.com http://images.securedvisit.com http://track.sv.rkdms.com https://cdn-us.algoliaradar.com https://insights.algolia.io/1/events https://insights.algolia.io/1/searches",
@@ -73,8 +73,8 @@
           "src": "https://assets.eshopworld.com/public/extensions/purpur/40960d34-83df-46f1-9008-350c430d9ef1.js",
           "host": "assets.eshopworld.com",
           "kind": "classic",
-          "sha256": "c6efaabdaa4b374da80601146c56451fca8e90e17adb47dfe2f01f389ba5d95f",
-          "bytes": 563173,
+          "sha256": "73c4b96f34543dee5d7c5ce0fe241febed30fddd10e799051d6121f7cc3a4208",
+          "bytes": 563177,
           "integrity": null,
           "names_hosts": [
             "assets.eshopworld.com",
@@ -267,7 +267,7 @@
         },
         {
           "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/internal/jscript/dwac-21.7.1.js",
-          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798824972157/internal/jscript/dwac-21.7.1.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798878098493/internal/jscript/dwac-21.7.1.js",
           "host": "www.loft.com",
           "kind": "classic",
           "sha256": "b257f0b9ad69bac5f72f9db079969bf9709ab2ae6bad90c5e66898803f06a537",
@@ -279,7 +279,7 @@
         },
         {
           "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/internal/jscript/dwanalytics-22.2.js",
-          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798824972157/internal/jscript/dwanalytics-22.2.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798878098493/internal/jscript/dwanalytics-22.2.js",
           "host": "www.loft.com",
           "kind": "classic",
           "sha256": "984bff88318f8175b7f42a88747ae74035755c799d19a5a1deb9a8e3e61dd81c",
@@ -294,7 +294,7 @@
         },
         {
           "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/EswHooks.js",
-          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798824972157/js/EswHooks.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798878098493/js/EswHooks.js",
           "host": "www.loft.com",
           "kind": "classic",
           "sha256": "50a0589ec037b65020dbeed4d05354b2374c3b9bc8be2916a2993d333986336e",
@@ -306,7 +306,7 @@
         },
         {
           "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/adobeLaunch.js",
-          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798824972157/js/adobeLaunch.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798878098493/js/adobeLaunch.js",
           "host": "www.loft.com",
           "kind": "classic",
           "sha256": "b7d63b01bc41545be96de2d702f582569ddbf015b5f8d8451334dfd2a96b8448",
@@ -318,7 +318,7 @@
         },
         {
           "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/dw_cart.js",
-          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798824972157/js/dw_cart.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798878098493/js/dw_cart.js",
           "host": "www.loft.com",
           "kind": "classic",
           "sha256": "60b713d129964d5268a34f886344b5bffebe128676ff289496f2183402ea241c",
@@ -330,7 +330,7 @@
         },
         {
           "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/kwgCountrySelector.js",
-          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798824972157/js/kwgCountrySelector.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798878098493/js/kwgCountrySelector.js",
           "host": "www.loft.com",
           "kind": "classic",
           "sha256": "09cc0294e013f8ca862c231e4a5e8b8f1405be65d638a11fc548c6d8bb867e26",
@@ -342,7 +342,7 @@
         },
         {
           "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/lazyload.js",
-          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798824972157/js/lazyload.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798878098493/js/lazyload.js",
           "host": "www.loft.com",
           "kind": "classic",
           "sha256": "75ab37c67b09cc1a111e60e119bb733d4cb84aa3059301be516434f95b29f8a0",
@@ -354,7 +354,7 @@
         },
         {
           "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/main.js",
-          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798824972157/js/main.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798878098493/js/main.js",
           "host": "www.loft.com",
           "kind": "classic",
           "sha256": "1c0de9432e6b1eca098e630467c0539be8facdfe06cf397220d71eb6b1013494",
@@ -374,7 +374,7 @@
         },
         {
           "key": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/*/js/productTile.js",
-          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798824972157/js/productTile.js",
+          "src": "https://www.loft.com/on/demandware.static/Sites-Loft-Site/-/default/v1798878098493/js/productTile.js",
           "host": "www.loft.com",
           "kind": "classic",
           "sha256": "045e47e8757f604cf4c9b5d30f54933ba258e82742e45e9b3a2620e98d8b172b",
@@ -386,6 +386,12 @@
         }
       ],
       "inline": [
+        {
+          "sha256": "0554fefa445ec30efd1243dee5cfcb2bd661a7fae09f9046f35c33b9233d07a9",
+          "shape": "0fe5333066db1c3d0653122a78f2f8e239f02fe906065ad7ca34b0dfa6337648",
+          "bytes": 1707,
+          "kind": "classic"
+        },
         {
           "sha256": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
           "shape": "07b9792aad458f6f1a3198c9a4d109f0528676f8d9ab87c66ac401c17bd59fbf",
@@ -435,12 +441,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "2fe38a3a7b06727c69b488a393a65a3e1a94549b02077faf464d2425655365de",
-          "shape": "0fe5333066db1c3d0653122a78f2f8e239f02fe906065ad7ca34b0dfa6337648",
-          "bytes": 1706,
-          "kind": "classic"
-        },
-        {
           "sha256": "3058848f859813f90a00d955673f1a7f128603b41c7d3d889338e022ab9273e8",
           "shape": "b8864108385b89e268100f187ef570ed42c7ddcdb337ca5069eae76f6af513c8",
           "bytes": 3697,
@@ -450,6 +450,12 @@
           "sha256": "32da656207cd45d5408ffe8cbcddc75458f7dad9f2a62c025263b536ff06af73",
           "shape": "2d8724ff08e450a16309249cac8c5a90a7670a09b09c6bd7b35a7d421e1f076f",
           "bytes": 334,
+          "kind": "classic"
+        },
+        {
+          "sha256": "3495bc79e57b119b19be6726d7c741553b97906bb052bd089d8fa987777c8e37",
+          "shape": "4bcde9aeae7c2b4c46a55b2fad807c6d3b961ef6dc00717271fdadfaff69ea12",
+          "bytes": 349,
           "kind": "classic"
         },
         {
@@ -586,12 +592,6 @@
           "kind": "classic"
         },
         {
-          "sha256": "fa3c001d9000a588d667d4765f2fd0ad9a53f2fea042303c4f56ebc2da7ee7e1",
-          "shape": "4bcde9aeae7c2b4c46a55b2fad807c6d3b961ef6dc00717271fdadfaff69ea12",
-          "bytes": 349,
-          "kind": "classic"
-        },
-        {
           "sha256": "fe984afbb07d073c6a064f24c1b531d83f2e641c877b9fda7c0d8c2f50e696d4",
           "shape": "fe984afbb07d073c6a064f24c1b531d83f2e641c877b9fda7c0d8c2f50e696d4",
           "bytes": 432,
@@ -718,6 +718,12 @@
       "by": "harvv-agent",
       "action": "accept",
       "detail": "1 high:script_changed; reason: benchmark 2027-01-01: daily re-record"
+    },
+    {
+      "at": "2027-01-02T16:31:50.085Z",
+      "by": "harvv-agent",
+      "action": "accept",
+      "detail": "1 high:script_changed; reason: benchmark 2027-01-02: daily re-record"
     }
   ]
 }
